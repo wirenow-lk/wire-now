@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-28T22:15:22.971902+00:00",
+ "updated": "2026-11-28T23:14:22.803954+00:00",
  "countries": {
   "IN": {
    "name": "India",
-   "count": 34
+   "count": 33
   },
   "PK": {
    "name": "Pakistan",
-   "count": 33
+   "count": 31
   },
   "BD": {
    "name": "Bangladesh",
-   "count": 35
+   "count": 36
   },
   "US": {
    "name": "United States",
-   "count": 35
+   "count": 36
   },
   "GB": {
    "name": "United Kingdom",
-   "count": 36
+   "count": 35
   },
   "IE": {
    "name": "Ireland",
@@ -35,7 +35,11 @@
   },
   "NZ": {
    "name": "New Zealand",
-   "count": 34
+   "count": 35
+  },
+  "SG": {
+   "name": "Singapore",
+   "count": 32
   },
   "MY": {
    "name": "Malaysia",
@@ -47,15 +51,15 @@
   },
   "AE": {
    "name": "UAE",
-   "count": 35
+   "count": 36
   },
   "IL": {
    "name": "Israel",
-   "count": 35
+   "count": 34
   },
   "NG": {
    "name": "Nigeria",
-   "count": 35
+   "count": 34
   },
   "KE": {
    "name": "Kenya",
@@ -63,11 +67,11 @@
   },
   "ZA": {
    "name": "South Africa",
-   "count": 33
+   "count": 32
   },
   "GH": {
    "name": "Ghana",
-   "count": 31
+   "count": 30
   },
   "FR": {
    "name": "France",
@@ -79,7 +83,7 @@
   },
   "JP": {
    "name": "Japan",
-   "count": 11
+   "count": 9
   },
   "IT": {
    "name": "Italy",
@@ -87,11 +91,11 @@
   },
   "ES": {
    "name": "Spain",
-   "count": 33
+   "count": 34
   },
   "BR": {
    "name": "Brazil",
-   "count": 32
+   "count": 31
   }
  }
 }
