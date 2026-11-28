@@ -1,4 +1,4 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 16/80 used today
 
 OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 36 stories
@@ -9,128 +9,93 @@ OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 12 stories
 OK   Daily News: 22 stories
-OK   Sunday Times: 4 stories
+OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 19 stories
+OK   Google Warnings LK: 20 stories
 OK   Google Top Stories World: 61 stories
 OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 69 stories
+OK   Reuters: 99 stories
+OK   AP News: 79 stories
 
-Biggest stories right now: Afghanistan school blast kills 7 students, in (8 outlets) | Doctors Without Borders condemns Israeli stri (7 outlets) | Jermaine Haley, WWE star Bronson Reed, shocki (5 outlets) | Vijitha Herath meets Indian PM Modi in New De (5 outlets) | Two Sri Lankan workers killed in truck accide (5 outlets)
+Biggest stories right now: Afghanistan school blast kills 7 students, in (8 outlets) | Doctors Without Borders condemns Israeli stri (7 outlets) | Vijitha Herath meets Indian PM Modi in New De (5 outlets) | WWE wrestler Bronson Reed dies at 38 (5 outlets) | Two Sri Lankan workers killed in truck accide (5 outlets)
 
-6 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* BBC [2 outlets]: DWP confirms confirms cyber attack forced it to take pension and benef
-    important (also on The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* The Washington Post [1 outlets]: The shrinking number of prosecutors bringing DOJ’s high-profile cases
+* bsinews.id [1 outlets]: Michigan Reverses Alberts Hiring as Minnesota Reviews Fleck
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Yahoo Sports [1 outlets]: Ohio State, Michigan players have to be separated pregame, then twice 
+* BBC [3 outlets]: Macy's Thanksgiving Day Parade returns for 100th year, days after post
+    important (also on AP News, Yahoo) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Mashable [1 outlets]: Wordle today: The answer and hints for November 28, 2026
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* CTV News [1 outlets]: Drivers get relief as south-end road reopens amid Mapleview constructi
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Reuters [2 outlets]: Russell takes Qatar pole ahead of frustrated Antonelli
-    important (also on BBC) - researching
+* Reuters [2 outlets]: Falcons release QB Tua Tagovailoa ahead of Week 12 game
+    important (also on AP News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [2 outlets]: Afghan school rocked by deadly blast
-    important (also on Ada Derana) - researching
+* Al Jazeera [2 outlets]: Two people die as hundreds of migrants reach Greek islands in 48 hours
+    important (also on AP News) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (429)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-  headline translation failed (no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code")
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 2
+  photos: 8 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 73 story pages for Google)
 
-Countries: IN 34, PK 32, BD 36, US 36, GB 36, IE 35, CA 34, AU 35, NZ 35, SG 34, MY 31, PH 34, AE 36, IL 36, NG 34, KE 35, ZA 33, GH 31, FR 34, DE 33, JP 8, IT 34, ES 33, BR 32
+Countries: IN 34, PK 33, BD 35, US 35, GB 36, IE 36, CA 34, AU 35, NZ 34, SG 0 (FAIL), MY 31, PH 32, AE 35, IL 35, NG 35, KE 36, ZA 33, GH 31, FR 34, DE 33, JP 11, IT 32, ES 33, BR 32
