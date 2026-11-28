@@ -1,8 +1,25 @@
 {
- "updated": "2026-11-28T20:18:38.565619+00:00",
+ "updated": "2026-11-28T21:17:53.855217+00:00",
  "code": "GB",
  "name": "United Kingdom",
  "stories": [
+  {
+   "id": "7a95dd422e",
+   "title": "Man arrested on suspicion of murdering 16-year-old girl in east London",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUgtQl84azRCMXRJSzJfUFFUZTdJX3dHYlNIQTAxQngtb0ZOMnZJNlhESXRKSFJ6R0tuUU9aLTE0ajUzOXBFSG54ZV9ERG50QVk3NTNiT0wwWklZWGNKdG8zVmkyQnRXOGlHLUtpaW0yRVJYUFVxR3I3c2JOMVh4UkE4c0JxdkdiSThJWnhMRW9GN3B6VmJCYWwzMVFkd3BGYm1iMlVDckdsQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky News",
+   "region": "GB",
+   "date": "2026-11-28T20:08:17+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
   {
    "id": "23526f5eec",
    "title": "Magnitude 5 earthquake hits Los Angeles area",
@@ -21,14 +38,14 @@
    "topic": "Society"
   },
   {
-   "id": "25d2285f2a",
-   "title": "Qatar GP Qualifying: George Russell bounces back with superb performance to beat Mercedes team-mate Kimi Antonelli to pole position",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYzBhc1duU3dkWmVFTzhEWEFpdUhWTC1haDBPZDNGUFJLdnF5Qk5EZTA1RWhqS3d1Q0NDdnY3ejN0RTJSRGY2MFJBWjRyaS12TkU4clpFT2R5LXhMZ0pzZ3ZvZ0E1Zm4xU1lGUEdsS2NGeHMtUXg0UjBCRlVMRGxxTGdqNUl1M0dWRlpRTkdhSDhBTUNGZ0NFQUNUdTZoMVZ3Q1FQLUtnNlRGWUp2bndGOW9jM2JNSG5wVkE3SWJ2SjVtOVctTjI0LTBpSFh5cHEwd3JjNUdrZGMwNDFJeXV0ZkwxQVp0REgyQmtoV21fdDJjSVk4Nm03UjhVLWUtVEc0eE1J?oc=5",
+   "id": "6bbb19d108",
+   "title": "Russell beats champion Antonelli to Qatar pole",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tZ1Yxd0hKejY1TE9HZTJmeFI0NjJzSkNxTHVoNDFVSXJqVEs1MnJfdEFjRnVYX1NQbVdPOTVLWmJ6UUt1U0gwNTZOci1vYk9CUGxPUUJPWmVqbFlTazY0MTFaSG5rMGRt?oc=5",
    "summary": "",
    "image": "",
-   "source": "Sky Sports",
+   "source": "BBC",
    "region": "GB",
-   "date": "2026-11-28T19:39:44+00:00",
+   "date": "2026-11-28T19:17:57+00:00",
    "coverage": 1,
    "location": {
     "country": "Qatar",
@@ -36,23 +53,6 @@
     "flag": "🇶🇦"
    },
    "topic": "Society"
-  },
-  {
-   "id": "29dc0fea8b",
-   "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxdEQ1aHdnYThITzZJdjVZSlhvSzZKeVk5ZmhvQTM5SVBqNjB6T1FpM3p0LW1MWHZGTTNsdmxXUkxpdllHa1lHSldYaGhtTWpvaU5VdlpsanQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-28T19:24:27+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Tech"
   },
   {
    "id": "1e6eaafe27",
@@ -70,6 +70,23 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
+  },
+  {
+   "id": "1abf80c6f4",
+   "title": "Mask wearing returns to parts of hospital",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ERWRTOGotXy1qaHh4aFhoaWMtSmFYM3MzNXBPOUJIVFBrZG5fVl9CR3dEVGhJM1hoTWdQX2MtMVEzM3RNc2E0UTlRSnZSeUQ3eDFoQWRpY0RnUU90OGc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-11-28T19:04:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Health"
   },
   {
    "id": "b5598fb1c1",
@@ -126,57 +143,6 @@
    "topic": "Weather"
   },
   {
-   "id": "22261783d2",
-   "title": "Mandatory face masks return to UK hospitals as winter flu cases surge",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakR6TkxYYng3TE1TS0l0NTljSHFEa1pOT0lKVXc0Vld5Mk9xTlhvRjc2U3YzT0hzR2FmeS1xblRYeFNwM2xRXy1lUTVwU0pUMVk2cnRuS2dSMmdJYjRmdU9SLTU1YmxmaTRwbEIxVk9tbjNNaW9FUjh4QWxaWFlMVkh5Wjk2NXQ0RV82SFQ5N3U?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Independent",
-   "region": "GB",
-   "date": "2026-11-28T18:18:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "37330d5f24",
-   "title": "Saturday pre-orders – Enact the Great Plan",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWpsdlpFVnZUdFBkc2NKS29nSXZnemNYbFhwUzZWR21aMTEzUVJJSUhfMHJQalZFU2R0RV81X0J4RWhuekxfMkJtWEJKdVE1X1gyalctRXpMaUhSYy1UWTlhdjNwbzl1WVdHbHQ1X3hBMUQxaGdyRjlXUDdXWmY1RE5WMmpWMzNIdDZ6R21TUEtXWGZteE1IOS1Hcy1uTlpKeldV?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Warhammer Community",
-   "region": "GB",
-   "date": "2026-11-28T17:57:14+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7a95dd422e",
-   "title": "Man arrested on suspicion of murdering 16-year-old girl in east London",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUgtQl84azRCMXRJSzJfUFFUZTdJX3dHYlNIQTAxQngtb0ZOMnZJNlhESXRKSFJ6R0tuUU9aLTE0ajUzOXBFSG54ZV9ERG50QVk3NTNiT0wwWklZWGNKdG8zVmkyQnRXOGlHLUtpaW0yRVJYUFVxR3I3c2JOMVh4UkE4c0JxdkdiSThJWnhMRW9GN3B6VmJCYWwzMVFkd3BGYm1iMlVDckdsQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky News",
-   "region": "GB",
-   "date": "2026-11-28T17:33:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "d13450e5dd",
    "title": "Royal Mail in row over suspected ‘manipulation’ of customer reviews",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUkZuR0pnZEpaTmUtSWhNeHV1XzNIYUcxTnJIQlR1bVlXdXJUNnlFNVN6SVRuQUNydjlUWm4zdFpvWUdGU0dqeDdmUVY0ZVZlTngtRkJLNk5oSl9lWkV6RlFhZzNFWjdGaHNhek85QkRGZjNPZTlZV09OZzJUaldEdGJYNkJSWFp3OG81Tk14UFp2VTBDM0R5eVRGanctTkExeWRlZkh3?oc=5",
@@ -192,6 +158,23 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
+  },
+  {
+   "id": "ac0b92b55f",
+   "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdnVWME9LU1hIZVBqdUs5NHUtLUc2VUU4ckl2UkhnZUJVRHdVbEZSOFpLRlhGb1pXalNCcHg0MjI0OVZ5c2sySWZSc2tXUDNBUElTSU9yYXk2QjFSRlE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-11-28T16:25:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Tech"
   },
   {
    "id": "55908e4ef4",
@@ -211,14 +194,31 @@
    "topic": "Society"
   },
   {
-   "id": "34b68256c8",
-   "title": "Leading Labour MP to launch pro-Brexit splinter campaign",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNkFQUV82ek9ldWxpeFUwZjlZUU5LZ0dyS0g1N3Z5LXdKaDE0X1pZMlFXS1ZqNy1zVmJRTi1JRGR4RVBLZjZjLU9pUlFOcEVvdHQxbENhX2dGd214Nl9LYm03ZDU3cTYxWjdHRlJuaTFLZU9EQ2x0eHp6TmlEcTFVTXBVTEdTei1RUjRyUVJfU1F2WlZJOGdR?oc=5",
+   "id": "37f82c27ac",
+   "title": "More than 600 live animals including tarantulas found in tourists' suitcases",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3hCNlBoS2RTWFIxWXBmdklxbVZXTWJCY1RDb25aV0FsS1djbWhpRXNSM2IyazE5dTdJUUdSNmVpYXduT0dhVVlCOVVMcFBkRTA4OXltb2dzYlpUblpqNWF3U0dQQWJydXF0aHJrS0I2X0ZQdjI1dGtHVW9wZzVmTGxqQzZxanBWcjZYcFJPN2R5dkczaGR6X28ycWc5Z0xERDFsZUxR?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Independent",
+   "source": "Metro.co.uk",
    "region": "GB",
-   "date": "2026-11-28T15:50:00+00:00",
+   "date": "2026-11-28T15:55:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "c6d206ac81",
+   "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbmtDOVRSMHFuNVJzaVpNUl9LaHlCTGFFYzdzeV93QThQZEtXeUNMUmRQLVJIX1U3Y0k3aXdnUDh4bTZIN1FWR3JwMEdyMVNyNTR2Mjd1TjNHSHJkay1LanRBQW4xTmd3ZTZEZ283V2ZCOWxQckN4aVpKTkw4bFEyWXdWTFJGLTh3Z1RKUlBYSVFqMFJMdXZzWHhfVG8zZ1BsWHd6NA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-11-28T14:52:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -226,23 +226,6 @@
     "flag": "🇬🇧"
    },
    "topic": "Politics"
-  },
-  {
-   "id": "708754ce2c",
-   "title": "Russia 'plotting Europe invasion' as horror WW3 map shows 12 countries in firing line",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaHBQXzVsekV1NThpbXNGVTBlWlBxX0VzYkJBaHVnYlBYcTBmTUxMTjU0QWtrTVZmeUpBVFFMbGV4bHFJcnllZzZ4ekM5RzhRdVFwV2V3a3VnOEc1NWJwMDJqWjJpcC1fb0QxN1BvTWVLNDIzdFUtT293M0FpZUcwcnQ1YWJ6WmFzSDBF0gGQAUFVX3lxTE44b2U3THpndGFTeUlZX0FUQkZ4Y1NZNV8yckJNdG9uS3o4MkxiZTFtbFIxWF9sRWRMZ2c1dUNYZGZoRkoxdlltQ2pNR2R0TUxQOVMxSTU0all4dGdzMUxBVUw5eWVJUXFrdURhM2xHZThUa19hQ2tIR3lVZ1M4LXB2ZHlWNzI5Ry00M04zV3lJMQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Express",
-   "region": "GB",
-   "date": "2026-11-28T14:53:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺"
-   },
-   "topic": "Society"
   },
   {
    "id": "95937c0e62",
@@ -287,6 +270,23 @@
    "source": "Pure Xbox",
    "region": "GB",
    "date": "2026-11-28T13:36:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7417241f5a",
+   "title": "Channel 4 defends controversial Huw Edwards documentary",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHRsOUNXendCWU1ULUQzWHZ5SmZrWUJ2aHhudE9CRE85czhZUWRPVHhENkgxY2J6dkY5N09FNTE3czJxdEZRRng4V3ZqRVRTYVA1RDY2akJQdzNNdjhURzVpamNCdmNXZE4tWklFMUxERW9sdXRGcEdoSXAzSmhiWnNkNkJnclY0NW1yRVJWejVKUzFvSlBSajhGdkRvV1NWQVlZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-11-28T13:35:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -347,23 +347,6 @@
    "topic": "Society"
   },
   {
-   "id": "1d5fc47332",
-   "title": "Channel 4 executive defends Huw Edwards documentary",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00WFBKOEpLemNjYW5Ub0NhSUJmWUVaU1d0N3NkdExXMVlSNXF6NGFxMFBiNjhFRW5HTWo4RmRZazEyVFQ5MS0xRkNGc1NBRXZOa0c5ODFEQ282ZTdaQkE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-28T12:56:54+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "09d55d7093",
    "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZGRBSEhjRWJ2ZktSZmp2OVdiSVVicTlmZFdKQnZlNTV2eHR1TFRsRkhhVzlFUlZOd2hlX0FXVGtQZUNKNFE0bVdWRnpncVNaZG9HRk1pQ2JfamdxQjNOZzNNajBKNS1SRWhXNGFQYjVxV2ZiclI0WXZkVlNUdGZsUTRkcmxoS2VFaFI2d29UMHltLUxkUGlxOFNZbk5aMmc0c0ZIdUd1WQ?oc=5",
@@ -415,36 +398,36 @@
    "topic": "Health"
   },
   {
-   "id": "62c0542126",
-   "title": "Israel unity government talks stall: What happens now?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdURFSUdxMzhfd3lZa2JrenF3Rmx5X2xfZlRadFh1aTBDVHNVakJXY0N1eDRsc3Z0ZlA2ejRFakdhLUlkc1ZES2RHZ1pQcVp5YWtnbVZfdG1FVS1pOXNQc1ZmaVgtVVgwYUpub1lsQ3Y2VHl1VWcwY0xFcXcyNnd0Ym5nLVhZZkU4TnA1dXhrRUU4R2ViRU91SXdR0gGfAUFVX3lxTE56ZFhKRzUtZ2l6ZzhsZVVWdHQtUkFXR3RBZWdsWm1ENmNlVUp4QmQ1MG4ydUhrcUZIcks5Rkh2RXdPaGxlRFh5YVRMdlh4OVJtdVZKSzJDcktibnplZTZjZnZhcUhfUEVtMjh4S09hcUt5YzFOR3FqMkNJUWNTYXBPcmY2V2xVUy1pd2Zkb3pub3BCTi1yRURndm5EOUJSVQ?oc=5",
+   "id": "b88867a6f0",
+   "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSTZsOFlWWndibkNncEtBN29hTlh3U2wtY1hPZFZXM2JCakxRNUNuOGdLS3ZZU1Z6UDllbkFiaTFRU2tDTmp2T2pVWU5yQ0lpVzdRX0UxRFZmS3FJdUQ2UV9sZkVpWnJMYzk3cHU3Sk1HOEM1SFE5aVlHTF9KOS1fenJVcXplRWEwRXBnb21zOXpKMEdrblJpQ1ZFZGNpSDN2MV9QLWJTREIxZmliWXY2cDhtYjgyUVZMTnhzQUZCZ19icDlwUFl5Z2hrMHk?oc=5",
    "summary": "",
    "image": "",
-   "source": "Al Jazeera",
+   "source": "The Guardian",
    "region": "GB",
-   "date": "2026-11-28T11:32:52+00:00",
+   "date": "2026-11-28T10:02:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5087f61f9f",
+   "title": "Netanyahu ‘hoping for miracle’ as rival closes in on power",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmttSXpZWXpQcVA3RW5iek8zeFFxMEI5cmN6Q2JSQ3hoZkpVNVdoa3pjd2ZjZUlKYlZkQXcxYkdFa3VPMGtKaEVMc3dlR0JER0ZabDFITFRZUVctc3dWYjhNYzFGaWpTS0ZEbmFNanNtZWpiakpRTWk2MjEyOVBWYm83MVJEMlVHSzE2V0s3dGNQSFF5cDQ1NGo3aG1vU2FoSmZwWnR0MVRJVnJD?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Telegraph",
+   "region": "GB",
+   "date": "2026-11-28T09:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
     "place": "",
     "flag": "🇮🇱"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "aa5f57d64e",
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02ZkJoRThnR0tFNlhZUW9FM2Jwek9UZUJBYmM5REdOQkRPVmpLTlFKaXYzcFRqTW0zczlSdDhWVEF6NndlbWV6NFoxTF9aankzUXJDNUFOZGpueFpIZ0E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-28T10:14:37+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Afghanistan",
-    "place": "",
-    "flag": "🇦🇫"
    },
    "topic": "Society"
   },
@@ -466,19 +449,36 @@
    "topic": "Society"
   },
   {
-   "id": "a7bc03ba45",
-   "title": "Concerns Poundland closure would break former mining community",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GMXpmUU40LTRsS0xSRWxac3JmbjdfXy1SbkZLS3lEbjNOR1owbjNUYVRsdnNobnFKSUJCcGFkcVdYRnB5eFF2QzdpZDE0NXNRNS0taEtOYjB0LVg4Znc?oc=5",
+   "id": "c18a1e4f00",
+   "title": "Taliban use two terms to classify women in latest crackdown on rights",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNREhSYzdIUVNYc2RHZW9iVFVwd1FQTjZqXzN2LVY1bkE0bWdyQjNlMzl3UDluSVJQRWxlazNnNmJEQnd2Y0VyeDVGOFdWSnBjaXBaUU5IeTNuektaWnViUWhvY2JGVVN4OTV0MW5sZHNNb1U4djlWU09PbnZlM2VweVZmbTF1NDA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Mirror",
+   "region": "GB",
+   "date": "2026-11-28T08:18:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Afghanistan",
+    "place": "",
+    "flag": "🇦🇫"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "312ccbc699",
+   "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVVp2S05xcDdGUXB3blNwWjdIQmw1RUExRWFLcndnSG1RQlN0VGEydW14bzB6ekJXUU80YjA3RzE4VEhHLWQyaXdhQm1POTJzaDBfWFlfRU5SMjQtREE?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "GB",
-   "date": "2026-11-28T07:11:16+00:00",
+   "date": "2026-11-28T07:31:14+00:00",
    "coverage": 1,
    "location": {
-    "country": "United Kingdom",
+    "country": "Australia",
     "place": "",
-    "flag": "🇬🇧"
+    "flag": "🇦🇺"
    },
    "topic": "Society"
   },
@@ -517,23 +517,6 @@
    "topic": "Politics"
   },
   {
-   "id": "46c0a02352",
-   "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSURtd2tHeXBXVWI3VkhVQTFOZE5fX09UU0FiT1hvc3FxbElWTDBnWm1wM2JRa3liR29oNkwzZGg4d2Z1UkcybUw0ZGJtaV9mY1RfQmRGVXE2R3RnOXRwNGNRV3pGX29wcm95cUh6M3hqZFFPV1RfSlo4NXpscGEwOHhVbFRNWHVpNWRTR21xZlJyUVFucU93b0JNQk5NRVRfdWM0UA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN",
-   "region": "GB",
-   "date": "2026-11-28T02:32:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "484b3f3910",
    "title": "Walk fast, die old – walking can add up to 20yrs to your life, but pace matters – 2 workouts to try",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21UbzV6cTJRQWk5Qlh5WE4yRTFBYWZMaUw5LWZtUW9iWld1b19wbHd5SWs4a0lPempuNFFvQkVMX0V6SkpQQ3JXNEhuM3FVVjROaEM2M3lJZTBsVFJCU01ubEF1OXhlbTBDdXlqeXZUZ3FNVldVeGhya3BwZERpS2NCWUZpSjg?oc=5",
@@ -568,14 +551,14 @@
    "topic": "Society"
   },
   {
-   "id": "91b4f4aac9",
-   "title": "92 Labour MPs call for Rosebank oilfield to be rejected",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVQ1YkJFUW9Wa0t5djFKaUYwT0NSS0lQd0lHTEw0WVZEa3ZlUzJHcWVBRU5CZE4yUVlQZHk3elpEQmN4NUNBNkJneGRBU3BSY0VybGNDWXlyRFpzQWZCZnktVU0xY25HNmRCZkpsUHJNTjZnN1NfcXVDZGd0dWFvaUZOY1E?oc=5",
+   "id": "564c7ebb17",
+   "title": "Watch The Butcher’s Nails now",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXNpQ0JaYTlvd0ZfLVNhSU5GMEo4N0szS2VzYkFjbFN5bzNBczBCTVJsRGJ6dmhqd1NGQ256bHR5MTc1SEZjRm1FUURPNkdMWjlPTkhNcGd0VE1tMGFVMXMxVFpQWkVBVE1LeWswM0pYc2FWeUxUZHI5Rk92d2lYckxkX3pQRll3czNMR1R4MWZJSVU?oc=5",
    "summary": "",
    "image": "",
-   "source": "Financial Times",
+   "source": "Warhammer Community",
    "region": "GB",
-   "date": "2026-11-27T10:21:13+00:00",
+   "date": "2026-11-27T18:55:48+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -585,14 +568,31 @@
    "topic": "Society"
   },
   {
-   "id": "47cf10a6fd",
-   "title": "Octopus boss Greg Jackson: How to fix Britain's broken energy system",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHU5NkJHR3pKOVl3dDJfbEdjTDRPRkJ1ZW1tUUNyX1drWm5DVHMwSTFXZDdxNEM1SHVFRnlPcWF3ZnVobXBwMXdJak1uYkJVdHhudWs5cnRGTkdwemdlX3VKNDZfU0k0cUV3TnlOaXQ5azlmbGxpZTlEQjJFeDhEQWJTRUpoNjF6SVcwOVA5X2ZpY3hHVUhYcUsxeHppQVlhdzdJSk1UOENScTh2aUpVc1BVRGh0dnhDQkxFMC0xdkPSAcYBQVVfeXFMTld6OHVmX1dTaUpLdEdNdEZ4eGxPTnB0M1U4UVUzRjZ3RUtLdUlreUEwWWJXUzRjNFlTOHNTTk1WYXhmb3NzWHJ6MWx5S1pXSk4tMmd6QXhzTWVzMWNkMGRCMjJOcnBPdmEwbE41b3N4dUNGUUM1SFBqRTVoLXB3VktJNmktdlA5XzdWMkNBcTExS19ZZUwyX2RzcGc3b2h4bUxGZDhOODg0RjZLTXJVTjlsR1ltczFEWktwVzRrcW1BeDlKOS1B?oc=5",
+   "id": "5fb7afc6c4",
+   "title": "Centrica seeks No 10 talks to save biggest gas storage facility",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmp3QWRSYXhGaVk2Um5SazFWbzlqY1BCSXd5UVF4MXZvTmN3WlNOMEc3eXRLemVieGtfcnFFS2FBQlRTbkMzTXFDeV9KQUJwajZrSm91T2pwUHp5T0lFeEl1OTVnSWM2QmR4T2cxNDlBalFadldNa29reVJfYUVRYXpncEpiMGEwSFJSX2VMM3gyT0dZd2p4M0xmSDJuREF6bmRTN3lWTHh1MW9jQ3hfRl85N3pjYkhpSUMyLUx6QQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "This is Money",
+   "source": "The Times",
    "region": "GB",
-   "date": "2026-11-27T08:47:28+00:00",
+   "date": "2026-11-27T16:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "91b4f4aac9",
+   "title": "92 Labour MPs call for Rosebank oilfield to be rejected",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVQ1YkJFUW9Wa0t5djFKaUYwT0NSS0lQd0lHTEw0WVZEa3ZlUzJHcWVBRU5CZE4yUVlQZHk3elpEQmN4NUNBNkJneGRBU3BSY0VybGNDWXlyRFpzQWZCZnktVU0xY25HNmRCZkpsUHJNTjZnN1NfcXVDZGd0dWFvaUZOY1E?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Financial Times",
+   "region": "GB",
+   "date": "2026-11-27T10:21:13+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
