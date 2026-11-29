@@ -1,36 +1,51 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 11/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 52 stories
+OK   Ada Derana: 51 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 5 stories
+OK   EconomyNext: 4 stories
 OK   Daily Mirror: 40 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
 OK   Daily News: 63 stories
-OK   Sunday Times: 87 stories
+OK   Sunday Times: 86 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 7 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 26 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 88 stories
-OK   AP News: 58 stories
+OK   Reuters: 90 stories
+OK   AP News: 80 stories
 
-Biggest stories right now: Israel's Eisenkot plays down unity government (8 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | It's election day in Spain. The far right may (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
+Biggest stories right now: Israel unity government prospect fizzles as N (8 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | It's election day in Spain. The far right may (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
 
-8 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* BBC [2 outlets]: Harry Styles fan injured after falling from balcony at concert
-    important (also on BBC World) - researching
+* Daily News [1 outlets]: ] Inflation, growth and Central Bank independence
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [1 outlets]: Forty three wanted criminals hiding in 17 countries will be taken in –
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Yahoo Sports [1 outlets]: Giants erase 10-point deficit to beat Colts, thwarting Anthony Richard
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* BBC World [2 outlets]: Houthis say they targeted Saudi gas facilities and port of Jeddah
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -44,41 +59,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     -> no cards; posting with the site's own summary
-* Daily News [1 outlets]: Rock hits bus on Hatton – Colombo Road, killing one, injuring two
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Kavantissa shooting suspects deny responsibility
-    important (also on Sunday Times) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [1 outlets]: Filling a blank sheet carefully
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [1 outlets]: Tailenders lift Crown for Sri Lanka ‘A’
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [1 outlets]: Rs.500 Bn E-way, port ramp rollout tomorrow
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* EL PAÍS English [2 outlets]: Right-wing bloc projected to secure majority in Spain election with 17
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: ‘Patently false’: SpaceX denies claims that Iran used Starlink to atta
-    important (also on Reuters) - researching
+* The Guardian [2 outlets]: Far-right Vox set to be part of new Spanish government after election 
+    important (also on AP News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
@@ -89,8 +71,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -99,19 +81,14 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
 Top 10: 1 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 10 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 11 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -121,4 +98,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 35, PK 35, BD 35, US 35, GB 35, IE 34, CA 35, AU 32, NZ 35, SG 27, MY 29, PH 32, AE 35, IL 33, NG 32, KE 32, ZA 32, GH 31, FR 34, DE 34, JP 7, IT 33, ES 33, BR 28
+Countries: IN 34, PK 35, BD 36, US 36, GB 36, IE 33, CA 34, AU 34, NZ 35, SG 27, MY 29, PH 32, AE 36, IL 32, NG 32, KE 33, ZA 32, GH 29, FR 34, DE 34, JP 8, IT 33, ES 33, BR 27
