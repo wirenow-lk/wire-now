@@ -1,13 +1,13 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 33/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 37/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 36 stories
+OK   Ada Derana: 35 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 3 stories
-OK   Daily Mirror: 100 stories
+OK   EconomyNext: 4 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 16 stories
+OK   Newsfirst: 15 stories
 OK   Daily News: 23 stories
 OK   Sunday Times: 78 stories
 OK   Lanka Business Online: 10 stories
@@ -15,64 +15,39 @@ OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 21 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Top Stories World: 66 stories
 OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 61 stories
+OK   Reuters: 98 stories
+OK   AP News: 85 stories
 
-Biggest stories right now: Doctors Without Borders condemns Israeli stri (7 outlets) | Afghanistan school blast kills 7 students, in (7 outlets) | Port Access Elevated Highway declared an expr (5 outlets) | Vijitha Herath meets Indian PM Modi in New De (5 outlets) | Tuition classes for 2026 O/L exam banned from (5 outlets)
+Biggest stories right now: Doctors Without Borders condemns Israeli stri (7 outlets) | Afghanistan school blast kills 7 students, in (7 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Port Access Elevated Highway declared an expr (5 outlets) | Several Trade Unions to Stay Out of Monday’s  (4 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Earthquake, multiple aftershocks rattle Los Angeles
+* Sunday Times [1 outlets]: Teen killed in firework blast
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [2 outlets]: Three suspects arrested over shooting death of former Army officer in 
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Public sector unions confirm Monday strike despite Government appeals
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* PBS [2 outlets]: The Supreme Court will decide whether assault weapons bans violate the
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [1 outlets]: NMRA Turns to UNDP to Procure Medicines Amid Hospital Shortages
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* India.com [1 outlets]: Cyclone Kani brews in Bay of Bengal, fourth storm in November, likely 
+* Sunday Times [1 outlets]: Govt moves to ensure uninterrupted public services during strike
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Fox News [2 outlets]: US forces reportedly repel suspected Iranian drone incursion at Britis
-    important (also on bsinews.id) - researching
+* Sunday Times [1 outlets]: Boulder falls on SLTB bus, killing one injuring another
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [3 outlets]: Australia’s Labor suffers landslide defeat in Victoria state election
-    important (also on Reuters, The Guardian) - researching
+* EconomyNext [2 outlets]: Digital product passports: The future of global trade transparency
+    important (also on Lanka Business Online) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, The Guardian
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -81,37 +56,25 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by openrouter)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by openrouter)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (429)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Elevated' is not in the article; the name/word 'Highway' is not in the article
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: the name/word 'Lanka-made' is not in the article
+    attempt 2 rejected: Card what_happened changes DPP definition by omitting 'throughout its lifecycle'.; Card key_facts misattributes global commerce shift to businesses instead of DPPs/EU.; Card blurb claims QR code on sh
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: Sri Lanka and Maldives explore wider cooperation in Health and Media s
+    no AI summary: saving the rest of today for important news
+* Hiru News [2 outlets]: Parliament approves Defence Ministry expenditure with 81-vote majority
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Men in Vienna rally against violence towards women
+    no AI summary: saving the rest of today for important news
+* Reuters [3 outlets]: China responds to Taiwan local elections with new call for 'reunificat
+    no AI summary: saving the rest of today for important news
 
-Top 10: 3 fully explained (2 new this run)
+Top 10: 3 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 18 facts and 1 people saved
-  meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check failed (AI did not reply with JSON: '')
+
+Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 78 story pages for Google)
+
+Countries: IN 36, PK 34, BD 37, US 37, GB 35, IE 36, CA 35, AU 33, NZ 34, SG 32, MY 33, PH 31, AE 37, IL 34, NG 30, KE 35, ZA 33, GH 30, FR 32, DE 33, JP 7, IT 33, ES 33, BR 30
