@@ -1,42 +1,43 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 38/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 43/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 34 stories
+OK   Ada Derana: 36 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 5 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 24 stories
-OK   Sunday Times: 77 stories
+OK   Daily News: 21 stories
+OK   Sunday Times: 78 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 20 stories
-OK   Google Top Stories World: 65 stories
+OK   Google Warnings LK: 19 stories
+OK   Google Top Stories World: 68 stories
 OK   BBC World: 22 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 96 stories
-OK   AP News: 60 stories
+OK   Reuters: 98 stories
+OK   AP News: 87 stories
 
-Biggest stories right now: Doctors Without Borders condemns Israeli stri (7 outlets) | Afghanistan school blast kills 7 students, in (7 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Port Access Elevated Highway declared an expr (5 outlets) | Postponed Macy's 100th Thanksgiving Day parad (5 outlets)
+Biggest stories right now: Afghanistan school blast kills 7 students, in (8 outlets) | Doctors Without Borders condemns Israeli stri (7 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Francesca Albanese: Costa Rica denies access  (5 outlets) | Macy's Thanksgiving Day Parade returns for 10 (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Three killed in road collisions in Kilinochchi, Padukka and Colombo co
+* Ada Derana [1 outlets]: STF Sergeant arrested over alleged heroin trafficking
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [2 outlets]: Two killed in head-on collision between car and container truck in Bat
-    important (also on Newswire) - researching
+* Hiru News [3 outlets]: Three arrested over alleged murder and burial of missing 30-year-old m
+    important (also on Newsfirst, Newswire) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -46,67 +47,80 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 rejected: key_facts must have 4 to 8 points covering every main point of the article
-    attempt 2 rejected: The 'spoken' field adds statements not found in the article: it claims no further details about the cause have been released, that authorities are investigating, and that the road remains closed—none 
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
     -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: Two suspects arrested with 16 suspected drug sacks off Mirissa coast
+* Variety [2 outlets]: Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decade
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [2 outlets]: Navy and Coast Guard seize dinghy suspected of carrying drugs off Miri
     important (also on Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the number 16 is not in the article
-    attempt 2 rejected: Card states 'bags' while article states 'a consignment of bags'; Card states 'may contain' while article states 'suspected of containing'; Card states 'thought to have been used to move' while article
+    attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
-* Yahoo Sports [2 outlets]: Jeremiah Smith breaks Desmond Howard's Big Ten record for TD catches i
-    important (also on AP News) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
+* Newswire [2 outlets]: Unidentified male body found along Wellamadama beach in Matara
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Prabhakaran’s speech excerpts played during Maaveerar Day event in Kil
-    important (also on Daily Mirror) - researching
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: Shah Rukh Khan and Kareena Kapoor reunite for dance number ‘Daddy Cool
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [1 outlets]: Hambantota International Port handles 5 million vehicles, marks major 
-    no AI summary: saving the rest of today for important news
-* Reuters [3 outlets]: Iran used Starlink in attacks on US forces, Washington Post reports
-    important (also on Ada Derana, CNBC) - researching
+* Al Jazeera [2 outlets]: China insists on ‘reunification’ after Taiwan governing party’s poll g
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* BBC World [2 outlets]: Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
-    important (also on BBC) - researching
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Al Jazeera [2 outlets]: Eight European countries call on Palestinian Authority to hold electio
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'DPP-run' is not in the article
-    attempt 2 rejected: the name/word 'AI-generated' is not in the article; the name/word 'DPP-run' is not in the article
+    attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by openrouter)
+    attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: In the spoken field, 'other regional ministers' is changed from the article's 'foreign ministers and heads of delegation'.
-    attempt 2 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
-Top 10: 3 fully explained (1 new this run)
+Top 10: 3 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
+  photos: looked up 24, found 2
   photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 9 facts and 1 people saved
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 79 story pages for Google)
 
-Countries: IN 38, PK 34, BD 38, US 38, GB 35, IE 36, CA 35, AU 34, NZ 34, SG 34, MY 33, PH 32, AE 38, IL 34, NG 33, KE 35, ZA 33, GH 30, FR 33, DE 33, JP 10, IT 32, ES 34, BR 31
+Countries: IN 38, PK 35, BD 37, US 37, GB 36, IE 35, CA 34, AU 35, NZ 35, SG 32, MY 33, PH 31, AE 37, IL 33, NG 32, KE 34, ZA 33, GH 28, FR 33, DE 33, JP 11, IT 32, ES 33, BR 30
