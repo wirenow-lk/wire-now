@@ -1,138 +1,170 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 58/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 64/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 39 stories
+OK   Ada Derana: 40 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 6 stories
-OK   Daily Mirror: 82 stories
+OK   EconomyNext: 5 stories
+OK   Daily Mirror: 69 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 16 stories
+OK   Newsfirst: 11 stories
+OK   Daily News: 15 stories
 OK   Sunday Times: 87 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 19 stories
-OK   Google Top Stories World: 70 stories
-OK   BBC World: 22 stories
+OK   Google Top Stories World: 68 stories
+OK   BBC World: 21 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 97 stories
-OK   AP News: 87 stories
+OK   Reuters: 96 stories
+OK   AP News: 66 stories
 
-Biggest stories right now: Afghanistan school blast kills 7 students, in (9 outlets) | Doctors Without Borders condemns Israeli stri (6 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Body Found Near Rathgama Playground Identifie (5 outlets)
+Biggest stories right now: Afghanistan school blast kills 7 students, in (9 outlets) | Doctors Without Borders condemns Israeli stri (6 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Postponed Macy's 100th Thanksgiving Day parad (5 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: 22 injured as bus topples down precipice in Hasalaka
+* Ada Derana [1 outlets]: Fuel distributors to stage symbolic protest while ensuring uninterrupt
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [3 outlets]: Honduras bus crash kills at least 9 and injures 28 more
-    important (also on Ada Derana, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily Observer [1 outlets]: Cyclone 'Kani' looms over Bay of Bengal; Sri Lanka, Tamil Nadu at risk
+* Hiru News [1 outlets]: Twenty-two passengers injured after SLTB bus overturns
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [2 outlets]: Western Province completes arrangements for third-term examinations as
+* Hiru News [2 outlets]: Tri forces to undergo restructuring by 2031 – Deputy Minister
     important (also on Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [2 outlets]: IRD extends tax return deadline to December 14
-    important (also on EconomyNext) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: El Niño expected to bring lower rainfall from early 2027
-    important (also on Ada Derana) - researching
+* Newswire [2 outlets]: WHO FCTC Secretariat head commends Sri Lanka’s tobacco control progres
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
     -> no cards; posting with the site's own summary
-* Reuters [2 outlets]: Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh ai
-    important (also on Hiru News) - researching
+* Newsfirst [2 outlets]: Major Drug Haul Discovered Off Mirissa Coast: 17 Bags of Ice Seized
+    important (also on Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    -> no cards; posting with the site's own summary
+* AP News [2 outlets]: Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks out of Big 
+    important (also on The New York Times) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [2 outlets]: Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Lig
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
+* AP News [2 outlets]: Auburn shakes up CFP picture by upsetting Alabama. Washington takedown
+    important (also on The New York Times) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    article too short for cards
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
 
 Top 10: 2 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 10 too small to look sharp, using the clean cover
+  photos: 11 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
+    gemini failed (The read operation timed out)
+    gemini:gemini-2.5-flash not available (AI error 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/)
+  headline translation failed (no AI available for writers (last error: AI error 404: {
+  "error": {
+    "code")
+    gemini failed (The read operation timed out)
+  summary translation failed (no AI available for writers (last error: The read operation timed out))
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code")
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code")
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check failed (no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code)
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 79 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 38, PK 34, BD 37, US 37, GB 36, IE 33, CA 35, AU 36, NZ 35, SG 30, MY 33, PH 32, AE 37, IL 33, NG 32, KE 34, ZA 34, GH 29, FR 33, DE 32, JP 10, IT 31, ES 33, BR 30
+Countries: IN 37, PK 34, BD 37, US 37, GB 34, IE 34, CA 35, AU 35, NZ 36, SG 31, MY 32, PH 33, AE 37, IL 33, NG 33, KE 34, ZA 35, GH 26, FR 34, DE 33, JP 11, IT 31, ES 32, BR 30
