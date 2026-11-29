@@ -1,43 +1,37 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 27/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 29/80 used today
 
-FAIL Google Top Stories LK: HTTP Error 503: Service Unavailable
-FAIL Ada Derana: HTTP Error 503: Service Unavailable
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 36 stories
 OK   Newswire: 20 stories
-OK   The Island: 9 stories
-FAIL EconomyNext: HTTP Error 503: Service Unavailable
-FAIL Daily Mirror: HTTP Error 503: Service Unavailable
-FAIL Hiru News: HTTP Error 503: Service Unavailable
-FAIL Newsfirst: HTTP Error 503: Service Unavailable
-FAIL Daily News: HTTP Error 503: Service Unavailable
-FAIL Sunday Times: HTTP Error 503: Service Unavailable
+OK   The Island: 10 stories
+OK   EconomyNext: 3 stories
+OK   Daily Mirror: 100 stories
+OK   Hiru News: 100 stories
+OK   Newsfirst: 13 stories
+OK   Daily News: 20 stories
+OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-FAIL Ceylon Today: HTTP Error 429: Too Many Requests
-FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
-FAIL Google Top Stories World: HTTP Error 503: Service Unavailable
+OK   Ceylon Today: 0 stories
+OK   Google Warnings LK: 18 stories
+OK   Google Top Stories World: 65 stories
 OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 503: Service Unavailable
-FAIL AP News: HTTP Error 503: Service Unavailable
+OK   Reuters: 100 stories
+OK   AP News: 59 stories
 
-Biggest stories right now: World Bank Group launches first Sri Lankan ru (2 outlets) | Will Spain vote in the right wing for the fir (2 outlets) | School explosion in eastern Afghanistan kills (2 outlets) | Argentina's bid to stop Falklands oil drillin (2 outlets) | Dozens reported killed in series of Myanmar a (2 outlets)
+Biggest stories right now: Afghanistan school blast kills 7 students, in (8 outlets) | Doctors Without Borders condemns Israeli stri (7 outlets) | The best moments from the Macy’s Thanksgiving (5 outlets) | Vijitha Herath meets Indian PM Modi in New De (5 outlets) | Tuition classes for 2026 O/L exam banned from (5 outlets)
 
-4 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [1 outlets]: New UN Report Investigates Attacks on Aid Workers During Sri Lanka’s C
+* The Island [1 outlets]: Shipping route shift could slash Sri Lanka whale strikes by 95%: Surve
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 rejected: the name/word 'French-founded' is not in the article; key_facts must have 4 to 8 points covering every main point of the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -46,31 +40,36 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* The Island [1 outlets]: UN and the Govt of Sri Lanka strengthen dialogue to build trust and su
-    no AI summary: saving the rest of today for important news
-* The Island [1 outlets]: A Summit about Nothing and Nothing about Climate Change
-    no AI summary: saving the rest of today for important news
-* The Island [1 outlets]: The boy who turned numbers into a world of possibilities
-    no AI summary: saving the rest of today for important news
+    cards OK (attempt 1, written by openrouter)
+* The Island [1 outlets]: CERT urges organisations to strengthen website security after global s
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    attempt 1 rejected: the name/word 'Ten'' is not in the article
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: Cards state the attack 'compromised' 178 organisations; the article says it 'affected' 178 organisations worldwide.; Blurb says 'affecting 178 sites'; the article says 178 organisations, not sites.; S
+    cards OK (attempt 2, written by openrouter)
+* CBS Sports [1 outlets]: Should Michigan fire Kyle Whittingham? Blowout loss to Ohio State prov
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Island [1 outlets]: Sri Lanka’s first radio telescope to be assembled at Colombo Uni
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    attempt 1 rejected: subject field claims 'Tech' which is not stated in the article
+    cards OK (attempt 2, written by openrouter)
+* The Island [1 outlets]: ‘Gota cannot play dumb and deaf to evade Lalith-Kugan case’: FSP
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    attempt 1 rejected: the name/word 'Lalith-Kugan' is not in the article
+    attempt 2 rejected: The spoken statement says 'more than sixteen years ago' but the article states '16 years had passed'.
+    -> no cards; posting with the site's own summary
+* Reuters [2 outlets]: At risk of losing power, Netanyahu makes unity appeal to rival Eisenko
+    no AI summary: saving the rest of today for important news
+* The Guardian [2 outlets]: Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 24
-  photos: 6 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Factcheck.lk failed (HTTP Error 503: Service Unavailable)
-  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 503: Service Unavailable)
-  fact check feed Watchdog failed (HTTP Error 503: Service Unavailable)
-  fact check feed AFP Fact Check failed (HTTP Error 503: Service Unavailable)
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check: 6 stories judged by openrouter:openrouter/free
-
-Website updated: 33 Sri Lanka + 75 world stories (1 with cards, 73 story pages for Google)
-
-Countries: IN 0 (FAIL), PK 0 (FAIL), BD 0 (FAIL), US 0 (FAIL), GB 0 (FAIL), IE 0 (FAIL), CA 0 (FAIL), AU 0 (FAIL), NZ 0 (FAIL), SG 0 (FAIL), MY 0 (FAIL), PH 0 (FAIL), AE 0 (FAIL), IL 0 (FAIL), NG 0 (FAIL), KE 0 (FAIL), ZA 0 (FAIL), GH 0 (FAIL), FR 0 (FAIL), DE 0 (FAIL), JP 0 (FAIL), IT 0 (FAIL), ES 0 (FAIL), BR 0 (FAIL)
+  Fact Base: 27 facts and 1 people saved
