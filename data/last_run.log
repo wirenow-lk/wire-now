@@ -1,39 +1,43 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 21/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 27/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 36 stories
+FAIL Google Top Stories LK: HTTP Error 503: Service Unavailable
+FAIL Ada Derana: HTTP Error 503: Service Unavailable
 OK   Newswire: 20 stories
-OK   The Island: 10 stories
-OK   EconomyNext: 4 stories
-OK   Daily Mirror: 100 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 22 stories
-OK   Sunday Times: 6 stories
+OK   The Island: 9 stories
+FAIL EconomyNext: HTTP Error 503: Service Unavailable
+FAIL Daily Mirror: HTTP Error 503: Service Unavailable
+FAIL Hiru News: HTTP Error 503: Service Unavailable
+FAIL Newsfirst: HTTP Error 503: Service Unavailable
+FAIL Daily News: HTTP Error 503: Service Unavailable
+FAIL Sunday Times: HTTP Error 503: Service Unavailable
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 18 stories
-OK   Google Top Stories World: 63 stories
+FAIL Ceylon Today: HTTP Error 429: Too Many Requests
+FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
+FAIL Google Top Stories World: HTTP Error 503: Service Unavailable
 OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 63 stories
+FAIL Reuters: HTTP Error 503: Service Unavailable
+FAIL AP News: HTTP Error 503: Service Unavailable
 
-Biggest stories right now: Afghanistan school blast kills 7 students, in (8 outlets) | Doctors Without Borders condemns Israeli stri (7 outlets) | Postponed Macy's 100th Thanksgiving Day parad (5 outlets) | Argentina's bid to halt oil drilling off U.K. (5 outlets) | Vijitha Herath meets Indian PM Modi in New De (5 outlets)
+Biggest stories right now: World Bank Group launches first Sri Lankan ru (2 outlets) | Will Spain vote in the right wing for the fir (2 outlets) | School explosion in eastern Afghanistan kills (2 outlets) | Argentina's bid to stop Falklands oil drillin (2 outlets) | Dozens reported killed in series of Myanmar a (2 outlets)
 
-5 new stories to post
+4 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* NPR [3 outlets]: EPA says initial tests show no toxic lead contamination in Iowa follow
-    important (also on Al Jazeera, Reuters) - researching
+* The Island [1 outlets]: New UN Report Investigates Attacks on Aid Workers During Sri Lanka’s C
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 rejected: the name/word 'French-founded' is not in the article; key_facts must have 4 to 8 points covering every main point of the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -42,64 +46,31 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 2 failed: AI did not reply with JSON: ''
     -> no cards; posting with the site's own summary
-* Sunday Times [1 outlets]: Suicide Express – Warrior’s Legacy
-    normal news - one-paragraph summary
+* The Island [1 outlets]: UN and the Govt of Sri Lanka strengthen dialogue to build trust and su
+    no AI summary: saving the rest of today for important news
+* The Island [1 outlets]: A Summit about Nothing and Nothing about Climate Change
+    no AI summary: saving the rest of today for important news
+* The Island [1 outlets]: The boy who turned numbers into a world of possibilities
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The New York Times [1 outlets]: Multiple Ohio State-Michigan scuffles break out, benches clear in 45-0
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The New York Times [2 outlets]: Netanyahu, Under Pressure, Offers Rival Lead in Unity Government
-    important (also on BBC) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Guardian [2 outlets]: Rivers overflow in Peru and Ecuador as powerful El Niño drenches regio
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    attempt 1 rejected: the name/word 'Ten'' is not in the article
+    attempt 2 failed: AI did not reply with JSON: ''
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 8 too small to look sharp, using the clean cover
-numbers: weather unavailable (HTTP Error 429: Too Many Requests)
+  photos: looked up 24, found 24
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed Factcheck.lk failed (HTTP Error 503: Service Unavailable)
+  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 503: Service Unavailable)
+  fact check feed Watchdog failed (HTTP Error 503: Service Unavailable)
+  fact check feed AFP Fact Check failed (HTTP Error 503: Service Unavailable)
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
+  meaning check: 6 stories judged by openrouter:openrouter/free
 
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 73 story pages for Google)
+Website updated: 33 Sri Lanka + 75 world stories (1 with cards, 73 story pages for Google)
 
-Countries: IN 33, PK 31, BD 36, US 36, GB 35, IE 36, CA 34, AU 35, NZ 35, SG 32, MY 31, PH 32, AE 36, IL 34, NG 34, KE 36, ZA 32, GH 30, FR 34, DE 33, JP 9, IT 32, ES 34, BR 31
+Countries: IN 0 (FAIL), PK 0 (FAIL), BD 0 (FAIL), US 0 (FAIL), GB 0 (FAIL), IE 0 (FAIL), CA 0 (FAIL), AU 0 (FAIL), NZ 0 (FAIL), SG 0 (FAIL), MY 0 (FAIL), PH 0 (FAIL), AE 0 (FAIL), IL 0 (FAIL), NG 0 (FAIL), KE 0 (FAIL), ZA 0 (FAIL), GH 0 (FAIL), FR 0 (FAIL), DE 0 (FAIL), JP 0 (FAIL), IT 0 (FAIL), ES 0 (FAIL), BR 0 (FAIL)
