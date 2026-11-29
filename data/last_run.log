@@ -1,101 +1,70 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 64/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 69/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 40 stories
+OK   Ada Derana: 45 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 5 stories
-OK   Daily Mirror: 69 stories
-OK   Hiru News: 100 stories
+OK   EconomyNext: 6 stories
+OK   Daily Mirror: 54 stories
+OK   Hiru News: 99 stories
 OK   Newsfirst: 11 stories
-OK   Daily News: 15 stories
-OK   Sunday Times: 87 stories
+OK   Daily News: 14 stories
+OK   Sunday Times: 86 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
-FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
+FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9658
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 19 stories
-OK   Google Top Stories World: 68 stories
+OK   Google Warnings LK: 15 stories
+OK   Google Top Stories World: 70 stories
 OK   BBC World: 21 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 96 stories
-OK   AP News: 66 stories
+OK   AP News: 61 stories
 
-Biggest stories right now: Afghanistan school blast kills 7 students, in (9 outlets) | Doctors Without Borders condemns Israeli stri (6 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Postponed Macy's 100th Thanksgiving Day parad (5 outlets)
+Biggest stories right now: Afghanistan school blast kills 7 students, in (9 outlets) | Doctors Without Borders condemns Israeli stri (6 outlets) | Beach Boys co-founder Mike Love dies at 85 (5 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Netanyahu proposes Israeli unity government w (5 outlets)
 
 7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Fuel distributors to stage symbolic protest while ensuring uninterrupt
+* Newsfirst [1 outlets]: GMOA Opts Out Of Planned Budget Allowance Strike
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [1 outlets]: Twenty-two passengers injured after SLTB bus overturns
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Tri forces to undergo restructuring by 2031 – Deputy Minister
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: WHO FCTC Secretariat head commends Sri Lanka’s tobacco control progres
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-    -> no cards; posting with the site's own summary
-* Newsfirst [2 outlets]: Major Drug Haul Discovered Off Mirissa Coast: 17 Bags of Ice Seized
-    important (also on Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* AP News [2 outlets]: Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks out of Big 
-    important (also on The New York Times) - researching
+* Hiru News [2 outlets]: GTA 6 crashes into top end of music chart after its record launch
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* AP News [2 outlets]: Auburn shakes up CFP picture by upsetting Alabama. Washington takedown
-    important (also on The New York Times) - researching
+* Cageside Seats [2 outlets]: WWE Survivor Series 2026 results, live match coverage
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
+* Lanka Business Online [1 outlets]: HIP reaches five million vehicles, plans dedicated RoRo berth and new 
+    no AI summary: saving the rest of today for important news
+* Daily Mirror [1 outlets]: Tomorrow a normal school day, Ministry instructs schools to complete a
+    no AI summary: saving the rest of today for important news
+* AP News [3 outlets]: Pakistan will send troops to Saudi Arabia to bolster defenses followin
+    important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [2 outlets]: Spain elections live: Polls open in country’s snap general election
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -115,25 +84,23 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
 
 Top 10: 2 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
+  photos: looked up 24, found 1
   photos: 11 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (The read operation timed out)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     gemini:gemini-2.5-flash not available (AI error 404: {
   "error": {
     "code": 404,
@@ -141,8 +108,6 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers (last error: AI error 404: {
   "error": {
     "code")
-    gemini failed (The read operation timed out)
-  summary translation failed (no AI available for writers (last error: The read operation timed out))
     gemini failed (AI error 503: {
   "error": {
     "code": 503,
@@ -150,6 +115,8 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   summary translation failed (no AI available for writers (last error: AI error 503: {
   "error": {
     "code")
+    gemini failed (The read operation timed out)
+  summary translation failed (no AI available for writers (last error: The read operation timed out))
     gemini failed (AI error 503: {
   "error": {
     "code": 503,
@@ -167,4 +134,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 37, PK 34, BD 37, US 37, GB 34, IE 34, CA 35, AU 35, NZ 36, SG 31, MY 32, PH 33, AE 37, IL 33, NG 33, KE 34, ZA 35, GH 26, FR 34, DE 33, JP 11, IT 31, ES 32, BR 30
+Countries: IN 37, PK 34, BD 37, US 37, GB 34, IE 34, CA 35, AU 36, NZ 36, SG 31, MY 31, PH 32, AE 37, IL 0 (FAIL), NG 35, KE 36, ZA 35, GH 23, FR 33, DE 32, JP 10, IT 31, ES 32, BR 29
