@@ -1,24 +1,27 @@
 {
- "updated": "2026-11-29T05:39:03.978193+00:00",
+ "updated": "2026-11-29T06:36:08.213435+00:00",
  "code": "SG",
  "name": "Singapore",
  "stories": [
   {
-   "id": "f63a11ca36",
-   "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
+   "id": "f530a2389c",
+   "title": "China says ‘reunification’ cannot be stopped, after Taiwan election",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlBXRzY5UlBhV3JZZldFMmQ1R1hnc29BVDVvWlNRdUZibUNNZk9EbmNFTENtQjlGYWJ3XzVpdjVCQnppMFZCeElvb0hHdkVYUDhxTi0yTmVmdTd6eDRnbzN4eFRMY0NFd1FWZkluVHVwR09ZeVRTaWxkTkFpMVotY25Lc2xyektiZTdGTndGTHhSaG83dlhlWEVQLTJpOEN0VkJDT1VFcTJwcV9L?oc=5",
    "summary": "",
    "image": "",
-   "source": "WSJ",
+   "source": "The Straits Times",
    "region": "SG",
-   "date": "2026-11-29T04:05:40+00:00",
+   "date": "2026-11-29T01:48:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Singapore",
+    "country": "China",
     "place": "",
-    "flag": "🇸🇬"
+    "flag": "🇨🇳 🇹🇼",
+    "also": [
+     "Taiwan"
+    ]
    },
-   "topic": "Tech"
+   "topic": "Politics"
   },
   {
    "id": "39624da8ac",
@@ -89,9 +92,43 @@
    "topic": "Tech"
   },
   {
-   "id": "1508de4fd8",
+   "id": "5ac1f35acf",
+   "title": "Woman seeks $30,000 a month from ex-husband but gets judge’s rebuke instead",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ2RicFNnZURnbDJlak1MWjZWTFhTQ3c1NFlIM1NjWjNCYmlPVzF0VHJpZmFfNHdFREswN1RlLXBqN3hnZGRZZWJMZjBzLW5pZ0l4SmJuNFJMVkE4VlF2alhqclhXSmhqMnZOa1FzcGR6a3paSGJzemhiTWZMbkhPLXlRRmFzZnFNQlFEenJjLVc3Q0p5bzVoU1JWMWdwUVVjNENKQ3BtWXBZUWdMRVFOMHoxUkpJM1VXWVNNbl9kRjhlQjVB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Straits Times",
+   "region": "SG",
+   "date": "2026-11-28T21:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "3f86851eae",
    "title": "99 v 999: They live on the same S’pore street, but their landed homes have different tenures",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzFwbXc4aWt0UDJMWEt0aW1KaUluUjRQQmw3alJZOEVfZHBreWV0ajQyTjVpdTljeHRWM2lYYUNSelpnYlU4OTVZcGRYbVdsVEpNemxaMTIyWV82cG5oeXBqc0poSHJhUVQ3WG05cHFCMTRTQ0MxOWtCc2pCU3BNLXM5Y0tnaVRtTXBSOHJTQ3AzcFJCTnNmUGRtSklYQnpBcGlzcXdIaW9uMklEcDc4aW9ydmtzVHpJLW9xdkxn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUY1F2VTZ0SkQ0VlhCS2ZvSHlid3VUOXZjclJnVEt0dGw2TFhQMUxKVW9ZWkpYeHQybDAtOFd3ZVhaNEd1THBMbXF3V1Q1NXVnWTRIWnZJZlZHWlNFZ2lNbTJ4cjk1ZFBCTkhPMHVFandfTVpCSm56SV9n?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo News Singapore",
+   "region": "SG",
+   "date": "2026-11-28T21:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "37ee64c0df",
+   "title": "Plans under way to widen Tanah Merah Coast Road near Changi Coast Walk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFVbXNhVFgtYWlpcW5OYjUxSWJ3dGlRZE00ZkFnTy1FVHN3UEtSQ0RTSFgxWjhtdlA4YlhGYUlkMzYxcGpiT2VvQ0pSN0tMa3dLNlE1LXJJMlRvNmhUMVR3RnJIV210aTBnWHlqcWZrSksxRFZQLUlmX0J2TkNuOEN0Q3c5dXYteUk3M3NjT2h1VS1xNmpJYndaTlRNa3lKWG5zLWJORGFHQmJTRGtoTjdzUXFnUXotcEs0?oc=5",
    "summary": "",
    "image": "",
    "source": "The Straits Times",
@@ -123,23 +160,6 @@
    "topic": "Health"
   },
   {
-   "id": "37ee64c0df",
-   "title": "Plans under way to widen Tanah Merah Coast Road near Changi Coast Walk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFVbXNhVFgtYWlpcW5OYjUxSWJ3dGlRZE00ZkFnTy1FVHN3UEtSQ0RTSFgxWjhtdlA4YlhGYUlkMzYxcGpiT2VvQ0pSN0tMa3dLNlE1LXJJMlRvNmhUMVR3RnJIV210aTBnWHlqcWZrSksxRFZQLUlmX0J2TkNuOEN0Q3c5dXYteUk3M3NjT2h1VS1xNmpJYndaTlRNa3lKWG5zLWJORGFHQmJTRGtoTjdzUXFnUXotcEs0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-11-28T21:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "9cb83db393",
    "title": "Life After... being diagnosed with Haemophilia B at birth",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalA5aGYzaVktTGh1cjBsVE1FZ3RVOEpmdlVOdEhPODNlMV80VXdJY2MtTU1tM1dZbE5adDJKSGdHZ1hocTFWdkU5RnZ6MHRyTE5wSnd0a0g2cXduNENLN0h2emR0LUtpbkpWa0ZkMFdPc2xad2NaaVU1NEh5RnZfMThHNlltYzVPSXo0TnZCOUVmTGQtTU5McFBVOEFmZEp6aFE?oc=5",
@@ -148,23 +168,6 @@
    "source": "The Straits Times",
    "region": "SG",
    "date": "2026-11-28T21:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8ed3feb76e",
-   "title": "Mauricio Pochettino warns Man United that 'history' won't prevent relegation",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXBlM05rMUs2emh2Z2xFa2JRZmJJNHJPMk9La0ROa1RkcTFGQzQ1dEN6TVZBNjZYSjExaVhYamhVc0xKMFNvRVhTZjEyRzdieDZncUdabU14Vk1nZWxxLTZmYzdOdkJnYzRDZjJNZW1sMnFCWThoMy1TbjJvMWlQUXVxdUZwR0duSzhBNXlJdWwxTndvVTZRVUxqamxCal9PSGc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN Singapore",
-   "region": "SG",
-   "date": "2026-11-28T19:30:35+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -225,23 +228,6 @@
    "topic": "Society"
   },
   {
-   "id": "d144630acc",
-   "title": "Taiwan polls: KMT holds Taipei, New Taipei but loses swing city Taichung",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGdPS05yaUVfZGhWM2d3YlpKd1VmZ0dLSlYwdmxEMzNoUTlyMHdFOHZOMVV5akpiV244d09hSGFGZVRxMXpkTV92dEt5WTZmdm4xd2E0TmNXRFZQRFkwSmZHWVVQbkdXZ1YtdlN0NXVyQ3dNOG02NXBhekJXUkRDeGp3RFZXZG9OWlZOV0tMVFc3ZE9JcG1KYTBLY0pOaFdwaVRIcElRdUdtZ0tpdnkwZGlneWlxaXU1NWFUX3JFTDJoeE5YbW1qRU9lSzDSAcwBQVVfeXFMUG5FMTA4eURjWnEwOVhCS2RaaHh1RnBzWlVndlhwVWppcGd4TFlETS1OSkNlUFlJR0MwNHNsRFp1MWluVC1lNk1CWnZiVjRDdGR2YlFOMzdmSHZ3S2p2Q2JEeVlxelRyNlhGZG5xZ1FmUmlvNVNnWkkxbl9YMGpZbHkyVm1DY3cyZFc5Y0pyX2pJZzNwSmpsSnQwZmRLZjVYamtLSExnMVRaLWJxRFJ4dGhwdUNwOUdZdGhUUjNzZWVKYTdrajROR1lpN2Nw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "South China Morning Post",
-   "region": "SG",
-   "date": "2026-11-28T16:01:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Taiwan",
-    "place": "",
-    "flag": "🇹🇼"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "3460fa85a0",
    "title": "Tan Jianci wins Best Male Actor at Golden Singa Awards 2026, Entertainment News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTE5VdC1xRmdUR1NOb29RRjktdmhfQ1gyZ2tGTS1jbkFEOWZFZHVzZ0hRR1dkczNEOXQycEpQeGJ5NGhWWTJKdU9XMHlFRGJHSE5icFl0cTg0bURtUGdPb2ZIb1pHcjNvc0E1eTJwVllUQ3oyV3V5UVJIdHBfQ3pQZkNPNE12WVJDVFFwRU4zZEh1ZUJLNVZjcGpB?oc=5",
@@ -257,23 +243,6 @@
     "flag": "🇸🇬"
    },
    "topic": "Entertainment"
-  },
-  {
-   "id": "64f38f23f7",
-   "title": "He spent decades tied to his desk. At 68, this retiree is now making up for lost time",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYm1FVENsOVd3WlFSVzhab0lEWnloZFJYaXh1bDVRTzZmZ3VOYk1pR2lJM0ktUnJRRjZLb1U3VXptdUN1WURWMnByRlY5N29NdXlQNEhhWnZHR1hxdFFkUVUyQzJoWnVPZFplaUgtMnlBaGhzMmNTaWxQaVhqWThHQlhJTjdBRW1pU1k4YjJBU1AxRXBPQ19wS2IwaDZhSWZuNFEtRHhBRHVxUVpPcTh5NzYtcFBZdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNA",
-   "region": "SG",
-   "date": "2026-11-28T13:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
   },
   {
    "id": "fb4b8c3fd4",
@@ -350,6 +319,23 @@
    "topic": "Health"
   },
   {
+   "id": "b0b6561f5f",
+   "title": "Nick Cheung Was Too Shy To Pursue Esther Kwan; She Later Asked Him To Marry Her",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3N4bDdsb3ZBVHZxMld1MGFQdU5vV2NkM25LNUNNM2U5Wm4yNXRmS043S2EtNUNZclBMXzFXVFhXcXZnZkM5RTdvblRCVkZ2ckhxanVWbDNoQnlKTl9SQVNpUWpWcjFJVjJJTU8xb3pjQU9VZFNvMkIyUEtoc2doWWFUdEVsWnFEZmtv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "8 Days",
+   "region": "SG",
+   "date": "2026-11-28T06:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "103446aa95",
    "title": "Scientists turn internet cables buried under the sea into an earthquake sensing system",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQlJBODk1aTFLT2ZhZnhfSkRXNEtKMksxWF9iNGFZT3ZiWUlvYWpaejVaUm14djdVU1Q2WUpPXzgtOFZ5ZXNkbldxd2M3OXdVdXppaTlna0NyOEVzVUQ4VzBLbk40ZmtKSzZsVV82MUZXSmJwekRNY0pOT3BPeXU3QmotdXVaNFh5UWEwMk1OamxTMXBLQlVkUDd2ZVlfaDZ2NVRiajVPaVV3SHZlcUhvd1VtMnYxMVNIb3AySXFTLXl1WERPMVE?oc=5",
@@ -384,29 +370,12 @@
    "topic": "Society"
   },
   {
-   "id": "3cf56cc6c1",
-   "title": "Boyfriend material v husband potential: Choose someone who can share the mental load",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazU5VWtzVGtHeFZaUW53c0JicEtITm5iUDNia3Q4c29SOTRMREpKbmt2WXF1NHk0aVFGVW9iYW4xSk9VSG5Ud1VwbTNtYzhreEotV041ci1rbnI1Rll2aXRZWDFfWThBZkhTMjZVU2VOelplenlZckVtVTl4UFB0cjdBUTRxRmdSRHk4NVNfR1BCVS1UQXNNNzRkZnA4cXZhazNZUFE4bEFxMVcycEk3SWlISkVJZU1xN0E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-11-28T00:05:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "228f760302",
+   "id": "7a7b286b67",
    "title": "It took 15 years to diagnose Amelia’s condition; she died two years later",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1J4TklLTW1PQ3RzRUJlSHg1cVBybDRJUi03NnFlQzhuZXgzSVZtWmZuWG1wWEdabVRISkxlMXQ5TzFhZW1FdzBURWhhREFTaHRReEJMSzNicE1ZN2J6Smx3eU1QOVZodzNBVUFRTmV6UGVLZHFWRmRJYVE5UXg5ZHlKTFEwMnNvQUF1X0pWTXItVnoxUGt0c2ZuVVU1WGFpaV9HZVFWc2swQmNiejBQeml3NTZFbEEx?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpWnlYWk1qNENJbDhnNjZ0ZnhMYjJUX01HSDZDLVRoYjRYb2N5aUx3N1dfd3RPYWFqVjZ5RFdzaGFrX0d0Smw3SWFvNFFwVW1CNnloLVRoMVVEaU1SNU9tUDlMODByTklWeHNEQkJqTmJsVzI2WUR4Y05n?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Straits Times",
+   "source": "Yahoo News Singapore",
    "region": "SG",
    "date": "2026-11-28T00:00:00+00:00",
    "coverage": 1,
@@ -452,14 +421,14 @@
    "topic": "Society"
   },
   {
-   "id": "db8252bd8c",
-   "title": "When a mother wanted $80k monthly child support for two young kids, including first-class air tickets",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWWlGRmtqSWZTSncyb1VmUDJuTEYzOEJGdy1JMFY5R3R6N29UNTViZE9HdktkZm5hcGZyaHpnNEZ3R0t5RE9QQmRLaUZMTnd4OE1sOTVPWkljMUdsTHpLR3NXLUgyejNqenFod0tlVVNZVmJEcC03bnppNkxvdG1yRHJwbVBNS211S0hBVVd0aUpETjlGZUl2aWJMejV5cTVMSmxVSFJxSlduWjY5YkVnaXVTV2FHNjJ3cUg1cXowUzZuVmE2eUxQWmlQWXRaWm9wN1NuUUptSjZ3MG04?oc=5",
+   "id": "a8e4294b08",
+   "title": "Hands-on: The New 2027 Dials For The Mermont La Parfaite",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGxkU1lGUy1FWWw3TEk5TU9SWnFnNm5lY2JmNXp1MTFZV0Yxck1PV2Z4UWR6dGw1MHc1RHFRbUtleTF5S1VlaTlLZmRZWGFjM2VIS05rZm94bW92TzZCQkY4ZHlzMGlPczNNQUI3NHE0TlNJcHYxd3NNME5pY1E4bFMxakdNZWk0eER6YTJtT0c4ekNjVWEzNm5wLS1TUUU1OWg2aWNlX1dmRldOVmxlSVZ3THNSZ2JiS1E?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Straits Times",
+   "source": "Monochrome Watches",
    "region": "SG",
-   "date": "2026-11-27T21:00:00+00:00",
+   "date": "2026-11-27T18:00:43+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -503,23 +472,6 @@
    "topic": "Society"
   },
   {
-   "id": "54d22d876f",
-   "title": "Greater economic integration, peace will be success markers for S’pore as ASEAN chair: Vivian",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEdYY29qcTFCQldJenp4Z3FjdEpVcE9QWXczanFlNW1CLS13anh6cTBtOExwcW15Qk0tbTBSNzg1TjFBRkdrbjdaVnZNeDFHb09QV05XallIb2NmZm8zTlRDdTJQNUJUT0VKWldfMVdRMWNHbDNxNm1zVi0yejVrQW0xWHN0bUl4VkZpaVdtV1JldW5Cd2dPWE1CZE43Wl9XVlIxMXVhX1M5bGFaY3IwX1V6VjZFV014XzhvRzJCQjJsZ19KalQzNw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-11-27T13:28:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "78f07acba3",
    "title": "Sodium, magnesium, and calcium ions behave differently inside battery electrodes, study finds",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFJIMTFNa1BNQlBrSkpTTU95RjVLUF9aWnN3YXNHdzJDSERJNGR3eVdQSVpTVmlaQ3BrLTNPOWpzRzFRbkZyd0N5ZHJiZ05RRTdIYWUzV2VhR1dpZDN3QzNTSjFrNmhkaXBDOS1GYjZuQzFHRjJDZC1aZHRFNWFTbGNFV2MzRVBwRHRmVTBOZW81U2xtaTNEWlJaOA?oc=5",
@@ -533,6 +485,23 @@
     "country": "Singapore",
     "place": "",
     "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "4cfc582f3d",
+   "title": "Asian economies face challenges in navigating new US tariffs: Analysts",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWNlQ2QtSVNObHpVVGF6TWZiRi00bHpTRi1UTlpFVkV0MVVnLXd5YTNDdENKUTkxb2RWWVZ0RDI4THVCMXdESXFzZ3B6SjVPWFZ3VVFOMnh2OFo1bEdLQi11YmdNNGoxSHZMWVNKblExY0o2M0FISk1zd05iS1VEUWRxMUdZTEIweDlnR2RDMDM1cFJzY01pVmlpOU12YmxXMjB6bDVkeWZ1Z3dqZFp0Sg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-11-27T10:34:08+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
