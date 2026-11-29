@@ -4,57 +4,67 @@ OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 45 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 6 stories
-OK   Daily Mirror: 36 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 11 stories
+OK   EconomyNext: 5 stories
+OK   Daily Mirror: 39 stories
+OK   Hiru News: 92 stories
+OK   Newsfirst: 12 stories
 OK   Daily News: 9 stories
 OK   Sunday Times: 88 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 17 stories
+OK   Google Warnings LK: 18 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 21 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 70 stories
+OK   AP News: 61 stories
 
-Biggest stories right now: Afghanistan school blast kills 7 students, in (6 outlets) | Pakistan deploys troops in Saudi Arabia (5 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Two Médecins Sans Frontières staff killed by  (5 outlets) | Netanyahu proposes Israeli unity government w (5 outlets)
+Biggest stories right now: Netanyahu proposes Israeli unity government w (8 outlets) | Pakistan Sends Troops to Saudi Arabia for Def (6 outlets) | Doctors Without Borders condemns Israeli stri (6 outlets) | School explosion in eastern Afghanistan kills (6 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
 
 7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Petroleum distributors to join strike symbolically while assuring unin
+* Hiru News [1 outlets]: Gatambe water intake and pumping station restored after Cyclone Ditwah
     no AI summary: daily limit reached
-* Hiru News [1 outlets]: Minister Lal Kantha urges Kandy public servants to treat planned strik
+* Newswire [1 outlets]: Over 346 kg of ‘Ice’ seized in Mirissa, three arrested
     no AI summary: daily limit reached
-* New York Post [2 outlets]: UCLA backs into Big Ten title game with a massive assist
+* Hiru News [2 outlets]: Income tax filing 2025/26 grace period extended to December 14 amid RA
     no AI summary: daily limit reached
-* Hiru News [1 outlets]: Kelaniya University to honour emerging student writers tomorrow.
+* Ada Derana [2 outlets]: Sri Lanka Police receive 40 canines from the Netherlands
     no AI summary: daily limit reached
-* Hiru News [2 outlets]: Over 346kg of drugs seized from Mirissa beach
+* Newsfirst [2 outlets]: Sri Lanka Administrative Service Association Declines To Back Tomorrow
     no AI summary: daily limit reached
-* AP News [2 outlets]: Voters in Switzerland consider easing weapons export rules in a test o
+* BBC World [2 outlets]: Spaniards vote in general election with PM Sanchez in tight race
     no AI summary: daily limit reached
-* Al Jazeera [2 outlets]: Saudi-led coalition strikes Houthi targets in Yemen
+* AP News [2 outlets]: Spaniards vote in an election dominated by housing issues and potentia
     no AI summary: daily limit reached
 
 Top 10: 2 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 9 too small to look sharp, using the clean cover
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (The read operation timed out)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     gemini:gemini-2.5-flash not available (AI error 404: {
   "error": {
     "code": 404,
     "message": "This model models/)
   headline translation failed (no AI available for writers (last error: AI error 404: {
+  "error": {
+    "code")
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
   "error": {
     "code")
     gemini unavailable this run (AI error 429: {
@@ -65,9 +75,10 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   "error": {
     "code")
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 37, PK 34, BD 36, US 36, GB 34, IE 34, CA 35, AU 36, NZ 36, SG 31, MY 31, PH 34, AE 36, IL 31, NG 32, KE 36, ZA 32, GH 27, FR 34, DE 34, JP 7, IT 30, ES 29, BR 31
+Countries: IN 37, PK 33, BD 36, US 36, GB 36, IE 35, CA 35, AU 35, NZ 34, SG 31, MY 32, PH 34, AE 36, IL 32, NG 34, KE 35, ZA 30, GH 28, FR 34, DE 34, JP 7, IT 31, ES 33, BR 30
+
+World Pulse not made this run: no AI available for writers
