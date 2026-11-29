@@ -1,74 +1,85 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 80/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 53 stories
+OK   Ada Derana: 52 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 6 stories
-OK   Daily Mirror: 41 stories
+OK   EconomyNext: 4 stories
+OK   Daily Mirror: 40 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 11 stories
+OK   Daily News: 10 stories
 OK   Sunday Times: 86 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 16 stories
+OK   Google Warnings LK: 7 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 95 stories
+OK   Reuters: 100 stories
 OK   AP News: 81 stories
 
-Biggest stories right now: Israel's Eisenkot plays down unity government (7 outlets) | Mike Love, Polarizing and Litigious Beach Boy (6 outlets) | Argentina loses bid to stop Falkland oil dril (5 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
+Biggest stories right now: Israel's Eisenkot plays down unity government (7 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Argentina loses bid to stop Falkland oil dril (5 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
 
-5 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* AP News [2 outlets]: Thanksgiving travel weekend ends with foul weather in the forecast in 
-    no AI summary: daily limit reached
-* Ada Derana [4 outlets]: Sri Lanka clinches Asia Cup Rising Stars Title with thrilling one-wick
-    no AI summary: daily limit reached
-* The Island [2 outlets]: 92 Octane Petrol reduced by Rs 30 from tonight
-    no AI summary: daily limit reached
-* BBC World [3 outlets]: Switzerland votes to ease strict arms export rules
-    no AI summary: daily limit reached
-* Reuters [2 outlets]: Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election
-    no AI summary: daily limit reached
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 11 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 503: {
+* WSJ [1 outlets]: OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncer
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* NBC Sports [1 outlets]: Chiefs bench Harrison Butker; Justin Tucker will kick this week
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Island [1 outlets]: Madushka and last-wicket pair hand Sri Lanka A title after see-saw fin
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    gemini failed (AI error 400: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini:gemini-2.5-flash not available (AI error 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/)
-  headline translation failed (no AI available for writers (last error: AI error 404: {
-  "error": {
-    "code")
+    "code": 400,
+    "message": "Request contains a)
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-  summary translation failed (no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code")
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
+    attempt 1 rejected: Spoken text includes 'Tonight' not present in article; Blurb uses 'Asia Cup final' instead of article's 'Rising Stars Asia Cup final'; Subject field says 'Asia Cup' but article says 'Rising Stars Asia
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
+* Hiru News [1 outlets]: Hiru News 09:55 PM
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [3 outlets]: Spain election results live: Exit polls soon as Sanchez, Feijoo in PM 
+    important (also on Reuters, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (429)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The card says voters chose all 350 seats in the Congress of Deputies and the Senate; the article specifies 350 seats for the Congress, not the Senate.; The card says polls closed at 20:00 Madrid time;
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 2 failed: no AI available for checkers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+* Reuters [2 outlets]: France beat South Africa to win inaugural Nations Championship
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 11 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed Factcheck.lk failed (HTTP Error 429: Too Many Requests)
+  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 35, PK 34, BD 38, US 38, GB 36, IE 34, CA 33, AU 33, NZ 35, SG 25, MY 31, PH 32, AE 38, IL 34, NG 34, KE 34, ZA 29, GH 30, FR 33, DE 31, JP 7, IT 33, ES 33, BR 28
-
-World Pulse not made this run: no AI available for writers
+Countries: IN 36, PK 0 (FAIL), BD 37, US 0 (FAIL), GB 35, IE 34, CA 0 (FAIL), AU 0 (FAIL), NZ 36, SG 26, MY 31, PH 32, AE 0 (FAIL), IL 0 (FAIL), NG 33, KE 33, ZA 28, GH 30, FR 33, DE 33, JP 4, IT 33, ES 33, BR 30
