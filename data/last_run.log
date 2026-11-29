@@ -1,11 +1,11 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 80/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 50 stories
+OK   Ada Derana: 53 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 6 stories
-OK   Daily Mirror: 40 stories
+OK   Daily Mirror: 41 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
 OK   Daily News: 11 stories
@@ -14,51 +14,61 @@ OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 18 stories
+OK   Google Warnings LK: 16 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 24 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 85 stories
+OK   Reuters: 95 stories
+OK   AP News: 81 stories
 
-Biggest stories right now: Israel's Eisenkot plays down unity government (8 outlets) | Mike Love, Polarizing and Litigious Beach Boy (6 outlets) | Argentina loses bid to stop Falkland oil dril (5 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
+Biggest stories right now: Israel's Eisenkot plays down unity government (7 outlets) | Mike Love, Polarizing and Litigious Beach Boy (6 outlets) | Argentina loses bid to stop Falkland oil dril (5 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
 
 5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Petrol price reduced in Sri Lanka
+* AP News [2 outlets]: Thanksgiving travel weekend ends with foul weather in the forecast in 
     no AI summary: daily limit reached
-* Newsfirst [1 outlets]: CPC Reduces Petrol 92 Price By Rs. 30
+* Ada Derana [4 outlets]: Sri Lanka clinches Asia Cup Rising Stars Title with thrilling one-wick
     no AI summary: daily limit reached
-* The Hollywood Reporter [1 outlets]: ‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Week
+* The Island [2 outlets]: 92 Octane Petrol reduced by Rs 30 from tonight
     no AI summary: daily limit reached
-* Al Jazeera [3 outlets]: MotoGP champion Marc Marquez bows out with second-place finish at Vale
+* BBC World [3 outlets]: Switzerland votes to ease strict arms export rules
     no AI summary: daily limit reached
-* Al Jazeera [2 outlets]: What voters in Madrid say they want from Spain’s election
+* Reuters [2 outlets]: Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election
     no AI summary: daily limit reached
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 10 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 11 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini:gemini-2.5-flash not available (AI error 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/)
+  headline translation failed (no AI available for writers (last error: AI error 404: {
+  "error": {
+    "code")
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-  headline translation failed (no AI available for writers (last error: AI error 429: {
+  summary translation failed (no AI available for writers (last error: AI error 429: {
   "error": {
     "code")
-  summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 36, PK 36, BD 37, US 37, GB 36, IE 32, CA 33, AU 33, NZ 33, SG 26, MY 32, PH 31, AE 37, IL 33, NG 34, KE 34, ZA 29, GH 30, FR 34, DE 33, JP 6, IT 34, ES 33, BR 29
+Countries: IN 35, PK 34, BD 38, US 38, GB 36, IE 34, CA 33, AU 33, NZ 35, SG 25, MY 31, PH 32, AE 38, IL 34, NG 34, KE 34, ZA 29, GH 30, FR 33, DE 31, JP 7, IT 33, ES 33, BR 28
 
 World Pulse not made this run: no AI available for writers
