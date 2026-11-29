@@ -1,15 +1,15 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 71/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 76/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 46 stories
+OK   Ada Derana: 45 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 6 stories
-OK   Daily Mirror: 46 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 13 stories
-OK   Sunday Times: 86 stories
+OK   Daily Mirror: 41 stories
+OK   Hiru News: 98 stories
+OK   Newsfirst: 11 stories
+OK   Daily News: 11 stories
+OK   Sunday Times: 88 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
@@ -21,38 +21,22 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 70 stories
+OK   AP News: 68 stories
 
-Biggest stories right now: Afghanistan school blast kills 7 students, in (8 outlets) | Pakistan deploys troops in Saudi Arabia (5 outlets) | Beach Boys co-founder Mike Love dies at 85 (5 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Two Médecins Sans Frontières staff killed by  (5 outlets)
+Biggest stories right now: Pakistan deploys troops in Saudi Arabia (5 outlets) | Three Suspects Arrested Over Kesbewa Murder (5 outlets) | Two Médecins Sans Frontières staff killed by  (5 outlets) | Netanyahu proposes Israeli unity government w (5 outlets) | Body Found Near Rathgama Playground Identifie (5 outlets)
 
-7 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Government do not interfere on tomorrow’s strike - Deputy minister Mah
-    important (also on Daily Mirror) - researching
+* Hiru News [2 outlets]: Houthis threaten Saudi Red Sea ports after coalition calls for Ras Isa
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [1 outlets]: Amber lightning alert issued for parts of 11 districts
-    no AI summary: saving the rest of today for important news
-* Hiru News [2 outlets]: Sajith urges government to introduce sustainable solutions to human-el
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: CAA to conduct island-wide raids ahead of festive season
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [1 outlets]: Hiru News 09:55 PM
-    no AI summary: saving the rest of today for important news
-* Reuters [3 outlets]: Myanmar military strikes kill dozens in Rakhine and Kayah states, resi
-    important (also on BBC, BBC World) - researching
+* Ada Derana [3 outlets]: “Tomorrow will be a normal school day” – Education Ministry Secretary 
+    important (also on Hiru News, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -63,12 +47,17 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     gemini failed (The read operation timed out)
     attempt 1 failed: no AI available for writers (last error: The read operation timed out)
     -> no cards; posting with the site's own summary
-* Al Jazeera [4 outlets]: Pakistan sends troops to Saudi Arabia to boost defences against Houthi
-    important (also on Ada Derana, Hiru News, Reuters) - researching
+* Hiru News [2 outlets]: Samsung Electronics gears up for debut of its first humanoid robot
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [1 outlets]: SLTB assures normal bus services tomorrow
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [2 outlets]: Philippine families seek justice as Duterte’s ICC trial set to open
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -83,28 +72,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 503,
     "message": "This model is curr)
     -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+* Al Jazeera [2 outlets]: Israeli West Bank settler industries are strangling the Palestinian ec
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -121,12 +90,16 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
-Top 10: 2 fully explained
+Top 10: 3 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
-numbers: weather unavailable (<urlopen error _ssl.c:994: The handshake operation timed out)
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -136,4 +109,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
 
-Countries: IN 38, PK 34, BD 36, US 36, GB 35, IE 34, CA 34, AU 36, NZ 36, SG 32, MY 30, PH 31, AE 36, IL 33, NG 35, KE 35, ZA 33, GH 27, FR 34, DE 33, JP 6, IT 29, ES 32, BR 29
+Countries: IN 38, PK 34, BD 36, US 36, GB 34, IE 35, CA 34, AU 35, NZ 36, SG 31, MY 31, PH 32, AE 36, IL 33, NG 35, KE 35, ZA 32, GH 27, FR 34, DE 34, JP 11, IT 31, ES 32, BR 31
