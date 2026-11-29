@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:18:51.645076+00:00",
+ "updated": "2026-11-29T23:16:39.739402+00:00",
  "code": "US",
  "name": "United States",
  "stories": [
@@ -11,7 +11,7 @@
    "image": "",
    "source": "CNN",
    "region": "US",
-   "date": "2026-11-29T22:10:00+00:00",
+   "date": "2026-11-29T23:10:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -21,14 +21,82 @@
    "topic": "Tech"
   },
   {
-   "id": "f5ba634cd7",
-   "title": "Giants erase 10-point deficit to beat Colts, thwarting Anthony Richardson Sr.'s solid effort",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbk5IQlVmOTJqTDFPMzROV09qcVRXTWpJU1JFbEJwX2NNLVhpYWE1Y1p6b1lpRUoyNDVuRmNaelREaXpHcFR0cFEwTV9SMmFZYXpHS2ZFb1BlT1dOODlsOVBRWDNmb1ZEeWFCTzF5a0VKX0IwTTN4UFBnd1Izc2JzNWsxRXMyalRUMlIwS2NDaHV6U0xSaGNBS2JCUGVaUklRNklhdklRZVc3Y204OVYzRVV3am8zbmhZVXFDeEhMZ0ZnVlpHOHlRNk1R?oc=5",
+   "id": "f65486ce72",
+   "title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
    "summary": "",
    "image": "",
-   "source": "Yahoo Sports",
+   "source": "The New York Times",
    "region": "US",
-   "date": "2026-11-29T22:04:36+00:00",
+   "date": "2026-11-29T23:08:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Spain",
+    "place": "",
+    "flag": "🇪🇸"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "da99a0c10b",
+   "title": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ABC7 Los Angeles",
+   "region": "US",
+   "date": "2026-11-29T22:47:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "16c6326412",
+   "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC News",
+   "region": "US",
+   "date": "2026-11-29T22:25:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "China",
+    "place": "",
+    "flag": "🇨🇳"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "13703b881d",
+   "title": "Big plays from Xavier Gipson, Malachi Fields lead Giants to tough win over Colts",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZmlkdW9FMHhxSGhTbnRkQ3ZrSkFWa3dZQ1lnaWxQVG05SkpFV21vYWZ1a3o1R2ZUc1h5VlRZYlRQeWtCckRCcndNbW9xYWJtMEIyeTlEQjJjRDF4R2lmRjlhSVplampNMTB4azNBdUFfQWJTSHZVM1NSZldIV0dPR09kSzdjT0pZZHgwNkMwZUNJVG9hSUlxRXU4MGVIV0U5OXl4VEIxM1pJVzFZbE5tcWhNQjJRYzFfemh1N0ZfYTdxYjk1ME1CTTR5UUE3OUpwbHZuMkd6QUY?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC Sports",
+   "region": "US",
+   "date": "2026-11-29T21:11:47+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "101c29e212",
+   "title": "Russell Brand’s wife reveals that he is reading his bible ‘out loud to birds’ while in prison",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlFNU1BIa3M0b2JmMTFENlM1X3ZEeU4tbkZoUThOODVfT1BNV1JNd1k0RlZHRVNQVHh6cjU1V0ZGeGI1OW9DeHlzbnJGUGdNVF9mNWFOa0xKa05IblB5M2NrMTIweXJWeFlTR2FHeHFoeEQ2N0lEZ25TbWJzc0N6bTBSUkNkbk11YU5qNWRobFYtNUtORDZ3dUN5YmZaSmh4V3NjWFZ2Yw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo",
+   "region": "US",
+   "date": "2026-11-29T21:09:08+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -72,31 +140,14 @@
    "topic": "Entertainment"
   },
   {
-   "id": "16c6326412",
-   "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+   "id": "f5bbd1056e",
+   "title": "Live: Vikings, in Kirk Cousins’ first home game back, cling to late lead vs Falcons",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORm5HZUdNSFFJZWt6NUVjT2JYZjBkSjh2bHY3NkhUUWl5eWljQ3FmQThid01Nc0Jla2dsQ3ZhRDVlbjdlOFA2TTFNMTkweDNPdjJGelJxY2FsWm94cmN2YVd4aFVQblg1RExvNEpuMkttSmVUWW90X0FQelM4OC1qT0FJRGowUGpnQ1hyZUZhTXhnVzNaNWhVX2x2WG1ZWWhRbDM2UUdGVlZrcU56WXpBSC02YlhnTXZrVkJMWmU3Rkpwdk93OXFzVE5scHQ1Rl9rTmpXNQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "NBC News",
+   "source": "Star Tribune",
    "region": "US",
-   "date": "2026-11-29T20:56:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "China",
-    "place": "",
-    "flag": "🇨🇳"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "da99a0c10b",
-   "title": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC7 Los Angeles",
-   "region": "US",
-   "date": "2026-11-29T20:30:00+00:00",
+   "date": "2026-11-29T20:27:22+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -123,14 +174,31 @@
    "topic": "Tech"
   },
   {
-   "id": "685b5d4984",
-   "title": "MGK and Dakota Johnson reach major milestone in relationship during LA outing",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjhRMVd5ZWVTRUtMMFZJZU5rcDU3bHhEdHRycVNNQjhCX2twcUZzVEdENnlCRlEyeWQxN1l6V3AyVlM4NUp4SlZadHhzZTRYQ1pJUGpFamJOVzhvd3hfOWpuNldCbUcybWRfN0lnd3BQV1BidDhreEdMdzV2MXA2dnF0SHRnX2FoNDREMXFxUXBUNVNRNWUtYWUxeUNwRU1DQTlMZTFlR0NiWkU0aUYweG1wWlNBdDlpTEQtaUFOMUNjZw?oc=5",
+   "id": "7023ae8ca5",
+   "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Page Six",
+   "source": "AP News",
    "region": "US",
-   "date": "2026-11-29T19:54:00+00:00",
+   "date": "2026-11-29T19:48:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "86fe49fbba",
+   "title": "Recruits React: Auburn wins the Iron Bowl",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVM2RFppNS1KNkN5M1BGOVJNRmVMYi1zSllDZk1rb0xiN0YzbW1sV0U5VjlvRWtFZl8tSmZPTjI2UDhmZzVQZUtnRUFkT2FOaEhUMzRJNmQzUHdqWjhKUUhtSXExeV95N1VtbHRWZ3lGSEprR1o1dzNoMW9Fa2txMmRPWVozNnpoRmFUakZBYV8wc0hVMFYtZDE4RVFVTC1DYTk0WVZYWk5yVVpLUEk3S3hRN2QyN1ZkQ3dv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "247Sports",
+   "region": "US",
+   "date": "2026-11-29T19:45:33+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -157,14 +225,14 @@
    "topic": "Society"
   },
   {
-   "id": "0cce9586a0",
-   "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5",
+   "id": "534243b18f",
+   "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG9ZSEwtQWZwZnNOSnpRZ1JyWmUzVkJoYmVMV3kxS0J6XzRRdGxfWVo1N05NQlhPc21OWnFRZjU0LWpRbzk4aVdsNk5GdjQ4YlZzWURHRF9OVTlBUDRBNzBzaWpjUnBJazJ3U19VeEg4RFZWR09zNFlmMHQzMHh5RU9mTXJmQ2czejNoWm5rYkY2V1dWUDNZ?oc=5",
    "summary": "",
    "image": "",
-   "source": "AP News",
+   "source": "NPR",
    "region": "US",
-   "date": "2026-11-29T19:00:00+00:00",
+   "date": "2026-11-29T18:18:29+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -172,57 +240,6 @@
     "flag": "🇺🇸"
    },
    "topic": "Weather"
-  },
-  {
-   "id": "3ab92d3e39",
-   "title": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Washington Post",
-   "region": "US",
-   "date": "2026-11-29T18:57:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "243e0d686e",
-   "title": "Spain election results live: Sánchez concedes defeat as PP wins the most seats",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEhIOXhRb3NSZVNvaW4tMlBIVGFLNFQxdTdnS0ZTZVNKbEhTVVN1QVpaNEFkMmZSbmJwOXZBZGpwcFREQlMxbVh0SUNGSE1SYXZtNjAzVHV4MG9OUnhDc3lMbXZMRlJfYXZMMUhtRTBYM1g3eENmRHpIckxFUE5BckNWY0dFY25RRHpZaENhejB6MzZ0VllQY2ZSMklDb29zTEdwdm9yWmoxOFgyemc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "US",
-   "date": "2026-11-29T18:51:08+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Spain",
-    "place": "",
-    "flag": "🇪🇸"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "9eb2140893",
-   "title": "Huskies do their part to muddle playoff picture | Analysis",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSThPa21tVDNKdHhrcGtfbGFMbzRaZzR2OG96am9vZzJqMEFXa0FPQUhhZzVHT0M2MUdLY3E0YkNGbjRaVWtTS2hkM05qQzdZNVZ6R2wtdncxNG5wQWl0LWtMcUxKWTBzTXZFZlRoX3ZrQUl0SWxyVldTOFJPaEdpbW16bkFWYWtpWHROdmM0Zjg3RFNiYmRCTF80NzljMnNCNHVyX2REY1FrSm16Sm9USDcxYXhFX0JiVk1heURYekhzSkM3R0t4R2U5MDZMdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Seattle Times",
-   "region": "US",
-   "date": "2026-11-29T18:31:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
   },
   {
    "id": "4f506ae6c3",
@@ -259,14 +276,65 @@
    "topic": "Entertainment"
   },
   {
-   "id": "df989f4c5b",
-   "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1VZEhUaXRWVFZBTnowdWV3SGM2TllmTTZaOWdacE04M2I3WTlmX1piZDVLaXhTaFdpZndKNGlhSEkwRUhaUjlKYVlWVGFOSER3Mi1jWmVYTzhNck10SWZkSTFUdHJZQWwxTmo5ekZob19hX0JJckliQTNfV05ncjNZUDhDNUtuZUdnX1lOZ2pSTWh2RnlnaWJ0V0NvWExpbEhPUGJPYzZmQUFnNmF3?oc=5",
+   "id": "73d7fa3c14",
+   "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Verge",
+   "source": "CNN",
    "region": "US",
-   "date": "2026-11-29T17:17:00+00:00",
+   "date": "2026-11-29T17:35:56+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "d25b5478b0",
+   "title": "Big storm to hit Southern California Monday night into Tuesday. What you need to know",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNenVsUkU1b0NCUnQzMG1xeDNUUXRvempfc3RObUJVYzdkTHlRaVR0aFduY3oyU25kcXpZd3Z2LXVSeGZUdFlVeS05LVJveDFzMWE3cnJiNjk3cjJvaWRpajFrZTRCY2lkejViOE9BX2YyZTBicFhUaXBPYkt0dllLODNoeHdKaldHYktMaHJ6Yi1heHJBOGhoNG5jZ2E4Qkw0LWw4WkdtdW1DMDJDRm5mbmxmS3F6UFEwUHAydlBaUy1rM1owV0tuOEYyWnRMWDB4OFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Los Angeles Times",
+   "region": "US",
+   "date": "2026-11-29T16:55:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Weather"
+  },
+  {
+   "id": "80d892257b",
+   "title": "SpaceX launches Northrop Grumman cargo ship on flight to International Space Station",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWVPY2JsNWFReHJPbDQzRDdYaWJnS2lQUUxfSGlocGRYMkhBQlNacldTbHVOdjJOZ2M5V0puN3lQb3h0Skh2LUVSVlI1NUkyNHp2UDVwcEN0YnVmUzNzVVBiMDVGWnY0ckNzaDRtbXVEbDI3ZWNYeGtvZ0luQU1zRkJYTkF1aGdlNndlaF80X2JuUUdvSmY0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS News",
+   "region": "US",
+   "date": "2026-11-29T16:46:43+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "4c2bf15dea",
+   "title": "College Board says hackers likely used AI to access student accounts",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NPR",
+   "region": "US",
+   "date": "2026-11-29T16:32:50+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -292,23 +360,6 @@
     "also": [
      "Pakistan"
     ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f34d507e4e",
-   "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4zX0ItOXZ6R1VCSzVLOVpMOEJUa2UtdWxZa3NhZkdYd0hJN3lreTVZNURSVGpfRVhnV3JWMU5QRlZtbHVRd0d0TFlxNGlBWUoycU9iNUV2dlZHZGxaWTB0MWJKNmVwVXoxWmJDVmd2bm9uQURDbl9XMzVpdUFsSDE0a1Z5RUliUWxoRzNfMlFmM0pPWGFvVFROR2VVeW5PVkNiLTNfQlNCLUFIQ29sdjdKcUpFNGhmdGFR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Space",
-   "region": "US",
-   "date": "2026-11-29T16:22:28+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
@@ -347,23 +398,6 @@
    "topic": "Society"
   },
   {
-   "id": "02c9f4484f",
-   "title": "Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTBaVWlCU1d3dmVuOU14RXp1cnp2WjNSU080ajgyby1VbVM4VGtaWWtvcnE2cWQ2RzRNdVBfcEVoWGxlSUUzQWliR2VKN0dpalhnMFlUMS1JSkxMM0RYeV9xblVBOVd3Rmxqd3h6RGZGc0JUcW1HNS1jWHFNNk5QT0NVaGF4TjVteGpLQUVjYjM4LS02S25pampVbXZYSE1qQTREdWNtSlJyRFlvdi0taG91VnhrTjhrdGIw0gHAAUFVX3lxTE1DQUgzSlJUa3lDTVAzUFBEMi1ZMEZpX2dVTElfdm53Zm5ZTXN0Y01OTlotRXRTQzgxZGg0TEYxSXJLc0I5d0Rwa08xMUR6ZGhKVDRMcTYtYkhuV2xNQ19Lb3BTbzNHRDdleWRNZmFVb0ZsN2xoeEFHaTdfOU1rSVVOSGdzdTdMaFBUX1Zxak00TVRnSW1kMWx3bW05SktXUllvNzFCUjJqVE8zY2l0a2t1SnJoblFnel9TbW1aY28ydQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Fox Business",
-   "region": "US",
-   "date": "2026-11-29T15:27:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "bd4b80b242",
    "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHljMnhuQ0ptNm9DYnUxbGg2Um1jZGFXSkM0SVhsVF9QbjJaMG1DQnkwdEVvdGZXOHFQaGcyNU11Y0psXzVoWXdDRkJFX2tPNGg5RXBVdVVzZ0pCN3RqRWJ2dVdqUGNfOWxMNWFaeXk2STdVbngyMGhtVEtkTWNlSnptVTlrWEp2VHdDeHEwS3M0TV9icTcyazU2TdIBoAFBVV95cUxObU1URjF3Uko3SEpJV1d4OFNqQTJLejJSSjZ4SWtYQWEyNmExQW5SZkVZREUtWXFNRWhlMXg2SDBweXZFNU9jdUQxVEYxck1VOTFsc29PQzd4U2U5aEFLT0owYmtRN1JFbGZUVTVqdnBXMkwtSXNDeHdyaHpVYUlJU1lXblZrNVY3SzlEOGd0TTkwSFNrTGhSZWVWdVJ3UXMx?oc=5",
@@ -381,31 +415,31 @@
    "topic": "Society"
   },
   {
-   "id": "d05aba3ac3",
-   "title": "Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVlLVnc2NFJtRHdyb0Y2dlRyYlFGbm5zd1J5UFUybHZaZlVWbXJvcnpKbXdFT1dlSDhIN3BXaUNWVWtkbE9wdUxReHdDSUdlaWhOZWRpTl9aVEF3UGR6c0RWczZMV01wX0xNbDNPMFR4X25Fb1pMSDNzNG1mRFViNmZzN0RUWE9XRl9sc0NpeXlfb1FoZmw4?oc=5",
+   "id": "a493062e78",
+   "title": "Jim Harbaugh fallout led to Michigan football embarrassment vs OSU",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWDdpZC1rdXdZcHloT2xUTkFRdVJsbDJQdk9oN2N0bklIQUJTNkVkdDNBVVJheUdWTUV2NHl0MDJqQ1lmeUN5OVFLR1FfenVjMDhPbXM1ZzVVYlQ4RWJwRWdfVjhpMVNSNHAzd3RuN08yLURXR2RVTzB4ZnJKTGRaSnVmNk96aW5XSHBXZy0xaGtjMGNxaXdNNjQtTDIzOFBzXzFKUUI3b19QN0QweWNXdFJFTjdnMWp4dktqVVlwTHQ3LUJGVVZpckhRMnFGRmNlZGRrU1ZOMFhuMWFrb3FzVWZaRWVsRVNCcGgwWTliT3FOTnZfRV8yckhLZW9qbkFORTB1WWxVN3Z1WFk?oc=5",
    "summary": "",
    "image": "",
-   "source": "The New York Times",
+   "source": "Detroit Free Press",
    "region": "US",
-   "date": "2026-11-29T15:16:10+00:00",
+   "date": "2026-11-29T12:11:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Somalia",
+    "country": "United States",
     "place": "",
-    "flag": "🇸🇴"
+    "flag": "🇺🇸"
    },
-   "topic": "Society"
+   "topic": "Sports"
   },
   {
-   "id": "3b51e867a1",
-   "title": "Kyle Whittingham downplays concerns over Michigan future after historic loss to rival Ohio State",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMUFINExmc1FnR2pIU3VjalZtcGtncXVwRm9IQkdyN3ppbGtzMG9KNnhwRl94dE1CbzR3TV9CaXZ4NHNsdW5iRUhPSnc4UjhtcThna21PdmIwTWRPdm9lRTJTSks2T0hKcEhsZC1iZzB6elhWeXRVYjEtN2pDcHdPalZPX2RHazhNejVBUlNfUEl0UUJEOFZpdWJ1SklZUlBmbUZJdHJpNzJUdDJ6QzQzSUFoNFZTa3RkRTY4TE50VmM4YWs3eG5wUW9GQQ?oc=5",
+   "id": "4c1eec9ff1",
+   "title": "This Is The Most Commonly Missed Warning Sign Of Dementia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckJKVF9fY2VYMGtFRFdRTFlkSmdZZi1iZkF4Z0tCUXJPcWkwbnlBdHViRVk2SDdlNmRaR0p5TnNLQlAxcUppSE5lU2NCNUtyeFZwMDgzRFRQV0FnWHNTVkpLcE5SYmZPYXg1OE5yTTN2dm5PQm1MMTJHenY0TVJZUTlnNVplSGk0MEY2MXRHM1BrRDU2dS1mWmRPUGctSU83ZTVDX1NEcnRVb2p1LTJjTzVTcXRXU0JW0gG-AUFVX3lxTE9rOTZtbkNobHgzZS1IN2Y5aUswRzRid09BRlhmTzhEMDdNYXYzaTVkMndmVGFlekNTcjItRm5HTnNNTjNXWlpEc0V0bGtPa0Z0ZUZTQmhJTVp1OENaT2dVUlJjV0pPblJrQkRsSnpZQ0JOVUZqS043ZjlRb2FUel82YzdmZkp5Y0hzSWk5eGlhcXJ6WFlsekltb1VKdm05SUlWV3FWd1c4eHNabzBjcmdXSnQwRm5IcFgtR1F4NHc?oc=5",
    "summary": "",
    "image": "",
-   "source": "CBS Sports",
+   "source": "HuffPost",
    "region": "US",
-   "date": "2026-11-29T14:42:27+00:00",
+   "date": "2026-11-29T12:00:17+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -415,55 +449,25 @@
    "topic": "Society"
   },
   {
-   "id": "b08f2064ec",
-   "title": "Updated playoff odds, bowl projections for Alabama after Iron Bowl loss",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQzU4SVBoZDkzelR5U3VzckJ2dnEwNlY5aVhuOFJlSlhhUExrM2wxUE1SUUJRTXNVREoxR2NsR3Y3MGszLWZabTN6VFZfd1J4bmN5WkVGZ2R6VU5Pa1d3allCYVpxUlA3S3NhZU50WFBzRFNzMXM1ZHlyakU2SGNjTVllcXVNc2ZPckFqMnE4ZjJLdzZIWUZCNEJWVlJnY1FmX2lqTFJCdVlJNVp5TFhtZXRQR0duMm5kZ2JobExrbk4zdDhEcVE?oc=5",
+   "id": "072208446b",
+   "title": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZElzblBrUkdNTEpQUzNhSGhYUS1IMmRVTDB3dTFXSHZlNVJPc3VfRmNXbXhBU0lSSUdLMkNhY0xVWG90S3pHblNSS05xUFdnaU45SFlPVnNLZFZFN1RlelZfUHAteXRVbE5ZeVBOZ2g0OHZxaFIzekh6NW5qbXpBbm9MaVdiMHJvaUNtNU43ZXI2UTREbHRmcUR6OUNpY3dZenUzdUFsYWNwUG1JbGlmTjRwWWh6M2M?oc=5",
    "summary": "",
    "image": "",
-   "source": "247Sports",
+   "source": "Euronews",
    "region": "US",
-   "date": "2026-11-29T14:12:26+00:00",
+   "date": "2026-11-29T11:34:50+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Pakistan",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇵🇰 🇸🇦 🇾🇪",
+    "also": [
+     "Saudi Arabia",
+     "Yemen"
+    ]
    },
    "topic": "Society"
-  },
-  {
-   "id": "5fc42f2c1f",
-   "title": "Switzerland votes to ease strict arms export rules",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZjNXQ1pZV0xPMk1obEI1bkpBZk1EcEFSZmNoNUpmUGdkZEJkSmdaUk5kRFRsVC1UUkdRdEoxWVgtQ1RzckprLTlILVF1cmRVdnBNbE9rTHlUemc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "US",
-   "date": "2026-11-29T14:09:46+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Switzerland",
-    "place": "",
-    "flag": "🇨🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d8a7c5810d",
-   "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkJyVWdsMkZrWUlUY3RGOFJDUThBYTVKZEgxY3Flb3pKbTRTYWdPQVdmYnJlb1pDWGQyR09tT1FhUHlsWVZzR2hIM1F1MUw3bXotdjZlVVJhblRzcGV4dGc4R2NmcmRPUlBYbm12WG9yRWw5TGRDaXhnY1h3ZG1UcnhsYkVHT0ZkTTVCalpqTkRlY3p1VWl4LXdqdVQ4WG01dXI2QVV2UlFUZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "POLITICO.eu",
-   "region": "US",
-   "date": "2026-11-29T12:47:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Tech"
   },
   {
    "id": "5bce138740",
@@ -500,23 +504,6 @@
    "topic": "Society"
   },
   {
-   "id": "080b6d0cf0",
-   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The New York Times",
-   "region": "US",
-   "date": "2026-11-29T10:01:50+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "f393b06700",
    "title": "5 ways states could expand voting access after Democrats' election gains",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0xjdXJvSXhhb01SbjlqRGR6TE4zYXp4a3RTMkd1cUVHS1EySzNUS1VueE5XYWpQUDVQazZjeWZEN1JtdnNWTDlvSFdzODRtbDZnaU5QRmEwbTJtU0lfUDNJdkNxU3A4ME9iS096WDJSa3BvOUpDUGhNUkh5eXJuZg?oc=5",
@@ -534,23 +521,6 @@
    "topic": "Politics"
   },
   {
-   "id": "731b8cb712",
-   "title": "GTA VI console graphics settings revealed, PS5 Pro features Ultra ray tracing BVH quality",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQTFGZ01uOWdhd19SOThhZDBNMEJBeVU4UXo3Q0tMZnZQbUZfbHNuM0hpTnhqT1hXNFBIWnMtaGJNSkhVeDZBQW9zU2xMZEZsdHlrVUpuSnJEaEUwN2ptc2kzRVNsYlRVU2JOU2dfLU9BQkNFSG9LcEkwS3FzcFczS3hYbThIWTR1clVMaGR2Z2w1TUJjS20wdkxlOG4zajU3ZkNYVnI0a0d6RHk1d0doUjJDd2o4ZDQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "VideoCardz.com",
-   "region": "US",
-   "date": "2026-11-29T08:13:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "0ce2cdf3ca",
    "title": "Last Chance To See The ‘Planet Parade’ — When To Look This Weekend",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUldaMC1LOFp1eDJGakNPNVhtb3RVV21NNTZWT3FLVmx0MEZqc0p0M3RtQS1lTXV5Qnp6SUZVcTNjRGF5cW1CeVJGYV95d3c0TlBBdEhraVA0T0VfREdaVWk0QlM0cnFtSENjX1FRa01pMUhpWUdKeXotZzVCY1Q1X3JubzNNUkV2SVdPUmxIVEJwdWxFWXdVdVo4enYtM1BZOHNid0JMMUNEeFUwMEtfU0dNTXUtUC10OG5mcXctNUU?oc=5",
@@ -559,23 +529,6 @@
    "source": "Forbes",
    "region": "US",
    "date": "2026-11-29T05:15:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "969021e2f2",
-   "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNc1MwbUZvNk5IUU91MkM0SWJVelEycXI4UExZNUlBaUNneEczRm1yUDdEM1M0WV9FclpUbGhYZzdTbldybXdrVG9tbkZwb0tuVW15WU00ajBjczg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "US",
-   "date": "2026-11-29T00:06:11+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -602,19 +555,73 @@
    "topic": "Society"
   },
   {
-   "id": "5305701d62",
-   "title": "3 memory changes experts warn you should never ignore as you’re aging",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzJyNzV4MEdjNkpxbWoxY2VSU3FOMmNCYjB5THppVDFpeFpFNGgtZUtxSDJlUUp4RDJoOENaOC1kMGhlU3AtTnh0WUxpOHNtQXNHckZrMlMydGpSMElGN1J4U3BKdHZ2amQwQ3dxcEVFX1RFeV9OMWc0ckRpYjlDS3dJTHNScGJsSDdsOUJZZ0YtZFhMd0xCVTFGV19jbk0zb2RxOGowbklVcGFYYWZWVE00cw?oc=5",
+   "id": "f3fd015b2b",
+   "title": "Tracking measles cases in the United States",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Washington Post",
+   "source": "KSL",
    "region": "US",
-   "date": "2026-11-28T20:35:04+00:00",
+   "date": "2026-11-28T23:14:24+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2b87570464",
+   "title": "GTA 6 PS5 Pro jailbreak unlocks 4K/120 fps gameplay, breaking performance barrier",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTF91R05VS2kzWlczcXFzSklpVjUyZFFrTzFxdFJuaEdZYjFWSEs5YjFxWF9lWkxwa1pGR0tCMzV1dUdkSVNIYTkzSm15U2F1eWZXVXdxaERXQWZGaWZ1dGU2em1FM0hJSV9pUlRZVE55UDJ2NDhWUlhWTktsWUJNV3dTOFUwdzJDMUlVaUhXY21zeUw0S1lPRFk4MjRtb19Pa19ORlNicDA1a19Vbm1sZEtQNVktdWJzbm5UeTlfQ0lmX28?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Notebookcheck",
+   "region": "US",
+   "date": "2026-11-28T21:58:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f33c46749d",
+   "title": "Amazon's Fire TV Sticks, tablets and more are up to 60% off for Cyber Week",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DYjA5bl9ZRzE3Y0hqSHZhRmcxODhfWFFOTjFmdF81TkE1RmJ3Nm9Wa0xvX25NRERpTWlxdkdqYzh5WEFRYXBNdFlVSGpRMGE5MGUzcWtXQmt2QWVVVG5mWEJidFNuR1A5OWEzZ2FqamZBZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Fox News",
+   "region": "US",
+   "date": "2026-11-28T21:23:11+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "d78b960759",
+   "title": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitments",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1dnSlNWVUFfWXB1TzhSdDlJWkF4VFVwS1VjNmk0VzRVbk1DaXVKWDFoNU5jMlBQUVg4YWh6blUweExKVmd3MkppeEd2bXBGM3l4M0MxNmxreHpyelVyMjBSQThxVk5BZVVhT3RNVHRvanhWNHRHLW9qTC1KZGRvaXh5QjJFb1h0UXhhM0hMbGs2bHMyZ3JuaHNaUHA4VVZ2NFRfY1hRbEprWlZTcE4ydW9vcFrSAboBQVVfeXFMTjcwcEgzbEl1VlpielM2SFlBcURjX3BBZEtUSHkwSWhyTzZXSDFPdmtFMEtVamxkUzZNZWNraWluZzlZeEkyUnF6VVhGcVZLR2R5cGozNU9ocS1VSEF5TmZiVEt0Y2NzZkVXdU9CX3p4WjdQSEpNV3BQZ1J6YU5aekhGRks1bTMtU284WHN1UmZYa2piak9qM1V5MnZEb3hqd3dkVER0YkxJTWhGenJhMUFJT1JwQXlSZWVR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Times of Israel",
+   "region": "US",
+   "date": "2026-11-28T08:28:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱 🇵🇸",
+    "also": [
+     "Palestine"
+    ]
    },
    "topic": "Society"
   }

@@ -1,8 +1,25 @@
 {
- "updated": "2026-11-29T22:18:51.645076+00:00",
+ "updated": "2026-11-29T23:16:39.739402+00:00",
  "code": "GB",
  "name": "United Kingdom",
  "stories": [
+  {
+   "id": "6a4f9a438d",
+   "title": "Polls close in Spain's election as conservatives seek to oust Socialist PM Pedro Sánchez",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-11-29T23:14:29+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Spain",
+    "place": "",
+    "flag": "🇪🇸"
+   },
+   "topic": "Politics"
+  },
   {
    "id": "78d8ea5e80",
    "title": "Man City denied by 'shocking' VAR decision over handball in thrilling draw at Arsenal",
@@ -19,6 +36,23 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
+  },
+  {
+   "id": "2b1893dc52",
+   "title": "As another celebrity bows out, Strictly has a surprise new favourite",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWkYzaU44aVlPY0FrNUl2dG1hZHhyUjl2UWYtZDAyQXlwOEZTVkp2S3diT085bTZqcW9JdVotcmhISXM0d3E3NTV5VjhTRk1icVRvNG5wWnlMMkdoenZKekZhY0tHM2RwWDN0WTk5M2lGWEh6d2MzRTJzZzd5UWhFZktsMA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Telegraph",
+   "region": "GB",
+   "date": "2026-11-29T21:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Entertainment"
   },
   {
    "id": "ba8772c444",
@@ -38,23 +72,6 @@
    "topic": "Politics"
   },
   {
-   "id": "6a4f9a438d",
-   "title": "Polls close in Spain's election as conservatives seek to oust Socialist PM Pedro Sánchez",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-29T20:09:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Spain",
-    "place": "",
-    "flag": "🇪🇸"
-   },
-   "topic": "Politics"
-  },
-  {
    "id": "b8f9f79c48",
    "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HT0hkTjVDUDNrZ3M1WEUyLWpyWmFzMkp5TmE1TlNueHp0SXZVTmJlR0lTRWlxM0tQTDQ4VS1nRlo3azdZLWZpcENCN1NtRVlIb3hVVWljNWRLMWJaWlE?oc=5",
@@ -63,23 +80,6 @@
    "source": "BBC",
    "region": "GB",
    "date": "2026-11-29T20:01:22+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0acafa38cf",
-   "title": "Strictly reveals ninth couple to be eliminated after surprise dance-off",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOamgzdWUtWE85U1haaUwxRVlLUUl1VlhwSEZjUlJhZjVVS2VsVTgzbzdMVXJ5cHhZZlYteU56QUdlaVlyNmN3bXhlX2RjVDR0ZXc5MTdNNUtCOTh0TFVtMnI3U2FfcVJXYmxITklhSThEQUJuOU9TeFI5dlhsUHdCeW5KQkN0NTg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Sun",
-   "region": "GB",
-   "date": "2026-11-29T19:57:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -107,7 +107,7 @@
   },
   {
    "id": "9205d40644",
-   "title": "Households urged to fix energy bills before prices soar",
+   "title": "Chancellor urges public to ‘lock in’ energy bills before prices soar",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTlMOElsT0ZBeW9fS01zZnVsTTZBMW5DWlNYNWdSdjVFdHd4N2YtNHFyU1Y1WmN5cnVvcFdSTU9tbEN6a3lsM2JEQjhKZ3NRNmlrcGhtanpoWG10SGhzWm5BYkdFeGhfVTdVeDFKRUhQbVlRZTNqMEsyY2REMHFzTW9pNHg1VHBrbG82ZXVoamRxanY3cUt4cC1hRXpPM3ZwWmUwOG9qSW8wZTlHdFZV?oc=5",
    "summary": "",
    "image": "",
@@ -140,34 +140,31 @@
    "topic": "Society"
   },
   {
-   "id": "5257d11a0f",
-   "title": "Spain after Sánchez: Where does PP leader Alberto Núñez Feijóo stand on Israel?",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXZ1Q5OFNtZ0MwQnpjLXBFbkN3b05yOXdJSWR6eXJJZXN4RXRsZkx2TGE2NTNtdHNqdUdVWDNZQS1JSjNHU3p3Q0lUUFB3T0FKYlJDWlVoZ29tUUtxNE5N?oc=5",
+   "id": "6d9de5a542",
+   "title": "France beat Springboks to win Nations Championship in all-time classic",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rYzU5SndUVnFoSUc1dExCNzQ0UEM2UWJzalBtanpzbHVRZjNHcnNuQnVRckMybVc4VVJ5QUVMRFVQMVBaMDZuLU9oN2NqQ3IzQlMzdkhHNmhJMENpdjdnR0FsNU5Kb0U2Nm43Ug?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Jerusalem Post",
+   "source": "BBC",
    "region": "GB",
-   "date": "2026-11-29T19:20:09+00:00",
+   "date": "2026-11-29T19:20:51+00:00",
    "coverage": 1,
    "location": {
-    "country": "Spain",
+    "country": "France",
     "place": "",
-    "flag": "🇪🇸 🇮🇱",
-    "also": [
-     "Israel"
-    ]
+    "flag": "🇫🇷"
    },
    "topic": "Society"
   },
   {
-   "id": "516ca7441c",
-   "title": "Major Newport river search operation launched after man feared to have fallen into water",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUNqU3hseGRaVlpBQmxDZUdTbXR1NlJ3SmRPalBZSzk4ZXQtTzcxNkdVTVJVZHpMemNFenptYzhENWlKQmlqcVo4MzRQNWJjZ0o3QU5ZSUpsOXI4dElCU05xMkNpQWNkdUdzbFZFck00Z2gydVNvUEV6LVBQT0NXUm83QVM4cmoyc3F6X1drRk42S3dwTGc?oc=5",
+   "id": "b5598fb1c1",
+   "title": "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGkwYjFPdTVYaHNtbnNaelUySDJSN21SbEc4U0Zva3VvYW9udUxySEtBb1B2RjRmc0pCemFMbmRkMUlWYVdRc3FaLU9DTnJPNVJhbTV4ZElJNjZfMFlfeXRXR3NYQTd2RkFKeUZZNnVOTDdzZFBWNHRmcm9SUDRFUGdXNVdCSWhOTEdBYmQyVVNVcTg?oc=5",
    "summary": "",
    "image": "",
-   "source": "Wales Online",
+   "source": "GamesRadar+",
    "region": "GB",
-   "date": "2026-11-29T18:28:25+00:00",
+   "date": "2026-11-29T18:58:58+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -211,23 +208,6 @@
    "topic": "Society"
   },
   {
-   "id": "cb9b85f466",
-   "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDVSZ0ZIYkw3MDQwaWoxdWZ0NTZyZTRnRlMxU2JhdEZwVVJHVUd4bTVOU1RzQnRJT3B1U1RFSjZpWXZ0SGtRNkVraWd6OEN2ZXF2eUtpQjBZaTFfby1PZEJCYmx6WC1zblhKU3dTQWd6czhEMXBxWDdjZERMSENaVjIxR0lvMjlqYktuVENfLTRCZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "GB",
-   "date": "2026-11-29T17:52:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "63bb588e4e",
    "title": "How council’s scheme to close A-road created a ‘wall of buses’",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlZxNGhVNk0zbElNZTNJamhhSkNmSy1oWkpReEY5cm1sOU00UDlhX2Y3TlVWcVQ4WXdaemNINDJfYmU2dFlDZmdQc1hLa2M3X0Y1UGxpQzMtQThTVFIzV2R0MzdwLUJlODVVa1VIUzVZX1FxSzhZS0pJUmlzeTlrTUtMcUczWjZwemMzazd4aUZ3X2pQaHZfQUdZYzFBRkE5QkFVRHZVSlpHdTUwMzdQNzlHQVBJQQ?oc=5",
@@ -245,31 +225,14 @@
    "topic": "Society"
   },
   {
-   "id": "2f0ff75296",
-   "title": "Trump’s crypto collapses as billionaire former backer turns on project",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUgtTUZCTXFndnhGZEEzYmNkVkRINGs1cm5rNUtueVRVWjVpTnBPR3R0Zm95Q3JRYmZ6YlNTalBBN0dMLXYyTlNad1gzcUhCNEozMFBuS1V6MDd1RmN6NFFCb0N1REhrbExsSjlYOGxiNE00aDZIeTkzZnU4YVZ0dldZd3JJczRnYVlSZXFQY1lXYzhCU2UwMXpzMC1lSGtVdmNhYUdURUNicG8?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Telegraph",
-   "region": "GB",
-   "date": "2026-11-29T17:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0725fcda44",
-   "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmdaSS1MUFJNYUExSU9wZVZ1U05FYkpoaExHY2JvY0daUlo4bHZxT05sSjFYS2ZCRlRRWUdTandoNGJYLV9LRWVjd0tmeFZiVzNpeFJMWS1oenFXUDhaQVJhLVdqT0NQZmJfV2l4YnRIRUR1d3luM1B2WVVNeEZNVVJwSk5rdGRBNWdmbU4wT0pKUm14WS1icjRVWU1rZDc4N1NEZUdSNmNJcWlzLUtMUFYxSWZGUlZhaTMwVmNXLU42UQ?oc=5",
+   "id": "9bb3f9bfde",
+   "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeUNHUXloNGlOTzIxYW5qYkloNnRIRjhyZTFNYzNiZlE5dHhnbElCYkduRElwT09meWgwU050WVV3ZkkzMFI0NTY5U0pXaWw5dHFsaVo5QTBkSVN0bm96bkdkc196R0NSNXg3Z3FKX3lpRTRSdDlUZnYyTE5sRXFXa3l2R3owWXJ0cnd0NXpYWVRpeU5j?oc=5",
    "summary": "",
    "image": "",
    "source": "The Guardian",
    "region": "GB",
-   "date": "2026-11-29T16:36:00+00:00",
+   "date": "2026-11-29T16:50:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -277,40 +240,6 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
-  },
-  {
-   "id": "d7b97e05f1",
-   "title": "Sunderland 0-2 Tottenham Hotspur: Maddison brace powers Spurs to away win",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYklUbzNzZ2ZKcUNBMk5nVHZhYW1BVDJMM2x4MnZrN0ZuRWg0ZnI0Q19SSnhvdk84eHVqZDBaNUpla0FGYm1IZ1NGUkpYVFp1NjhxbkU4dmdPbERKekI2NXNJc29wclVkODAtOGhGeWtQbDhrX2hJUUpUNkZnYm9VQ2tERm5IaHJqektxWEpQaEpLSkNWSVdJZ0ppenZIdjdrdzg1TGFNVUNHckRqQ0lBU0ZlZTR1WEQ4c05TQ21VYk56Umw1V0U3c0QyUnpiZVFmb3dvdHJ3a2dnZ09NQ1lGWks1UW1scmM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Cartilage Free Captain",
-   "region": "GB",
-   "date": "2026-11-29T16:19:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4b04bd564d",
-   "title": "New weather warning issued as parts of UK face heavy rain and possible floods",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0FkUXV0LTVYNk0tMFBhYkdtWENxaXc2ZVpSZU4wSURHdW5hZ1Y0YWxsUVNZbTRScHc4eGxKbFhEb1RsNGFHeVREZ21RTnp1NmJadnlSaXNMcmp5WWItMi1QbkplMlVTQnZzWWVkREdGZ3JxbmdqY3k0MmdONmpWZ2J2eVdySTJRSHlreWJESlkwcm9iMkxWaDZqYk9LWm4xS0FKeG50V3Qyckp1QkZHTVJkNA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky News",
-   "region": "GB",
-   "date": "2026-11-29T16:02:27+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Weather"
   },
   {
    "id": "c2fe9acba9",
@@ -330,6 +259,23 @@
    "topic": "Society"
   },
   {
+   "id": "c3eb4b0fe6",
+   "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwUHVGX0ZfS08zanFRT1d3SjNwc2hCUjZSRl9VdVR5dVlkdlAxcHdIYWxXdnAtWmxITEtFRDRkSmROb0RBa3U4NlNKQjQxTVpVa2dQYTZid1FmenNEZGc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-11-29T15:53:06+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Weather"
+  },
+  {
    "id": "20ecaa90b1",
    "title": "Since my sister took her own life, people won’t stop asking intrusive questions | Ask Annalisa Barbieri",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSENydG41bjA2ZlZuZU5yT1dRcFZuVlgxQWhheG5Mc3pfSkdRSFZZWEljdi1LSlVZOWROUnZLQVFHVnAzdTJqaFpzUmNZSFp2Z3d2RDlMTTRLbkk5RlQ0Vm94YkEzbmgwelR5bDRKV2tXZ2V4dWhhY3RLUWJXRFJKZVlYZ3ZjcWt5dXF6UXl3RHd4VEttRFVtcU85bDRpdUdlT0RzT25qSFlzdWZoZnR5em53aUNoMnM?oc=5",
@@ -338,6 +284,23 @@
    "source": "The Guardian",
    "region": "GB",
    "date": "2026-11-29T15:44:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d50f36ab37",
+   "title": "'We have to learn from these games' - Dominik Szoboszlai's Merseyside derby reaction",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMmhPY0tpZE8yY1FZLWZIVk9WVnNkSFFobDJyc1ZSQjd1TklwSUpGMHhjX01lUkE1WWhBdjdiN3Q1LXdCWUlFSUFkdE0zTENEWTJOZ0VCV3laRWJxckRmRVRtengxU21jTGhYc0RlWE9FZ3FfUm1OVTZiTllRSUw2NGlScWF5cV9ZN1l5NHRxN2JnVHd6VVRj?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Liverpool FC",
+   "region": "GB",
+   "date": "2026-11-29T15:16:11+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -381,14 +344,14 @@
    "topic": "Health"
   },
   {
-   "id": "429b3ebe45",
-   "title": "Oracy added to year 6 tests in changes to national curriculum in England",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWNkdmFrbzM3OHExdDNqZWlPeVd0eUJfYk9UM3dibEp0S284eHVjOUhaRG1RYXZNUTlWNkoxUkVpRENYY3Yyc01oRXRRd2FhSDJRUWlfd2FUS1hTNkVLNEZZUkdkMUFLRzVpbWlRODJJV1E4dTAzY19ScmtISHYzb1psZ2dDSnh5RVVRTlBySnlJa1g3MkIwNS05aUg2MWo1OW5XZWNB?oc=5",
+   "id": "0d49c12c21",
+   "title": "Vets ‘could be banned from giving dogs and cats arthritis drug’ under UK-EU reset deal",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWRubk53VVlsTklvb2hCYVc3ZWR6VTJtRXE1QjUxSGpmU2dITWRkTDVyMnBqaTJhREZCWWZDZTNONkRnUE5MTTVXclBVWFhhc0MtaTM0UmhYbGk0OUNjclJyamt0bUpkUEc2R1FuWDgyQW80a3llT1NDUlZaMDJ4elk4NGduRHVvRTUtOGdVU1ltNktNbHZlR3NTREtBZWlyWmc?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Guardian",
+   "source": "The Independent",
    "region": "GB",
-   "date": "2026-11-29T13:45:00+00:00",
+   "date": "2026-11-29T13:07:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -398,21 +361,21 @@
    "topic": "Society"
   },
   {
-   "id": "bdd426f106",
-   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BYVZTM3N2eTE3OEFmdGp5N3VUYXNYNkczZThGY05UYUJ1TV9TeGdvSTQ5NVFvLUZHNmVOVGdpbFlFeUd6TnhFYWdvS2FkaFdHVU9jUUxrejk5SW4tMkdoNXhUd2Q?oc=5",
+   "id": "7fd2bcd463",
+   "title": "Netflix users will be forced to pay BBC licence fee in huge shake-up",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamVUZzRraHFuWnBDa2tFajVWTVpmQXFGMUQ2ZlJJeTZDMlRSVUpLUFdUMlk5YVdSWl9UcTlLSGdkV2xKeTMxYkE4c1d0U08wU3RfSVlzMnNBMmFTbjRsbXQxdXFrYk50ZzZBUlFPQ3k1VEhVN2d0T0Q1UkNFMms1S1AwM3VnblFBUVhBbUdIMFNYa1hpdUE?oc=5",
    "summary": "",
    "image": "",
-   "source": "Eurogamer.net",
+   "source": "The Independent",
    "region": "GB",
-   "date": "2026-11-29T13:05:50+00:00",
+   "date": "2026-11-29T12:49:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
     "place": "",
     "flag": "🇬🇧"
    },
-   "topic": "Society"
+   "topic": "Entertainment"
   },
   {
    "id": "d8a7c5810d",
@@ -466,14 +429,14 @@
    "topic": "Sports"
   },
   {
-   "id": "1bf2ad658b",
-   "title": "Murder suspect on bail before girl's death in East Ham",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GUnJTVW5YZFhFbWk0cmlfVGFGa2xYY1hGWWVMVmktVFI5ZWdaTmVTOHJxelY5NU8zZGhUeUcxdHRodHNMR25FNHY3N3hpWjdPZFVSZkxVMTNxMjVqM3c?oc=5",
+   "id": "a478805242",
+   "title": "Mike Love death: Divisive founding member of the Beach Boys dies aged 85",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNVlySFoxVEFCbEhTMnZqRkdzSU94T0NLRXk4Wm5pQTBIZnVRWWctNEZDSUlXajRXU25BYnFua2U2eURPU1ExU2xsTHJ3bDE5c2RRRS1KWXk2VF9BRllqMF9XVFhFSGxMeFlIYkxQYzJqalJRV2J4WVN5SGtjR0hvVVFyeEN1V1lxRHdoTlNzblBLRkRfWU9Hc2UwMVVnbTNMdG52aVN0NA?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
+   "source": "The Independent",
    "region": "GB",
-   "date": "2026-11-29T11:33:16+00:00",
+   "date": "2026-11-29T12:23:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -483,14 +446,14 @@
    "topic": "Society"
   },
   {
-   "id": "8f68f4a07c",
-   "title": "'Deadly zombie bacteria' feared to be lurking inside frozen animal remains",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdHVTdTZYYmswNmY4WTJTZXh3dmdNeFFYM1lqRGE3U1FFNkRFTEZVWndqWkZPVmpIWGVVY1pHdTl5T3B0ZjhMRkZzR3B1QTlxU09VWnpGQzZkS0pfM0hfUWxWeG96RWpwTTFseVVtOS1qWndfQjB0ajg4eGJ5WnZlWXo3SQ?oc=5",
+   "id": "892538fe57",
+   "title": "Lucy Powell says curriculum changes will widen routes to success",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52Nm12NUVHYjkwaThic1NBM2dwYW1rSURlMWJqbzFJd25nOUdkX1h4Z3lrN2ZoSlBqdGVlc0Vjbmt3MUNlOUZkVkFEUWFtYnFZMXBWSkdiei1xTkVKNHc?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Sun",
+   "source": "BBC",
    "region": "GB",
-   "date": "2026-11-29T11:20:00+00:00",
+   "date": "2026-11-29T12:02:14+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -498,6 +461,23 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
+  },
+  {
+   "id": "84d10e2e78",
+   "title": "North Korea launches new AI chatbot with chilling warning about ‘uncultured questions’",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGh0c2xBS005TXNUcmttQTc5NWpVY0RUQzJpSUFybXl6N2FXN2c2V29VQlktVGxKWnJ3MGN2NHUxblQ5UUo5UUJmNnhaaVEtM1RsTjBJR3pwNUVKWUZ6S1Q5dExmV2drMWFVc0JXLUhpc1g2QnZ0RXlSRG9xemZITVRFRmpzSUVIakJHdGVMVk5JRjZlWXE0VUExcHFENUhEeUdETXRRTHdWaWVsT1FOUGJVVW0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Metro.co.uk",
+   "region": "GB",
+   "date": "2026-11-29T12:01:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "North Korea",
+    "place": "",
+    "flag": "🇰🇵"
+   },
+   "topic": "Tech"
   },
   {
    "id": "945fbd568d",
@@ -515,40 +495,6 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
-  },
-  {
-   "id": "1d74465cb8",
-   "title": "Beach Boys co-founder and singer Mike Love dies aged 85",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekxDWGtqaXp2ZVdXSVBCVVZCc1ByZ2tjZUprX1MxN0pmX3dGdGtBRGEyR01BR2FQeHdtZmdUR1ZRaG5KVHluVUkyN0x3UXVLcGhmYzVpRzM2NmdHMUlVNzNlemp1LS16YVZ5M2ZGdDFDOWF1cEZBd04zYS05VzZtaXFTQ29feXRyYXJ5Zi1Sa3dVclJDNHA3WTVxWkxmTUVxcURLR1lB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "GB",
-   "date": "2026-11-29T10:05:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "096f3adae2",
-   "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX1FsWFJEcDN4MG8xbUYtM0std1d2emdxS2FqajRyV0EzejBUOWpuVk82YjF6bnN4U21pVXY4MWxKVVdXZlJfZjlkT1Jzb2JGcjI2MzZtVjJvVGZ5UkV1U0llN1NZWDQ0WElqODc5aDVTaXU4OVpUd3A2ZWRBSC1lWjBlNWZxa2VWUXB3dEIwNjYtamx5ckhiYkp2bFJDWWtCR3lOdzRzQUVwNUl0MWNKRWw1OWt3Q3RZOGk4NE44MkJqcWsxb1JsZnNpYVRnNl9Pcmp1SFVscXNmalBhZmUtQ2ZkZkwwN2xfN3lSY2ZkN09oNUIyR3BGZHE1aEQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "GB",
-   "date": "2026-11-29T09:50:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Entertainment"
   },
   {
    "id": "b5ead40734",
@@ -585,6 +531,26 @@
    "topic": "Society"
   },
   {
+   "id": "6bc10b0864",
+   "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHZLSmsyQzBrQUZfLVNadEM1MGZBbUVwSUFuZ0ZkQUY3c29CSTFERWtKbnpUQkpxOE9JLV93TTNmMXBqZ01mUTVFei16aGtSSnhIMUplUEs4YlpVSHBNVk14blVqWlB4clhleEhfZGU1TW5udktoNWtZMFRvVTdaNEhFR1gzS051WENYQ1MydGkyUllERFp3alJaTnc1djVqV2E5YUhB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-11-29T04:32:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱 🇵🇸",
+    "also": [
+     "Palestine"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
    "id": "4813991881",
    "title": "Poundland’s US owners scuppered rescue by demanding extra £7.5m",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkkzcWlTbDQ2Nnc4d1M5dlRmV3NMOFFpSWdDLTVFUHMyc1BJS1pyUjFhOHkxOG5odFpkVWI5dDNmLUNsckx1TlpTbUlEM19ZekFjSmVGdWFVZnpYazVBZVpIUjJraUdscURhMGxDTzJLMHVCZ3FPSE00dnMyNXpISDVnb0FjWldMZ0FQbUNqUm12QUt6R3EtSkJkUmg1R2xKemxPQlU4UnRFemQ5YmJF?oc=5",
@@ -600,6 +566,23 @@
     "flag": "🇺🇸"
    },
    "topic": "Society"
+  },
+  {
+   "id": "3e30664fb2",
+   "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Fortune",
+   "region": "GB",
+   "date": "2026-11-28T20:16:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Tech"
   },
   {
    "id": "88969c0d56",
