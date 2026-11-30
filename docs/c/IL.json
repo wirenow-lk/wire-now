@@ -1,8 +1,25 @@
 {
- "updated": "2026-11-30T22:38:08.544930+00:00",
+ "updated": "2026-11-30T23:40:05.345983+00:00",
  "code": "IL",
  "name": "Israel",
  "stories": [
+  {
+   "id": "3165086346",
+   "title": "OpenAI preprint claims to disprove the polynomial Hirsch conjecture",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzRNUkpCT2U3bEo2UmRVQW1hdWJOazY0czdWSU5FZXpvY2h3eVh6WGxUQ3JEVWhSajhHVmtDQzE1VU9vcFFQSHBVNko1V0huV0FGc1p2WlB1TURGZ0dRYkFYTUtHbTdOTXktWHpUYWhFcGtjYXJPeGZwN0VWNW9HRk1YczZXeWlsc2QzYThYTXk1Zw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "MLQ.ai",
+   "region": "IL",
+   "date": "2026-11-30T22:42:28+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Tech"
+  },
   {
    "id": "a92adc1ad2",
    "title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
@@ -38,21 +55,25 @@
    "topic": "Tech"
   },
   {
-   "id": "b25fb33c8c",
-   "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dqSVBmOFhhc1BmZXZEV3ZQakpYblVRMmh1THFqWk5wd1NpcXQza1FWby1OMjgwN3ZIUW03S09uUHlqN0kzdGJEU19tNkNKRTlwQ3ZiMVhqQTI0RTZHTDZpZjFodUZ0YmN2TkR0UDhTbUNPT2tjNFYzeXVxZGc3bDhSUWpxS2tkYkZtVFNEaXRxM3ZuUU5ZTnc4Um9sRmRsSnRXRFZGUk1jN2NLTkMw?oc=5",
+   "id": "70805a322f",
+   "title": "Trump Clips Netanyahu’s Iran Push at Sensitive Political Moment",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlBQaG41OEQxUk9tWml3dndOYXNOTjN1blhISXJ0Qkw2R2UyVFFqV3RVVUhLZmduWVgtNHNxNEVJUmI0QVI4cnFGY01JMDJSa3FuTDAtNHVqZWJxd0hxekJvaFhvOGVzSldLZFNUb0l4a1hYTVo5d1lsN2txLU1OVTZmOEhXZnR2TlpLQ0V4SEo0VE1tb1QyUi1DcVJISU5wM2VHNGd1eE9TQk03dDNhTGo1WG4xOHQ5?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Guardian",
+   "source": "Bloomberg.com",
    "region": "IL",
-   "date": "2026-11-30T20:48:00+00:00",
+   "date": "2026-11-30T21:00:56+00:00",
    "coverage": 1,
    "location": {
-    "country": "Spain",
+    "country": "United States",
     "place": "",
-    "flag": "🇪🇸"
+    "flag": "🇺🇸 🇮🇱 🇮🇷",
+    "also": [
+     "Israel",
+     "Iran"
+    ]
    },
-   "topic": "Politics"
+   "topic": "Society"
   },
   {
    "id": "8f288832ac",
@@ -123,19 +144,56 @@
    "topic": "Society"
   },
   {
-   "id": "d05b6a7ff4",
-   "title": "Board of Peace says ‘International Stablisation Force’ to enter Gaza",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUJFVUVERy05dmROTkpzdVRKdDY3bTNwd2xIWFpKVFNkSnF4RzhUZ291UUliVWl6cGpBaGtybms2bmRZcUhLNkViUWRaU0p1bnpzMkNxblFPOFRKem5FX0wwNThYWVZvdG4wSnVUTWhTcUdZeWVGQVZrcDJJU2FsQU9hdlo?oc=5",
+   "id": "cdff7e77d5",
+   "title": "IDF cedes authority over West Bank Jewish extremist violence to police despite questions of bias",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53U3lRMVNWMTh5aENWZXBIdEg1MGsxWUJRc2c1V00zTG5uSVFzdlIzWXlvcnVNMURWQjNvU1NkRlBTUGNJVG1LNW1ldk01WEtNZkZCXzF4TTg4Y1o2cU1pdHBMR1N5enFfNHRoRVlB?oc=5",
    "summary": "",
    "image": "",
-   "source": "Financial Times",
+   "source": "The Jerusalem Post",
    "region": "IL",
-   "date": "2026-11-30T18:52:22+00:00",
+   "date": "2026-11-30T19:39:35+00:00",
    "coverage": 1,
    "location": {
     "country": "Palestine",
     "place": "",
     "flag": "🇵🇸"
+   },
+   "topic": "Business"
+  },
+  {
+   "id": "160c94bbf8",
+   "title": "Israel approves limited deployment of international force in Gaza",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzlIT0E1R1I0UWJJZ3NFaWJfXzVVU2NFM3k2YzJyTzZvTnN5czFHdTFKeTM3OWtWYkxPY3Q1cEVHSEU3NW41M25RN3lQWVlaaGNtSnFOdkdvYzRtMXgybk5vcHNjSnFtbUZPQURJS0p4cnFCVmtoOGw2cktQQnVQaVc3YnhtTk5pTzB4dG5OZTFYejltQXYtYlgzUng2b1dSS2ZZN2w2ZXlrQUMw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Washington Post",
+   "region": "IL",
+   "date": "2026-11-30T19:26:46+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱 🇵🇸",
+    "also": [
+     "Palestine"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "57b3930533",
+   "title": "Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEpHcnlIdmZ3a2tiVGhhRS1xTFdxb25BX1RsSkhTSjllREdGeUZoLUFfSndvbi04QVpmZW5WMHE1TTgxbGpueHljVlRNb29KWEw5TFEzdFI4UFFLMkt6S0RsUU1UWExHTk1zdmhVNGJNS3JWaWtHVHU2Smx0MzRFRmsxWHVxTlgyT0UtZzVGQkx5WWNmRURrakktWExrY0lfSW5fQXBTZUswZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Washington Post",
+   "region": "IL",
+   "date": "2026-11-30T19:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
@@ -174,45 +232,38 @@
    "topic": "Society"
   },
   {
-   "id": "ffbb544632",
-   "title": "Israel to double police forces tasked with curbing West Bank settler violence",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91SzU4aTNoWnFXdEdIRVRILWRRb0ZxNzZTXzVYSHdZSVlZcE1qZUF1Q2QzLXVXV21JTDV5SEVWcGFuS2prcnlvSmlYdEZsZE1ZQmVpWEM1ekhIU0dZXzcwb2J0b2dRcDNZZmVWYWVhWEJ1eEtyWkh6MkVqM3A?oc=5",
+   "id": "91ac27d72e",
+   "title": "Netanyahu Is Right: Israel Needs a Unity Government, Just Not the Kind He Wants",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZDR3NEJUQjRNWmh3ajJJNVNUZjBHUF9XQ0JIVGhmNzlTUDVvRGdmRkV4TjR3RXJzSXZuc2RvbXlTUFduT3ctY1EzbnZKMjZqMUtYc05HLVRiTU5YQlRIZ2t1N3A1WmRMYXpnank0T1dVaER3Vm4takJGbWc0SzV5NmJHVU8tY29kcTVrRlhVQmgyRC1kV2F4c0tHRlJPbVd3d2daSkFKS0tCNXpnUVBuMGc5WGhNU1pYYWFVWnAxVkRoSUptQWhTNHB0MXVKN3dFR0JZOFlidS14cW9iXzB6MVlraUxneEVlcndPZVhzRk8zQW5ZT0p4LWt2dnZ3NnlIaDZWVHAtUlF5ZHpIUEYtazlMVGpoNHNQNjBaUnNzYWdnQ1k?oc=5",
    "summary": "",
    "image": "",
-   "source": "Xinhua",
+   "source": "Haaretz",
    "region": "IL",
-   "date": "2026-11-30T18:15:30+00:00",
+   "date": "2026-11-30T17:54:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
     "place": "",
-    "flag": "🇮🇱 🇵🇸",
-    "also": [
-     "Palestine"
-    ]
+    "flag": "🇮🇱"
    },
-   "topic": "Business"
+   "topic": "Politics"
   },
   {
-   "id": "6e2bab8a1a",
-   "title": "Morocco Suspends Poultry Imports From Netherlands, Portugal",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkxQVnR6U2pXYV9hYm9GVTZSbzk5TzhwbW1XLW4zVmxSRGF0Nk5uY1BBS2YzT19YbVk5N2FON1dTQUFXaDh0UHNpRzh5aTFRWDczSmFaRDJfazVJcHh6RExTOGVpQW1ubmR5dFg3RXR2dWR3U2RwaDhQc2M2T3Q0Zm9HcGRBeG4yOWljTl8zR2FqV01JdHBOX2tiNG9YN2hGOXZj?oc=5",
+   "id": "fd8d778abd",
+   "title": "Nvidia and partners plan to deploy more than 200,000 GPUs in Israel — Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTQzU1p1SDhESVJYSjBWcVJhUWt1VG9POVhlbWM0ek1IY0E1S1pRUkppT3BlMHo1VnVyMms3VkxiOHVJZ2NUNjRyc3FWbWVmaUJpLWxsOVByTWpkV3VrSmZGSkJWc2Z4TktPVlJ0VUZZdFdudWxDRWpVY2JlZ3c4VGtDMlROWlBOSkN2eGxYdTRyR2N2djYwUVdYTkMybE9YSjljNlVVVEVOTGdBbnNVbEZKTVFUTEhOdWFuaGF0ZGtuUUFNdFkzQjNqczB6MzBwc2MxSjFR?oc=5",
    "summary": "",
    "image": "",
-   "source": "Wisevoter",
+   "source": "UA.NEWS",
    "region": "IL",
-   "date": "2026-11-30T17:29:23+00:00",
+   "date": "2026-11-30T17:17:21+00:00",
    "coverage": 1,
    "location": {
-    "country": "Morocco",
+    "country": "Israel",
     "place": "",
-    "flag": "🇲🇦 🇳🇱 🇵🇹",
-    "also": [
-     "Netherlands",
-     "Portugal"
-    ]
+    "flag": "🇮🇱"
    },
-   "topic": "Society"
+   "topic": "Tech"
   },
   {
    "id": "7747a4f797",
@@ -269,40 +320,19 @@
    "topic": "Society"
   },
   {
-   "id": "22b94a70cd",
-   "title": "EUR/USD Falls to 1.0873, Lowest in About 19 Months, as Weak German CPI Accelerates Selling",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WOEpOcTY3WE1NcG9KWFRhcjNYYS12Y0dPUUFRdXItbkd2aWJnT3VNODVRM28yVEpaTUV1akV4SzFlRE9Zd1FCVURWQXZqQ0lyQ19nbGRSNzF5aWhEdWNSbDZ5c2pBZlUxa25NWWtuWXUwOFFTTkE?oc=5",
+   "id": "801b49cc1a",
+   "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
    "summary": "",
    "image": "",
-   "source": "BigGo Finance",
+   "source": "BBC",
    "region": "IL",
-   "date": "2026-11-30T16:05:00+00:00",
+   "date": "2026-11-30T15:46:43+00:00",
    "coverage": 1,
    "location": {
-    "country": "Germany",
+    "country": "Spain",
     "place": "",
-    "flag": "🇩🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ce45bdb717",
-   "title": "Trump turns on Netanyahu by urging Israel not to strike Iran without a government",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3JTdHlBVHlrc2ROTWlvWFFWVHBpaEc4UGZGMXJZcWhGQTN4ODRzYVB6UXZXRFpkYVpPTDlXS2ZSRGk4Ujg4ZUR4cnUwS0FOYjFYQXl3MmtxTjI4QXVnNUZxSTZHZXU4S0hnbjBkc09Xa1BvT2Q0dmVVSGVtbldibFZoZEVrY0hURmxoOTYwYUFrUkc0TWcxWTNFeVpXSXQzN3NZeGdzdXU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Independent",
-   "region": "IL",
-   "date": "2026-11-30T15:57:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇮🇱 🇮🇷",
-    "also": [
-     "Israel",
-     "Iran"
-    ]
+    "flag": "🇪🇸"
    },
    "topic": "Politics"
   },
@@ -409,40 +439,6 @@
    "topic": "Society"
   },
   {
-   "id": "42f38873c8",
-   "title": "An expanded enzymatic toolkit for recording RNA interaction and localization history",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBybm1YQktUUnJpN19sWm1lc2d4Y2F4NmFzbk9yUV83UDlfMEcydERZd09rOGtwd2xGWDRONjBiU2owY1VJeEVDNXN3cnVsTjZSM08yRjZLS3hZUmRCSkZR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Nature",
-   "region": "IL",
-   "date": "2026-11-30T10:55:55+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8e8e0dbc1a",
-   "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "IL",
-   "date": "2026-11-30T10:45:26+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Iran",
-    "place": "",
-    "flag": "🇮🇷"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "3cb81fc1be",
    "title": "Joy is all around us. A New Yorker illustrator reveals where to look",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVTdsZGdBVTVjMDBuUC0xbGEteDFmeHVwelF6ZHlPdWxVdVdudDNvMHNyaWlkUU1SNTQ3bHB1UVFSUjRlcGZZS0VhUVhOTkozSnFRZW1ibGpLX3F2Z2laNGpiMDVyamFVdzZuNWgxZXc2VUx0OV9kYks1MDlDLXREX0RTcw?oc=5",
@@ -477,23 +473,6 @@
    "topic": "Tech"
   },
   {
-   "id": "83bfa855e8",
-   "title": "Knesset Approves Repeal of Netanyahu's Judicial Selection Law in First Reading",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNjc4emtlTE9maTNwRUF5ajNnNVlWMU5xbS1tZnpfNkFibDZjZmpHRU5TRVEycURqc1dMSjd3YWg3bHprUHAxMkFKU0xDNFNjWVgxZDNDdk1saVNJOEtJbDdaajJVUFZYZnVxa0xIUzJrZU04NGR6VmN3ZHgwbWJfU2VaTjB6YXB0eWhJdzBKdG51YWFkR0JzVHloLWpQUDV1Z1JMUE1EQ3M1Z2RCWVZrRU5VemVIWDhsUU5HVnpHd2MwcnQ0NVNjVEpNMlFpS2pNTGJuc3hsSHFDek01ZkZrekJrOTBfV2gtR2hpM2w2UXpUN00zdU9fNzRjRW5sUGdKMDdYZHZETzBub0h1cU5uVVhpeXlpUm9Y?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Haaretz",
-   "region": "IL",
-   "date": "2026-11-30T10:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "07c16fa8a5",
    "title": "China Tops Anti-Doping Tests Ahead of Beijing 2026 Worlds",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZEFKVVREZHpDTFZEMEN3Sy1Sb1c5bkI3Nm5LVDBKeElQcV9QNU5YaThCSzZJR2Q4M1gxWVNrbUdOUFh6NF9BclExYkNubEZ2d1lKT2RJRXZDYy0wNmlwV0N4WndxczM4WnlKSw?oc=5",
@@ -511,21 +490,21 @@
    "topic": "Society"
   },
   {
-   "id": "24ca18871e",
-   "title": "Ambassador Awad Discusses Commemorating the International Day of Solidarity and Twinning Palestinian and Chinese Cities with Chinese Delegation",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zNXhVU3F3TGRpT0xzclVzdkE5LWRwZEV4NDdLcFpSem1DaEFqYW40aHVBaVNwNHlxOVZCTHdZOUxHZG5YWWxZX0tfVVdMQXRU?oc=5",
+   "id": "e593221c55",
+   "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjJFd2VjMHAyS1R5MUVZMUt3R2xldFd5TzJ2YVFEV1FSR2s2MFpkaFRab2o5ZDhrbEZwODZvT3BGV05mdjBQLXJrRUdOWnVfRmZPUGVFWC1HUzZuMzJaZ0dKUVBSX1VNRUhPc3BkSkF1ZEVqMldoT2hGakktWjhNNE1WbjV2VFl5c3A4SEVlLWIxWU5GakxHWXc4YWtZaVpHdjA0a2M3UWdIblFaRlNFR3JMR0R2QjFjNlRWcklXaGtJVThNOU5kUlZLVEV1NkE?oc=5",
    "summary": "",
    "image": "",
-   "source": "شبكة يافا الإخبارية",
+   "source": "Forbes",
    "region": "IL",
-   "date": "2026-11-30T09:47:55+00:00",
+   "date": "2026-11-30T07:26:28+00:00",
    "coverage": 1,
    "location": {
-    "country": "Palestine",
+    "country": "United States",
     "place": "",
-    "flag": "🇵🇸 🇨🇳",
+    "flag": "🇺🇸 🇮🇷",
     "also": [
-     "China"
+     "Iran"
     ]
    },
    "topic": "Society"
