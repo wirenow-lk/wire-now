@@ -1,126 +1,82 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 69/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 79/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 67 stories
+OK   Ada Derana: 70 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 15 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 23 stories
-OK   Daily News: 69 stories
+OK   Newsfirst: 24 stories
+OK   Daily News: 70 stories
 OK   Sunday Times: 0 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 25 stories
+OK   Ceylon Today: 1 stories
+OK   Google Warnings LK: 20 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 80 stories
+OK   AP News: 85 stories
 
-Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (14 outlets) | Xi Jinping invites Kim Jong-un to China for s (9 outlets) | Spain's right-wing parties look to form coali (8 outlets) | 6.8-magnitude earthquake strikes southern Mex (8 outlets) | Ex-Philippine leader Rodrigo Duterte on ICC t (6 outlets)
+Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (13 outlets) | Xi Jinping invites Kim Jong-un to China for s (9 outlets) | Spain's right-wing parties look to form coali (8 outlets) | 6.8-magnitude earthquake strikes southern Mex (8 outlets) | After election loss, Spanish prime minister r (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Grandpass shooting: Gunmen flee in black car
-    important (serious news) - researching
+* The Washington Post [1 outlets]: Duterte’s ICC trial is a moment of reckoning for families of those sla
+    no AI summary: saving the rest of today for important news
+* Daily Mirror [2 outlets]: Nine Sri Lankan Carrom Players to Compete at World Championship in Ita
+    no AI summary: saving the rest of today for important news
+* Ada Derana [2 outlets]: Showers expected to intensify across several provinces from tomorrow
+    no AI summary: saving the rest of today for important news
+* Newsfirst [2 outlets]: Vadivel Suresh Leaves CIABOC After Nearly Four-Hour Statement
+    no AI summary: saving the rest of today for important news
+* Reuters [2 outlets]: Families divided as Estonia shuts border with Russia
+    no AI summary: saving the rest of today for important news
+* The Guardian [2 outlets]: Burnham calls for global action on AI to avoid ‘significant harm’
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 11 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
+  headline translation failed (no AI available for writers (last error: AI error 429: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    -> no cards; posting with the site's own summary
-* Ada Derana [1 outlets]: House targeted in shooting incident in Grandpass
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Yahoo Sports [1 outlets]: NFL news, live updates: Deshaun Watson suffers 'significant' knee inju
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Court directs Bribery Comm. to present its stance on Namal Rajapaksa’s
-    important (also on Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* Page Six [2 outlets]: Rihanna breaks her silence on ‘traumatic’ LA home shooting: ‘Lucky to 
-    important (also on The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: Two men plead guilty to burglary at home of William and Catherine
-    important (also on The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* BBC World [2 outlets]: Court rejects Sarkozy appeal in Libya campaign financing case
-    important (also on Al Jazeera) - researching
-    news search: 0 results, 0 about this story
-    read 2 articles: BBC World, Al Jazeera
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: US judge delivers blow to Tate brothers’ push for release from jail
-    important (also on NBC News, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 10 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
+    "code")
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 84 story pages for Google)
 
-Countries: IN 38, PK 36, BD 36, US 36, GB 33, IE 37, CA 34, AU 38, NZ 34, SG 34, MY 36, PH 36, AE 36, IL 34, NG 32, KE 35, ZA 31, GH 34, FR 0 (FAIL), DE 33, JP 11, IT 32, ES 34, BR 32
+Countries: IN 38, PK 36, BD 36, US 36, GB 35, IE 36, CA 36, AU 36, NZ 34, SG 33, MY 36, PH 35, AE 36, IL 36, NG 34, KE 36, ZA 30, GH 33, FR 34, DE 34, JP 12, IT 32, ES 34, BR 32
 
 World Pulse not made this run: no AI available for writers
