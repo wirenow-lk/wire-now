@@ -1,37 +1,61 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 17/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 18/80 used today
 
 OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 51 stories
 OK   Newswire: 20 stories
 OK   The Island: 9 stories
-OK   EconomyNext: 4 stories
-OK   Daily Mirror: 47 stories
+OK   EconomyNext: 5 stories
+OK   Daily Mirror: 50 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 9 stories
+OK   Newsfirst: 11 stories
 OK   Daily News: 63 stories
-OK   Sunday Times: 51 stories
+OK   Sunday Times: 45 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 5 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 28 stories
+OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 89 stories
-OK   AP News: 77 stories
+OK   Reuters: 87 stories
+OK   AP News: 76 stories
 
-Biggest stories right now: Israel unity government prospect fizzles as N (7 outlets) | Mike Love's cause of death revealed. Beach Bo (6 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets) | Tomorrow to be a normal school day - Educatio (5 outlets)
+Biggest stories right now: Israel unity government prospect fizzles as N (7 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Houthis say they targeted Saudi gas facilitie (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets) | Tomorrow to be a normal school day - Educatio (5 outlets)
 
-7 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [1 outlets]: Teachers, doctors, university workers join Budget 2027 strike
+* Newsfirst [1 outlets]: Opposition-Aligned Trade Unions Launch Strike Over Rs. 25,000 Allowanc
     important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [2 outlets]: ComBank brings global and local perspectives to Sri Lanka’s business l
+    important (also on Sunday Times) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Breaking News, Latest News and Videos [2 outlets]: Major OPEC+ members end meeting without disclosing 2027 production tar
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsfirst [2 outlets]: All Schools Will Remain Open As Usual Today! - Prime Minister Dr. Hari
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [2 outlets]: Israel to seek death penalty for Palestinian in first case under new l
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -40,24 +64,46 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 rejected: Place field is empty and not stated in the article.; Person field is empty and not stated in the article.; Role field is empty and not stated in the article.; Key fact incorrectly states Mangala Dabar
+    cards OK (attempt 1, written by openrouter)
+* BBC World [3 outlets]: Kim Jong Un to visit China, says state media
+    important (also on AP News, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'APEC' is not in the article
     cards OK (attempt 2, written by openrouter)
-* CBS News [1 outlets]: 5 life lessons a motocross racer has learned after an accident left hi
-    no AI summary: saving the rest of today for important news
-* Hiru News [2 outlets]: Over 1,000 litres of petrol mistakenly mixed with diesel at Hingurakgo
-    no AI summary: saving the rest of today for important news
-* The Island [2 outlets]: Showers or thundershowers may occur at several places in the Sabaragam
-    no AI summary: saving the rest of today for important news
-* Daily Mirror [2 outlets]: Fuel train derails at Ragama, Puttalam line delays expected
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: Israel approves pilot entry of foreign force in Gaza for ‘disarming Ha
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Spain’s far-right Vox leader celebrates Sanchez defeat
-    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by openrouter)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: person field is empty but article mentions persons (Yahya Saree, Turki al-Maliki); role field is empty but article mentions roles (spokesman) for those persons
+    attempt 2 rejected: Key facts and spoken say 19 'launch sites' were hit; the article says 19 other targets contributed to Houthi missile and drone launches, not that they were launch sites.; Spoken says 'hundreds killed'
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: Details[2] says 'independent researchers' say the death toll is higher; the article says 'independent groups,' not researchers.; Details[4] says the 'US government' was 'finding Duterte responsible' f
 
-Top 10: 0 fully explained
+Top 10: 1 fully explained (1 new this run)
   reader summaries from the website: 0
-  photos: looked up 24, found 2
+  photos: looked up 24, found 3
   photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 9 facts and 0 people saved
+  Fact Base: 27 facts and 3 people saved
