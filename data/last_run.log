@@ -1,4 +1,4 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
 
 OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 66 stories
@@ -9,50 +9,43 @@ OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 25 stories
 OK   Daily News: 82 stories
-OK   Sunday Times: 0 stories
+OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 25 stories
+OK   Google Warnings LK: 23 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 28 stories
+OK   BBC World: 29 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 88 stories
 
-Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (13 outlets) | 6.8-magnitude earthquake strikes southern Mex (9 outlets) | Spain's right-wing parties look to form coali (8 outlets) | Xi Jinping invites Kim Jong-un to China for s (8 outlets) | Myanmar: Bus carrying high school students cr (5 outlets)
+Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (13 outlets) | 6.8-magnitude earthquake strikes southern Mex (10 outlets) | Kim Jong Un to make first state visit to Chin (8 outlets) | Myanmar: Bus carrying high school students cr (5 outlets) | Colombo urban inflation rises to over 9% in N (5 outlets)
 
-7 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: Govt. extends Rs. 6 Bn emergency relief to ‘Aswesuma’ beneficiaries
-    important (serious news) - researching
+* Daily News [1 outlets]: Opposition MPs show solidarity with strikers
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [1 outlets]: Strike a total failure – Minister
-    important (serious news) - researching
+* Daily News [1 outlets]: Sri Lanka – Pakistan level tally at three wins
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* BBC [2 outlets]: Burnham warns AI reaching a 'tipping point' as he calls for new safegu
+* Yahoo Finance [1 outlets]: Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build 
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [2 outlets]: Los Angeles residents receive evacuation warnings ahead of US winter s
     important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Construction expands in October 2026
-    important (also on EconomyNext) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Axios [2 outlets]: Anthropic CEO delays model training, urges AI guardrails
-    important (also on Al Jazeera) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -63,25 +56,71 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 rejected: Key fact says Michael Monaghan said US lawmakers should halt too-powerful AI models; the article attributes that position to Dario Amodei, not Monaghan.; Blurb says the IPO still has Wall Street watch
-    cards OK (attempt 2, written by openrouter)
-* Al Jazeera [3 outlets]: Board of Peace officials due to brief Trump on Gaza stabilization forc
-    no AI summary: saving the rest of today for important news
-* BBC World [2 outlets]: Lebanon arrests Syrian ex-general wanted in connection with chemical w
-    no AI summary: saving the rest of today for important news
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+* Al Jazeera [2 outlets]: US judge rules pro-Palestinian scholar Badar Khan Suri can be deported
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 12 too small to look sharp, using the clean cover
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  Fact Base: 9 facts and 1 people saved
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-  meaning check failed (no AI available for checkers (last error: AI error 429: {"error":{"message":"Rat)
+  meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 85 story pages for Google)
 
-Countries: IN 37, PK 36, BD 36, US 36, GB 37, IE 36, CA 38, AU 37, NZ 36, SG 32, MY 36, PH 35, AE 36, IL 36, NG 34, KE 35, ZA 31, GH 35, FR 34, DE 34, JP 11, IT 32, ES 34, BR 32
+Countries: IN 37, PK 35, BD 35, US 35, GB 37, IE 36, CA 38, AU 36, NZ 34, SG 33, MY 36, PH 33, AE 35, IL 36, NG 31, KE 35, ZA 32, GH 34, FR 34, DE 34, JP 11, IT 32, ES 32, BR 33

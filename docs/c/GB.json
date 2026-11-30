@@ -1,17 +1,34 @@
 {
- "updated": "2026-11-30T20:27:15.008508+00:00",
+ "updated": "2026-11-30T21:25:50.138125+00:00",
  "code": "GB",
  "name": "United Kingdom",
  "stories": [
   {
    "id": "7ec062df1f",
-   "title": "Fashion Awards 2026 live: Show to kick off at Royal Albert Hall in London",
+   "title": "Fashion Awards 2026 live: Ceremony begins at Royal Albert Hall as Olsen twins eye top prize",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wNERBb1pJNENCdXZISkx1Nzg0TE1JQUFKQWkwZ25kUWYwV0phVEhnaTlWUFpBWncyMEVBaU8yeEcxSTY1WHJTaGFBMzlzbEtDcjBJT0N3?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "GB",
-   "date": "2026-11-30T20:31:18+00:00",
+   "date": "2026-11-30T21:11:56+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "be05490a70",
+   "title": "Labour to scrap compulsory spelling tests",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVG9pZ0hocU1XSmhMSEVmYk9HVGh3Z0VIajdWYWhWVzUwVDZQd3p2aERPN3FsSnNFWmNiSUM5WVdlN1BfYkxTTHdZUDRxQTMyVjR2TXVwTjFpRXlNREhNUGVVZUYzMDBjUS0tTy04VlgyTXppaXdMWkNTWVZFclNxRUkxNlBDMHdSblZ2UWdSdjA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Telegraph",
+   "region": "GB",
+   "date": "2026-11-30T19:52:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -38,23 +55,6 @@
    "topic": "Politics"
   },
   {
-   "id": "331eeeaeda",
-   "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVI3NUQxck0wdlJoZ3ZRR29rR01yQlJJVWZGTmZxUi1ubFN3N0RiRjlTYlBfR0JWR1FvNlF0WkZDQlJtT3l5b0hNejZIbzY4T0lZaUowelpyb19pLWtrekcwdGdPMGY1c3lRSW00UkFUNkxtb0ZmVTVnM3M1Tk5CZg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "GB",
-   "date": "2026-11-30T19:23:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "57614de2b8",
    "title": "Anthropic to announce it has cracked advanced data protection encryption",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1I2a3FEWXdoX0NNdFZuMk0xWi1KU0o3QTM4NGJZTGNDZWZfdHpMb2hqZGJpRTZGdmcycHFPakwyTUxzSmxyaEhQQWdiOHllLWN4SEVxQjF5cVhYQTVRWjBwSXpiNjNCSF9YQ3RncjFPQlFOOEtKTk03dWdBU0g5Ul9fLVBJSi0zNjJ1M29BS2VEQnUtYnkwTU83RF9yTGdkY1Z2ZWphNFhnNEpQQzBFRjYyMzJYZG1aVlB0WS1IVmYtZFUtTVhINFpROG4tZ0NPb0l6X0xkRjliaDRw?oc=5",
@@ -70,6 +70,40 @@
     "flag": "🇬🇧"
    },
    "topic": "Society"
+  },
+  {
+   "id": "c2535a267d",
+   "title": "Welcome to the liaison committee, home to Andy Burnham’s cosy AI apocalypse | John Crace",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLW1oV21LM2hpUjRHdjhLM0VuN1RFblN0N01taWVXWkxZcHBVQVZoTGtYbmFSTzNCeEtqbTE5SFhlMjVuMEVtd0pzanFSaHJBWjdQdXM1a0ZZWmJ2M3BDaENoOThfeEsyY0FjcFRQMmFUNnZEWHVYandYQm1UVDVKOUhfbGxINEVlbWdoUzZEOGthSnZweDNjdA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-11-30T19:14:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "f002d82b49",
+   "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYzFqdjl0dUhHeHpsUmRySEpBWFhhMTJxYmRPdW5KQ2xFOXdtNHBPR1JGZzNrbnVFcFp4bHZDclkzUkx3NWQyQnJBeVpmM1NQbjVFQnBVMENqM3RlX1JIWndlRE9mRG5lQ3A1d2RlWlhqbHpaUWRFYUNZb3ZPRWlEVU1qdkMxUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-11-30T18:59:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Entertainment"
   },
   {
    "id": "3f6aaca747",
@@ -89,14 +123,31 @@
    "topic": "Society"
   },
   {
-   "id": "7615537efb",
-   "title": "Former U2 manager Paul McGuinness has died aged 75",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeVdhTFMxd0pzeVZ4YUNiVVROVzM0UTVEYWlpY2tQT3pTWEFwMU5hMDhodEdJTndXdnJKaUtkaFZxcFVTOU5ScmNTSjljOU4yWElnbmk5c0xJUU1PbEE?oc=5",
+   "id": "486ac1405e",
+   "title": "Andy Burnham warns AI reaching a 'tipping point' as he calls for new rules",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRUUVuelhLd3BKM0FfRzd6aFlGUHl2czJNWGl4d05Bc0FGTjRnX1czbW5UczNVWDBmSlV6anpmZ3QxRWx6U25qSlpZVllXTVVLaGFDVFlLSHk0TkQtWFE?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "GB",
-   "date": "2026-11-30T18:30:37+00:00",
+   "date": "2026-11-30T18:15:59+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "a8567bd6b9",
+   "title": "Labour council ‘ignoring’ giant rat infestation",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbVpoYmFKZXNCdGRkaGtXdERUekEyTTU5UWtKeTRWUFVLZHUtUVpuN0xpZnR0TUlka3ZrYVBhSVVESV82ZGNSNHRtX3c1UTlpTVN2dnVEajRxU1RpU2RnbnVQYk9oQjBtbzYwSWxBR0dOVHNWc2dYdVMyRmVjS0JyUUdBZUNJaXVHNFdPZWUxeUNDSkgyTWd4UmIyYXVxMHR1R2Fv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Telegraph",
+   "region": "GB",
+   "date": "2026-11-30T17:55:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -114,6 +165,23 @@
    "source": "BBC",
    "region": "GB",
    "date": "2026-11-30T17:50:11+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9eee02c993",
+   "title": "Warhammer 40K: Dawn of War 4 PC Performance Analysis",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWjRUMlNiamkzalQ1VmRwd0tpX2dXZWF3dlhnMDRMM096VWNGdDVmZ2pHNEJPTnNmS2t3MmVPQzkxeGRvMFRuOWo0bWRDam9ucVdMV1o5c3E0U1FhMWt0TTVCSG1OMlFhdjJlMG1vUGo1Y3BBcEE1QllEZmVuWmFsT2tPWFVENnl0UFJJeXpEN01tOHF4Um5kd094MkxDTkpBX1V2MQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "DSOGaming",
+   "region": "GB",
+   "date": "2026-11-30T17:39:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -174,31 +242,14 @@
    "topic": "Society"
   },
   {
-   "id": "6f332fc3f3",
-   "title": "‘Stepfather’ in court charged with murder of ‘sweet’ 16-year-old girl in east London",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2MyRVhmdWpsejN4eWhrdXRvQlpDSnVyMXc3dl94dE1KZThVRkR4YnlVWmx0WFJIQ0otTDhKTVRsOTNXbWFTTEpLUWpleUt0alpPc3QtYlpWSU0zM0FNRl9tTWVtUHlGS2VLSTNCNE9TSG9UNUl1YjlBM1laMkhDUVlqVGVpVU1MNmNPWDRwazJ5dnpm?oc=5",
+   "id": "61fa6d2610",
+   "title": "Satellites may be made from wood to cut weight",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2ZVLWVZdzd3ZmZsRVA0aWo1RUpNbnh4Q1dqYUNJMThRTTNjY1UxeVpqWnlfbkF1QU1RMl9CblJnSDFmdFhja01KWTlEZUxpeGIxV3hDWDQwWE5QTkxhbmgxb2FISjRqRFY3NzBUQ25VbExxYklFblZwZU9ucGo1aGMzdmZocXRQaXlwbHRoOFRTS3dhOUE?oc=5",
    "summary": "",
    "image": "",
-   "source": "London Evening Standard",
+   "source": "The Telegraph",
    "region": "GB",
-   "date": "2026-11-30T16:48:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "34cc3cc70d",
-   "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRXY2ZndaTVUyOEN1Y2N1aHRPcjBUa3B1b1c1cV81TW81a1lBMTZFakF0a2pGZjFmeWhxSVlCYkNuVW4wMkpPNURvNlVpT0pLekxKQXhGYVpjTzJ3cmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-30T16:45:01+00:00",
+   "date": "2026-11-30T16:52:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -225,14 +276,14 @@
    "topic": "Business"
   },
   {
-   "id": "2eed374de5",
-   "title": "Warhammer 40,000: Dawn of War IV Review: Strategically Sound",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMk9fMjRrd2dfWmZRbGtYbndxTVoydk8zcDRsNGJoUDBxVW1NTTJwLTlFWmkwaHJJZUpPQ0NNZlVqNkNHd3lueUJTaEp0cHUzck0tTFRBZV9rekM0SnVuSV83M0F2RWxPU0RJY2JJTTdBV3N0MjA1d2t3dVFBQTlaeVk5cVpBOUdxdEE?oc=5",
+   "id": "8b9cdca579",
+   "title": "Energy bills to rise by £30 under net zero grid expansion plan",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT25nbkY2NjNKNXFTRzVBcUpXM1NNUzBCLWtlblFWTkR3MG42cG5VUko4amJYdmRhcWZTOEp6Y3NjQjNkVXZzdmpHRUZ3SnhjbHhqQkpfblUzOUNkQllrWlZNV0JZY0xNLWJGQjJEbzJ0MnRLUER4VzM4Q25xOHV0VlQyU19aRkVDMmtmeUw0eVF3YnRqMjl4ZjVLb0ZxZk1MbllwOVFVSkc?oc=5",
    "summary": "",
    "image": "",
-   "source": "Game Informer",
+   "source": "The Telegraph",
    "region": "GB",
-   "date": "2026-11-30T16:00:00+00:00",
+   "date": "2026-11-30T14:42:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -242,38 +293,21 @@
    "topic": "Society"
   },
   {
-   "id": "526d4dec3e",
-   "title": "Former Philippines president pleads not guilty to crimes against humanity",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmlRbXp0bzhqUVlEdlNwS3kyMk5qcDNrNzk2cjUxbldzOTlQOEdHYTF3Q0htWUFPQlVHb29fRWtPR1gzVGJrb0c5d1BlY1NGUkdPV2g3cUo1dzFfU2tpTWN1MnR2X2Z3WFpnelRCc0E5Ui1YODRjTVNjTzVwZEJEWi0taS1mdzkyUWJlYVd3Skl3anMyd1MxVWNhYUsyV2dxaFNYUWhPa1hFNzRfT3c?oc=5",
+   "id": "0eb22099ec",
+   "title": "Amber flood warning issued for parts of Wales and yellow alerts for rain across UK",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTGtjV3FHMi1Wa1dvSm5TcUh2Y3pqeS1aNzYzaWJWMXBqTmZINk1Qdk9FTUZ4Q1JnRlhQRjdibXpYUkhDeUNPYUlkR3cyN0t2a3IwMXpPbENBNTlVVjh2c1NucDN3TDJaOE5hVjEzNVIwbDQzeVpiTkQ2VGkxeGhGWk45OFJUc2hLX1VCR2tEMUNOWVpFQzVuVWxIRElrZjI4NnNUS2h6WnQ0eFR1YXdPczBJZGdyRUFVbmtJMDdzTGNXQW5DYjRaODFzbm13ZzNKMy1ub1lyUQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Sky News",
    "region": "GB",
-   "date": "2026-11-30T15:29:45+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Philippines",
-    "place": "",
-    "flag": "🇵🇭"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "a8ca301f57",
-   "title": "Chilling moment killer leaves flat covered in victim's blood",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTJVSDV6RjNKRjBwYmpUX3Zoc0NMeWVPamxKdEJzNVhVb01WdW94cGkzQ2kteXFyd01JT1BCMkNTVlZhSnRfWWNzUTBNRU8waXRvanZMS0xWZndmVVNPby1obWJpUUIyVWZNeENvUmw1SHVOUV9ESHVRR1NEZ1BnQ2tfWnFXMWR1S3lXM1oxbS1KSXVnZzI4dXN0NHctQmVW?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Echo",
-   "region": "GB",
-   "date": "2026-11-30T15:17:23+00:00",
+   "date": "2026-11-30T14:35:28+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
     "place": "",
     "flag": "🇬🇧"
    },
-   "topic": "Society"
+   "topic": "Weather"
   },
   {
    "id": "de572378cc",
@@ -310,55 +344,21 @@
    "topic": "Society"
   },
   {
-   "id": "929ace4b57",
-   "title": "Drink-driver who murdered cyclist jailed for life",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZUhMTm1MZTVfR1NwaU5RQUw5T2JrQ2N1alZwdDZXNDgyV21RUHBtSkdOZ0xiSGI1WFdab3NsRFVDb1RSVXJxV1BXcDE4YjhiU3k1QUJwQlVUZnd5dUE?oc=5",
+   "id": "6f332fc3f3",
+   "title": "‘Stepfather’ in court charged with murder of ‘sweet’ 16-year-old girl in east London",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2MyRVhmdWpsejN4eWhrdXRvQlpDSnVyMXc3dl94dE1KZThVRkR4YnlVWmx0WFJIQ0otTDhKTVRsOTNXbWFTTEpLUWpleUt0alpPc3QtYlpWSU0zM0FNRl9tTWVtUHlGS2VLSTNCNE9TSG9UNUl1YjlBM1laMkhDUVlqVGVpVU1MNmNPWDRwazJ5dnpm?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
+   "source": "London Evening Standard",
    "region": "GB",
-   "date": "2026-11-30T13:57:30+00:00",
+   "date": "2026-11-30T13:57:14+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
     "place": "",
     "flag": "🇬🇧"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "94eb65fc6d",
-   "title": "Army's Ajax armoured vehicle programme costs to rise to more than £8bn",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oTDdzUTNoZUxIcXRodldQZnpDMU93WkcxNGtzOVZBNndoRk5xbUREU0lxNmdOaWFUeGtCZXRxbllxN3JPQXMyU3RWRTRwcUZmQ2xzd25Lc2V5VVAwY0E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-30T13:54:05+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "691ae24c8f",
-   "title": "Mortgage rates hit highest level since 2009",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVFFWVh6VGhpelpNdVpBMlFpNlBmT1dxNEdjd0hoWGdJbE9nVHBqb2tNdmJWNmx6MVA2dkltZTNaX0twd0tEckQzejRNU3VPR2ZobnRtTXhjdHhOV3FJTEV6MF8wRVAxZWVvZUtTTURYOFZTUEptZXJoTnpQSHRYX1R3QUxaNUJnR3VjTkN5aF9ibUo2cWpGUVNxeUl3UWZ1ZUNZd1cxU3Z3ZkU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Telegraph",
-   "region": "GB",
-   "date": "2026-11-30T13:53:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
+   "topic": "Politics"
   },
   {
    "id": "3dce912c43",
@@ -412,60 +412,6 @@
    "topic": "Society"
   },
   {
-   "id": "122cb83c59",
-   "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWNmcXhPZkVkSEVXX0d2b2xueU5FNTM4MzNRTUM1eGphc0pKNzhZaFBNMDhHWkUwYUdnQkhGbTN4ZktwRncyRVNxcG5IckZQMVl2RThuczhhaGdOR29CeXBNdFMzLXpmbUlETldNREFzbEEzalJkLWRrQjhfay1UUjVWam1TOGNvYmxsSDhmck1sbzg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNN",
-   "region": "GB",
-   "date": "2026-11-30T13:29:44+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱 🇮🇷",
-    "also": [
-     "Iran"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f5517a2b85",
-   "title": "Apple Announces Five New (RED) Products",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlUzQU14a2J6RXFZSG5lMzB3cUNkX0E1SG16Z1dtNWcwQ1VVS2w2RlNnVFRsMkVaSWhiUVYyMmI5eDlveXV1SmQ1Rk4yMDN0U0NjNXExMTJVTWVyUzR4cWlqVHF5ck9PeFFkX0xwVFdKUzgtS1FTSkNkRjNUSGJJNA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "MacRumors",
-   "region": "GB",
-   "date": "2026-11-30T13:27:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "a5ce376f17",
-   "title": "Weather warning as heavy rain and flooding forecast for Wales",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aQ2hvaU8tTmtqdDhlUlJVeXFOSFl5RzBIaE1UdXZ0eVFEczBaYjZuQko0YzlTOWF0UXliQndNUHpiWUZPeEVMTE40c3FoMUljN1ZVRlVNeklTNHRzNHc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-11-30T12:56:28+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Weather"
-  },
-  {
    "id": "9e68e38b1f",
    "title": "Face masks back in hospitals as flu cases surge",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBY2tnaTJlQzRLcnVTYks0dzQ4cGYxZTNOR0I3OGJxSkp3bFVVRnBJRkRMdzhIRWtuM3Y4eExuUkc1ZUgwT2FISlFhYWNlcXB5YVBLZUJ0Q0ZZMTdiWmc?oc=5",
@@ -517,14 +463,48 @@
    "topic": "Society"
   },
   {
-   "id": "17013c4123",
-   "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUVVYnFVaXA0Y0F0VmtPWmxvbEN0YXdkTlNKd3hIMlJEWWRrYkZtUVhBdDgwSTFzZnMxRGQxS0w5bGNkbldBbGZnQkNmNjM0RjNJa0pqUzVwR1NrenBUMlhDRWxVbVpJY2lCRkNjdWl2RnNKZDVnaWx1MUxRWUlJdHVWVHB6dlpPTndFZE1CVGMyUkoyUy1yZ255cTcxdnE0b1laNnludW1GbFlBalVuR0xDWEVXREIxNS1wVDZzMnhJbDQ?oc=5",
+   "id": "b2fc6d12c6",
+   "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3ZlSWFnbU5FQWoxMXNDWjVUanI1Sk53S1hOekd1aEYxVEppM0tiV2ZDdTFIVFRZRVVOalowdXctRTBFclhiOXFFdmU3NkpQUk9MYm1fLUNsYTU0dnZrT3JSNTA2X2xETTF4UzZ3VTc2UzA2aHI5M1ZKOXM1MjhFTlpqYkt1cnE3SG1YRHNsbDJVNXNQUWRiUkY3QnJvMG1tb1FV0gGoAUFVX3lxTFBsbzhXMG4yV1h2ME9JczR4aGxEb09fWnFJRTZNRmVkMmRhMmJkbko0SlM1Z09sTGp2RDlobUQyNWp1Y2tUS0dqdVVjckxZc1Vsci04aWszbExGeS1TUXprMTdsdk9YRVlKRXEwcDdlQzVwUi1mN2p1VnV3TDl5MVlXQklaaGFSVGk5aG9hTGY4bV9pZlp6WEhkclh3WmNtZGc5YTR6dUVLbw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Space",
+   "source": "Al Jazeera",
    "region": "GB",
-   "date": "2026-11-30T11:00:00+00:00",
+   "date": "2026-11-30T09:59:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Philippines",
+    "place": "",
+    "flag": "🇵🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "8dc7a40d2a",
+   "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWW5QaUs1bmpsbTZDLVdmNkcxeVdsSm9yMnJWX0xuekVkajBhUURBdnlwWWp2N0VwNXR6VmxaaGQzcThibE9vaGRNUzl6c0NCOGp1c205QmJDUDluTk9ROVV5NnBVd0lqMy1WNXlTWnRwQmNCWUtkTkczWlZ5bXVaSFNDYXhWcnZCZG8ydEp0dU83MGhIeVRUd1BTalFjRllTUkZwWGxR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Variety",
+   "region": "GB",
+   "date": "2026-11-30T09:39:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7686f52930",
+   "title": "'Vocational' GCSEs to be confirmed as part of 'once-in-a-generation' reform",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVBObVhpSFlsR1FnMHI4VE1rVWEzNnczdzRUUGV6RTZmdlFkLWhkUDBsekV0aGZqRm5YY2xDalkycF9EVW5MbUQwTU02bkRLU3h0T3Vvb1NWbFVvSUdxUF80cEl4bEw3SVY5eFl0dVdRY1dieU5RbjJPZW9RYk1ha19hX1ZYMDVTemtHMEFWNG9ueDRUT2ZWa1pQa2Z4RTNxek8zX3pEVWUzWmc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky News",
+   "region": "GB",
+   "date": "2026-11-30T09:21:58+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -581,6 +561,26 @@
     "country": "United Kingdom",
     "place": "",
     "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6b4980f457",
+   "title": "Israel approves initial deployment of ‘stabilising force’ in Gaza",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1ptNTBrN0dtb055eVdxOEZneGNOQlBuV1lzLUtaR19WWTZZdHF2REtnbFQ5c3BNbExCMEpVU3JHaUtaci1zdzdjUnhWUVVzdDJBTU16OUROYmt2TEJjOG5SVTZvUFVOdnRXMktTQ1BfakRMY3F4QkcxYWFVSFVnYjBvendqcWlTN21YNmVRMlRfc1lycXVUMk9weGhLOTA1aXc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Telegraph",
+   "region": "GB",
+   "date": "2026-11-30T00:20:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱 🇵🇸",
+    "also": [
+     "Palestine"
+    ]
    },
    "topic": "Society"
   },
