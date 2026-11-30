@@ -1,94 +1,38 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 27/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 58 stories
+OK   Ada Derana: 56 stories
 OK   Newswire: 20 stories
-OK   The Island: 9 stories
-OK   EconomyNext: 8 stories
-OK   Daily Mirror: 67 stories
+OK   The Island: 10 stories
+OK   EconomyNext: 10 stories
+OK   Daily Mirror: 65 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 13 stories
+OK   Newsfirst: 15 stories
 OK   Daily News: 68 stories
-OK   Sunday Times: 28 stories
+OK   Sunday Times: 0 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 21 stories
+OK   Google Warnings LK: 24 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 31 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 93 stories
-OK   AP News: 69 stories
+OK   Reuters: 92 stories
+OK   AP News: 75 stories
 
-Biggest stories right now: 7.5 magnitude earthquake triggers Tsunami war (12 outlets) | Pakistani astronaut returns to Earth after hi (6 outlets) | Ex-Philippine leader Duterte faces ICC murder (6 outlets) | Mike Love's cause of death revealed. Beach Bo (6 outlets) | Israel unity government prospect fizzles as N (6 outlets)
+Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (13 outlets) | Kim Jong Un to visit China, says state media (6 outlets) | Pakistani astronaut returns to Earth after hi (6 outlets) | Spanish PM Sanchez concedes defeat as right-w (6 outlets) | President congratulates Sri Lanka ’A’ on Risi (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newsfirst [3 outlets]: No Support For Strikes From Major Trade Unions
-    important (also on Ada Derana, Hiru News) - researching
+* Newswire [2 outlets]: Cyclone Ditwah: Rs. 33 million granted for house reconstruction in Ram
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* UrduPoint [10 outlets]: Magnitude 7.5 quake near Alaska triggers tsunami warning
-    important (also on AP News, Aaj English TV, Ada Derana, Daily News, Demokratis.co.id, Hiru News, News18, News24Online, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Limapagi [5 outlets]: Alaska 7.5 Earthquake Triggers Tsunami Alert but Spares Hawaii
-    important (also on Aaj English TV, Daily News, Demokratis.co.id, News24Online) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [3 outlets]: Hambantota Port crosses 5 Mn vehicles handled as new vehicle yard plan
-    important (also on Daily Mirror, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 1, written by openrouter)
-* Newswire [5 outlets]: Former State Minister Vadivel Suresh arrives at Bribery Commission
-    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: AI did not reply with JSON: ''
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -97,26 +41,109 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 2 rejected: The blurb states Suresh 'faces questioning,' but the article only says he arrived to provide a statement.; The details state the commission 'handles allegations of bribery and corruption,' which is no
+    cards OK (attempt 1, written by openrouter)
+* Aaj English TV [3 outlets]: Prabowo accuses ex-police chief of plot to kill him
+    important (also on AP News, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* ABC7 Los Angeles [1 outlets]: Live updates: Powerful storm expected to hit SoCal; evacuation warning
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Sri Lanka surpasses Taiwan to set Guinness World Record for largest ga
+    important (also on Daily Mirror, Daily News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The cards say Dr Helaruwan Pasan Kumara organised the gathering/event; the article only says the children were born following IVF treatment provided by him, not that he organised the event.; The cards
+    attempt 2 rejected: the name/word 'IVF-conceived' is not in the article
     -> no cards; posting with the site's own summary
-* Newswire [3 outlets]: Opposition MPs wear black in support of public sector trade union acti
-    no AI summary: saving the rest of today for important news
-* AP News [3 outlets]: White House downplays security risk of Jensen Huang's affair as the Nv
-    no AI summary: saving the rest of today for important news
-* Reuters [3 outlets]: North Korea's Kim to visit China as ties deepen, Trump speculation gro
-    no AI summary: saving the rest of today for important news
+* Newswire [2 outlets]: High-level US delegation visits Sri Lanka for talks on maritime securi
+    important (also on Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'Stoom' is not in the article
+    attempt 2 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Ada Derana [2 outlets]: Senior US officials visit Sri Lanka to strengthen American diplomatic 
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [3 outlets]: Spain swings to the right, handing Vox kingmaker role
+    important (also on BBC World, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (429)
+    read 2 articles: Al Jazeera, BBC World
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Al Jazeera [2 outlets]: Spain election exposes deep divisions over Sanchez’s legacy
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
+  photos: looked up 24, found 2
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  meaning check failed (AI did not reply with JSON: '')
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  Fact Base: 8 facts and 1 people saved
+  meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 82 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 84 story pages for Google)
 
-Countries: IN 36, PK 33, BD 37, US 37, GB 34, IE 34, CA 35, AU 36, NZ 32, SG 34, MY 35, PH 36, AE 37, IL 34, NG 34, KE 32, ZA 30, GH 30, FR 33, DE 32, JP 8, IT 32, ES 33, BR 32
+Countries: IN 36, PK 34, BD 35, US 35, GB 34, IE 34, CA 35, AU 36, NZ 34, SG 34, MY 36, PH 37, AE 35, IL 34, NG 37, KE 32, ZA 30, GH 29, FR 34, DE 33, JP 8, IT 31, ES 34, BR 32

@@ -1,8 +1,25 @@
 {
- "updated": "2026-11-30T05:27:07.438379+00:00",
+ "updated": "2026-11-30T06:51:28.342113+00:00",
  "code": "ZA",
  "name": "South Africa",
  "stories": [
+  {
+   "id": "55a0ebc4f2",
+   "title": "Hippo kills Russian doctor during late-night walk in St Lucia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmtOLWtZWEQwdVRweUdTTWNfaEdKX0x4TTZxQnBDMW5CZVRNXzBzOHZwaGh0MWR1eDloT2dVQlEwWXpYYURZaVdqSUItTjd1eWVoNmpuUHZtekZiSldlSndfQW5wY2hrMTViblloeFRVeHlWc1VqLW5xcGh4ZjE1RlhrVGs5WWZNS3ZOeUFjd1RUNmV4aEw0SGV4TmFxcTAxVkR6ZFFqY1c0a3BmRlE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "IOL",
+   "region": "ZA",
+   "date": "2026-11-30T05:07:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺"
+   },
+   "topic": "Health"
+  },
   {
    "id": "2b35229694",
    "title": "[HIV Glasgow 2026] HIV i-Base | Advanced HIV and early return-to-health weight gain on ART",
@@ -12,23 +29,6 @@
    "source": "European AIDS Treatment Group",
    "region": "ZA",
    "date": "2026-11-30T03:12:28+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "South Africa",
-    "place": "",
-    "flag": "🇿🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "78564155a3",
-   "title": "Mbombela’s minute-long mayor quits before golden chain even touches his neck",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnVYYmlMTHk4TndlR3FROTZkSW9kTkhySERpaEJaM2xmY0xidzVZdXN3ZTBQUUlsOUR2UnBGcHNBR3dRWVJtWkw1MzhqdmNZWUZ2S2dma2Rpa2hpN1hkMjhQZkZweF9xQVRzbEh1bjdyZm80bDU0NUhTNDk1MTV6QVlhZkg5czR6b2FhbGhKcmotdTFEMVcwSUZvUGhtcUdRbGlBYUNKVUc5LUpIWGdodnAzWWdqUV9ybHRUMm5B?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "News24",
-   "region": "ZA",
-   "date": "2026-11-30T02:35:32+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
@@ -72,6 +72,40 @@
    "topic": "Society"
   },
   {
+   "id": "39f260a50c",
+   "title": "Dominating GTA 6 PS5 player count leaks from PSN, still rising after release date",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2g0R1JkWVdPX2U5Q0ljZFByemt0WldWcTVBVGY4eEd5MGx5TGZyYTRhdGNnVnZIZ01ibDBCZXdXWEM0d0ppOGl4NVJuTmpLcXlJUlQ2SnpGcERVdDJQZGVRVUYzdC1QaWF2WGUxSWxSRU5yQkt0eHhabU5oMXpXNzIzM1gySHpBd1ExM2lkOVNNSmxQRjNnRzVvSklwSEJuWXpEdHNtaF9WalBITlZYVDg5Q2NzOHhURW9GYThQUUlQbjA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Notebookcheck",
+   "region": "ZA",
+   "date": "2026-11-30T02:07:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "South Africa",
+    "place": "",
+    "flag": "🇿🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ef90583486",
+   "title": "Number of pet stores explodes while baby outlets shrink",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWdxdnJWQzc1TnFRLUdXRXRUNnR5OXF3SjYyVk9zZHJXUFAzcXR0aUxYb05BUUVLNFpIb2d1SWZaOENTRWVCbnI3MW0tSXZFdV92NzlDVmVkdkZTbjNCTmEzdkVULWViamlyYnNXUUZscEZpSUxwZVJzZ2o5dHkwU3hlbDhNRW1qZ0FTRU5mbDRjZTEwZXpZQ2NDVG1sUi0zdlVUclRId1NPMnQt?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Moneyweb",
+   "region": "ZA",
+   "date": "2026-11-30T02:00:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "South Africa",
+    "place": "",
+    "flag": "🇿🇦"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "7bd9f0ab11",
    "title": "AGONY FOR BOKS: France steal it at death in thrilling Nations final",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWldQV3VBMjZITGp1Q3FpdzRYSC1JUFZSQzRHU3hXcW8yNThSdWFBVDZ6cnVaWElNSEtJQXpMVEpXRl9TRm13YXRUd2h1Q00tZ1F4RzBiTjhhQ21wRGVoekl3Y3Nrb1c0dDJnLVJJeEVKS3lONmdVa2VVUzZhMnZySVkyLUVzbVZIbno0UU1FekdNYUI1WDNMX1dIX0pleGdwTFlHLWl2bjVINFdrUVQ4bVZqa3A2emVPLS1DTzZiVGVZbTdqNE9DaEZac0dqd3pSWWZv?oc=5",
@@ -106,14 +140,14 @@
    "topic": "Society"
   },
   {
-   "id": "b8966b2ab8",
-   "title": "Simba SC vs Orlando Pirates Live Scores - CAF Champions League: Group C",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0s4WVkwLUdRUlVEelBFTEsxMUtuWlREMm5xS0RXNXI3eFRPYTgzR3pLRG1abFYtTy1heGRKU1VISlBEcjZBVmw5dGRKcVp5R05OTng4c2R6aVUwVlRVRTc0akp5ZTBZWGUyYVJSUGVyVGVLZmV2VHFkdE85UThoYzF4X0xpb1JZN0UtNG9oUUNFV2Z2ekN4SFV1MHpHN3ZNYUwyVmhaSlZvUQ?oc=5",
+   "id": "a67bf37812",
+   "title": "Mashaba targets water, power crises in first weekend back as mayor",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGZSSlZEdDhPUHNGdF9ZQW5BNnFlWTUtOFViQldXaW9UaTA1c0hvTlB6Qnp2ZVItMWNxallpbkFYZFRjcmR0STJiT1BsejlDdXVBNXROaV9jTUNfYjdTYTh2NTI1SllaM0NHLVB4clE1QUNWOThDMTVFeHVjU0NVMFk3SkxoVk1NVmhGV0JscnFZODJwa2pyUVh6ejhhR3ZLNTRwSU9wTXB6RU5sTDl3aTlkeVBwRHM5?oc=5",
    "summary": "",
    "image": "",
-   "source": "LiveScore",
+   "source": "Daily Maverick",
    "region": "ZA",
-   "date": "2026-11-29T23:12:26+00:00",
+   "date": "2026-11-29T22:19:31+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
@@ -123,14 +157,31 @@
    "topic": "Society"
   },
   {
-   "id": "a67bf37812",
-   "title": "Mashaba targets water, power crises in first weekend back as mayor",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGZSSlZEdDhPUHNGdF9ZQW5BNnFlWTUtOFViQldXaW9UaTA1c0hvTlB6Qnp2ZVItMWNxallpbkFYZFRjcmR0STJiT1BsejlDdXVBNXROaV9jTUNfYjdTYTh2NTI1SllaM0NHLVB4clE1QUNWOThDMTVFeHVjU0NVMFk3SkxoVk1NVmhGV0JscnFZODJwa2pyUVh6ejhhR3ZLNTRwSU9wTXB6RU5sTDl3aTlkeVBwRHM5?oc=5",
+   "id": "37e4ce0354",
+   "title": "Eben Etzebeth SLAMS ‘childish’ Antoine Dupont celebrations with ‘feel manly’ jibe",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGNzSDRwSWJ5TkRDN2hJckNYaHY3djZzampHX2lFQWVOR3Bmcmg2ZzdEY18zTG9NbURIVWViN1FOSnhYX2pTSVNsb2ZEOHJ6Tm5tMnk2MUxsc3Y2b0pEVXc0bVVnc1R5d1RTaEg5VVJrdWFKYThZUjJVS3FGYk1qTV93WDBhcEVwOFlsN3FIY1JJUnlOVlFBeW1lVTNycG05Rlk4bVRRcXRCb05POVBZ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Daily Maverick",
+   "source": "Planet Rugby",
    "region": "ZA",
-   "date": "2026-11-29T22:19:31+00:00",
+   "date": "2026-11-29T21:12:51+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "South Africa",
+    "place": "",
+    "flag": "🇿🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "01d310de7c",
+   "title": "Hlabisa weighs options after eight municipalities fail to constitute councils",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYklEd0R0dnQ1Q0hza1Vza3E0cDRNalF5TE05S0hpbDBpN3RXNVFYS0ltYTRnb0RLbGF4V2lTWWkxMWJEdGR3SWhITU1Ndi1KV1FSaGhWRGhYbHlsZ3VCNGdJanV0TWxaM1oxYWtnZk9oaF9MdW5nNjQ5MlJQeWJ0WW5MdUV3Z3ZXeDVz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Citizen",
+   "region": "ZA",
+   "date": "2026-11-29T13:40:08+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
@@ -191,23 +242,6 @@
    "topic": "Entertainment"
   },
   {
-   "id": "99dfa21461",
-   "title": "Tourist dies in St Lucia hippo street encounter",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3p4c2gtaW45VThIVnIzc0ZzbXJ3dEhJS1VEZnlZZnpobzZMNWpDdkFpZWxnZHFHbnVJMUNoUG1mWi1YQm51QnlsVE1xUUJDcVc2dl9hVHJmcnlTVk9Tc19uZDd4YkQ1NEFpbG5GN0hYUVZZaWVUV1RNRVdJNW4wbUZXenZwcG5JV0w0Q2N2Snd3S1pVaFhPVm5XQWZfNWtfOXJEa2tZNFBEdUxMa3pFS1ZEWGI5WG9ZUkpuT3h6U21GNkFxVGF2VA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Citizen",
-   "region": "ZA",
-   "date": "2026-11-29T11:29:46+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "South Africa",
-    "place": "",
-    "flag": "🇿🇦"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "9998ba9538",
    "title": "Eagles May Be Taking Baboons The Size of an 8-Year-Old Child, Breaking The Rules of Predation",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3dqdGJRc1l0aXlnZnhXX1ljN2NVdS01MVJMdm81TXZXZjdxZjhIWFVjUGFRSmpRVVZoWFlXbzFjandoNFloYjhEYUdqekx5c3AwUzB1TWkwS3RhVXpoQmlVYnFkd21KSVFHX3J0SVA2RlVBWjhxUGNXSjhTSk9PUnk1c2dYeVRmYnR6Tm14N1p5MjFLcFVUbnNjYVpyY2lvZlkybTAtb1NKTU5UdVl4bG9xVExSd2VtVjhxRWZB?oc=5",
@@ -216,23 +250,6 @@
    "source": "ScienceAlert",
    "region": "ZA",
    "date": "2026-11-29T10:03:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "South Africa",
-    "place": "",
-    "flag": "🇿🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9f112455b7",
-   "title": "Hill-Lewis says DA will ‘carefully’ consider its future in GNU after Gauteng metro coalition losses",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODdoOWtYUThRbS1xZlZFaEdiOGRzeU95bHpLQVdTay1IaHJUSW9GN2g3bkpId2FHSUhWSkpkS1JMLWJnV3UtOTVucmtzTEUzcWs5OEhCcEZpeTUxa1RqZXVjYVZjczFubERIX01XNE1iTk16b080bF8wRW1vOVZXU0I2OGRTUlgzeWhhQ0FtT0xBSDdjWE9VRmhtQXpvZFIteC1HNjJlOW1lc0NTNVFsRnI0M0NacllWc0RkMzE0aUM2WVptbHE5QlhFMTN1QXB4dHJtU0lRWlU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "IOL",
-   "region": "ZA",
-   "date": "2026-11-29T09:12:39+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
@@ -293,21 +310,38 @@
    "topic": "Society"
   },
   {
-   "id": "4bfab5a7b6",
-   "title": "Disgraced minister who Jacob Zuma fired and Cyril Ramaphosa hired back in spotlight over old trip to New York",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWW1fR2ZseU5Zd0E0d2JacDN2dmJNMjVrRVpEa3pwY0tJd1hzZXVQMi1EYXJ6bWx5WHZLcUMxS3dWckNTRnpOaWoxellNR1pjRGNuZnh4TE9EMl81TnVEbWZfeTU1WnJ2S3lmajVKTDVuWWUxb1ZPcFA2bzFvb2pZemxNNU1YeG1qNTdZb1JPQndNM2JnRDNvV2V4ZWJLQlpXN2Q3NVJRODBDWFplWFIwU1lJLW1DVlB0dVFBTklpWVNDODVDcjE1M3Qwc3pEUUdXaXh6SWN5OUR0Mlo2WUs3dDBBU2p6akw4ZHF4MkJ1NnQwc2FGRVE?oc=5",
+   "id": "5c5d42fd4b",
+   "title": "GNU’s future in the balance as ANC-DA relations hit the rocks",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFlGRzlmbnZPOUdQM3N5cDNXQ3ZyRGhxRnM1Vko1bk14NVZSaTFfLUUxd2VQT1lnOUc0QkxBMzhNVmpBUm02WDJsWWRQLXlNcTVjUE5SYlAyUk1QR0JxbE1haTRCRUg2OFkxY2dZcTlDRU1ZQXJWNlZHekZtOWdmbzhEcXp4cVdKQkh3NmFaejJUb2s2UnVqcVhNTjh1T1RaVV9YVWhzWWhfSnlHeEN2QXVB?oc=5",
    "summary": "",
    "image": "",
-   "source": "MyBroadband",
+   "source": "Daily Maverick",
    "region": "ZA",
-   "date": "2026-11-29T04:00:00+00:00",
+   "date": "2026-11-29T05:59:30+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "South Africa",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇿🇦"
    },
-   "topic": "Politics"
+   "topic": "Society"
+  },
+  {
+   "id": "85325fb81f",
+   "title": "Simba vs Orlando Pirates CAF Champions League Match Preview: How to watch, kick-off, venue, squad news, current form and prediction",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3dKZE9IYjg5QV9Md192SVh6b211X3d4UFJaSzRTUENSZm9LZGVsNjdVcWNvRlh4YkJpVC1XVVhNM1lxcEY3UHVrclpreTk0MGVmTl80SFJCbU1aZnd5bC1rdUFZdUN3SjJ5YmgwNE9wbWY3bTJZczVOOHNhMEJ5OEpjei1vVHNTZkZvSlVlQk9oTjZ1YVlBNDlNVUU2Wm51SUxGdFZJamhtZGlqOVRtVXR0UjFnN3VrQXM0ejlwbm5tQm9qOWNnOVNRejRSQlVjSjFaVllBekhsanJabGxRYU9lNThVc2dDVTJmdHpVQWhFSGJ5NV9aMVZQa18xaEQ5SGhjOUk3S3VkQ3M?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Goal.com",
+   "region": "ZA",
+   "date": "2026-11-29T05:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "South Africa",
+    "place": "",
+    "flag": "🇿🇦"
+   },
+   "topic": "Sports"
   },
   {
    "id": "85ee33aadb",
@@ -361,23 +395,6 @@
    "topic": "Politics"
   },
   {
-   "id": "8a1ac54ba2",
-   "title": "South Africa becoming increasingly reliant on Donnelly as World Cup dream lives on",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUpVN1E4QkZockI0TzF5d29nMGxSczFUMGlOUXhtS0t0VHVIM3Z5UloyTEtZUkFtWG1hM0k0RlF3ZVhvVnRDQmhVb3BiaVpDUjFfUXdmVlBoeXl2cjdjV3RubmN0S1pwY3hpeFRUcXFyenBaU2NOSlh6UTFJRTZFRGNuaEVUWGwtc2p6Y0lDMl9DeDhzLTNPQWNSdWdSYUg1MGdOTHFpd3M5Zw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN",
-   "region": "ZA",
-   "date": "2026-11-28T22:15:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "South Africa",
-    "place": "",
-    "flag": "🇿🇦"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "11486668c7",
    "title": "Saint-Pryve - Selongey 3-0",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWd2S0dEVzhpajJOX2xlaFZMb21Zd1hfZXkzSHV0Vm55bFFMYkNMek1NcDBPZFh0YjVzSDJDS082dERtcFFFZUlSTWh6MmxxMFl1am1YejR5TVBlSFJLU2pTWUdYU3huM3ZKbWV3ajBNNy1jWW1XLVBaRXhHY0t6Tm02c1VSRUpPeUNlWDhfVy1sQmQxSUk2cm9n?oc=5",
@@ -386,23 +403,6 @@
    "source": "Flashscore.com",
    "region": "ZA",
    "date": "2026-11-28T20:29:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "South Africa",
-    "place": "",
-    "flag": "🇿🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9600a0d888",
-   "title": "Daily Lotto results: Saturday, 28 November 2026",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzlvMHN1M2JJNGZVTkJRdkZ5NVh4d2o3anc0ZjIwWlBmZU9IS0tBVTRfdllvUXVwMXB5cEhqUmxrRjc2X3lzUXI0ck5NSDhuUjUxZmVhdGFybTJxRF9pODI0Yjd5WGhSZWZCM1Ryc3pLZElvb2ZyNDE1NGFZek5sZTZuejQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Citizen",
-   "region": "ZA",
-   "date": "2026-11-28T19:30:05+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
@@ -437,6 +437,23 @@
    "source": "Goal.com",
    "region": "ZA",
    "date": "2026-11-28T18:43:41+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "South Africa",
+    "place": "",
+    "flag": "🇿🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0b7dca7c6a",
+   "title": "Good news for EasyEquities and SatrixNOW customers",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnhTMGdDWTFMd1hfa1M2RlBxU3dRNzhjZUdhN1Vabk1MOGhaakRaMnhEOVN4eWltSDA0NUR0YmkxUnpGLWdzZHFtVHotcnFtRmVEYlhjaEIyd2pXQ3hLU1pNei04WWY2Z2hKRHFKY2FFY01RMXVzVDZERHlFc2MzV3N1YlF3MkdhNjEzOHNENEQtQl9jTWtoNWYzSHJxU0MzSTNfNA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "MyBroadband",
+   "region": "ZA",
+   "date": "2026-11-28T16:52:44+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
@@ -488,23 +505,6 @@
    "source": "Capital FM Africa",
    "region": "ZA",
    "date": "2026-11-28T12:02:10+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "South Africa",
-    "place": "",
-    "flag": "🇿🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4f4d6ea2d6",
-   "title": "ANC puts coalition partners on 100-day clock with public accord",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkdsVlMta3lwVkp2bGZtMkpMbHNOa05Ba000eFZWY0YtQ0tSaEJydVVRRXBWTEowQnlPUGNqSjNfU3U0RGs5NjJpNkRwRGZpNjc2SE82NnNkZDFKWU52MUdYRWJZRndmZlJGbDdCMXRzNUF4Q3M1X1BTV050aWNLMVVNdFBqSXhSdUo4RDktZm1pbkVRNVhxTlFac3JXV2FLeXhmdVlpWndnNW5oU0E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "News24",
-   "region": "ZA",
-   "date": "2026-11-28T06:48:22+00:00",
    "coverage": 1,
    "location": {
     "country": "South Africa",
