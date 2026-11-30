@@ -1,11 +1,11 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 15/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 17/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 50 stories
+OK   Ada Derana: 51 stories
 OK   Newswire: 20 stories
-OK   The Island: 10 stories
-OK   EconomyNext: 4 stories
-OK   Daily Mirror: 41 stories
+OK   The Island: 9 stories
+OK   EconomyNext: 5 stories
+OK   Daily Mirror: 45 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
 OK   Daily News: 63 stories
@@ -14,61 +14,24 @@ OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 7 stories
+OK   Google Warnings LK: 6 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 89 stories
-OK   AP News: 80 stories
+OK   Reuters: 100 stories
+OK   AP News: 60 stories
 
-Biggest stories right now: Eisenkot plays down prospect of forming unity (7 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | It's election day in Spain. The far right may (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets)
+Biggest stories right now: Eisenkot plays down prospect of forming unity (7 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets) | Postal trade unions to support tomorrow’s pla (5 outlets) | Tomorrow to be a normal school day - Educatio (5 outlets)
 
-5 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: Sri Lanka pushes digital overhaul and India tech ties to fuel next-gen
-    normal news - one-paragraph summary
+* The Island [1 outlets]: Teachers, doctors, university workers join Budget 2027 strike
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Star Tribune [1 outlets]: Live: Vikings, in Kirk Cousins’ first home game back, cling to late le
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* NBC Sports [1 outlets]: Big plays from Xavier Gipson, Malachi Fields lead Giants to tough win 
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man Cit
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* Reuters [2 outlets]: Tennessee awaits update on injured QB Faizon Brandon
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -77,22 +40,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 9 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
-
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 79 story pages for Google)
-
-Countries: IN 36, PK 35, BD 36, US 36, GB 35, IE 33, CA 35, AU 36, NZ 34, SG 26, MY 29, PH 32, AE 36, IL 32, NG 33, KE 34, ZA 30, GH 28, FR 34, DE 34, JP 7, IT 32, ES 32, BR 29
+    cards OK (attempt 1, written by openrouter)
+* The Island [1 outlets]: Drug consignment seized in Mirissa allegedly linked to ‘Dehi Bale’ net
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    attempt 1 rejected: The card states Police denied the reports on November 15, but the article only says 'two days later' after November 13; the specific date November 15 is not in the article.; The 'spoken' card says sus
