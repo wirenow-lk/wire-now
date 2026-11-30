@@ -1,68 +1,94 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 23/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 55 stories
+OK   Ada Derana: 58 stories
 OK   Newswire: 20 stories
-OK   The Island: 10 stories
-OK   EconomyNext: 5 stories
-OK   Daily Mirror: 52 stories
+OK   The Island: 9 stories
+OK   EconomyNext: 8 stories
+OK   Daily Mirror: 67 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 11 stories
-OK   Daily News: 64 stories
-OK   Sunday Times: 45 stories
+OK   Newsfirst: 13 stories
+OK   Daily News: 68 stories
+OK   Sunday Times: 28 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 6 stories
+OK   Google Warnings LK: 21 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 92 stories
-OK   AP News: 78 stories
+OK   Reuters: 93 stories
+OK   AP News: 69 stories
 
-Biggest stories right now: Spanish PM Sanchez concedes defeat as right-w (6 outlets) | Hambantota Port handles five million vehicles (6 outlets) | Israel unity government prospect fizzles as N (6 outlets) | The Beach Boys co-founder Mike Love dies aged (6 outlets) | Ex-Philippine leader Duterte faces ICC murder (5 outlets)
+Biggest stories right now: 7.5 magnitude earthquake triggers Tsunami war (12 outlets) | Pakistani astronaut returns to Earth after hi (6 outlets) | Ex-Philippine leader Duterte faces ICC murder (6 outlets) | Mike Love's cause of death revealed. Beach Bo (6 outlets) | Israel unity government prospect fizzles as N (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* cwibc.co.id [2 outlets]: 7.5 Magnitude Earthquake Strikes Alaska Aleutian Islands
-    important (also on Reuters) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [2 outlets]: PM attends the commemoration ceremony to mark the first anniversary of
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    site blocked us (The read operation timed out) - trying the reader service
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (429)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: PM assures term-end examinations will proceed as scheduled despite tea
-    important (also on Daily Mirror) - researching
+* Newsfirst [3 outlets]: No Support For Strikes From Major Trade Unions
+    important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* BBC [2 outlets]: 'I'm not going back - I nearly lost my life': Survivors tell of deadly
-    important (also on BBC World) - researching
+* UrduPoint [10 outlets]: Magnitude 7.5 quake near Alaska triggers tsunami warning
+    important (also on AP News, Aaj English TV, Ada Derana, Daily News, Demokratis.co.id, Hiru News, News18, News24Online, Reuters) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Limapagi [5 outlets]: Alaska 7.5 Earthquake Triggers Tsunami Alert but Spares Hawaii
+    important (also on Aaj English TV, Daily News, Demokratis.co.id, News24Online) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: Hambantota Port crosses 5 Mn vehicles handled as new vehicle yard plan
+    important (also on Daily Mirror, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
+    gemini failed (The read operation timed out)
+    gemini failed (AI error 400: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 rejected: the name/word 'IOM' is not in the article
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by openrouter)
+* Newswire [5 outlets]: Former State Minister Vadivel Suresh arrives at Bribery Commission
+    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: AI did not reply with JSON: ''
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -71,32 +97,26 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 2, written by openrouter)
-* Newswire [3 outlets]: Rising Asia Cup triumph shows Sri Lanka cricket is on the right track:
+    attempt 2 rejected: The blurb states Suresh 'faces questioning,' but the article only says he arrived to provide a statement.; The details state the commission 'handles allegations of bribery and corruption,' which is no
+    -> no cards; posting with the site's own summary
+* Newswire [3 outlets]: Opposition MPs wear black in support of public sector trade union acti
     no AI summary: saving the rest of today for important news
-* Newswire [2 outlets]: Rerailing operations underway after fuel train derailment near Ragama
+* AP News [3 outlets]: White House downplays security risk of Jensen Huang's affair as the Nv
     no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
+* Reuters [3 outlets]: North Korea's Kim to visit China as ties deepen, Trump speculation gro
     no AI summary: saving the rest of today for important news
-* AP News [3 outlets]: Ex-Philippine President Duterte's trial opens at International Crimina
-    no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'European' is not in the article; the number 186 is not in the article
-    attempt 2 rejected: the name/word 'Socialists' is not in the article
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
+  photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  Fact Base: 8 facts and 1 people saved
-  meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check failed (AI did not reply with JSON: '')
+
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 82 story pages for Google)
+
+Countries: IN 36, PK 33, BD 37, US 37, GB 34, IE 34, CA 35, AU 36, NZ 32, SG 34, MY 35, PH 36, AE 37, IL 34, NG 34, KE 32, ZA 30, GH 30, FR 33, DE 32, JP 8, IT 32, ES 33, BR 32
