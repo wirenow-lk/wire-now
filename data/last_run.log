@@ -1,4 +1,4 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 34/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 42/80 used today
 
 OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 60 stories
@@ -7,8 +7,8 @@ OK   The Island: 10 stories
 OK   EconomyNext: 11 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 18 stories
-OK   Daily News: 65 stories
+OK   Newsfirst: 19 stories
+OK   Daily News: 67 stories
 OK   Sunday Times: 0 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
@@ -20,19 +20,18 @@ OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 97 stories
-OK   AP News: 73 stories
+OK   Reuters: 100 stories
+OK   AP News: 72 stories
 
-Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (14 outlets) | Kim Jong Un to visit China, says state media (7 outlets) | Pakistani astronaut returns to Earth after hi (7 outlets) | President congratulates Sri Lanka ’A’ on Risi (6 outlets) | Ex-State Minister Vadivel Suresh gives four-h (5 outlets)
+Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (15 outlets) | Kim Jong Un to visit China, says state media (8 outlets) | 5.5-magnitude earthquake strikes Ladakh’s Leh (6 outlets) | Pakistani astronaut returns to Earth after hi (6 outlets) | President congratulates Sri Lanka ’A’ on Risi (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Public sector strike: Mixed response from schools and state institutio
-    important (also on Daily News) - researching
+* Newswire [1 outlets]: Namal accuses Govt of intimidating protesting trade unions and Buddhis
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -46,88 +45,39 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 503,
     "message": "This model is curr)
     -> no cards; posting with the site's own summary
-* Daily Mirror [2 outlets]: Road near Colombo Fort flooded after water pipe bursts
-    important (also on Newswire) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-    -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: Elderly woman injured in hit-and-run at Polgasowita
-    important (also on Newswire) - researching
+* Newsfirst [1 outlets]: Five Killed in Five Separate Road Accidents Across the Country
+    important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Hiru News [3 outlets]: Oil heads for first monthly loss in five on Middle East exports
-    important (also on Ada Derana, Reuters) - researching
+    article too short for cards
+* EconomyNext [1 outlets]: Sri Lanka rolls out emergency Aswesuma top-ups
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [3 outlets]: Asia Cup Rising Stars Final Sri Lanka ‘A’ prevail in thriller to emerg
+    important (also on Ada Derana, UrduPoint) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [2 outlets]: Seylan Bank and ADB partner to expand trade finance access for SL busi
-    important (also on Lanka Business Online) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: Namal Rajapaksa brought before High Court in ongoing Airbus transactio
+* EconomyNext [2 outlets]: Lanka IOC, Sinopec, Shell maintain petrol 92 price, despite CPC reduct
     important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [4 outlets]: Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup
-    important (also on AP News, BBC World, Reuters) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
+* Ada Derana [2 outlets]: First-ever CPC fuel station opens on Delft Island…
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Al Jazeera [5 outlets]: Pakistan’s first astronaut returns to Earth after historic space missi
-    important (also on Daily Mirror, Hiru News, Reuters, Space) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* BBC World [4 outlets]: Why is N Korea's Kim Jong Un going to China?
+    important (also on AP News, Ada Derana, BBC) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -138,7 +88,26 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     gemini failed (The read operation timed out)
     attempt 1 failed: no AI available for writers (last error: The read operation timed out)
     -> no cards; posting with the site's own summary
+* The Guardian [3 outlets]: Rodrigo Duterte trial begins over killings during Philippine ‘war on d
+    important (also on Ada Derana, BBC World) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, BBC World
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -163,13 +132,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -189,14 +152,26 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
+  photos: looked up 24, found 1
   photos: 6 too small to look sharp, using the clean cover
+numbers: weather unavailable (<urlopen error _ssl.c:994: The handshake operation timed out)
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed Watchdog failed (HTTP Error 429: Too Many Requests)
     gemini failed (AI error 503: {
   "error": {
     "code": 503,
@@ -210,8 +185,6 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
     "code")
     gemini failed (The read operation timed out)
   summary translation failed (no AI available for writers (last error: The read operation timed out))
-    gemini failed (The read operation timed out)
-  summary translation failed (no AI available for writers (last error: The read operation timed out))
     gemini failed (AI error 503: {
   "error": {
     "code": 503,
@@ -219,16 +192,16 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   summary translation failed (no AI available for writers (last error: AI error 503: {
   "error": {
     "code")
-    gemini failed (The read operation timed out)
-  summary translation failed (no AI available for writers (last error: The read operation timed out))
-    gemini failed (AI error 400: {
+    gemini unavailable this run (AI error 429: {
   "error": {
-    "code": 400,
-    "message": "Request contains a)
-  meaning check failed (no AI available for checkers (last error: AI error 400: {
+    "code": 429,
+    "message": "You exceeded your )
+  summary translation failed (no AI available for writers (last error: AI error 429: {
   "error": {
-    "code)
+    "code")
+  summary translation failed (no AI available for writers)
+  meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 84 story pages for Google)
 
-Countries: IN 36, PK 35, BD 35, US 35, GB 34, IE 33, CA 34, AU 37, NZ 35, SG 34, MY 38, PH 36, AE 35, IL 35, NG 36, KE 35, ZA 31, GH 30, FR 33, DE 34, JP 10, IT 31, ES 34, BR 31
+Countries: IN 38, PK 35, BD 36, US 36, GB 34, IE 35, CA 35, AU 37, NZ 33, SG 33, MY 38, PH 37, AE 36, IL 34, NG 36, KE 35, ZA 32, GH 30, FR 33, DE 34, JP 8, IT 31, ES 33, BR 32
