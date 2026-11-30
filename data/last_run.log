@@ -1,50 +1,37 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 65/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 69/80 used today
 
 OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 67 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 14 stories
+OK   EconomyNext: 15 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 23 stories
-OK   Daily News: 71 stories
+OK   Daily News: 69 stories
 OK   Sunday Times: 0 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 24 stories
+OK   Google Warnings LK: 25 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 85 stories
+OK   AP News: 80 stories
 
-Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (16 outlets) | Kim Jong Un to make first state visit to Chin (10 outlets) | 6.8-magnitude earthquake strikes southern Mex (8 outlets) | Pedro Sánchez resigns as leader of Spain’s So (6 outlets) | Ex-Philippine leader Rodrigo Duterte on ICC t (5 outlets)
+Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (14 outlets) | Xi Jinping invites Kim Jong-un to China for s (9 outlets) | Spain's right-wing parties look to form coali (8 outlets) | 6.8-magnitude earthquake strikes southern Mex (8 outlets) | Ex-Philippine leader Rodrigo Duterte on ICC t (6 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: War dead commemorations in North held annually since 2010, says NPP MP
+* Newswire [1 outlets]: Grandpass shooting: Gunmen flee in black car
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: 50th National Sports Festival scheduled to begin on December 4
-    important (also on Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: Akbar Brothers Backs Inspire College’s Affordable Online Higher Educat
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -58,41 +45,49 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 429,
     "message": "You exceeded your )
     -> no cards; posting with the site's own summary
-* Newswire [3 outlets]: Colombo trader raided for selling empty gas cylinder at Rs. 20,000
-    important (also on Ada Derana, Daily Mirror) - researching
+* Ada Derana [1 outlets]: House targeted in shooting incident in Grandpass
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Yahoo Sports [1 outlets]: NFL news, live updates: Deshaun Watson suffers 'significant' knee inju
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: Court directs Bribery Comm. to present its stance on Namal Rajapaksa’s
+    important (also on Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Page Six [2 outlets]: Rihanna breaks her silence on ‘traumatic’ LA home shooting: ‘Lucky to 
+    important (also on The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: Two men plead guilty to burglary at home of William and Catherine
+    important (also on The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* BBC World [2 outlets]: Court rejects Sarkozy appeal in Libya campaign financing case
+    important (also on Al Jazeera) - researching
+    news search: 0 results, 0 about this story
+    read 2 articles: BBC World, Al Jazeera
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* The Guardian [3 outlets]: US judge delivers blow to Tate brothers’ push for release from jail
+    important (also on NBC News, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
-* Reuters [2 outlets]: Spain's conservatives win election as European far right cheer rise of
-    important (also on AP News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* AP News [4 outlets]: Powerful 6.8 earthquake rocks southern Mexico, with no immediate damag
-    important (also on Ada Derana, Daily Mirror, cwibc.co.id) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -106,15 +101,19 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (503)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -122,8 +121,6 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 84 story pages for Google)
 
-Countries: IN 37, PK 35, BD 36, US 36, GB 32, IE 37, CA 34, AU 38, NZ 34, SG 34, MY 36, PH 35, AE 36, IL 35, NG 36, KE 36, ZA 33, GH 33, FR 34, DE 33, JP 10, IT 32, ES 34, BR 33
-
-Posted today's Top 10 round-up
+Countries: IN 38, PK 36, BD 36, US 36, GB 33, IE 37, CA 34, AU 38, NZ 34, SG 34, MY 36, PH 36, AE 36, IL 34, NG 32, KE 35, ZA 31, GH 34, FR 0 (FAIL), DE 33, JP 11, IT 32, ES 34, BR 32
 
 World Pulse not made this run: no AI available for writers
