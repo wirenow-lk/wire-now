@@ -679,5 +679,40 @@
   ],
   "mode": "full",
   "made": "2026-11-30T06:51:28.342113+00:00"
+ },
+ "201589c163": {
+  "topic": "Tech",
+  "country": "United States",
+  "place": "Wall Street",
+  "what_happened": "Anthropic said it is slowing the release of its next AI model to push safer development. In a Monday blog post, CEO Dario Amodei said the release would be delayed at least six weeks to improve the security guarding the model. He also urged US lawmakers to let the federal government halt any model that becomes too powerful for creators to contain.",
+  "details": [
+   "Anthropic said it is slowing the release of its next AI model as it pushes for safer development of the technology. In a lengthy blog post on Monday, CEO Dario Amodei said the company would delay the model's release for at least six weeks, which he said would provide time to improve the security guarding its model. He also said the company is working to address security issues as they arise.",
+   "Amodei said the race to the top does not mean rushing to build safe AI faster than others can build unsafe AI. He said it means showing by example that responsible practices are possible and using market-like forces to induce them in the rest of the industry. He also said Anthropic has found and fixed over 18,000 security issues in its internal systems, which he called representative of AI-driven vulnerability discovery across the industry, and that the company will rapidly use its best models to find and fix vulnerabilities.",
+   "Amodei also said Anthropic would wait two weeks after training each of its models before using that model to train future AI models. Alex Turner, a former researcher who resigned from Google DeepMind amid AI safety concerns, told Al Jazeera it was a great step, that he had been worried about Anthropic's pace, and that he hoped other companies would follow because he said we are racing towards a good chance of destruction at the moment. Amodei outlined priorities he thinks United States lawmakers should have, including giving the federal government the right to halt the development of any model if it becomes too powerful for creators to contain.",
+   "The suggestion comes a little more than a month before the new US Congress takes the oath of office, and Democrats, who are more sceptical of the AI industry, had a landslide victory in the midterm elections this month and are set to take control of both the Senate and House of Representatives. Michael Monaghan, founder and portfolio manager at Founders 100 ETF, told Al Jazeera Anthropic has been clear it favours a more regulated industry, aligning with its long-standing position, and that a more open environment is better for national security and consumers. The announcement comes after Anthropic's blockbuster IPO on Wall Street earlier this month: it was originally sold at $83 per share, began trading at $111.50 per share, dropped to $76 per share, and is now back up nearing $100 per share as the trading week begins on Wall Street."
+  ],
+  "why_it_matters": "",
+  "key_facts": [
+   "Anthropic delays its next AI model at least six weeks; Dario Amodei said so Monday.",
+   "Delay is to improve security guarding the model and push safer AI development.",
+   "Amodei says responsible practices are possible; market-like forces should induce them industry-wide.",
+   "Anthropic found and fixed over 18,000 internal security issues; will use best models to find more.",
+   "Anthropic will wait two weeks after training each model before using it to train future models.",
+   "Alex Turner, ex-Google DeepMind researcher, calls step great, fears destruction, hopes others follow.",
+   "Amodei urges US lawmakers to let federal government halt too-powerful models; Democrats won midterms.",
+   "Monaghan says Anthropic favours regulation; open environment better for security/consumers. IPO $83, $111.50, $76, near $100."
+  ],
+  "whats_next": "Anthropic will delay the model at least six weeks and wait two weeks after training each model before using it to train future models. The new US Congress takes the oath of office a little more than a month after the suggestion.",
+  "blurb": "Anthropic delays its next AI model for at least six weeks while its CEO urges US lawmakers to let the government halt too-powerful models.",
+  "spoken": "Anthropic says it is slowing down its next artificial intelligence model to make the technology safer. In a long blog post on Monday, chief executive Dario Amodei said the release would be delayed at least six weeks to improve the security guarding the model. He said the company has fixed over eighteen thousand security issues and will keep using its best models to find more. Amodei also said Anthropic would wait two weeks after training each model before using it to train future models. A former Google DeepMind researcher, Alex Turner, welcomed the step and hoped other companies would follow. Amodei wants United States lawmakers to let the federal government halt any model that becomes too powerful for creators to contain. Michael Monaghan of Founders 100 ETF said Anthropic has long favoured a more regulated industry. The announcement follows Anthropic's Wall Street IPO.",
+  "person": "Dario Amodei",
+  "role": "CEO",
+  "subject": "AI safety",
+  "single_source": true,
+  "sources": [
+   "Al Jazeera"
+  ],
+  "mode": "full",
+  "made": "2026-11-30T20:27:15.008508+00:00"
  }
 }
