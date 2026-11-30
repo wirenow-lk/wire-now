@@ -4,28 +4,28 @@ OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 51 stories
 OK   Newswire: 20 stories
 OK   The Island: 9 stories
-OK   EconomyNext: 5 stories
-OK   Daily Mirror: 45 stories
+OK   EconomyNext: 4 stories
+OK   Daily Mirror: 47 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 13 stories
+OK   Newsfirst: 9 stories
 OK   Daily News: 63 stories
-OK   Sunday Times: 84 stories
+OK   Sunday Times: 51 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 6 stories
+OK   Google Warnings LK: 5 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 27 stories
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 60 stories
+OK   Reuters: 89 stories
+OK   AP News: 77 stories
 
-Biggest stories right now: Eisenkot plays down prospect of forming unity (7 outlets) | Mike Love, a Beach Boys founder who kept surf (6 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets) | Postal trade unions to support tomorrow’s pla (5 outlets) | Tomorrow to be a normal school day - Educatio (5 outlets)
+Biggest stories right now: Israel unity government prospect fizzles as N (7 outlets) | Mike Love's cause of death revealed. Beach Bo (6 outlets) | Pakistan will send troops to Saudi Arabia to  (5 outlets) | Income Tax Return Filing Deadline Extended To (5 outlets) | Tomorrow to be a normal school day - Educatio (5 outlets)
 
-6 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
@@ -40,8 +40,24 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* The Island [1 outlets]: Drug consignment seized in Mirissa allegedly linked to ‘Dehi Bale’ net
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    attempt 1 rejected: The card states Police denied the reports on November 15, but the article only says 'two days later' after November 13; the specific date November 15 is not in the article.; The 'spoken' card says sus
+    attempt 1 rejected: Place field is empty and not stated in the article.; Person field is empty and not stated in the article.; Role field is empty and not stated in the article.; Key fact incorrectly states Mangala Dabar
+    cards OK (attempt 2, written by openrouter)
+* CBS News [1 outlets]: 5 life lessons a motocross racer has learned after an accident left hi
+    no AI summary: saving the rest of today for important news
+* Hiru News [2 outlets]: Over 1,000 litres of petrol mistakenly mixed with diesel at Hingurakgo
+    no AI summary: saving the rest of today for important news
+* The Island [2 outlets]: Showers or thundershowers may occur at several places in the Sabaragam
+    no AI summary: saving the rest of today for important news
+* Daily Mirror [2 outlets]: Fuel train derails at Ragama, Puttalam line delays expected
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [2 outlets]: Israel approves pilot entry of foreign force in Gaza for ‘disarming Ha
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Spain’s far-right Vox leader celebrates Sanchez defeat
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 2
+  photos: 10 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 9 facts and 0 people saved
