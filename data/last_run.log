@@ -1,96 +1,142 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 27/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 34/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 56 stories
+OK   Ada Derana: 60 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 10 stories
-OK   Daily Mirror: 65 stories
+OK   EconomyNext: 11 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 15 stories
-OK   Daily News: 68 stories
+OK   Newsfirst: 18 stories
+OK   Daily News: 65 stories
 OK   Sunday Times: 0 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 24 stories
+OK   Google Warnings LK: 23 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 25 stories
+OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 92 stories
-OK   AP News: 75 stories
+OK   Reuters: 97 stories
+OK   AP News: 73 stories
 
-Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (13 outlets) | Kim Jong Un to visit China, says state media (6 outlets) | Pakistani astronaut returns to Earth after hi (6 outlets) | Spanish PM Sanchez concedes defeat as right-w (6 outlets) | President congratulates Sri Lanka ’A’ on Risi (6 outlets)
+Biggest stories right now: 7.4 Magnitude Earthquake Triggers Tsunami War (14 outlets) | Kim Jong Un to visit China, says state media (7 outlets) | Pakistani astronaut returns to Earth after hi (7 outlets) | President congratulates Sri Lanka ’A’ on Risi (6 outlets) | Ex-State Minister Vadivel Suresh gives four-h (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Cyclone Ditwah: Rs. 33 million granted for house reconstruction in Ram
-    important (also on Ada Derana) - researching
+* Newswire [2 outlets]: Public sector strike: Mixed response from schools and state institutio
+    important (also on Daily News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    gemini failed (AI error 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* Aaj English TV [3 outlets]: Prabowo accuses ex-police chief of plot to kill him
-    important (also on AP News, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* ABC7 Los Angeles [1 outlets]: Live updates: Powerful storm expected to hit SoCal; evacuation warning
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [3 outlets]: Sri Lanka surpasses Taiwan to set Guinness World Record for largest ga
-    important (also on Daily Mirror, Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The cards say Dr Helaruwan Pasan Kumara organised the gathering/event; the article only says the children were born following IVF treatment provided by him, not that he organised the event.; The cards
-    attempt 2 rejected: the name/word 'IVF-conceived' is not in the article
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: High-level US delegation visits Sri Lanka for talks on maritime securi
-    important (also on Newsfirst) - researching
+* Daily Mirror [2 outlets]: Road near Colombo Fort flooded after water pipe bursts
+    important (also on Newswire) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: Elderly woman injured in hit-and-run at Polgasowita
+    important (also on Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Stoom' is not in the article
-    attempt 2 failed: no AI available for writers
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     -> no cards; posting with the site's own summary
-* Ada Derana [2 outlets]: Senior US officials visit Sri Lanka to strengthen American diplomatic 
-    important (also on Hiru News) - researching
+* Hiru News [3 outlets]: Oil heads for first monthly loss in five on Middle East exports
+    important (also on Ada Derana, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [2 outlets]: Seylan Bank and ADB partner to expand trade finance access for SL busi
+    important (also on Lanka Business Online) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: Namal Rajapaksa brought before High Court in ongoing Airbus transactio
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [3 outlets]: Spain swings to the right, handing Vox kingmaker role
-    important (also on BBC World, Reuters) - researching
-    news search: 0 results, 0 about this story
+* Al Jazeera [4 outlets]: Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup
+    important (also on AP News, BBC World, Reuters) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (429)
     read 2 articles: Al Jazeera, BBC World
-    attempt 1 failed: no AI available for writers
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     -> no cards; posting with the site's own summary
-* Al Jazeera [2 outlets]: Spain election exposes deep divisions over Sanchez’s legacy
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
+* Al Jazeera [5 outlets]: Pakistan’s first astronaut returns to Earth after historic space missi
+    important (also on Daily Mirror, Hiru News, Reuters, Space) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
@@ -99,6 +145,20 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -111,39 +171,64 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 2
-  photos: 7 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  Fact Base: 8 facts and 1 people saved
-  meaning check failed (no AI available for checkers)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini:gemini-2.5-flash not available (AI error 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/)
+  headline translation failed (no AI available for writers (last error: AI error 404: {
+  "error": {
+    "code")
+    gemini failed (The read operation timed out)
+  summary translation failed (no AI available for writers (last error: The read operation timed out))
+    gemini failed (The read operation timed out)
+  summary translation failed (no AI available for writers (last error: The read operation timed out))
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code")
+    gemini failed (The read operation timed out)
+  summary translation failed (no AI available for writers (last error: The read operation timed out))
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check failed (no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code)
 
-Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 84 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 84 story pages for Google)
 
-Countries: IN 36, PK 34, BD 35, US 35, GB 34, IE 34, CA 35, AU 36, NZ 34, SG 34, MY 36, PH 37, AE 35, IL 34, NG 37, KE 32, ZA 30, GH 29, FR 34, DE 33, JP 8, IT 31, ES 34, BR 32
+Countries: IN 36, PK 35, BD 35, US 35, GB 34, IE 33, CA 34, AU 37, NZ 35, SG 34, MY 38, PH 36, AE 35, IL 35, NG 36, KE 35, ZA 31, GH 30, FR 33, DE 34, JP 10, IT 31, ES 34, BR 31
