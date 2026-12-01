@@ -1,104 +1,52 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 79 stories
+OK   Ada Derana: 81 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 29 stories
-OK   Daily Mirror: 99 stories
+OK   EconomyNext: 28 stories
+OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 27 stories
-OK   Daily News: 93 stories
+OK   Newsfirst: 28 stories
+OK   Daily News: 86 stories
 OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 6 stories
-OK   Google Top Stories World: 57 stories
-OK   BBC World: 23 stories
+OK   Ceylon Today: 0 stories
+OK   Google Warnings LK: 7 stories
+OK   Google Top Stories World: 60 stories
+OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: UN says it believes Israel may have committed (8 outlets) | China's Xi vows 'firm support' to Kim on firs (8 outlets) | Kim Jong-un's Train Reaches Beijing For His F (7 outlets) | Construction Begins on 38.5km Kurunegala–Gale (7 outlets) | North Korea's Kim Jong Un leaves for China vi (6 outlets)
+Biggest stories right now: North Korea’s Kim Jong-un arrives in China fo (9 outlets) | UN says it believes Israel may have committed (8 outlets) | UK ambassador’s residence in Kyiv damaged by  (6 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Michael Caine, 2-time Oscar-winning actor, di (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Washington Post [2 outlets]: Haloti Ngata, Ravens defensive tackle and Super Bowl champion, dies at
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [4 outlets]: Hollywood icon Sir Michael Caine dies at 93
-    important (also on Al Jazeera, BBC, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: the name/word 'CBE' is not in the article; the number 1956 is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* Ada Derana [1 outlets]: Central banks concerned about global payments systems attacks, study s
+* Daily News [1 outlets]: ComBank rebuild school devastated by Cyclone Ditwah
     important (serious news) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [3 outlets]: New toll charges announced for Colombo Port– Ingurukade Junction expre
-    important (also on Daily Mirror, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [3 outlets]: Cabinet clears new import levy changes on rice, fish, chillies and sug
-    no AI summary: saving the rest of today for important news
-* WSJ [4 outlets]: Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Informa
-    no AI summary: saving the rest of today for important news
-* AP News [4 outlets]: UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with 
-    no AI summary: saving the rest of today for important news
-* The Guardian [4 outlets]: Democrats pick Chuck Schumer for Senate leader despite progressive cha
-    no AI summary: saving the rest of today for important news
+* Daily News [1 outlets]: Death of M.P.M.Marikkar
+    important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* CBS News [1 outlets]: Kyle Kennedy died from complications of blunt force injuries, medical 
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Special commodity levies revised on rice, chillies, fish and sugar imp
+    important (also on Daily News, Hiru News) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -109,17 +57,66 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+* Newsfirst [3 outlets]: Teachers, University Workers Protest Near Parliament Over Pay and Allo
+    important (also on Daily News, Hiru News) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: Public input sought on amendments to laws under Transport, Highways an
+    important (also on Ada Derana, EconomyNext) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* BBC World [4 outlets]: French mother sentenced to 16 years for role as IS propagandist
+    important (also on Ada Derana, BBC, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* BBC World [4 outlets]: More than 220 migrants die after boat capsizes off Mauritania, officia
+    important (also on AP News, BBC, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -127,14 +124,13 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 2
-  photos: 8 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 9 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Factcheck.lk failed (HTTP Error 429: Too Many Requests)
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 90 story pages for Google)
 
-Countries: IN 35, PK 34, BD 37, US 37, GB 38, IE 36, CA 37, AU 37, NZ 33, SG 38, MY 37, PH 38, AE 37, IL 38, NG 37, KE 38, ZA 34, GH 35, FR 34, DE 34, JP 8, IT 33, ES 34, BR 34
+Countries: IN 35, PK 36, BD 37, US 37, GB 37, IE 36, CA 38, AU 38, NZ 35, SG 37, MY 38, PH 38, AE 37, IL 38, NG 37, KE 36, ZA 35, GH 33, FR 34, DE 34, JP 8, IT 34, ES 34, BR 34
