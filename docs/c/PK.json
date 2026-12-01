@@ -1,22 +1,309 @@
 {
- "updated": "2026-12-01T02:56:33.132873+00:00",
+ "updated": "2026-12-01T10:08:35.548902+00:00",
  "code": "PK",
  "name": "Pakistan",
  "stories": [
   {
-   "id": "5cb0cf6363",
-   "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFvb2FrRjNkTzFKTGZ2aGFGdG53NE1Vc3lXNUxFYjNVU3oyNzhxT1VTb1ZuMWdxSnVlSUZVSjAydFUwLWh0MzRadzQ2UFNvdHhZU0lkSW5QTmpFWUFkS3c0X3NuMVRiaWFsUFJIeWxYUkxLVGcxbG5ZWDktalBDbkFzd3BlOENObmdFa3g4WHdpeTlZMndySWNqQmdmMWM?oc=5",
+   "id": "791b4f69a8",
+   "title": "Netanyahu: 'I strongly condemn attempts to desecrate churches, a despicable act'",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sS0dZSGRTdlBjaF9OZlpsOWlpMU4zNDhIZUdtM1pYRjN2VVJiT1JlaklrdUlNY2tfZnhPdk5nNVlUSENPeEN2R1NmaG42SGhHWTh3aA?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Washington Post",
+   "source": "Ynetnews",
    "region": "PK",
-   "date": "2026-12-01T02:57:24+00:00",
+   "date": "2026-12-01T08:50:22+00:00",
    "coverage": 1,
    "location": {
-    "country": "Iran",
+    "country": "Israel",
     "place": "",
-    "flag": "🇮🇷"
+    "flag": "🇮🇱"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1ba9e1f45f",
+   "title": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrainian cities braced for attack – Europe live",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFNzX0hDWlpyczRtZUZqVFo1ampjY0psa2hsM0lsanFNQmNfMGRTWV90RENHVGNPSk9Wb21lbVFNUFhrTVVzam44T2VDM0NpWEdLNXJEc2FpQnB6R2doRlV2UmRoc29qenhyVUJybWQ3cm9TZTZTN0hIMnRMakJDbnEwaEVlcG9jcUNXTkh5NmlxY09yTXB2dUFFS1lpOS1XR3plLWJLZV9OMWgzS3NpdQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "PK",
+   "date": "2026-12-01T08:33:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺 🇺🇦",
+    "also": [
+     "Ukraine"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "219975a724",
+   "title": "PM Shehbaz kicks off 2nd day of Russia visit",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFhJLW1PM1RxVGRXLVFEU29zNG9qS0pXSC1feDZWaG9kZ2JPd2RIbHJVVGxiNzFIa3VpQ1otNGZocm50N3dVLU1vaGJieWJWLXdJN24xMjN6OGVFVGZhYXc2UDBDM21SbjZ0UzBSZTJhcnpWVnVZTUJEa2lSUTBGRjNWb2g?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Dawn",
+   "region": "PK",
+   "date": "2026-12-01T08:27:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e32ec40c50",
+   "title": "China's Four Major A-Share Indexes Close Lower; Shanghai Composite Falls 0.58% as Cloud Gaming Stocks Lead Declines",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OdFpDZnB3QnNINmlBdlNXTkc3aWtEOFZrZ19sOGpUTkVyTW1YcnpUazRnUmtnanU2MWlsckVXRmxFYUh2a05RU3RlVkpqUVBNaUpMWm85djN6UEpZV3c1enhEWjdINENRX0hWcEVTT0tKMVZzRFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BigGo Finance",
+   "region": "PK",
+   "date": "2026-12-01T08:27:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "China",
+    "place": "",
+    "flag": "🇨🇳"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "723c887f99",
+   "title": "Moon gravity data point to four buried lava tubes about 100 m down",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVM3dVg5RUlHOWROU2N6SUdJQkYxUGRWY2o0am8wdWhBM0ZtYmVBSERxTHp5OVo0WjlrS2x0MnphdGdteV9IcHlUZTgyLTdBM0hpT0dnVFdZd2FXRnJJMHJzTzBvRHdIQXhWYUxwYURwZVViQ0g1bVNFSmNZUzA2Z1JYSlVUYk5IZ21EaFphYXA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "MLQ.ai",
+   "region": "PK",
+   "date": "2026-12-01T08:17:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d5fd7381f7",
+   "title": "Musadik Malik urges students to balance critical thinking with passion",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnprUXFtaU5BX2EyeEEtSTdMUEpBM1pHSkloLThUSUVLdHpLRjhMeUpjVzN3SDRSdWhXVFBna0U4ZHNXTkNjZHRwb3J4cHBpWGIweDE5X1k2dDBidlRyOGJIRDhQUWdUV2x2VG5ZUjEtcmR6enlmSmpmUkpmUm0talZ2eWVtb3Vpb1lwNVlTc1FUTVl5YjJKWlc3SVN0djJrdEE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Nation (Pakistan )",
+   "region": "PK",
+   "date": "2026-12-01T07:50:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ef529d1254",
+   "title": "Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XYy1rQlloMVdXbks0bTBObUkxamMwNUo4QjZhV21nZWF0Y2JGbHJ6dXpMdGpUX0M4T3BYMU9QZENzb184RXppOHRaMmNKeHp0dlpmZGVaeVRyNlU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "PK",
+   "date": "2026-12-01T07:33:52+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰 🇮🇳",
+    "also": [
+     "India"
+    ]
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "eeb08e1c15",
+   "title": "Japan's Nikkei Stock Average rises for fourth straight session, supported by AI and semiconductor shares and dividend reinvestment, closing at 60,355 yen",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01M1lTcFZ0alJjclZQc2dZRUNubENrMmlxRGFGbnNORXYteGVpX3N2R19CVXNUbTBFeU1QWllMYUtieTBlNmhQOFRJNFlBQUVnQmdHd3kxOWtTWkE5dWc0bHFlckVkNmVaWmpnYUpDT1V3VkxXcVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BigGo Finance",
+   "region": "PK",
+   "date": "2026-12-01T07:25:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Japan",
+    "place": "",
+    "flag": "🇯🇵"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "92978d08b5",
+   "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWJ2WTVkMDdTRG1HMjEtUHA0cFpSYXp6Tkxjb2d6Mk5ocjN4UzZHMFdOc0JPZUcwLWVjeFFidnFzT0dmS1A1N2N2LTVUd2NoeHVrSVdzcUVhREtYaHNNWnZSRUpVbDJrYlp2bUNQWWhTUDFYQ0JNTGtxeG1oLVdEWXlSSUl2ak1RTTI5Wm42QXBac0ZnSW9ZYlBFTlBUaU1nUWhkUFk5VmV0aEF4X2U4dNIBtgFBVV95cUxQOTdkM1pkRWVrWDJHYTBJeGxidGdEMFQ5eExYMVl3WWJLY2otZXdXY0FmOVRzUUgwUlVMVjdsZHdDNEVyMm5mOU5lVkc2Y0ZzWVhIR0toWWpIdFR4TkJCZ2pMWTg5V2dHOTBuS0JaMmZYWlRQRjgtZ25VVTNESlZXSzRzN3FkN2NFRVZXMHlmdDNyQS1zZnpiVFM3Q2p6RUNpc2VIM2xCd3B6eTJoSkxQb1VaanZxUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Al Jazeera",
+   "region": "PK",
+   "date": "2026-12-01T07:07:30+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Saudi Arabia",
+    "place": "",
+    "flag": "🇸🇦 🇾🇪",
+    "also": [
+     "Yemen"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0cb13d0594",
+   "title": "Gambhir Defends Siraj Selection and Challenges Critics",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WWWVRdWkyS2xZVDVmbFFlOW1NbURNaktiUUdscEZuTEJkMWgwRFIxY2F5SUtjSDlIUWxBaTVoUFlwcUFDSVlqbWhZbXAybGd6SWYtU21COTREbjIzMHRqbUU4YVNRb0tMVDBCb3dqWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "cwibc.co.id",
+   "region": "PK",
+   "date": "2026-12-01T07:06:11+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b155b98eca",
+   "title": "Foreign secretary, Azerbaijan envoy discuss bilateral ties",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFMwQ2ZVVkt5bk11b1JtVDVnNE5Pb2NSVVpwOU1OYm5zdExkVnFLR2FaZE9lRmZKRFZBTDdELWhOVlBXLU5UbVFNMmpzUlgwSzRmd015REpMQndSamZoajhDcTNhbnlWMmlYSFZ1WlQ1YlV5XzZsNDVnbEprNHhFNFphYkppcl81SDBZRmVFS3paZDZC?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "| Associated Press Of Pakistan",
+   "region": "PK",
+   "date": "2026-12-01T06:56:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "53c7580efb",
+   "title": "North Korea’s Kim heads to China for first state visit",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaW9abFNlelFoREMyVEU1WUtTeDF2d2U1YXlSSnlaUUMzV1BqRFB3aGpkbTZOMzRqbF9tbW0taE5RZG5VdFVqZ3JxYVpQZWU2NkJHTzFRYU9WeTJHRDVaS3lWX1daZjJESjNYUEpGZEtha3VFdHlXVWY2MVMyWXJJVHpKWWRVVVZIUjBLeTh6S180YWRGTmFr?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Arab News",
+   "region": "PK",
+   "date": "2026-12-01T06:03:57+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "North Korea",
+    "place": "",
+    "flag": "🇰🇵 🇨🇳",
+    "also": [
+     "China"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b85d814ef3",
+   "title": "Pakistan reports 11th polio case of 2026",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ENHNtRG5Jei1JT0FDSjlMWlY0SVJDb2xpekF5VXJxaGU2elpheW1yQ2F6TkVvaHdMTW5XRl9GQWZvWXlxN0E3dW5sM25FcHNsQ01PbGVIUkp0d3VuY0c4elgwUmRIeDdrT1JIRjlybEpoVmJkLW5ucW00Z1o?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Xinhua",
+   "region": "PK",
+   "date": "2026-12-01T05:55:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b44965cd2e",
+   "title": "New Zealand wary sandpaper scandal could fire up Australia for Test series",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkU3alNjR1ZkalFNdkVnTVhndlh6WnJFVzFSTjVNWTFiWEZQdW9CT3JVbS0xRktIaGlLa2hJVFV1alVuWFNLd19nUW1KVWp0U09oVHFxSEF1QzE3LUJ3ZzhpelNYMThzeG02b0RWVVc5R3YwU3I1VkxjY3VQOVVpaEtsd3VGNFlXcm5MNVc5YXdZaTViX0VtYlBycUJQVVFER3oxaXV6V0JBODdoTVdBY0hEc0ZRanZ4SnpCdWlpLW1oTGZSTEtHN0hIakZpUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Hindu",
+   "region": "PK",
+   "date": "2026-12-01T05:40:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿 🇦🇺",
+    "also": [
+     "Australia"
+    ]
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "c780de1d4f",
+   "title": "DPM, Egyptian FM exchange views on regional developments",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX0FwQkF0TGNVX2F0WFQ3dGlGVGJlNFBCdVJ4LW4xOXRYNktacHlHZC1Jc2JldnlKSzI1RWFtMHVPVkl2bWpEcjMwbDVEN29kbG1BT3NZaGRGNDNhY3NaZC1OM1lFaWpFZWZIWmQ2VGtmU3kyQmxTaVA2bWtjM2NZZzRPM3BtdmMyWDNqUjRmdmYxTlJiSFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RADIO PAKISTAN",
+   "region": "PK",
+   "date": "2026-12-01T05:23:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Egypt",
+    "place": "",
+    "flag": "🇪🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "85980afe8f",
+   "title": "Malaysia’s Palm Oil Glut Degrades Supply, Halts Mill Processing",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOFQ5SnBQZnBsdHhPQ05QamVuMmRYcEVDLWwxSXBkQk03T014TzZ1aFl1S1VpdW1MWGk4eVBlOXNlUDlsSzQ3X0dWY1pwUlBQeXZ6VUExUEhBck96OFhaaHZZajc2ZkRka0RMdFBScnhzTVJLcFRtOFE2N3d0bWc4aXVBbjY0UlFpZ2lXZ0hnTS1lX1gwSzlCcjZDQ3poSmhqWXVtcGZrb0NBVGtQa0g2Y0ZmUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Bloomberg.com",
+   "region": "PK",
+   "date": "2026-12-01T05:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Malaysia",
+    "place": "",
+    "flag": "🇲🇾"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "29a33f323f",
+   "title": "Oil Steadies After First Monthly Drop Since June as Supply Rises",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjdvZ0J3Y3A3WFlMa1Qxbi1HVFhOUmRlZ1F6dy03SjBBUWVtVmtyelUwTzBVSlJNYTFZX1RDSktsbFFtNnkyNnZjQmdjamZuUlczSVRWVDc5NWhjcEUydFZmdnNvRlotbnViWmEwWGlDV2ozSHNPMS1EWDZxSnk4VFlqZGxWZ2pHcWdySV9WME9hUUlYT0d6Ukcxck0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Bloomberg.com",
+   "region": "PK",
+   "date": "2026-12-01T04:06:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
    },
    "topic": "Society"
   },
@@ -28,7 +315,7 @@
    "image": "",
    "source": "Mashable",
    "region": "PK",
-   "date": "2026-12-01T01:55:41+00:00",
+   "date": "2026-12-01T04:02:18+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -38,14 +325,31 @@
    "topic": "Society"
   },
   {
-   "id": "c97e4885a6",
-   "title": "The HIV crisis",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NZUgyRUxSRElxOXhvRS1TWEdZWklId3RselYxOEsxNS1nMXB3RFRTVkdfV2hMOFJRaHMtMG9GbUoyNmxzbWNhR3ZOZkFkbnpGMmt5cW91OHExRmJo?oc=5",
+   "id": "9cc50fa1fe",
+   "title": "NA to meet at Parliament House today",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrV0xJR2NHZG1LV0dNZWxSVzIxZkxRa1lhaXI4bm9jVFhKWURFcFV6Yl94U0dJV0RtdjBxNVpoQW00dFhhUldQaDNJek5veXdrY1pHNjlFUzBNNmRtRlVvcllxM3dmaFlJU2lVQzlBQkdBbFMzLWdGemhoSFI?oc=5",
    "summary": "",
    "image": "",
-   "source": "Dawn",
+   "source": "RADIO PAKISTAN",
    "region": "PK",
-   "date": "2026-12-01T01:44:25+00:00",
+   "date": "2026-12-01T03:38:24+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "fad8eda4da",
+   "title": "Study of 136 nearby galaxies reveals less dark matter than expected, challenging cosmic models",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGxPcTl5VHM4VFlfOGR6N1d6NjdGWXdpR2MtcWp0RlVjTkF1YjBGLVJwNzBLUnlHcERwNTBWNW1Xa2RvdjN6QmpJY2l5U0NvUXVJbU5OdDA5a29CbElYTllvbi10VWdUdGZHTDJXZnM4eFR1SmprNzV1Wk10dHh5QmgySXhERjBsOW9BZWF3R1U2MklFX09LSDB0NXlBQlRWSHRSemVrQUNwWmRha0s0X2JUcVpOUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Starlust.org",
+   "region": "PK",
+   "date": "2026-12-01T03:31:57+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -55,68 +359,116 @@
    "topic": "Society"
   },
   {
-   "id": "f330731280",
-   "title": "Board of Peace officials brief Trump on Gaza stabilization force",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaEV6aXlldTRQZzdyNXFSTDcyb2RLS2hydUtXa1lnYTF6bUFWc3pxUmlOOUl1M3pwMlNNenRBemd1TGZXb3ZWbWFGZ0pHVE0yQWEyWjUwSnpaVHc5dzAxNEhvNXdrOHYzRi1HWWtZNzcxb1ZFVmxDTGlXbmE5NlJCaS1GNUpYOU94cHdoaGdxNWJWbDBXNDNCQVdZa2xZRkFJSlBKeEZuQdIBrAFBVV95cUxQajV4U0hKY3Z6YkY3SHJBaDcxSzRUdzdzLXFOZWNvZ3REcXNRRDZzaVF1UlFLZ01zdnAzZGJ5TmNUWDljYzlDcVVCMmozMFZZdnlNenFiRFFZWXZ2R29RY2RodmRQa3pBc3R2MnBGOEtsRE92UnczX0dKeUcwd0lKSVJrOTdfUEs2dGNMZUU0a2hBakxQb01DeVg3Szg3eDZ3Uk1qWXVHcF9GcjB4?oc=5",
+   "id": "72dc3d40d6",
+   "title": "Govt committed to ending AIDS by 2030: President, PM",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDZfeTVjZWE0N2drMGxsV1QxVjlLelR0clZ1NTdPdjczSWFXb0ZiX2VCYVl5VFlFb21ibHR0YTlxd3dmUndCRVNTNEhEZGswcDNpbjZmME1TZUUxMGtfYWF1bjY1UUMwOTB6bk9GNEFoYzlUZHZhcFk1R1duaWMzU01lU0NwUDgtTE90OVN3dw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Al Jazeera",
+   "source": "RADIO PAKISTAN",
    "region": "PK",
-   "date": "2026-12-01T01:07:30+00:00",
+   "date": "2026-12-01T03:22:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "7c86144ecd",
+   "title": "'Sounds like me': Head's reveal on new tampering flashpoint... and why fallout has him 'worried'",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcTBhYS1aZlNSdWVWbmdnSWZRalJJMGJoRlJvMGllaW5UQ0o2czQ4QXhTSGpXeVdpNmZBV3FFckh3NEdjYm1ra0UxTlZCT1dpbUduZ1l2S0hId1psYU9PWm13UVlFeXQ2WWt6ZXpqNHVkVEZONEFqYjQ0b1JOTzdBc3ZFS20yeTEtbmVISU55eXoya2dGdE45Q1lmclNmQWF6eDc3LXBWVXA4VGk5N09jckw2U1loZ1UzQnRWWWpoNklhY2xpWG1QRm5sRFg1aDdCV1JpRFVvVy00bHNQcUJ3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Fox Sports",
+   "region": "PK",
+   "date": "2026-12-01T03:06:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "150486b4e0",
+   "title": "Balochistan's HIV cases rise to 3,731",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxaVNfVFhsQW1RZDk4QUt1Umx6WGEzMG1kU3VESnZ5VjRobVJtNExVNDlOclVSREVfZVJNN1Fqc1R3eUpnMUJpNWQ0bFhTV1RPTzY2eS1tQU1HVmlmNzRaYTJ1S1d0OXVzR2dkNUJkOUtwWVJwbzB5SkV4UnY?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Express Tribune",
+   "region": "PK",
+   "date": "2026-12-01T03:05:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "df80ca1940",
+   "title": "Dense fog disrupts daily life across K-P",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQlkxMDBrOVpJYy13OWJsMEZLcVNGMVo3NFRsWk04Q0JqZS0ySjF5MU1oNkdwbW95QnlOaE1UdzdhbDJSTURWVG40bk9yR1NiVzVKU0kwaHRONFZveFFXZ3FpbmFhQWoydFJBaGFzUWZtSkhTb0t5QV9YS1ZIWEZ3Q0Vtb9IBiwFBVV95cUxPaENuN2R2a2FhTFIxSi02dzRyUjgyZ3JJOEc0ZzFzMkIzVFZfc055bXVuT3AxUHRxRXVMc0V1LUtzVi1FSmw3R0NBRmtRMjJENlpoLWxmOFZpc1N0TlpNZnN4NHRJdHk0cER6WFl4cTJNWnAwRWxRWUoxWGZRT25pVEZwUGVhang4Qnlv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Express Tribune",
+   "region": "PK",
+   "date": "2026-12-01T03:00:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f7de973775",
+   "title": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOejdVMW90dW5MdlU4TTU1MDNfWGhZb2pkcTNYR3FpZmVyekwxY1NnX1dwUFRpRUdRRy12TmRVN1ZDVEo0MDI0LTVXRG5HYk5ZWk9ISzZtWnZmcmhhOTMtYkd6YjE1T3BIcW9MdnhoaXp1MFZubllfazAwOE5KZm1NR3AzQnc0WlZoaVppTkQxaXhKajBKYURjZUhTTF9kQWRrSVpIZjBNaElGNXFMLUJrSFplcDJXMHotSVlDU09ldUpISlF5aldFeFlB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "PK",
+   "date": "2026-12-01T02:51:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ef736f546a",
+   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xY1ZDV2FWWG93VHR4U3VfSEZHQ2w2djRXUlJjc2REY1hUMDAwQ1diLU02bkF6dFliLXhhWUh6UGF5SlI0OF9MTFYxRHJUT0VZREVvdUNJSlBpRVk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "PK",
+   "date": "2026-12-01T00:21:48+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
-    "flag": "🇺🇸 🇵🇸",
-    "also": [
-     "Palestine"
-    ]
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
   {
-   "id": "8d603a47e8",
-   "title": "DC inspects sanitation, road repairs, dengue surveillance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUU1abV9yUUU3eE1ydWV3Z2pzOTRPREZoYkt5SjhiY0cxOVhaMXMzckhGWi1GcVpuemVvdHlzSWJNalAzQVQ4STJWR1lGd2JhT0d0SDBLdTFseDB5Q3poUVNZc3MySTRHdkM2dlM2LVRNMF9YUExkWTNhOTJOVlQwc3RoU1JDTV9WWkhQem5JT19WWThTbHNqYw?oc=5",
+   "id": "e1cf631396",
+   "title": "Federal govt asks provinces to freeze properties, assets of Amanullah",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84UHRXS3hSb2VteXByVHVnVjNFY053Q3RNZ3dSallhdHNxUFBXc1lBcElLZjhsdElvV1d5X1NjNU55T2FRLTJSai1KZm9Rbml30gFWQVVfeXFMTmN4ejlLSUlpRnJqR3A0UzRDQ0pGb19UeXd1cU5BTXUwUDlITjhFeFd2eFFpbFdEQmhuVU1jYXl0R0tucmthUG14SGR5dDM4YXJZYl96YVE?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Nation (Pakistan )",
+   "source": "Business Recorder",
    "region": "PK",
-   "date": "2026-12-01T00:43:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "7fbc641730",
-   "title": "Estonia shuts border with Russia as Europe toughens response to Kremlin aggression",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdm9leFprcE9wUEhNeWNGTHVFYVo0TW4wUzhqQkVkLVhIZUZPaVhWbWpxWjdiZDRmbkZXRDdOVERlNVBxaXlqMGZVbTI2UG8wNXVlWkpYRkJLWTIzc0ZzRFBNQWtucThDYUtoSkUzOFlCQnZ2MWtsaFZvWG1yQ1hQRzdzbTBxcHZjemJHUzdsRkctRzNQYlo1SGs5SHNuVE9iVW9jQnhOaWxNY2xXczI4cmdOQnc0OHZIcVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NBC News",
-   "region": "PK",
-   "date": "2026-11-30T23:23:09+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a8be439320",
-   "title": "Dark Matter Puzzle Deepens: Nearby Galaxies Challenge Cosmic Simulations",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlZTaEY3YU5idW5sU3d1RlJpQmxkNTVuS1B5c3BWSENMWmt4TzNnQnZ5N3hCLW9FbFg1SFRDXzBPS1RXSmozLWZLaFdXRzF1dU16UE1WeWFFOWJpZmtpYWtlV1ljdDFoc0w2d0IzaUdDeTZLcHN5emxLQ3RtZ0lkRDNxRUZTWWpTTUhabzU5NWtvQ3FTLW01blQ4TktEZ0tGaF93WjRWX3NLdWVDN0NTaw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Eurasia Review",
-   "region": "PK",
-   "date": "2026-11-30T22:38:59+00:00",
+   "date": "2026-11-30T23:11:44+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -126,21 +478,38 @@
    "topic": "Society"
   },
   {
-   "id": "4595b2d45a",
-   "title": "Brad Pitt Brought David Fincher and Quentin Tarantino Together for New Film",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUF90NmZHMXJHZ0FqWGFMX1NwLWtNSlliZHVsZXVRaTRWV095a0dUNGMtQmVmcEk3cjQwd1Z2cmlIaGJNR1pteDkybWJBeVRyODVEYVBYT01lS0ZBMzltN2JFdDRLQVhtTVpOTjRJblphdHlFSXpXeGJNSmdteUhSODRWdzh3cVYtSzJVMlMzaWxKeHNyNFZKZm53ZS14VE0?oc=5",
+   "id": "cb32fdf103",
+   "title": "Cristiano Ronaldo Experiences Monumental Moment With Eldest Son at Al Nassr",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTdnVW4zUnVOZXVpZTB3YWp1NUg0ODdqQzdib3R3Rkhkc2dDaVM2QjJhMUlobG4tSTliS3hjcktabUtuVGF6cUgwMkNaMzVyYURZMW9FV3hSUVQyWmpxc0s1bEt1cmZaOTcwZXhLTDJFRUhIVHBtVjNFSnE5UFdoTC1ZRzZoUmVY?oc=5",
    "summary": "",
    "image": "",
-   "source": "Yahoo",
+   "source": "Sports Illustrated",
    "region": "PK",
-   "date": "2026-11-30T19:58:30+00:00",
+   "date": "2026-11-30T22:40:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
     "place": "",
     "flag": "🇵🇰"
    },
-   "topic": "Entertainment"
+   "topic": "Society"
+  },
+  {
+   "id": "df16a58360",
+   "title": "‘Bad Monkey’ Lands Early Season 3 Renewal At Apple",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUN0VnNoVHA4emd3aDFoM0ZYT2pQcHlkOGpHREoyV1owcEZvS3dBNjVIMzBHWjZVckVCcnoydDBQLTlwTS0tYW1xUzR4eGhDeTIxekNRc0lfanJyV3pEUTNuc3ZrbW9wOEdaZGhpdlNTUDhyTUtFUnBxSEk2SW10TjFRWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Deadline",
+   "region": "PK",
+   "date": "2026-11-30T22:15:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Tech"
   },
   {
    "id": "ace034961a",
@@ -177,23 +546,6 @@
    "topic": "Tech"
   },
   {
-   "id": "e04a492dff",
-   "title": "Pakistan government ally warns against divisive debate on new provinces, urges consensus",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTUZ6Z0JzMlJ3a05QbGd4amlVRF9uYnJmekgyQlVPaU5QN0E1SUdob1Ixay1INHNxZDQ4OVNJM0M2a19GZ1p1X1hLRmw1b0tYTVd1X2NPb0lZcUlYYjhRSmx6ZzE2ZW5Jd1B4b0xlTVdDd1VDSk1ZQ0NwUS13T3hnQm9rWHY0X1NKQ05LaU51RTk3Mjh4eUFPY3FNTDdUXzBBSURLUGdTTG9qYjZBWGdTR0tvUVpIclljMUZvcGloa0FteGkwR2dr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Arab News PK",
-   "region": "PK",
-   "date": "2026-11-30T19:02:27+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Politics"
-  },
-  {
    "id": "09ec9d9041",
    "title": "Health experts urge government to make getting vaccinated easier to protect health",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FSE1DTGs0dlRhZE9WcEFCN1JYbWVoSTJwUGZ5cmNleFJudkxRWjZyWGM3c0dlM01jN28yTDFaSGZ4X21peVowV0x2U1dqUms0ZGIw?oc=5",
@@ -209,40 +561,6 @@
     "flag": "🇵🇰"
    },
    "topic": "Health"
-  },
-  {
-   "id": "cdce0c5f5f",
-   "title": "Interior Ministry orders freeze on properties of Maulana Fazlur Rehman's close aide",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGtBYWI3bThDcloxblFRU1Y5ekpxMHY1UVpoZXBsZDBzVDZXMVc5Y0lXNVFIUnBtUXAwSmRtSWNTLXpIMGV4YVR2Ry1CRG9hMTRabl9EblJkdktPd2g5QVF4N3NRczd2N0J3eU5KVEtYR1VnNUJIRG9LZlB4VF90cXlfUENwODduWEtmVFU3bTNiS1NCcm1xZ2lfZjV4UVprb1h2SVRzRWdxTFBkMmJMVFVnai0wdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Nation (Pakistan )",
-   "region": "PK",
-   "date": "2026-11-30T18:38:59+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "606e9c2366",
-   "title": "Physicist Discovers A Wormhole Model That Lets Humans Survive Time Travel Trip. Building One Is Another Matter.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXhfd3Q2clJMOERWQ0pxelluaVZGeWpoQkthUFl5SWN1U2NLZTdicVRsUTFPMlVhWUhyUmRXbHVPejhYYXh5S2laYXJWc1dzMVoxN1ExSGZ0WjIyaGtfMDdZY3otM1hKMWZuWmFvQV9yTzkxclpmNUJfcGpPcUpxQ1hvWjQtY1JhV0R0aEozZzU5VUNreUhWTDBlSmRNMS1jRWE2cFQwN2V1dXFTMjZ4WlEwNkduM28tQmFJNEtac3Fyem0wZjJ6OHlGVGdSTjRqTjJ0ZQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Gadget Review",
-   "region": "PK",
-   "date": "2026-11-30T18:21:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
   },
   {
    "id": "3bb5f06b98",
@@ -262,14 +580,14 @@
    "topic": "Society"
   },
   {
-   "id": "3c878f0a8d",
-   "title": "Rescue operation at site of building collapse in Karachi's Baloch Colony concludes",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4WlZuTXlQSjR2N1lGUXE0NlBVSmFDTDNuQmpFekk1UGk5c2VfMkFHSFVwak10WmZ1NnprR3lVZXRlN0xkbjlQbA?oc=5",
+   "id": "d7408a1b12",
+   "title": "Pedro Pascal breaks down in tears as he recalls his mother’s suicide",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzJ5dHp3czNxYnR1YS1pSlFXZFVucW1WUll0R29lb1RINHhXeEpSbFlGQWNqYjRSVkxlcU1CeGhRNFh6SmlZY1pWVmdFNmh5R0dhTm4ybjR1VkxTMWZMSGJPZWNjenZ1QzE3UmNuVVlNbE5XbnlDTjF6Vk9ldkZTR3FiMXFzRFhkM1JNc2JadF9Zb1M2d182NTJrRzVfYVlmZDBqN0lzaVZnYzUyS2J1MVhYbW9tbTY0WjZvTUpaQzc?oc=5",
    "summary": "",
    "image": "",
-   "source": "Dawn",
+   "source": "The Independent",
    "region": "PK",
-   "date": "2026-11-30T17:27:26+00:00",
+   "date": "2026-11-30T17:26:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -279,51 +597,48 @@
    "topic": "Society"
   },
   {
-   "id": "c98f120bde",
-   "title": "Where Russia Stood at the COP31 Climate Talks",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFdTX25jeWU5WXJxREVHaHRCZG9UZ3BrT0NFS0VrYjB3UjVHUjRBTm1UR3dSeGZoVnh1S2tEakxrTnl0ZF9jZmtXa3hUMzV2Y2FuTXpzeVR5Q21WQjBOOXRjaEFxbjdxVUttXzc2eFlYSXRJWXF5Qm9Fb1NvUXE0UmEyVjdkV2VvM1Y3bEF4R2Y4TmxoSkQ2VGVzQQ?oc=5",
+   "id": "389faff4cd",
+   "title": "Hyundai opens its Frankfurt design center with the Open Design Lab",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDB5eDVZQjVyT2RST2NwRTR2R2I3b0V0UG1RemNEamlBOWRWUklpaGdoSVktYkdta1JqajB0cmMxTjZYMi1VM0NWOS16ckFqaVM1UFpFMTEwNWlnSkdnZ1JTY1RwWnVYWW9ub1Rhb2hFSE9zZTVfTnR1M1NBek9mSS1OMkNDV21VQ3FHdE1ZS3pRak1yX1RzMU5SelFWNzdiYmFST1FsNUEwanh3Q25F?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Moscow Times",
+   "source": "Foro3D",
    "region": "PK",
-   "date": "2026-11-30T17:23:37+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4a093c6ab8",
-   "title": "Pakistani PM in Russia on four-day visit, due to meet Putin at Kremlin",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2FHekRxR1Rjc0JySWxOeUN3TEJZTDV2WWJHeWptSEJJM3dzNXBTWnc2UE9sZmlDVS1QN0dfcTdrSzk4Z0QzNEx5OVQ1MWVTX0FsVWhKOUhtX0k1cUJHTWpNY3V5SWZyUVVMNHdTNHN4QTdyWWlRRFpZdkF3azQ4c1hJcEhJeUZGX1gtSlRLZ2dqUmNxZnl4Q1pPNW5zNnBXcWFwNHFmSnlla1VvcURv?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Arab News PK",
-   "region": "PK",
-   "date": "2026-11-30T15:28:27+00:00",
+   "date": "2026-11-30T13:53:14+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
     "place": "",
-    "flag": "🇵🇰 🇷🇺",
-    "also": [
-     "Russia"
-    ]
+    "flag": "🇵🇰"
    },
    "topic": "Society"
   },
   {
-   "id": "8d0d656278",
-   "title": "Apple's iPhone Air 2 to Keep Single Speaker as Rivals Offer Stereo Audio",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrb2dUQThiVkd6MHplUTJodklud1d1bXRRVEx0Um1hSGNET2RsYnA5M04wM3FKSjVxNkpiYTc4X3BaUlh5ZmlPNHRlejRlQ3lzSUhiS0dncFJDdlA4SHdXQmR6dkc2bjkyVDRQbXpZUVNVN0dLa0E?oc=5",
+   "id": "95e2d37cbd",
+   "title": "Samsung Galaxy S27 Ultra leaks missed a minor camera design change",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVVtS29uM1pLaHN4LUE3M0haczl1S2lmX0gwMThKSUE2QlBnQ21MaGl6eTc5OTBOdjBWaXF0aHBWaFJDYmxvQzR1UHBYdFdaSk1oMFhuekhRa2JEV1hjX0hjV0tyZVB1X21YQXhlbUVVNEtwSldVb2ZXandLcXVsSDBRdEhUTjNDalE?oc=5",
    "summary": "",
    "image": "",
-   "source": "BigGo Finance",
+   "source": "SamMobile",
    "region": "PK",
-   "date": "2026-11-30T15:25:00+00:00",
+   "date": "2026-11-30T11:45:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9fb5d1ad10",
+   "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGVCcmFNMGl5a0M3clVpTXlweF92TUpZSHJrQUl4a3gzMV9PWVFZY1hhdlJoTFBkaUtZZ1NmYkl4UUhQT1BFU0RvQjdNRzFLaEFsano3WWJ1T2ZRaVdVUEs3bGtacDFPOVNYUERsWTJQQjlMT2pudmswUDJCajFvZFpHY0V6eWo2b3J2T0ZyS1B6WElrT1JxRTR6clB5b1RyQTF2T1dlLV8?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "PK",
+   "date": "2026-11-30T08:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -333,296 +648,21 @@
    "topic": "Tech"
   },
   {
-   "id": "8f3b363e4c",
-   "title": "Pedro Pascal speaks of grief about his mother's death",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04aWl3TUJJMmllajlSX0hqU1RxZFFRMVJ2REdZdTZGOFFfZ1dSSjBmRDg3Tm9OYWRJd2oyanhxVDc1UUk0ZVQzYkVNWnZKSWNOMjR1aFItemlveVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "PK",
-   "date": "2026-11-30T15:24:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a6f9f9a8f9",
-   "title": "What you didn’t see after The Rock’s viral farewell promo at WWE Survivor Series: WarGames",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY0tSdi1xNHlTOEJ6UjlqQWZOdmR0d0NkVWsybWRlcFlFYjQxcEF2X1c3anhLOVFsY0M0Uk9CODUzVGtNMXFIemhnY2c5WE8zdWJ3eF9YbHAzM2xPU19QcjNpeVdnV0NzaW1HN0czRHM2VVlZR01VbFVfY1RYQUxtMlpJOWdjLW8?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo Sports",
-   "region": "PK",
-   "date": "2026-11-30T14:51:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "25f5723f94",
-   "title": "Princess of Wales Documentary Heal: What Kate Taught Us About Recovery",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbm9lakVHVGJVaHlEd3ZobGpqYU9LU0RaUEJrVmdla2tyaTNpNkNCczlHbnRReDh6b3V3Z0VHOXZfSnBNQ084dWlOelhxLWNENGtFQkRpMHFSX1M0Rlo4dVluemgtd2FKU0RKYVBydHRVWWlUWmY5QzFpUmpSWlNQcUN3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Smiley Movement",
-   "region": "PK",
-   "date": "2026-11-30T14:28:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2b6d9af4e4",
-   "title": "Sealing of Fazl's Islamabad residence challenged in IHC",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jWjhHX0U4T3NBZjhhcHA3ODZ0V1dHNjZxbjJwZVhuT2lxaXNCTXBmcmpET25JWGZGckFRaDB3a3htWGdkWEdvNw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Dawn",
-   "region": "PK",
-   "date": "2026-11-30T13:59:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "c60efcfc51",
-   "title": "This Week in Tennis: Italy Beats Spain For Fourth Straight Davis Cup",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2IyRThSLWNaQlhWRW5taWNEWjZkUGVmY1VERmFfejVtUGxrTkZoN1dvbWlHc1RHMGlocTNTVERNQnFfa3ZhT3lTUUNMV0VzWDE2VkNpYlIzdXU5dFA1WDd4QURWUi1oRk9VSFl6OEN1Tkd1M21qcTdUdk1xaDlmaEVGNUJQMGpwcnRLUUtkZVZsR1FmcjZzdHJBdmFndmFaMV8yUXlONl9xWkFSUHh6Zg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "National Bank Open",
-   "region": "PK",
-   "date": "2026-11-30T13:57:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹 🇪🇸",
-    "also": [
-     "Spain"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3759ae0966",
-   "title": "OPEC’s Survival Faces Two Tests After Fumbled Deal",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR21nSnBrWWQwcHBQM0YwVFVzeGpnWktFUExoZFBLQWVPVmYwZExCRmN6Zk9vdFZTVFFTYU5qaThvSnQwN1BPLWw5WGk2UU12dGpVT0FVdDZobXNPbExJeFFYaUZoTjlCT3Z2by1KWkstVWx0cW9RZG91TzhzbWJyMGpJWlBZMnVEd3FOWFdZWkpGbkZkaTdQczNpdUFkVk55WDE5cEE5Yw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Bloomberg.com",
-   "region": "PK",
-   "date": "2026-11-30T13:02:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "727493d894",
-   "title": "New study suggests major link between calcium intake and depressive symptoms",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjhuRDdqZkxXV1Qza3RCWmwxandnS1RlaXFEdFJ3ZDVBV0NNc2J2QWZZNG5qcVhsU0xvTE9kcWpxRVdaUG5KQ3VJdFdqeEFhVTdXOEs5bThWeS05YzFFalNucjhsY3RNVzBucFBhcHYwZTB5V3VhcF9ocTdSbGhlaW9Td0tmN0JtRmg5ZzA2em15TV9tMTZWWTdGbFJBWVllallnUXBrdHdoWF9CclNxQWdES2RTX1RrbEHSAbYBQVVfeXFMUHhUbDJwOGpNeEV4U29uZlN1Q1JvR3NzZnF1R256cHlheXByUEF5YmhMSUhYdUhlS1dzNGtmSEd4cERFbEpYRTRkNlJVTGQ5YzRnWkItdV96bGRwNXhOa3pEcW04ZkFyOWFKSEJpSzZlWmpYbHlyVF9CdjRJRnJlRG5Vd3hOVTh5WEg0eWpFbzZTX3ZLTGlHalpFWEVRLS1qUHZ5X1FoeFYzYklENHF0b1JpQmhQZHc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The News International",
-   "region": "PK",
-   "date": "2026-11-30T12:52:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4c75cdad75",
-   "title": "WTI OIl is looking for direction around $83.00 despite ongoing attacks in Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTl5LTFNd3RJald1cXl5ZU5vXzhiaHV3T2RuTUtIY2M3VEc1MkdFaUlNYXlnVWViZTBiTEtjY1NqSV9yVUhEcThVZ1V5VkFoOHdaby0tZzhjSlZrNmMwRmlXSmtMVkZuaTc1azFMakVYX3o4SHVTYW5jOWx2RmhicTRXazh3TTgwTUhSM0ludENNRzZzd0l1S0tmUG1mYkM5OGpkUjNoaDl5OEFKN2JpVnFYUHV3SkRYLVBpTFp3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "FXStreet",
-   "region": "PK",
-   "date": "2026-11-30T12:40:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "749ed206f8",
-   "title": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXN3Uk9yYWRiNDJFcHRyM1pORVdINzJVLUZRczk5MDZEN0xJWFpxV3Q0ZV9LNEJCUmtMMElnNFRFYnlweC1rbHNRYlRaRHpnRXk0TWJ2RU4xTTdONFFvNmVsekwxQlExbzctcko1cnhIem9rV3Y2cmFHeTlrNVFkeGR5c2lUeUFHUFhfWEYtNkRQUUNjazd4eVBhY2VndHcyWEpkVkVUNEVSR09WSWJ6US1FRjJTRTNfZkFVTWxnT01XT3NPMFRncVhtOGFxZmlLT3FiTUdHZlkzclRzMTBHbndoNWhsWWU5eldLeUJDNUowcTFrMG5NU2Ntcm9ieUQ4eGZWeEs0ajZKNHU4SlE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo Finance",
-   "region": "PK",
-   "date": "2026-11-30T12:22:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "25e99c5f69",
-   "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT05LVXRuUHJTZ2J2T0F3VlFBd2RwdWZvTTVqVGxWc1pZZDZ3TFhVdXF5UDNQaFJCOTNiNEZXUzNGbnNTWXQzSlZ1NGRWNDJQSmotWXJPNnNxNzNfdWtlYUEwSEQwLVFtUnpWZ0RsU3M0b1BKOGFWZ2VjcWZCRFpKN0ZiUUF0UVRPVkJ0Sy1sWUpRT1BQWVFTM1VSbTB2MFpfdVF6MjY2RnIxOTDSAbABQVVfeXFMTXdQRXA4cGxPMUJ2V0JtLW9ObXVtai1fczV4c25RWmg2MEY0Q1VuRDhqNWNRVFVUdEtwRHJTcGdyMFBMWTdVUmh0QldHVDlPeC1ueklaLVhicmJjLTZWWWNxdWMxeXFibTdDZFV1RmFmOVE0WU1Tckk2dHhFZW1UYTBuUzlCR1BVYlVubThPQTZiSnFRbGZ4UFI5N01iVEJIemVOVlhGUDRMZTNuQ0Jfc2o?oc=5",
+   "id": "b34feaf3cb",
+   "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWlseW85MHFfMDFkNVdTY0pOcHhiLXMxNjEwcnRrUjd0VmFxQ1FHbzJUbm51Nk1Ob0ZNOFBtQ0IyLWJ3WFNCQ0p0RFdycU1DUVdISE9NM0lrRUdPdjIxRXJkMl9QQW12MnhzMXhOanNWZDcxTldfSE5vaTdLZFNpUzdZTml6MFI3TE5UZU9Gb1VGZTlTX1RHM2M0UjJJUGYtSVdmR0g5dDRiNlEt0gGyAUFVX3lxTE9uWGVYajhYUUoyT1IxOFRtWERiajYzUU5vMjlNTnptQVY2TWFBZ2xNaWxJa3lEMUlfVU9hRDlUZ2VQcWFHcHlQOUV0RXl4aTRPX0RXVGlFenZkM3VKcF9RX25jUGJ4VXhqbHAyZWUzMWY1UTR3RGdvYzBsbldWV3pMVXMxNEM3Ukl4dmFMUXk5SlZleEt1OGw2cFIwalcxdlpIX2MxaUsxNHNLZnZYaFRnLWc?oc=5",
    "summary": "",
    "image": "",
    "source": "Al Jazeera",
    "region": "PK",
-   "date": "2026-11-30T11:21:47+00:00",
+   "date": "2026-11-30T00:50:49+00:00",
    "coverage": 1,
    "location": {
-    "country": "Oman",
+    "country": "Myanmar",
     "place": "",
-    "flag": "🇴🇲"
+    "flag": "🇲🇲"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "a64860288b",
-   "title": "Pakistan: Lahore’s historic heritage worsens as pollution exposes Pakistan’s conservation failures",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSGx3ZnRldVh2dTZCUkw1UG1iTEt2dFNnQks5NXJTS0tJMU8xSFhOMC1mRG5KRzlTc3dMdHVMcGhnalYxRmM0WFFTYXVvWmJLdC10eWNKeV96cDRKTmo1TDJLMWtXNHFBZS1zdGVpdE8yTDhkcDdVVUFyOWgtSmd2TkdQSXZGMVJhZzNWSWk5WnUxN0o2S3FVTlBvLVRnRldrWjJDczB6VG03ZkxNTjExR3NMdWduejN4TjJkVTFWM3g2aXktZ1p2Rno2b0ZMZHRSY2xYR1lmcU85ZFJXdVlvamRzM3VZTEJybW9ISmxn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ANI News",
-   "region": "PK",
-   "date": "2026-11-30T10:32:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2fec1c3430",
-   "title": "How KL Rahul and Devdutt Padikkal frustrated New Zealand in Christchurch",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc1dtd1hNeU9RU0FMY3ItcDF4ZVV0YmZFeWE2VzZsUm5IWVBlN2QyZkxObjBVV1psbmwyMHhvaUkxRTVvRHZSYU1hRk5XeWpvU29DVjdaVFRNOWZBQi16U1hQX3RkdjBWYWc0d3lyczhFSFdLVWpaUUM3NGJaTEdlSFJMbFhFdmtaMjRKV0ZqSXctUnBkNDdDVXp3TXZxYkNwXzJWN3VBR3hndERVVG1JbHBuS3lmaGlscTBUeHV0Yl81M3l2ZTlDb1FVTnVtNkFzNUtLbXRnVjFSVk0zU3Nn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "VAVEL.com",
-   "region": "PK",
-   "date": "2026-11-30T09:41:44+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8b559823dd",
-   "title": "Galaxy S27 Ultra and S27 Pro could get upgraded front camera, Open Gate video recording - GSMArena.com news",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFJwa2VaY0dLZmUxaWQ2QmVNTGpqV3J4UXU3c3UzcHFpQVl2VzhjMHVXZ09aQVhhUDI5Rm9JRkdWX2VJb3pOUFpaMDJpNjhtT0xMMlk4aGtEdWxIbjE4QmgzdC1BZnRYYmpic0ZGdWc4cGYxN2k0T0JQdE94cWtYS3lUSXBkRFR2RnV4eHVHSzZXOW1QS0VZbC1MQ25yTVdCYmJBcU1sWnRLQTVVNkpRNXMwZ1hsWXJVeXV0eTIwZnlqUC1v0gHAAUFVX3lxTE91UzhBaWxDdnVhdjdZNHlveTdhbFZMNWZRMjY0Ulp2eW85Q3hNVTB5NENMUjBmSm11RGFGbmlJZ0hFOXBTb1dLUVNIOUMtMm9OeDVnR0cyT0tnVTdqMkZ6bkVDWThDOHhQbEJwTUwyWE9FV01rYVdiaTY4WlBsMTZFRTc5WVJqRFNab2NLSkEtdmVxUUs0WjNra1Y0aXpwLVAyeVBzbDJFbmxBdXFXV2NkMXB5YlZRT21qOWhaV2ppNA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "GSMArena.com",
-   "region": "PK",
-   "date": "2026-11-30T08:55:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5d331f63b9",
-   "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "PK",
-   "date": "2026-11-30T08:14:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e70e4946fd",
-   "title": "Heavy fog hits NW Pakistan's Peshawar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVnRuWVlKazBNZXdUdGVsaUZ2M044SkRXSVhXTnJLNzVyajdjMU1mcklqODFNbDNqcy03OGpqRS1KSEF5bUd5Z0c4T3BEM0YtRzY3SGdnd0MzUmVHanBTcnppcjBfd2RLZ2NJU0Q5TFZtal9ySHdsQkxDSGR6TXZSRC1Tc043NHRQbTRrZQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Xinhua",
-   "region": "PK",
-   "date": "2026-11-30T08:12:23+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "06ba25f670",
-   "title": "Amazing performance: PCB chief announces PKR 5 crore reward for losing Pakistan team",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeDI4OS1mSXprOENFcU8zekg2RlJQM0dZWVRFWS1YejBGc1NyYkZ0NEdjZ1NjaE1nQWZXREg4QWsyMG1LeDhRUzNNWm1PTUZBbXV0aWFVSEY1UEF0Z05hb09VMUhwTGtUdFB5SngyTEs4Q1QxUXMzdVNJZnhiTERnbThjWWdsM2dNeVptOXVVYjJzLTd4eEtTMlp5V2VKQVlqQTVFUDBIYUpoTDgyV01Xd2VMZkh3bzBCZC04V3FER3h6d0kwOExkeVlYamJjZ2ZLb3k3MTFYeVjSAd4BQVVfeXFMTzNzRzlVNEhTc3ZhN2ZsUWw3ZGNmNjFyTWhtTTd1b2tfUTYwNFVueVpfd01pQm1fZ0ZfekV3U0Fxa3ZTaWotZ3ZXR3JDQ3hQZnZWNDVVaUs3bXdsYzQ4bWV2VW1HTERiME9sbjRUdXY1NlNiRENXOUdkLWJXX2cxb0pJRFV2M1lIT04xbGlMTFczUjRmYVdMRW8zX0hmeUJPa2dTQTVMS1ltNEVaVml6MFhOWTdkTTNBMzhWZU5rc0hHQlowUkFuLWNETE5ybGMyNVhCYmhQcmNKWDJhZDdR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "India Today",
-   "region": "PK",
-   "date": "2026-11-30T05:09:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "27b8146cd2",
-   "title": "AUS vs ENG Live Score",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdGhES0dZLXRSRDJ0ZnQ0UlJTSjJ6S2FJMXlTNDRoU2ZYdmtpaWhZaVdKczFfbzRGQ1Nxa0YzTWZvandqUVpUSHFuamNjam15eGQtRGR2UzZrZlZoS1pQRC0tOGd1YWxvMUVIYUtqTm9Ca3p3anBmZUVpeFBPeWlya1RZRlg0LUhMMndvZk8zM2JPeFFrTlV1NDM0RkQtQjREYjNBMGtDMm5fM3VSZlpkeEtZM28xbXJsa1ozeEZNZk94SWtHR0hpQWpGRnFqd0RnU0h2QXdvTi0welRJTmFRMTNMd2RkTlk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Hindustan Times",
-   "region": "PK",
-   "date": "2026-11-29T11:49:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
+   "topic": "Politics"
   }
  ]
 }

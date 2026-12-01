@@ -1,14 +1,14 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 21/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 68 stories
+OK   Ada Derana: 63 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 28 stories
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 25 stories
-OK   Daily News: 85 stories
+OK   Newsfirst: 29 stories
+OK   Daily News: 84 stories
 OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
@@ -21,81 +21,64 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 92 stories
+OK   AP News: 98 stories
 
-Biggest stories right now: North Korea’s Kim Jong-un arrives in China fo (10 outlets) | Judge pauses firing squad execution for Fort  (8 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Pedro Sánchez resigns as leader of Spain’s So (6 outlets) | 6.8-magnitude earthquake strikes southern Mex (6 outlets)
+Biggest stories right now: North Korean leader Kim Jong Un arrives in Be (11 outlets) | US judge pauses planned firing squad executio (7 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Australia Imposes US$1,000 Onshore Visa Fee (6 outlets) | Estonia shuts its border with Russia (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Heavy traffic reported near Parliament entry road amid protest
-    important (serious news) - researching
+* Newswire [2 outlets]: Kawanthissa tusker’s death: Expert committee report handed over
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [3 outlets]: University non-academic staff launch protest near Polduwa Junction
-    important (also on Daily Mirror, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
     cards OK (attempt 1, written by openrouter)
-* Newswire [4 outlets]: Doctors in three provinces to launch 24-hour token strike tomorrow
-    important (also on Ada Derana, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* Newswire [3 outlets]: Dollar Rate today: Sri Lankan Rupee steady against US Dollar
-    important (also on EconomyNext, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* Hiru News [4 outlets]: Senior DIG Sanjeewa Dharmaratne appointed Acting IGP
+* Ada Derana [2 outlets]: Trade unions accuse govt. of interfering in strike action, warn of fur
     no AI summary: saving the rest of today for important news
-* Newsfirst [6 outlets]: Construction Begins on 38.5km Kurunegala–Galewela Expressway Section
+* Ada Derana [2 outlets]: Vehicle suspected of being used in Bloemendhal shooting found in Watta
     no AI summary: saving the rest of today for important news
-* Reuters [4 outlets]: Australia imposes $1,000 onshore visa fee to curb migration, visa over
+* Hiru News [3 outlets]: Jordie Barrett named world player of the year
     no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: US military says six killed in strike on alleged drug boat in Caribbea
+* Hiru News [3 outlets]: UN report shows historic low in progress on human development
     no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 failed: AI did not reply with JSON: ''
+* Ada Derana [3 outlets]: Foreign Minister urges Sri Lanka’s youth to explore emerging career op
+    no AI summary: saving the rest of today for important news
+* AP News [4 outlets]: North Korean leader’s visit to China is his latest bid to expand regio
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [4 outlets]: UN investigation says Israel likely committed war crimes in Lebanon
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 2 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 3 too small to look sharp, using the clean cover
+numbers: weather unavailable (<urlopen error _ssl.c:994: The handshake operation timed out)
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 26 facts and 1 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check: 15 stories judged by openrouter:openrouter/free
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check: 15 stories judged by openrouter:openrouter/free
+
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 89 story pages for Google)
+
+Countries: IN 38, PK 38, BD 38, US 38, GB 38, IE 36, CA 37, AU 38, NZ 35, SG 38, MY 37, PH 35, AE 38, IL 37, NG 35, KE 35, ZA 31, GH 33, FR 33, DE 34, JP 10, IT 32, ES 34, BR 33
