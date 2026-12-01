@@ -1,37 +1,61 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 21/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 65 stories
+OK   Ada Derana: 68 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 18 stories
-OK   Daily Mirror: 98 stories
+OK   EconomyNext: 23 stories
+OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 25 stories
-OK   Daily News: 83 stories
-OK   Sunday Times: 1 stories
+OK   Daily News: 85 stories
+OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 14 stories
+OK   Google Warnings LK: 12 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 29 stories
+OK   BBC World: 22 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 98 stories
+OK   AP News: 92 stories
 
-Biggest stories right now: North Korea’s Kim Jong Un heads to China for  (8 outlets) | Judge pauses firing squad execution for Fort  (7 outlets) | Magnitude 6.8 Earthquake Shakes Southern Mexi (7 outlets) | ‘Slopaganda’ named Oxford Word of the Year 20 (5 outlets) | Three expressway projects to begin today as e (5 outlets)
+Biggest stories right now: North Korea’s Kim Jong-un arrives in China fo (10 outlets) | Judge pauses firing squad execution for Fort  (8 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Pedro Sánchez resigns as leader of Spain’s So (6 outlets) | 6.8-magnitude earthquake strikes southern Mex (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Massive fire destroys 60 boats and fishing huts in Oluvil
+* Ada Derana [1 outlets]: Heavy traffic reported near Parliament entry road amid protest
     important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [3 outlets]: University non-academic staff launch protest near Polduwa Junction
+    important (also on Daily Mirror, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by openrouter)
+* Newswire [4 outlets]: Doctors in three provinces to launch 24-hour token strike tomorrow
+    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -40,35 +64,38 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 rejected: The statement 'People in Oluvil woke to a serious fire near the fisheries harbour in Ampara' is not found in the article.
-    cards OK (attempt 2, written by openrouter)
-* Newsfirst [1 outlets]: 114,500 Dengue Cases and 83 Deaths Reported Islandwide
-    important (serious news) - researching
+    cards OK (attempt 1, written by openrouter)
+* Newswire [3 outlets]: Dollar Rate today: Sri Lankan Rupee steady against US Dollar
+    important (also on EconomyNext, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Rihanna speaks about 'terrifying' drive-by shooting at her home for fi
-    important (also on BBC World) - researching
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
+* Hiru News [4 outlets]: Senior DIG Sanjeewa Dharmaratne appointed Acting IGP
+    no AI summary: saving the rest of today for important news
+* Newsfirst [6 outlets]: Construction Begins on 38.5km Kurunegala–Galewela Expressway Section
+    no AI summary: saving the rest of today for important news
+* Reuters [4 outlets]: Australia imposes $1,000 onshore visa fee to curb migration, visa over
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: US military says six killed in strike on alleged drug boat in Caribbea
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Detail 3 says prosecutors state there is no known motive, but the article only says there is no known motive without attributing it to prosecutors.; Key fact says Ortiz pleaded not guilty to attempted
-    cards OK (attempt 2, written by openrouter)
-* The Island [4 outlets]: Rainy weather condition in the Northern, North-central, Eastern and Uv
-    no AI summary: saving the rest of today for important news
-* The Washington Post [6 outlets]: Judge halts Fort Hood shooter’s execution three days before firing squ
-    no AI summary: saving the rest of today for important news
-* Newswire [5 outlets]: ‘Slopaganda’ named Oxford Word of the Year 2026
-    no AI summary: saving the rest of today for important news
-* Reuters [4 outlets]: US issues advisory saying China is riskier for business
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Canada says some websites may go offline after ‘AI-enabled’ cyberattac
-    no AI summary: saving the rest of today for important news
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 failed: AI did not reply with JSON: ''
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
-numbers: weather unavailable (<urlopen error _ssl.c:994: The handshake operation timed out)
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 17 facts and 1 people saved
-  meaning check: 15 stories judged by openrouter:openrouter/free
+  photos: 2 too small to look sharp, using the clean cover
