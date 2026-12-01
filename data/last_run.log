@@ -1,7 +1,7 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 81 stories
+OK   Ada Derana: 79 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 28 stories
@@ -13,42 +13,62 @@ OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 0 stories
+OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 7 stories
-OK   Google Top Stories World: 60 stories
+OK   Google Top Stories World: 59 stories
 OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 99 stories
+OK   AP News: 98 stories
 
-Biggest stories right now: North Korea’s Kim Jong-un arrives in China fo (9 outlets) | UN says it believes Israel may have committed (8 outlets) | UK ambassador’s residence in Kyiv damaged by  (6 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Michael Caine, 2-time Oscar-winning actor, di (5 outlets)
+Biggest stories right now: China's Xi vows 'firm support' to Kim on firs (9 outlets) | Kim Jong-un's Train Reaches Beijing For His F (8 outlets) | UN says Israel and Hezbollah may have committ (7 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Australia Imposes US$1,000 Onshore Visa Fee (6 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: ComBank rebuild school devastated by Cyclone Ditwah
+* WSJ [1 outlets]: Stock Market Today: Nasdaq Ticks Higher at Open as Markets Continue to
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [1 outlets]: Death of M.P.M.Marikkar
-    important (serious news) - researching
+* NBC News [4 outlets]: Dispute over plane seized by Alaska for illicit beer shipment lands at
+    important (also on AP News, Al Jazeera, Reuters) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    -> no cards; posting with the site's own summary
+* Axios [2 outlets]: House Democrats face 11th-hour standoff on energy permitting before ta
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* CBS News [1 outlets]: Kyle Kennedy died from complications of blunt force injuries, medical 
-    important (serious news) - researching
+* Fox News [2 outlets]: John Wayne Airport to be renamed after Orange County board vote
+    important (also on The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [3 outlets]: Special commodity levies revised on rice, chillies, fish and sugar imp
-    important (also on Daily News, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: the number 40 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -57,34 +77,21 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 2 failed: no AI available for writers (last error: AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
     -> no cards; posting with the site's own summary
-* Newsfirst [3 outlets]: Teachers, University Workers Protest Near Parliament Over Pay and Allo
-    important (also on Daily News, Hiru News) - researching
+* The Guardian [3 outlets]: Trump hails talks with Eisenkot as Israeli opposition leader closes in
+    important (also on AP News, Reuters) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [3 outlets]: Public input sought on amendments to laws under Transport, Highways an
-    important (also on Ada Derana, EconomyNext) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* BBC World [4 outlets]: French mother sentenced to 16 years for role as IS propagandist
-    important (also on Ada Derana, BBC, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
-* BBC World [4 outlets]: More than 220 migrants die after boat capsizes off Mauritania, officia
-    important (also on AP News, BBC, Reuters) - researching
-    news search: 0 results, 0 about this story
+* Al Jazeera [3 outlets]: Protests erupt in Beirut over Hezbollah explosives case
+    important (also on AP News, Ynetnews) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -99,9 +106,6 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
@@ -115,8 +119,9 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -124,8 +129,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 9 too small to look sharp, using the clean cover
+  photos: looked up 24, found 2
+  photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -133,4 +138,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 90 story pages for Google)
 
-Countries: IN 35, PK 36, BD 37, US 37, GB 37, IE 36, CA 38, AU 38, NZ 35, SG 37, MY 38, PH 38, AE 37, IL 38, NG 37, KE 36, ZA 35, GH 33, FR 34, DE 34, JP 8, IT 34, ES 34, BR 34
+Countries: IN 36, PK 37, BD 38, US 38, GB 37, IE 36, CA 38, AU 38, NZ 33, SG 37, MY 37, PH 38, AE 38, IL 38, NG 38, KE 36, ZA 35, GH 34, FR 34, DE 34, JP 8, IT 33, ES 34, BR 33
