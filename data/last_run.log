@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 30/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-FAIL Ada Derana: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 79 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 33 stories
+OK   EconomyNext: 29 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 26 stories
-OK   Daily News: 92 stories
+OK   Newsfirst: 27 stories
+OK   Daily News: 93 stories
 OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 9 stories
-OK   Google Top Stories World: 59 stories
+OK   Google Warnings LK: 6 stories
+OK   Google Top Stories World: 57 stories
 OK   BBC World: 23 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,29 +23,29 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: China's Xi vows 'firm support' to Kim on firs (8 outlets) | Kim Jong-un holds talks with Xi Jinping durin (7 outlets) | Israeli settler attacks on churches in the We (6 outlets) | North Korea's Kim arrives in Beijing by armou (6 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets)
+Biggest stories right now: UN says it believes Israel may have committed (8 outlets) | China's Xi vows 'firm support' to Kim on firs (8 outlets) | Kim Jong-un's Train Reaches Beijing For His F (7 outlets) | Construction Begins on 38.5km Kurunegala–Gale (7 outlets) | North Korea's Kim Jong Un leaves for China vi (6 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [2 outlets]: HIV infections rise in several countries as prevention funding falls
-    important (also on Al Jazeera) - researching
+* The Washington Post [2 outlets]: Haloti Ngata, Ravens defensive tackle and Super Bowl champion, dies at
+    important (also on AP News) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [4 outlets]: Hollywood icon Sir Michael Caine dies at 93
+    important (also on Al Jazeera, BBC, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: The 47% increase in Pakistan HIV cases is attributed to the Lancet study, but the article attributes it to the UNAIDS report.; The 18% drop in international HIV assistance is called 'the largest drop 
+    attempt 1 rejected: the name/word 'CBE' is not in the article; the number 1956 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -54,81 +54,32 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 2 failed: no AI available for writers (last error: AI error 503: {
+    gemini failed (AI error 400: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
+    "code": 400,
+    "message": "Request contains a)
+    attempt 2 failed: AI did not reply with JSON: ''
     -> no cards; posting with the site's own summary
-* EconomyNext [2 outlets]: Sri Lanka’s WindForce to raise Rs5.4bn in rights issue
-    important (also on Daily Mirror) - researching
+* Ada Derana [1 outlets]: Central banks concerned about global payments systems attacks, study s
+    important (serious news) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [3 outlets]: New toll charges announced for Colombo Port– Ingurukade Junction expre
+    important (also on Daily Mirror, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [2 outlets]: BOI registers USD 291.19m Sobadhanavi power project in Kerawalapitiya
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* BBC World [4 outlets]: Ford to end car production in Germany after more than 100 years
-    important (also on AP News, Reuters, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: BBC World, The Guardian
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Al Jazeera [3 outlets]: ‘Intolerable’: Settler attacks on West Bank churches prompt condemnati
-    important (also on AP News, BBC World) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (503)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
+* Ada Derana [3 outlets]: Cabinet clears new import levy changes on rice, fish, chillies and sug
+    no AI summary: saving the rest of today for important news
+* WSJ [4 outlets]: Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Informa
+    no AI summary: saving the rest of today for important news
+* AP News [4 outlets]: UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with 
+    no AI summary: saving the rest of today for important news
+* The Guardian [4 outlets]: Democrats pick Chuck Schumer for Senate leader despite progressive cha
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -143,11 +94,9 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    news search: 0 results, 0 about this story
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -156,52 +105,36 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-  headline translation failed (no AI available for writers (last error: AI error 429: {
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {
   "error": {
-    "code")
-  summary translation failed (no AI available for writers)
+    "code": 429,
+    "message": "You exceeded your )
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 2
+  photos: 8 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed Factcheck.lk failed (HTTP Error 429: Too Many Requests)
+  headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 90 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 90 story pages for Google)
 
-Countries: IN 38, PK 34, BD 38, US 38, GB 38, IE 33, CA 36, AU 38, NZ 33, SG 38, MY 37, PH 38, AE 38, IL 37, NG 37, KE 38, ZA 34, GH 35, FR 34, DE 34, JP 9, IT 32, ES 34, BR 33
-
-Posted today's Top 10 round-up
-
-World Pulse not made this run: no AI available for writers
+Countries: IN 35, PK 34, BD 37, US 37, GB 38, IE 36, CA 37, AU 37, NZ 33, SG 38, MY 37, PH 38, AE 37, IL 38, NG 37, KE 38, ZA 34, GH 35, FR 34, DE 34, JP 8, IT 33, ES 34, BR 34

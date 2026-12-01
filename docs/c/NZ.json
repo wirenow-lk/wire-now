@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-01T16:37:59.099331+00:00",
+ "updated": "2026-12-01T18:40:13.652545+00:00",
  "code": "NZ",
  "name": "New Zealand",
  "stories": [
+  {
+   "id": "e093eba074",
+   "title": "Oscar-winner Michael Caine dead at 93",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUZqQm1lOGR6VFU0bkUxVlZjQXA5NUdNQ1ozXzNacmN4d1FpMzlsUlgyN0c5NmtDbkM1MTd5amZhWDN4TUkxenluZ25rbnU2YmJsXzBCZm0xQmFKSEtneXpSNFBNSmE2dm9DeGZ2cDF5cTBhZ29BTU5pTHItdGVLX1hKcnhQN0Zx?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RNZ",
+   "region": "NZ",
+   "date": "2026-12-01T17:25:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Entertainment"
+  },
   {
    "id": "d9ee9cadbc",
    "title": "'I'm not HIV': Woman diagnosed 38 years ago still challenging stigma",
@@ -11,24 +28,7 @@
    "image": "",
    "source": "1News",
    "region": "NZ",
-   "date": "2026-12-01T15:34:50+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0a98e98408",
-   "title": "Galaxies collide in a heart-shaped meet cute photo of the day for Dec. 1, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY3g0Y2xHVTZ5QUZkcW9PeWFSaHVQLTU0eGoxeGNBRDhWdkY0STBaNi1IazhjQkc2VTFYdXFYTF9xVXcxQ1ZSQVhMeVdDSXNlOUxCbU9wWVYxZ0UzMkFzVXZ0T0VuMDFCVGRERnVac0dZNzNGd3RaTjBDN3BJMmpQcXUzbm9VSU1NSmpLRDNuQ3UyLTU1SXZ6NENhYjZ3ZGd1YVZfZ21WRUc1RjJ2ZlFPZlJWbjhyWUpHcWs5c3dGbng?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Space",
-   "region": "NZ",
-   "date": "2026-12-01T15:00:00+00:00",
+   "date": "2026-12-01T17:04:47+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
@@ -45,7 +45,7 @@
    "image": "",
    "source": "NZ Optics",
    "region": "NZ",
-   "date": "2026-12-01T11:04:25+00:00",
+   "date": "2026-12-01T17:04:38+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
@@ -55,38 +55,276 @@
    "topic": "Society"
   },
   {
-   "id": "997042bf1c",
-   "title": "Christchurch launches direct Tokyo and Perth flights, adding almost 73,000 seats",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNTV4MXUxcWVjencydTJlTzdfREMzbEhhR1p3dWRnOThGaXdxRzc2MjE0ZXlQWDJDMFgtOFp6Y0I4WmZiRVdBZE1NTE9hZ3VRUkZWSmRZZTdZMlluMlExT04wZ2E5SmJOSi02aWRZVUg4aVVFVVliSzhVQTM0azNuanRsVzNFektiaWFRbTVUbzZMY044REVBR3dBOXE3bmxnS3BlUDQtX0Q3U3lSWXo3ekM3QU5Yb1U?oc=5",
+   "id": "afa85b9c9a",
+   "title": "One stretch of DNA, two molecular jobs: Fruit fly study reveals overlooked layer of gene control",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xT0NaRi1MN0lvZEszeFlEM1VISXVPajFGcVpkTEtqSkl5bnQzcWtoV2podzR2V3RaM2g2TlZMbEN0el9TUXoyS0k1RzV6ckFQc3pvVEYwNTVFckh2VUtvbi1pM1hEbk5ZVllQa1dfSjk?oc=5",
    "summary": "",
    "image": "",
-   "source": "NZ Herald",
+   "source": "Phys.org",
    "region": "NZ",
-   "date": "2026-12-01T10:59:39+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Japan",
-    "place": "",
-    "flag": "🇯🇵"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "c8f505e969",
-   "title": "Black Friday is the only mad day of the year NZ businesses borrow money to give it away – Mike Burke",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORVF3dUdCUWV1VVZWYTk2aFJSWkZ0bklDRk0zSmxJWnBMYkRxT0hTck1GOHJWRDZwY20xaTgyYnZLMnF1MTA5aEczeUI0VU1oaWpaMjY3TEJpOFZoQThmNVZuSUx2RnJsbFNXSnJOcVJBNUNrMUN5aUc3dXI3Mkk1UW1KUGN3c1R0NFloeWtqY3RYc0N0RXV4MHhLXzRUMUxXcjRCMExZeEJpdEVCdk9LRzZRVjhEcHdwdXd0aDhKMnhtMmJESUIzcEpHcElMYWJTVk1xUU12Q280QkR6X1VMLWdMcFNMZVE3dXVVOUxvUUZXcWtmZFR3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NZ Herald",
-   "region": "NZ",
-   "date": "2026-12-01T08:53:32+00:00",
+   "date": "2026-12-01T17:00:02+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
     "place": "",
     "flag": "🇳🇿"
    },
-   "topic": "Business"
+   "topic": "Society"
+  },
+  {
+   "id": "e8c2343b3b",
+   "title": "If you want the New Zealand dream, it could cost you close to $5m",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONzRWQlM4cS1TZnF6ZFloOEc4Nm5wNmZBZ1JjVmpQeVMxVzFKYlpPbmZWRzlYeHgyQTctZXhLQTQxZVY2YUJ1dlRkSnE5WGtLTk1BY0xJdEUtdUc3VXBUSFFOOUFPUU0xbGlZQnRBbk9WSmhMSlUyYXhhejBKY010bVlNNlI4MWdHbURKd3FfWkRGYWdKbXgtczBqWXdOZGZjVFpuZ3p2djg3MF84REEzUVJsN1VWaGpRU3VVa1NkTFE5U2xLalYxX3RSb0d2QXY5M3l1TnlILWVPaVR6TWQxekl4ZElva3ZIQl9QMHpWMDhNVlotdTdrSlRaQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NZ Herald",
+   "region": "NZ",
+   "date": "2026-12-01T16:08:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e0f5f7b080",
+   "title": "Quiet Wealth: Rags to riches – the Doonan’s recycled clothing empire",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1ZoZDVRX19aSE1DeHhPMkZtNFprRG5RZnR6dzBWdWJoZXVxVnRTRnktMlR0R3hJQUdydHMyODd6dVlyaUllLVNucmV3RkVTdjk3aHdJTm5OUDhlR3RtdTVfVXZGOFNTQjA3c0dpSTR5OFhXM2pFaEVTamE1ZGkxNnNmbFZ5VzhFbU54T0g4REo0QzdCc0k1UzJfYmU0QlFTeFFuVVFtSHg5ejhHdGhUR0FMRGJhSFVrcFNpUGpObHgxY0huQm5z?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BusinessDesk",
+   "region": "NZ",
+   "date": "2026-12-01T16:06:32+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ab74534d5c",
+   "title": "'I'm just so sorry': Killer stepdad breaks silence after 25 years behind bars",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRFZ5R04zRC1QT3RNT2J0R2tqNzZPX1UtSFJ4UUJWQVkzX21PcWZUeEFlVEhIMmN1SUt1NjFGN3h6bjBrX21LZklHdDR6a0xJR2ZlM1YzNzk2akFmc01mdWwyc1RJWnVFRE5yVXNEdFZGTzhWMmxlYWJTbWQ1TmNzdVpKTnFiN3JVMC1MbkpNUTh3YVFZdThKZGJQSkRlV2tHSVpSV2xTQjNUbkZFM1ZCY3NPUms0dndQUzZBeU5wWlhCVEdTTHkzam1KS3hrb1BLbWV6Yzk1UC0xS2RkeW9WOWV5dFpGM3RqSHJ4T2UzNHNiNzJwVE9HT2w3VnRZMXdYT1A4Mg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NZ Herald",
+   "region": "NZ",
+   "date": "2026-12-01T16:05:03+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2c6bbb1300",
+   "title": "Willie Jackson's 'responsibility' to pass on Iwi Chairs' message",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEJBeUI0ek9uaER2R3c0RDdXM3MwQ2RWYU4zUEhTVE5tY21SR0laRTU2amNwcUVNcHF0Wk1LUjJTaFY1eUpJUUNmd2RSM2pZN2o5NURDdFdfc2puLTBFWVFiSHdLS1E2cTZHOHV3ZEVtbnN0V0lKWmNCUmg1WldwTzAxOTNWTC05cFlaSmdQR2QydG5pblVYcktYaHk2bWhqcHFWUE1hMWRTcUhaWUJfWjRaOUhRMF9zaWlV?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RNZ",
+   "region": "NZ",
+   "date": "2026-12-01T15:47:11+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "fb0ba719f6",
+   "title": "Teenage goalkeeper needed dispensation to make National League debut",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXVab1ZWTjdyazRtUlJ5Ym5nd0ZId1RmcE4yT2RhUlUxMlpORWFFSWdybVZZalNZamhhNTc1TE1jeFlCckhnS294a2N6Y2FlYVhsT3I1ZGlLOElidjAzcmdiNktqdWRSdDNvZk9TSlR2dE91bVFia1dRTXpqRE9JWlpYRUxFaVQ2eENyWGRnakw3UThNenBrcnp6cDZ4djFTWE12Y0g0UWJabVp2Qmc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RNZ",
+   "region": "NZ",
+   "date": "2026-12-01T15:47:11+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b7b8f3cf81",
+   "title": "‘No agency took responsibility’: Coroner finds repeated failures before teen’s death",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGkybkdJVjRtZ2J3OXJaZ3ZQOHFDNHRhRlVsa3lpVmpFUzRfUmo5ZFQ3clNkRXdYX09EdHpGQjI2YXNoWHBBdDRDdXhGcTc0b01vQVMya19mb25BZlVnT1IwNU5ZMmNESjZFV19GeGY3aUx4c0hTZWVDT29vaWYyQ1dmZDFfSElZNVNleFRCOXdPVVA1WXRPeFBUYXhsNmFGbkJnQTNKaWpmdDNLeEY0V1hYLVJ6QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Stuff",
+   "region": "NZ",
+   "date": "2026-12-01T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f657b528b5",
+   "title": "The Aussie mountain town having a major moment—and it's now closer than ever for Kiwis",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMjdMaks5Z0FSLWQ2d2xXaTdkemQzM3NBbUc2cFoyY2xyeUxSbE9hNXpWZVcxSExlVEllYWhwWUZBa0wzVHFDS253TTFZNEhyN241dG55b0FieERCdGpvZjlVMjAzV3hQekw4N1ViWnQ3Mnl5aFgxVmxFNmVVOURpS3ZRaVIwdFZVVlZfNG9WNC1sMUdLOEIwSWV3ZVBtWmJqTlRYLXpLXzRja3VYeEQtYg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Stuff",
+   "region": "NZ",
+   "date": "2026-12-01T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5d267eea5e",
+   "title": "She had a great Airbnb stay. Then, 18 days later, the host made a $621 damages claim",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlFLbDdjMUpUWkx5M1gtTjZIVVRyY2NDX0U0clZLWlFac0VRN1BMeVVFVmFBcThVekx1YXd6clVPTTZLMFBIQU1pZXlFc0NjMkhXZEZRTHBLNVplRXlrLUFQRHZIN1JRTVdLbzFiWnRnX0RZVVRrS19LQmJLZW9paVl5YktsV0dPX3NNUmQtdFFHWVhNS2N5ZllGRmpYd2xtckxaZ0YwRGd4cm1NNFkzWVNwZWo?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Stuff",
+   "region": "NZ",
+   "date": "2026-12-01T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9e8e97215c",
+   "title": "Swim if you dare; this stunning $13.5m glass house has a pool cantilevered over the cliff edge",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNlQ3S3BVQl9vZHlFU3l4UF9IRWctLWVBQjdTa1VGXzVJS0hxems3LXRUSzZkTUQ2WWg4UFVoelViRVBmQUxoeFh4ajZGSzFMLVJvYnUzaHdmeHpCcHAtTHFTT3owZUlwYUk0RWRpX0RkQUwwRXZvaEpvX1Q2SnRHRjFQNmJNbW9BbnJxUy1iYmx0NkhMb1ROUXhybTJTV1g0TkNPQzZ5YzRTT01GNkt1cFNrX1A?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Stuff",
+   "region": "NZ",
+   "date": "2026-12-01T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "8cea70e94e",
+   "title": "NZ Football makes major fee change for kids as it eyes record turnover in 2026",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVlzWlZEY0NUVVdlVUEtaHNQcnRHTUkxeS13b3g4U0Z0akZ6TzdKbDV3a2VrTHZTTHdLZ2JDelctVW5WbUhtTVFITkc2VS1YRDBOOFM3Z1daZ3ZWQXJDSUU3RHozdmp6aUM2WmN6VnExaUk2WmlHOFVERHlxU0RKR2IzckZuMzZFZVU3dTIyajNtRF81Z0VsdGVtVEVSTmc1eFlyNzNXUm0zc3dB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Stuff",
+   "region": "NZ",
+   "date": "2026-12-01T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "d50ddfe4e5",
+   "title": "We know to Slip, Slop, Slap and Wrap. But is one step getting left behind?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU05UVlE4ME11cWdrTjBOTkVPVHpCb2JGLXJJR2Z0ZzhHRlVsZTdzcFliUS1lUFh0cHd0V3RaQ204ajRRek5Db3JJbmk0Vm1LeERfenNKODNETFJHMG1DVUFpTFZwdE5lckloZDRhaFAwTzdiM2FnVzdRZHFMUXI1aTZldXRpVVRBN3RSRzhXelVTU2MzS2N2VGJGZ0x6RVhhMFcw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Stuff",
+   "region": "NZ",
+   "date": "2026-12-01T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e665850248",
+   "title": "'I am blowing the whistle': Mayor takes aim at own council's land deal",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWxiMDNaZ0Rxc2NqcEJlaUZfN0UyUExMZ00yR011eV9HX0x4TmtNZUJTOEhTWGM2R2JNWWRxcEJxTVhMa0Jub0M5Y2xLbVhVdW05blRHUHgzX2ZhWDhqNVpWcUMyc014WEZFcy1yM05oVzBuUFlJLXlKMy1DY1IxQ1RUckpmQWFQbHcwQXNKb0Q3NW01U2FPb0F5YXR5RVN4aGpobw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "1News",
+   "region": "NZ",
+   "date": "2026-12-01T10:01:50+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "85adf93907",
+   "title": "China extends visa-free travel for NZ and 48 other countries",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTnhPd3dxekJEZkRQNm9BOGlQcWtydm83QlJ0MFRBN0JPSThHNDNZa3hoMFpzejNxV25ubEIza3ZXYmF3TV9FNmY2VWhvOTZvTVZCTGJtWEpwM3ZzS1dOTDhKZUFNa1Q4RTYxUVBOVU5vajlsNnN2WThQWEZvNlJTVS1NSjIycXF1dkQzNU04WnZkOTl5VENQS3YxRDJXMk5xTldBY1h5TDQ3eEd2THZEMGZRbnVZRWs1emFrM2dCSE1TNTE3enFKalp6UEFHdmNReVdDRWJwbFFjck85R1hORA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NZ Herald",
+   "region": "NZ",
+   "date": "2026-12-01T09:58:38+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "China",
+    "place": "",
+    "flag": "🇨🇳"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "66ae6df26e",
+   "title": "All Black Jordie Barrett named World Rugby Player of the Year",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXI2QWNtSm9XTi10N2RHS0FWZWktMFI4X09NelVrR3BfajJ2T0dNQVlpVVg0a253alRSaFdIcHJvVWtlQUE1ckxpR0g3VUZHSVlEWVIxR2xjMFJDeFV1dWxTMTFLLVd5dGlpUVdtb0R0czN5S2RxeVJLMmlROVpYRnFFZDdpbENGQnVuV0pDOEM4OHlxakU5VmNaSUZsUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "1News",
+   "region": "NZ",
+   "date": "2026-12-01T09:50:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "5989187215",
+   "title": "Jeremy Clarkson changes pub name - for five days",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNclpRSHl1emJEYzlrdFdVVGN6c1B2eUxEWERWWE5VR0tiWGlUcTZLd0xTX3ZIaGF4WG5ieVJTMjBZQmlUNUliMVVwUDNKLThHN3RIQWZiSEpzVFdwR3RsRmZIZW9UVXo3Y0tOa2JQeHkwMm4xVVM1aFJmZHpIZjNpUzc5NUZ2Q0IwVFgyclVPTktpcFJnQ0pGWDRNRlhrdWlGWW5zN2R1eXBDY09fZ2JscTN4bw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NZ Herald",
+   "region": "NZ",
+   "date": "2026-12-01T08:46:11+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "New Zealand",
+    "place": "",
+    "flag": "🇳🇿"
+   },
+   "topic": "Society"
   },
   {
    "id": "8ec8f6b44e",
@@ -106,23 +344,6 @@
    "topic": "Society"
   },
   {
-   "id": "d9467aa779",
-   "title": "'It's time to pass the baton': Josh Emett announces sale of Waiheke restaurant",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUpjbEU1c1o5aVJhWTJ5TlRtYURRU1dBM2d2bkZsTlgwb1BZaTNxTi1hNWtXcklQb1doakxXTE1hOFBqVTNiTmNNTHFDbm9laFdtZk4xUGJDNm5oakVROUIzVTVzaGRGTlROVS1yc3dsQkF2VXpKRlV0YVJOTEkxTzBmMEJZblJpenNIZXR5bHZrTUJTb3BSRGVKSkQxekhXaXg3Mzc1S3pYZzRMaHpRODVVZi1adFZ2QTFiVUpuTWdyaWNPdGpwM0l4bFNsRExBVnVib0J3dFZYQnF4dTNvXzRDR28?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NZ Herald",
-   "region": "NZ",
-   "date": "2026-12-01T07:22:05+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "44faba8c81",
    "title": "Christchurch's new $32m library completed three weeks ahead of schedule",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2tfcjZoN3d4Tkg2RXlLVHBaT202b3o4MnMwZENMNnJ2UVE1cTZuVzZJcC1YbFpPdDUyLVdUSzM0TTg0U0lzSFhBaklRSndkbVBScGg4UUN3WUFEQzZSQTBYSjJrTTR3SDFzQTFObHNXckd1RmVqVlhNbG1MNFZ4OFpfNmVmUno5TmlKd1pFUk9xTDV6cGxHSkxsTGJQMFlKN3ZnUmtDNi1BNkltLXR4MktXZDlLdw?oc=5",
@@ -131,74 +352,6 @@
    "source": "RNZ",
    "region": "NZ",
    "date": "2026-12-01T05:59:59+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "23893edff3",
-   "title": "'It was the bare minimum' - Māori doctor resigns from new medical school over ethnicity change",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSFFUTTBLdFhXQUlBWFkyRnFlOTB3cWNaR21JRFVDSVRJbUV4ajltakZxMGxOZmNJSWdBSGxiQWJlM1J3bUs1YW5HTXJNdjBpcG1lNV85UjA0MWRmcmhWd3hSSGlzeEx0Y1UzaHFtMUV5RnFZQjA3S3VsbzZydHMyREdhUGdtZHJVTzZ3OUxreTJJOEFZaS1pUXBxRlByV1N6OWpha2JyMm05bWwteFV3T0JHdnk2QkcwcFpxbmQtakQ3UHJwZDZQWEk5a3E3RFFNaGJV?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RNZ",
-   "region": "NZ",
-   "date": "2026-12-01T05:54:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "db163036f2",
-   "title": "Tunnel recommended for next Waitematā crossing, targeting 2039 opening",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa0ZKWExETHBxNkpVMHp1MzJNSzZUR3Y1dXA0ZEdXRXJobXZ1dUd4bGtqUGx5VkZmcUNZSnRYUTNjSGRoajUzWWlvU2JHd0pULTg0QXhCeWZkaVU4SUtaYU1BQ1RHYUF5TGwwYVQ5dU5Pano2YV8wWUNmazdSNVZrX3ZvZklIWWpWc0NFWlpaRFU2dm1XZFlNb0FITFNNLS1kNVd6Zkxmai1fU3VJdVNPckRiSTliQjNlMjhiS3l2UE9jbHA0QkdIWFhYTXZ5UC03YXg4aUE0QVFIamhvc0p6eGZR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NZ Herald",
-   "region": "NZ",
-   "date": "2026-12-01T05:01:49+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2694ea3143",
-   "title": "Black Caps and India share series after rain ruins final day in Christchurch",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNzZGWlJUeUtwaC1JVy1lSV9BQnBlRWVjeFVNS3pWM2lTcnlMOTR1bFZ5bXJRQ2R5WmdWZ0Zlc1ZSakVnbWNUeG9WdHQxdnRsSWR3d3BfX1BMN3VyaFVUSHIzazZOODNqQklsQlN4eVdJb1NveWhCSy1nS1lvdGRRMFduZHdreEhnbU9jZS1PNzVpdnMySzhnX0plemM5SUwzbjRBaGh3dDZhQWtNSTc4MnU1Vm9RWENu?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RNZ",
-   "region": "NZ",
-   "date": "2026-12-01T03:58:59+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Weather"
-  },
-  {
-   "id": "437a25b478",
-   "title": "Auckland FC plans North Harbour future as club expands",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzliN0EwTUpoT3A0NUFrMEFTQ1YtNnZaQmtxV2JxVUhqbEJETHk0cllndW9JUWozQ25WZXJHOW5qYXBsbnJxS0NWMHZMQl9PUTB1VDg2eHV3UHFOX3BjUG1TeThtNnVLdEhxSGdiMGZ6dDJHRHdfLW9XNWxvMnpBS3JrYlYxZ2d1ZEpCRVRpY1pQVzY0VWFkMktxZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RNZ",
-   "region": "NZ",
-   "date": "2026-12-01T03:57:35+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
@@ -242,23 +395,6 @@
    "topic": "Society"
   },
   {
-   "id": "568f49c59a",
-   "title": "Burnt fields, no crops and hospitals without water: El Niño-fuelled drought grips Pacific islands",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemhqRzlSSGx6WDBRQXhYdzhIaXVNS2psYjRGand4UnVFRmdtdWp3X1Nzd2llbjdoWEhxUWlIdnpYVTRNcjA5M0I2TmV4WVJmWldqZ2lkcDBKWUVUUmdGb0pRMzVlVDhtLXU0S2lRMGJSYmtFSU16ajZ0YlNxajMzZmR3aVluWlVRb2hOc2JxRHFsZ0lkT1BTTF9yaktVVWxPZFVJYWhoMUFhbHU3SjBCMnpnZ0Q2Z3g5c3c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "NZ",
-   "date": "2026-12-01T02:44:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Weather"
-  },
-  {
    "id": "7d9d7fa7a1",
    "title": "BOSS And Ligne Roset Give The Iconic Togo Sofa A Tailored Makeover",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWpOVHBUN09CSGRvdERfc2lhWkFoRzFDSV9CTU9ILWRGU29BaF9zM2VCSm0wcmFiS081eVhCVzFjektsTTdJX3JDZGFaeGVzclR0ekFsaDRSaTUyeU9Ga0Y0TmYwS2Z2MkZyWFdHOXJMMUtZMXJYQUltY1NPWXpLdjZFdUxaOTgtdjFmLVF0TXlKOW1rWWQyVm5HeDNncDNNRkpjc3BWZUxMeTA?oc=5",
@@ -276,31 +412,14 @@
    "topic": "Society"
   },
   {
-   "id": "df9c17635e",
-   "title": "Mauao landslide: No rates relief for impacted businesses",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON09mUDlGcGxLdnczU1NJZlBtU1h4SnJ5Zk9Ed2xfMDZ1UndwVHdxMElhVVhTVk5DNVM5OE1Wb3JFNGxIdXpVMTQzVVZ0UHhTUGlsT0VFOU5GWjd6ZHhhYUk5N2t1SGY5QkZCdWhkdnh2MHVWUmg1aHlvdDh6OVluN2t3S205ekZ4NjFGU2pvYzQ3WW1SN1lrdElwWmxrSEtk?oc=5",
+   "id": "5e6b0d909c",
+   "title": "Highest Māori electorate turnout since MMP began",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHlmT2JXaFRfR1dXNHUzMDUxSE5ERE1uYmtCaml2am9ncXAtelE3QmZDVFF0aFBmTXFHTEZ4VGFvTjBkcmh2SVRzYmlLS1FmaUVqQlAxdk94b0g4S2otQUFxcUlFOWhHT1kyVlhiQjJvVmpYNTlJVVFmNUNsaUpZY2FkYnEzTWxQZnh5cklTcGxZZ3JaU2hn?oc=5",
    "summary": "",
    "image": "",
    "source": "RNZ",
    "region": "NZ",
-   "date": "2026-12-01T01:56:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Weather"
-  },
-  {
-   "id": "ea7c297b05",
-   "title": "Controversial West Coast mine expansion progresses to fast track panel",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRkswSlNHS185M3dEYkFoZHB6SVU5eWpJUzBIOWFfYzhEUFdrWVhFV19IVXBDaks0dXl6R09aRng0MGxrT2JoWE5yMFBkQmw0MnVZR0l4U2hHZy01RTQ2cmNIV0NXa3VjUENEQk8xRXRzdV9RYUxweDhya2pJal91djBzZFh0V19kM3gzYkJJQk9BSDc0eHdBZ1ItZEhOWVRZTXRTVmQzZUtiSzc4NHdfS1BISlQySHBZ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RNZ",
-   "region": "NZ",
-   "date": "2026-12-01T01:18:12+00:00",
+   "date": "2026-12-01T00:47:03+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
@@ -344,21 +463,21 @@
    "topic": "Society"
   },
   {
-   "id": "8cde650249",
-   "title": "Five takeaways from the All Blacks’ Twickenham turnaround",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2VsUnRpQVAxZ0RJTWhQQ3dNU21JWGhoTk9BaWVnU0ZxZGNzeTB3NXhpSWNhRTFRUmVjaUxpTjFUZVo5THVxZWpFb1pwdjFvSHBiRE9FWElEWjhwTk1FNGpLV3FSZXA4bDl5TVZKR1ExeWdLX1hPYXprVlNIU1VlVUVHWXpUbTdrOHBKeWRLYXQ?oc=5",
+   "id": "892387e31e",
+   "title": "Rain arrives to stop Black Caps, India's push for victory in Christchurch",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaUVnRFhoTjk3alctam5RbW5BbGpKdzhydkhYLVBlWHZrUXZuMTVuU1FuZUlHNS1PU0NNQXZsQmVaR0p3UVYxbTY3Y1dETEE1WXY1NEhwQVpnNENTc0RoamRPVVBib25Jc2FzTW9GbEcyX0VTNXE5bTNSNEJvQk01Q1NOZUF4enFSNkxCdjl2VjRnT2t0czNJajdkVHZRanRQeEtjSjhfYWlLUEg1VkJDRnlweUZnQVZpVTJIVUhZSHVCeUdqanllMXFjWGxJOXJjRzdnaUtjUm5fQ202MUl2WjFwT0p1b25Ncm95eklfMEoyQWxBS0E?oc=5",
    "summary": "",
    "image": "",
-   "source": "Stuff",
+   "source": "NZ Herald",
    "region": "NZ",
-   "date": "2026-11-30T23:00:00+00:00",
+   "date": "2026-11-30T21:00:46+00:00",
    "coverage": 1,
    "location": {
-    "country": "New Zealand",
+    "country": "India",
     "place": "",
-    "flag": "🇳🇿"
+    "flag": "🇮🇳"
    },
-   "topic": "Society"
+   "topic": "Weather"
   },
   {
    "id": "ce802608a7",
@@ -369,23 +488,6 @@
    "source": "1News",
    "region": "NZ",
    "date": "2026-11-30T20:44:22+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "057e93e846",
-   "title": "Chris Hipkins 'disappointed' after negative campaign, not excited about speaking to NZ First",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZDdDR21KNTl1Znl0aEtJd0dxSEFVQTRrLUNqT1JOYlZydWtnaU1jQzl0aTJ1LTdsbXdGZVozd2RiZWZQNWliM1V0aGhRNEQ0aDhROUxUQm9Ua0k0cXVnSVF2cG9SZnUtOXc1TjZIeks4UGh0UFNtRnlLYm9IY29MVTRPa3JXdXpXUE0yQThkU2xkQ0NxOFpmYS1IVTZKM0tIMXpIYVRQRVd5V18wYmphY09kZmZCWUUzMkFrMWpkYmZmTHNlLTRiTlRWb25YQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RNZ",
-   "region": "NZ",
-   "date": "2026-11-30T20:40:37+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
@@ -410,74 +512,6 @@
     "flag": "🇳🇿"
    },
    "topic": "Society"
-  },
-  {
-   "id": "bd15853083",
-   "title": "Kaitāia's last timber mill to close, 160 jobs to go",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNmc0RnprajdPVTQyanpndjFKX2x5SFNZOUlUWnRPZ2RsU29Rd3ZZOW9jeGZHTEVOcFlmaTVHVWkxM2dBdktDdFFRZmh6bnRIelE4R2EwZlo4T085Z1ZoTGs2RXVfYVowTEVjeEF2QXhsUjBzX0dmRXF1Q3AyZmZUTGhHV1ppLWlKMFNQNGhtc0VXLTNxQ3JjOHpR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RNZ",
-   "region": "NZ",
-   "date": "2026-11-30T19:49:53+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "400f4cbaca",
-   "title": "The Kiwi parents bringing back the landline for kids",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmZudDNDTUhZZ29ZczBIS2Q4ekIwcXBzd1B4N2VCeHZsV1NPZUtfUEVNTVNTbXViaFowRzlwck1tT0RyU2tydWNoOGlvbzBXZU1hdFdLdVlibjRDN1dfMlFCeXFRb0RwblZoUFE3OUpqUV9TUXlmSmdjUXlzcjJpVUhwWVlXdlRySExlSmNDTDMtSFhsWDU4RVlNN3ktTHV0aEhDa1dOcVJWdzI2U0hKWGNOM0JJYjlWcVVHb1YyeThMUnFnMWFGMlBaMFNSYmR3bFlDSUVsMFg2OU5uZUZhRHR3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NZ Herald",
-   "region": "NZ",
-   "date": "2026-11-30T19:18:50+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "feb6347ea9",
-   "title": "Brand accuser comes forward to denounce rape myths",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZURSZWxPc09XV19YaXFuRFpVVldRQTNmcnFOTlZodnhnTUtPTzV4M0o2SGREa2x4X3FmZW41TzBDSVAwOTM0UDRRRGpLYmJfcUFOcnNnUHY1T1liQjRSRE9KcGVLWHhCNWI1czRNakNjeDdGWWRxMi04WkVPOVpDbnZib2FVMkh4ajVV?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Telegraph",
-   "region": "NZ",
-   "date": "2026-11-30T17:43:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "66ae6df26e",
-   "title": "All Black Jordie Barrett named World Rugby Player of the Year",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXI2QWNtSm9XTi10N2RHS0FWZWktMFI4X09NelVrR3BfajJ2T0dNQVlpVVg0a253alRSaFdIcHJvVWtlQUE1ckxpR0g3VUZHSVlEWVIxR2xjMFJDeFV1dWxTMTFLLVd5dGlpUVdtb0R0czN5S2RxeVJLMmlROVpYRnFFZDdpbENGQnVuV0pDOEM4OHlxakU5VmNaSUZsUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "1News",
-   "region": "NZ",
-   "date": "2026-11-30T17:19:48+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Sports"
   },
   {
    "id": "7121669519",
@@ -505,40 +539,6 @@
    "source": "Tech Xplore",
    "region": "NZ",
    "date": "2026-11-30T14:00:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9cfc584bb1",
-   "title": "‘Without full due diligence’: Nelson Mayor Nick Smith turns whistleblower on own council",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVpsRE5hRDRIR2otRFliX29nb3hXWU1QaV8wMy13OVJNMU5xWjlvVmd3aXdWVHd3NjhRMXpsNXlwd0lXQXlIZWhlcHg3Q00tZWRvWUNnVjRMc1A0R0ZOVDdabmh5NUp5NmFudmNicEpMNElvRGNfSWs5VmN0aWtDNGdRdl9mRDB6S21WRld2QTRQMEd5Q0dHc2FlZzZYd2ZEY1VFWHNibFdIY3RhU3Z5b0RVbzN4NFJzOUJmMHlIdGU3dw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Stuff",
-   "region": "NZ",
-   "date": "2026-11-30T06:29:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "451c109b67",
-   "title": "HIV becomes a leading cause of death in working-age Russians, report reveals",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUhBX2N5NC1GOVM3ejV5Z1dNcDE1N0VlSzVPNkJZbjBKQWFXdVctYjNtUy1iWEo4TWsyc0I4Ty1sRm1IYWFuX3RiM2N5dElJblpIdWNaTEN2V1huZ2U1TEhqUDhMVDNuR1JRX1lkcVY1MjN0YWdPTTlPNWQ4c3lBUk1BTVhrX19NTXJYYUFNbGR1UQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo",
-   "region": "NZ",
-   "date": "2026-11-30T05:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "New Zealand",
