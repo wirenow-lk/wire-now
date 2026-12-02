@@ -1,64 +1,91 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 20/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 84 stories
+OK   Ada Derana: 93 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 27 stories
+OK   EconomyNext: 28 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 28 stories
-OK   Daily News: 86 stories
+OK   Newsfirst: 32 stories
+OK   Daily News: 87 stories
 OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 7 stories
-OK   Google Top Stories World: 63 stories
+OK   Google Top Stories World: 54 stories
 OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 98 stories
+OK   AP News: 100 stories
 
-Biggest stories right now: China's Xi vows 'firm support' to Kim on firs (9 outlets) | Kim Jong-un's Train Reaches Beijing For His F (8 outlets) | UN says Israel and Hezbollah may have committ (7 outlets) | Warren Buffett, famed investor and philanthro (6 outlets) | Ford to end car production in Germany after n (6 outlets)
+Biggest stories right now: Warren Buffett, Legendary Investor, Dies at 9 (9 outlets) | China's Xi vows 'firm support' to Kim on firs (8 outlets) | Kim Jong-un's Train Reaches Beijing For His F (7 outlets) | Sir Michael Caine, British Film Legend, Dies  (6 outlets) | Vatican condemns Israeli settler attacks on W (6 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [1 outlets]: UN up to old tricks again: OHCHR bombshell statement coincides with P’
+* Ada Derana [1 outlets]: MMA fighter dies after slam knockout
     important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [3 outlets]: Sandra Bullock, Prince William and others pay tribute to Michael Caine
+    important (also on Reuters, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    gemini failed (AI error 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 failed: AI did not reply with JSON: ''
-    cards OK (attempt 2, written by openrouter)
-* CNBC [6 outlets]: Warren Buffett, the billionaire sage of investing, dies at age 96
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 rejected: the summary is too short (170 words) for an article of 1109 words: it is missing information. Include EVERY fact the article gives (aim for at least 200 words in what_happened, details and key_facts)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 2 rejected: Spoken includes 'Hello and welcome' not in article; Spoken uses 'celebrated' instead of 'legendary'; Spoken misspells 'Miss Congeniality' as 'Miss Congenially'
+    -> no cards; posting with the site's own summary
+* Ada Derana [1 outlets]: Woman arrested over alleged illegal assembly of jeep
     no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: 63 die from electrocution in Sri Lanka in first 10 months of 2026
+* The New York Times [3 outlets]: House Passes Another Epstein Files Bill, Defying G.O.P. Leaders
     no AI summary: saving the rest of today for important news
-* EconomyNext [3 outlets]: Sri Lanka cabinet approves $100mn ADB loan, $2.5mn grant for agricultu
+* Hiru News [2 outlets]: World Bank warns Sri Lanka will become an ‘aged’ nation by 2030 as dem
     no AI summary: saving the rest of today for important news
-* The Washington Post [4 outlets]: Supreme Court wrestles with arguments over seizure of Alaska pilot’s a
+* Ada Derana [2 outlets]: Quebec lawmakers refuse to take oath to King Charles after court allow
     no AI summary: saving the rest of today for important news
-* The Guardian [3 outlets]: Young people furious after Democrats pick Schumer as majority leader: 
+* AP News [4 outlets]: India’s lower house passes bill to expand Parliament and reserve a thi
     no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Mass trial of El Salvador ‘gang members’
+* Al Jazeera [6 outlets]: Business leaders pay tribute to legendary investor Warren Buffett
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 4
+  photos: looked up 24, found 0
   photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 9 facts and 0 people saved
-  meaning check: 15 stories judged by openrouter:openrouter/free
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check failed (AI did not reply with JSON: '')
+
+Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 90 story pages for Google)
+
+Countries: IN 37, PK 36, BD 38, US 38, GB 37, IE 36, CA 38, AU 36, NZ 36, SG 34, MY 36, PH 37, AE 38, IL 36, NG 36, KE 37, ZA 36, GH 32, FR 34, DE 34, JP 9, IT 33, ES 34, BR 33
