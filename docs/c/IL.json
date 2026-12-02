@@ -1,17 +1,102 @@
 {
- "updated": "2026-12-02T02:53:31.460603+00:00",
+ "updated": "2026-12-02T14:51:38.180733+00:00",
  "code": "IL",
  "name": "Israel",
  "stories": [
   {
-   "id": "0aa5dbc2c6",
-   "title": "Oil Rises Amid Ongoing Middle East Tensions",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMU9jaFdKaURxV2tGRzdldFB6NXlsOWN1NUI4VVdRUTc2UHVIVmRJZ29wbUhoV1NRSW04WUJmU205V24tZlNxUkxLU2tEZWVvQVh2Y0E4TjBiejYwcWszR3ExbzVKcFVUZzZVcU1LcFNRa2tUdVhRcjREWmZub3QyQkNjbjVOeDJ1WlVLajdBbWVlbWZES0pzbnN6eDd4ajY4NHc?oc=5",
+   "id": "de7f4867de",
+   "title": "What Spain’s election means for its LGBTQ+ asylum seekers and migrants",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXBOQjRCVzhiZktZX3YtX2dCRl8tdEZxbEx2SElXTFdlZmJkaHFndTlmeGNDNzBDSGZpRlVlU19UODE0QnZFX0dFU1kyclVVSzlaR0xJdXhlbGl6a0dvY1FxN2E4WTM2NTBKTHczbGVNaG1vdHR2UlBfQ21MNVZkWUpLeXVqbVIxU1dTWk13MVlyUEJUcmw3WU93Rm9BV05aSU1UVFZR?oc=5",
    "summary": "",
    "image": "",
-   "source": "WSJ",
+   "source": "The Conversation",
    "region": "IL",
-   "date": "2026-12-02T01:28:00+00:00",
+   "date": "2026-12-02T14:27:16+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Spain",
+    "place": "",
+    "flag": "🇪🇸"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "e2b206a1ec",
+   "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "IL",
+   "date": "2026-12-02T13:45:43+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Palestine",
+    "place": "",
+    "flag": "🇵🇸"
+   },
+   "topic": "Weather"
+  },
+  {
+   "id": "58ff19c092",
+   "title": "Inside Jerusalem’s Shaare Zedek hospital, where doctors never stop asking questions",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zcGEteFNwRXEyYkJXSXpmdURtMU9HcUI4ellsaFBTcGpGbF9uY3liclFoeUoxRDBUQkJBaUFhcVNMY3FjLW9ZTW8yRklSUUhUS3FGTmtVRjFUR2t4MURMTVRGSEpZQThYcUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ynetnews",
+   "region": "IL",
+   "date": "2026-12-02T13:28:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "76e610ccc0",
+   "title": "Shield AI may open an office in Israel in early 2027 — Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZGt6bGZtZXdXRkpXNl92RzZidF9DVkhtNDlVU19nWmY0THVjNlIzbVozWV9sZUZMWVMzb25pYmRDYlMyUlN5eFgtdmpobnVac25JTTctcndyLTFiV3hRdWFDX2xjZkRsVTJvYVNRbk1SMi1ON0lQOFd1VzZieEdzc05Hb2MtcVRqUXhtWVRkMG5wcU5PUk5ZbGZOT2RaMnVXbk5fSmZDODRtSXpDTnlVZkxlY3JQa2dKNUVwRg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "UA.NEWS",
+   "region": "IL",
+   "date": "2026-12-02T13:17:05+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "674cfdd904",
+   "title": "PIXMOLE launches its Intelligence Agent, an AI agent that reviews image search matches for agencies and archives",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmpCcDM2YlVwX2kzZGROblZtcFMwS1d1RHJJaGs3dkN5VXBneXdjMFpWZGVOUkt2RXg3MGtNM0U2YnVKb2dZRnVLckJnN0NnUk9EaWVoM3RYcm96NWRQOUZhdldaNTFHYmN5VFJhRDFwY0dhWUpqcVFIX1Y1YnFDWTNYZ1l3T24xTHZnaWVXUGROakV5TGlTR1NRaEFWU29aUngwVg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Finance",
+   "region": "IL",
+   "date": "2026-12-02T13:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "74fc4482da",
+   "title": "Knesset elects ex-judge Elron as state comptroller, filling post after 5 months",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1BXMzk0VnMtNUZZV1R4TTNjbmFmeENLUTdFSVhOQmZNOWJvbTQyMTJxYVJSMzluS3ROUno4ZUNIU0w2RkZRWFFxQ3dUZEZDUk1sQ0k4MlA3QldEbWp4N2lNRV9OSW02d1RxemYzV0QxVmdySG94SjdqMzFHbmRkT29ZcU1YQWYyTlpKa1N4VVhvaWJhN05Wc0d5eDhubmltbVlHT3RpSE1wb2F6OGfSAbMBQVVfeXFMUHdmdklMazN4dXQ0cklNZ255X0dFS3BjcW1Fc2g3NDdBU0ZXLVVlRlVCc0E3TVM0d054ZEplSDZza2lFZlRyTmVSZmJ6cGFTT080Q3U2bVROZGNNTlF0WlY0LVdQRHR4Y1FBUnRjVEFCdC1paVFsZEdGSzRRMUZRSlNKMkFUeUdPcmZ6akltcnVzaUo5YUxQS2lodDFtRDd6MjJuQnljNEtaTERvcnlaUndNNkU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Times of Israel",
+   "region": "IL",
+   "date": "2026-12-02T12:42:12+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -21,65 +106,34 @@
    "topic": "Society"
   },
   {
-   "id": "79b10b2c62",
-   "title": "Technology experts weigh in on self-replicating AI running on devices",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMFNwMlBObEhNWGVKN091QkZiT1ljanRxOHozZTZ5RHNEd2lvbG00MEFpMTR5RHRGaUlySDNqdVQ1ZkI0UzgtdTJ3aU1pZExDY1lUQ0pmZ2k3anhoZmlYLWJNbUtJRGtIbkxueUN5Sll2SmFURU1QQlB4ekc?oc=5",
+   "id": "0f7d16cab1",
+   "title": "Middle East Dispatch newsletter: Taking the Palestinian-Israeli pulse",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEVKQmQybVRhdHpGNkxZMzNCbEV5dlNSQ3pZTURKN3VGNkFZTVdLc0g0bDlDZGFLS1hPWnpobzQ1SzhNbmx2Uzd1T0lRQzNqU05UemRnUExsOElUNEY2SUs3T053QUdoLWNEa1FqeU1tN0FjUExtOGxqcGlkZDd3Q2hUTkxlTGJGSi1KcVBPaHcxMHhteFdCZEJzaTZaTTlwZUVFQjhZQTg5QUFlaXdTc1luWFBrQmFLRDdMa2FNeVYwTEVyQkNF?oc=5",
    "summary": "",
    "image": "",
-   "source": "Northeastern Global News",
+   "source": "The Economist",
    "region": "IL",
-   "date": "2026-12-02T01:17:34+00:00",
+   "date": "2026-12-02T12:20:43+00:00",
    "coverage": 1,
    "location": {
-    "country": "Israel",
+    "country": "Palestine",
     "place": "",
-    "flag": "🇮🇱"
+    "flag": "🇵🇸 🇮🇱",
+    "also": [
+     "Israel"
+    ]
    },
-   "topic": "Tech"
+   "topic": "Society"
   },
   {
-   "id": "7f8a0e7255",
-   "title": "NASA Astronaut Uses an iPhone to Photograph the Himalayas from the ISS",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSzk2VkJNUzV4aFRUWDBQU3VhM2g0SnZKSHBDcFBGR1o3RC0xcWpxUlctUTExemlSQ3FHSnlQLTVGcnJ0VXVNbmJELXcwTExYbGp6VS1OSXRjam9TOVhlUVcxUVl3RXJRdUl0V05uX1VfWFRZajV1Z0NITC1hS1liRTJDWHMxSmlLTHNUemozZzdHX2lOaV8wdDBaVDBaeWhJV0JlSw?oc=5",
+   "id": "11673ccf35",
+   "title": "Israel says tests of new Arrow-4 missile defence system a success",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXNPekNUbTdzRXVYOUQyTUxiWFNIMWxQOGZKa2h2MFF2c1hqYkdmUkhTcmRKSl9tek1NLW5rTjhPQzdFcDNFcUZ2TXZMYjFlS1VWNnU1ZkZNa2tmcENmM1Q5OHJGN3lDZWl3dDFCendvZWZQQm8tWF9YZk1TVzJ0dEw0VUp5VXdXOE5TcmF6bGV4X0tzMmlSczZpLVlYUjQtVTJhQUlwVnN3OHdxcms1MEdWamI?oc=5",
    "summary": "",
    "image": "",
-   "source": "DIY Photography",
+   "source": "Reuters",
    "region": "IL",
-   "date": "2026-12-02T00:24:16+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "1f8b1d6475",
-   "title": "Google will allow you to opt out of AI training without losing your search history",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmpFb2dkVXlKb2x1U0VPUEN0cmpUY0FmWS1PQW50bkdMblF2Y2FMY3EzNVZ2ZHFHUmxYTl9wcjZCdVdSaW1KRjhxdmkyQ3ZZYTRqZHJuM3Yya25BemtKX2FHd2JnMnpTUV9TZVVsb2huVVd1bU43N3oxUy1qcjJiV2NCa1V6enc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Verge",
-   "region": "IL",
-   "date": "2026-12-01T22:15:33+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "e9c939f3dc",
-   "title": "Thomas-Asante fires Coventry clear of Premier League drop zone",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG1Qbm9nVnRETkwwbUlBTUZxVTM4SDdyQTFMVEVDZk1kQjNGU3I2WmIwLXhaem9femEzUkhGOFA3MDBjQUhOMTBTdlhtS2ppWVYtbDEzempwUlVtamhKX09fa0FLMHFGRE9vTXBaSmJVNi1WVXZQRXZmYjZuNEpyWU9ZczRlaXM0OExnYWg5Q250SFJmbDBxaVVSaVNSSTQ1dFJfbGhlR2I2RU9rd0E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "France 24",
-   "region": "IL",
-   "date": "2026-12-01T22:11:23+00:00",
+   "date": "2026-12-02T12:19:12+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -89,48 +143,76 @@
    "topic": "Society"
   },
   {
-   "id": "3a571762ab",
-   "title": "Army looking at VTOL capabilities for aerial resupply",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdWJEOWRYUURxVDZwcTNuQ2I3YzVJZllWeUFYdi1mS3hwTm5GcV84NllmaUE2OHlmQ0hsYkNGWkw1VWRBTjBKWXp5OU5GX0tVN2FJU0lDS29nSU5mLXRuNWZuczdoOHdwTUVIa2V4eHJGUVlMNVhjSnpsdzhyTWtyWjFuckFjNTg?oc=5",
+   "id": "3249ee447b",
+   "title": "Avatars From Israel's Qatargate Affair Now Defend Genocidal Militia in Sudan",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOekhOMmpCQUtTbjJ3OGpKNDNMTFQtMGxZODBLLUdmN2c4VzN5LU01N25JcE1xSFNtYkphbV9aU18tZWwxbFQzU1Bfbmc5cUJYNlI4RjNfTWV6emxEbGMzRjJmVzlqV2ZkLXFSVFNmWEZtbEdMd0pLak5kSzBnX3gzVFNTczl5Vm91dFhwNjA5eUttSmcxc0dRWElFVUZnd0ZnanBMQWl4bWptbVBTazNwRHl6ZnlSR0lJeWFldUJoa1dGNTJUd3AyWm9aSzFQbW1yZ3Rnd0I4WWd5UW5MY203RjJ3QkZ1bUVScUl1N2RPZ0JRTWhKeFY2N292Z3I4V25rSGdrTkpyTWc4UzJKVnFielk1U2VnV2RSYThUYWdJam0ySW9sekQ1NFFTTEhzb1k?oc=5",
    "summary": "",
    "image": "",
-   "source": "Inside Defense",
+   "source": "Haaretz",
    "region": "IL",
-   "date": "2026-12-01T21:53:03+00:00",
+   "date": "2026-12-02T12:01:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
     "place": "",
-    "flag": "🇮🇱"
+    "flag": "🇮🇱 🇸🇩",
+    "also": [
+     "Sudan"
+    ]
    },
    "topic": "Society"
   },
   {
-   "id": "0963862e0f",
-   "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5",
+   "id": "cd23cccbf7",
+   "title": "US, Saudi push against Hezbollah threatens to tear Lebanon apart",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0VxTlJmV2JKRkd5aWxiVk5aM1RKZi1KQTRyMGFudEpZRVZLc0FZSUVxSC0xNXdieXI0QmFSYnA1anZpT3l4am8zaXY4R25ZT09KUTIxSUNYeHRIaEdNV2tSVnJnZmJucGFJU0RWQWJGYnJYMEs3cW9rb1lMUThKRGdMR1d0OXJJbnhzZDgzZHo0UGvSAZgBQVVfeXFMUGUzSlFMUmtldGI4ZXRfUzV4REFPVnF6Um1FQTZ5UG9ZQmtlS0xEZEV1NlNZSkNuSzRTWjlRQXByWjhmQnlXOWdKNFZlbEtuSHloUUdZYncyMDFycXhFMkNkS3JNLUNqTUNGTUhRNzZ3WnRIWk9Sb21vYlVqdExNdWtEZ1laMlBiMTBjaExGLUtJV0FTTjAyaHo?oc=5",
    "summary": "",
    "image": "",
-   "source": "Bloomberg.com",
+   "source": "The New Arab",
    "region": "IL",
-   "date": "2026-12-01T21:06:19+00:00",
+   "date": "2026-12-02T11:23:15+00:00",
    "coverage": 1,
    "location": {
-    "country": "Israel",
+    "country": "United States",
     "place": "",
-    "flag": "🇮🇱"
+    "flag": "🇺🇸 🇸🇦 🇱🇧",
+    "also": [
+     "Saudi Arabia",
+     "Lebanon"
+    ]
    },
-   "topic": "Tech"
+   "topic": "Society"
   },
   {
-   "id": "c63b0d570e",
-   "title": "Most Read Wikipedia Pages 2026: World Cup Takes Over, Donald Trump Slides, Elon Musk Drops Out",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbjIwQUhUbUE0SFdzaDVrYm4yT1p1Ty1NZW1GdTBmQnE2SGVGUU85TXhVSzVaMG9teHZOTFk3SEVhVG8tQmROZENyUEpzbk5zUkdDLUJGZGIzUVdvX01NQ0ZxekRGT0hpXzRQa3pKN2RXVFRaOVZpRHFLREk4UUxVWjF2Qk5TRi1sdEZkUTJKU1Nlbm1TcE92Q3RjcnRpanN0NFAwT3BiRS1uSFM0N3dlejhZRVktalBhc1pqR3h2WTNzVHMtZF9NWlAwb2NaT0pYZmd0bGFVbjZmOGRKMlJLcy1lOFM?oc=5",
+   "id": "5d7e571665",
+   "title": "Russian engineers helping Iran develop ICBMs to target US, report claims",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HZjVxbzFQTHhlcDUtdTFZNzlPWW9BRkVkbl92LWVYdGZqblBidzFFTzRxNi1KX2paajZQZlJNRjZyRy1SRWM2RFBta3F4NTVGcHZsT0JoVzlrNmlWRUc4M1dDc0I1OERrMFE?oc=5",
    "summary": "",
    "image": "",
-   "source": "Benzinga",
+   "source": "The Jerusalem Post",
    "region": "IL",
-   "date": "2026-12-01T20:51:02+00:00",
+   "date": "2026-12-02T10:41:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺 🇮🇷 🇺🇸",
+    "also": [
+     "Iran",
+     "United States"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d0952dc01d",
+   "title": "Gold Stabilises Above $3,600 as Strong US Employment Data Reinforces Fed Rate Hike Expectations",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdE1LUWRGSk5pd3NxcE1JWVJxOFhtemU1LTVobzZ5bUtUeHAzTTItVUtIVHY3cXlGMUx2SXZaZVl2T1FUa1hPUTBvZExfUGNrVTRsSkVVSTFXaW9tWGNGeFhfaGJkSzhEaTBxSTBsV1FsUVpacUhCVGV2YnZqS3NPbVB0ZldacHFOdEVfV0RxWTAwWnNhM2RMaTFULUxldw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Finance",
+   "region": "IL",
+   "date": "2026-12-02T10:16:59+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -140,14 +222,14 @@
    "topic": "Society"
   },
   {
-   "id": "048dc0b475",
-   "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMSUMxX25NVEc2VTA5dllzZW9jdTgxVkFfREdvQ21BakM5TU9HLWRkNW5vSGhwZi1DckpwdkNmSnZqMGF2T1IyMmpUSXJCOC14cDZqbkhKVW9QRERuTlRESktzcmtheXppcE40WDJHeW1nQms?oc=5",
+   "id": "7d3b07d234",
+   "title": "Guardian to release NAZA documentary globally for free on 7 December in more than 20 languages",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTzR0MmVONnRIazlaTXpJMzlHUWQ3RFc3ckQ0cW8xWmJPRjZyVEpuU3Zibk4wSzZkVVFfY3RrWkNiX2d0MmlxZHZMTTVSVFdXMERwTXlDTWVNd1dRUEZ3RTJiU0tpeGQzM3RXRTFaN3hYNW9Yd21UYklERUtJcTFDenFQZG1URDBod28ycHU5OVZoM1h2YmtTdEN2emRJbHZ5OVQ3bVkyVTZWOWpEaG15cWhjR1UwUlBLVEljOG15Q0pQWTMxLVhYQUpwTFRKazlDLU1MU19wUlpxVENNRUpkSFZ4Ym9rdw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Sci.News",
+   "source": "The Guardian",
    "region": "IL",
-   "date": "2026-12-01T20:33:21+00:00",
+   "date": "2026-12-02T10:13:13+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -157,14 +239,31 @@
    "topic": "Society"
   },
   {
-   "id": "116bc7f456",
-   "title": "Israel's Eisenkot nears government deal that could oust Netanyahu",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5",
+   "id": "d850cbf69f",
+   "title": "Preprints are surging: how will science deal with the deluge?",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44cXpIYkw3QWF0aUpkdWFuZUxsZ1hxWFhVb2NGMko1eWhpMEhHeEw1RDNQUnJNTTVqNXc5dFY3MFpCWjFVWjYwM2ZPRktFQUVTeFdEczAzMGdKSC1MMi00?oc=5",
    "summary": "",
    "image": "",
-   "source": "Reuters",
+   "source": "Nature",
    "region": "IL",
-   "date": "2026-12-01T20:18:30+00:00",
+   "date": "2026-12-02T10:08:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5d8f5911c6",
+   "title": "Eisenkot’s minority government is on its way, and Netanyahu won’t be able to bring it down",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUFIwbHQ3T1V4ZFZ6R0tWcC10WGhLMlVfd3RGQWE2eVpzcHZkYk9DaE12RWNMQmJhdDlXX3ZTTGZpb05VUlNpSlZvRjlrY25mZHpmdGhvc2FjMlRMdVV1dFhFVmo1MXBwV0kwVHNZSlpaSUJtX2hCZVFfdUNjbS0wbFZpMUFlVVdDajBWS3dnNlR3T1pkVE5JR0dHa3Zja0FWSTQxdmNmNm5fYWhfV2JVdHlveHdPMlVSTkHSAb8BQVVfeXFMTXJQU1dDMHljMTFXbnBkeWxud0VEOUVZaVdGUmdFTnpYLUpwVU5pNmpjSE5nRjBDTUpUZU1HNERuSkYyMmZVaTRzS0cwbmdRNnZDYVRmekpLN2NsTFZ1S3RVUEEta2ktTGZJOU02eUpNWEI4TnQtenFzczNyTy1sT3lqVmZyd0IydjJNQ3hPSG4zR2FCTWtGZzloMUMxQmRuOE9TOXZHNEwyNGZtNktNUzR4WXBWNEVZbS1xZGhaYWc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Times of Israel",
+   "region": "IL",
+   "date": "2026-12-02T10:07:13+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -174,75 +273,123 @@
    "topic": "Politics"
   },
   {
-   "id": "fa2bca39c1",
-   "title": "International Children's Film Festival presents world of filmmaking at Tel Aviv Cinematheque",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uNmdVcXRaYkJfNnZNQWdJeGpHOFN2T1FRWVhjSU0zNVl4YnpKakFLcFZpS0JZSUU5UjJmaUdQM0Nsb2s5NWt2TkVjR0s5TkJCVlExWTJlQjFDWnRYZTNTb2tqc00zaGc?oc=5",
+   "id": "2ddd6adbfa",
+   "title": "US billionaire investor Warren Buffett dies aged 96",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DeFFKaFROckVUd2tuYmZnd1lzb3N4VWtWZnRuSEpCWXJfb05OQ2NiUGdWUy1wcm9wcl9sWEdMQm10dHhXNVd0SHA2QVh4Tlg4bEhoa2hn?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Jerusalem Post",
+   "source": "BBC",
    "region": "IL",
-   "date": "2026-12-01T20:04:51+00:00",
+   "date": "2026-12-02T09:21:53+00:00",
    "coverage": 1,
    "location": {
-    "country": "Israel",
+    "country": "United States",
     "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "50358ef84d",
-   "title": "Israel to host international hip-hop, Afropop artists for UNITE concert",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hZlU0UkZ2a0UtSUZsVGx4X2VibUF5Y3NPbmIxbV9SV2YyN1l1RzBJb2N5QnQzS216bkpyTkpCWFk0SkF1MGM5NjVXMFBrWE1GMXVYSmpfRXZhZXhLeU1kOURKcXpjQ2s?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Jerusalem Post",
-   "region": "IL",
-   "date": "2026-12-01T19:52:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "4bc3b0c235",
-   "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdzEteXptWk9mRzZaTWY3UE8zeHl5Y1ZVLUdEQXhOZ214QTRJOVZjS3g2dm5wN0tsdEZjdGI4WW5ZNXpzbUFRbnpROTVjUEpmdzVrQkFLZ1YwSDF6MmExaVRmaldzUmpzNnVnNnRuRjJSVDFQTjhhblFKbERrUE5pYWZ4U2IwQzdmWkJsdHFDaUFNRUo1VlUwZE1pa0VWa3NUNG9aUnk1RlhWdDB3RDNmenRCbGVzYjRzU1M2MUE0LUNSQUZSQWc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Formula 1",
-   "region": "IL",
-   "date": "2026-12-01T19:40:22+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Qatar",
-    "place": "",
-    "flag": "🇶🇦"
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
   {
-   "id": "b56667bb02",
-   "title": "Israeli settler attacks on West Bank churches draw global outrage",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVk0QUg5bWxnMmt0VWdyT1NnSUhCb3hHWXFHU1dDQVNIUTdoNjdDSXRsM28wZXF2aXUyajF3dUoyc3djY2cxQ2xrY3J1ODdEbk9valJYS1F3QWs5cWNCNVlOX0NiTjFobUtGanRRUmJyQ0VEeHZ4UklLYkxSQlU2cmFaVFRSeXhFZjczdVlGUkw5V2F3Yk9ScjM4UGlMdzd0WF9XdWdubjl2WnROZ0NheNIBtgFBVV95cUxNZWZTQUNLeXRUWHpBaTZDcjhEQ1M4bDc1bnNYSFU3bHliNVFqRGdpTXZoSzlBa0w5RVRrZ2VEMExLZmNqSzBsZkg0V0tRczZncXpza2dzanZicnRaTktXSFZZVl9saGVkUXlfUW41TzhnazJ0VWU5Z0xRcjlYNUdJYjBoSXh3cjc3Ym9EcGc1ZkpxQ0hETTZvdjkxMWVEeGFVczAwZFAyX3VHV1NrWnkzdXRyTF80QQ?oc=5",
+   "id": "69d21c3748",
+   "title": "The 50 best films of 2026",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrc01UTGtXSVU3ZzU2UGQ3MUhnTDlBelZpOUR4Y1diSTNhUTR6ZU9pemozMENMMUVJSG5tOHJEN3ZNd08wZHVtOHFVZlJVaklsMWRKUWIzQ09vVGdGRmZhY1pzRU41c2dHZ3NQdWVCakM?oc=5",
    "summary": "",
    "image": "",
-   "source": "Al Jazeera",
+   "source": "BFI",
    "region": "IL",
-   "date": "2026-12-01T19:18:20+00:00",
+   "date": "2026-12-02T09:09:31+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
     "place": "",
-    "flag": "🇮🇱 🇵🇸",
-    "also": [
-     "Palestine"
-    ]
+    "flag": "🇮🇱"
    },
-   "topic": "Business"
+   "topic": "Entertainment"
+  },
+  {
+   "id": "ae7f40b19f",
+   "title": "Arab parties set no conditions for Eisenkot, split on backing him or abstaining",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNOXhfb0hPdHVHMV9DWGVXdGgxNERzYTdwVzRyV0pZUDJta2wyNDNWTmgwMy1hMDdmWWc3X0hpbXpRd2dFSUxTcVJsTkpadjA4dTVnVG5WWTRaRF9BT2tUN0tRb0Zad0FaMG93TUo0OHpUNWlodDNzVGszdTdKc0dqYnM5X0JiUDFseE41Yk42azRhaEY0S3NUU08xVFRId3REVUJsQmstdk51bXFjaW1jS1pONW5MYzU0NGl4ZnNzbVpWb21GcUZRM1JVWVppX1NuemZ6Zkd1bWRCeXN3OXNfUDlLMXM2Q1FsTFhkdnQzcGtsSWRMbkJ6NGQ3OG9sYkpJWlpxcW5pTDVxbnZSSWVFX3ZBbVo5ZkdLYjBWQ2RKODY3TjlmRTkw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Haaretz",
+   "region": "IL",
+   "date": "2026-12-02T08:30:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "eb535e2fc7",
+   "title": "3 Massive Reasons To Watch The Inner Circle 41 On December 4",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjJDSndVdFoxbzVvR1FNNHNPNGJaRXA1ZWJYRkRyOUlOY01Tdll5aXc1bzlNeWNBQ0JTeUV1UjdQa0pvaUItcm9zdTNCRlN5MnZjeFdndWhqMlhZakJ5V09ITm5IamJpT1V1ZV9yUHdnbm1SN2h0OTBadGpocWp4ZGlBb3UxWmpjckE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "IL",
+   "date": "2026-12-02T07:04:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "28fc2215b1",
+   "title": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOdUYxclFLWjR4dmVUOXp0ZUpsQlJmTjdXTl9MdVFJMlJrWEotUkhPNDY3Y3M5TmhVLXJ0QlROVFBkNGtfVlRLekstVUhMbTU5V3llaElkQVlPTmVHZU93c3RFVXl4LXNNRlNEeDZvTnB0Z21tRmtrbWZURlTSAYIBQVVfeXFMT0E0OGJJTzBmakZhbVAwSnVQQWJCQm5XZWRPQTRsMkV6bUZ5c1JET0lMc19qOTVHOUtqZmE4eFh3ZGVyN1RUdFdnRHdhbzJvVlZVMF9MNENwMC04RG12eTBrWHhOWXBjX1RKT3AtUS16NDhDcEFhT3ptdVZkVHVlV0ZBQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNBC",
+   "region": "IL",
+   "date": "2026-12-02T04:38:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0e50544e40",
+   "title": "Nasa shares photo of ‘Golden Himalayas’ taken by iPhone 17 Pro Max",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40a0VqTjlCeEpfMjB1b1BqcGlUOWQ5VmpZVXFDSjZNa2VIMXBUd1pXYlZZbVMyLVNVRnFqNF9pbERjTHVSdHRkUUp6Q29QR1duRkpv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "شبكة تواصل الإخبارية",
+   "region": "IL",
+   "date": "2026-12-02T02:33:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "2a61602273",
+   "title": "Who is Chuck Schumer, US Senate majority leader?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Al Jazeera",
+   "region": "IL",
+   "date": "2026-12-01T21:20:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
   },
   {
    "id": "b1c40b49b3",
@@ -260,26 +407,6 @@
     "flag": "🇮🇱"
    },
    "topic": "Society"
-  },
-  {
-   "id": "edd69ac90b",
-   "title": "Israel braces for heavy rain as floods threaten Gaza's tent camps",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ3pBNE1YcTdvMEU5SndwNWZsRU9nbWNyQnZGX0NaUU5pRnhxMmRlZ09yT1dmSF9rV29HMTl4Ni1MWXl0MVQycUF1dTRVdVcwQndEaUV2ejRSRHBfdllhVUg4MDZoWWRiaE9oNFlROHpIVm1DaXZnQjV6cW5fWUw2Z21KQm1hVUg0SWd5cV9BSUNxdmFWNzNlYnltZWYzNzhrcGNOQ21BWW9wM0Q5OWpPV1NXblZWSzd1Z3dRV25VZWhtQU8teVVYWUtvYUUtdUc2QmZwTktmYmdtVDNZLXd6SXFxQ0VZeVNaQlZuODI1a0RtWVc3QWFkYThtbDI?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Haaretz",
-   "region": "IL",
-   "date": "2026-12-01T18:55:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱 🇵🇸",
-    "also": [
-     "Palestine"
-    ]
-   },
-   "topic": "Weather"
   },
   {
    "id": "da52b1d98f",
@@ -302,69 +429,14 @@
    "topic": "Society"
   },
   {
-   "id": "23255f7f9c",
-   "title": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW9kRTR1RzZIUS1oOVJrNnJGcXVab25xSHNodWg0NkRnajJrUk9YdkRRUXdENG5FaFlLQlk4bGtOREhGRFpULXV1TlRQYnpNRVU0VU5td3J1dW1RN3JRUVVIOExfVXNKTGFtdThIUkFFNDNNODNEM1FNdVYta05yZTdOekJiaFFqSHZSeE1KT0FDTXZYRkRJZGp5RHN6RjhQN1U0WXNsa0FjeGtkNGRIbjVLUWhyR3pRbklsSC00Z0hZTll2UnVpbGNSSdIB0AFBVV95cUxQcTFrY2tHRWdtSy1aeXVydmhjRnpsaGR5ZnYyU3pWbkhrU1c5Y2hEQ3lxTWZJMjRlTGxYeFczVUZWblltR01Gcm9EZWZYMEstLUtPMmFEd1lleFJrc19MUU1QZDBNMjBVN1Rkd3dJNDE2UUZ1SVVWVy1pZkZaMHl6b2hzeHRxR1FjeTFPMHlPeEsxOHNYd1VzSWZWd0wzSU1FSW56cUx4S2JnV2pPOW1pQUhEZ2w0ZFRYSGxhdGYtNE9MMTRDcVltNDNNVFBCVjRR?oc=5",
+   "id": "9358ff279d",
+   "title": "Amid uproar, Israel to give NIS 1m to repair Taybeh church damaged by settler attack",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEFRY1haTWduQXY2bkVUTmpGamlHUzcwZ1M0ejZEcGpFZ05qVnNtME03LWxtbDlkMEJuVzA0TUYyb1FjR214bl9GbWVUN0oySnFlQnRLVmN0MkxFVnlBb0JDeE5vZ0dnWHFLNDI0SjBkLUZELURwMzR1UzFQaEN5ckVjVDh1djdzYzlxSVQyVXRKN2FBMlFXTXBYQkhnYUFrRU1hY0VER3hUd1ZhU3B6bzI2aGTSAboBQVVfeXFMTUhUOG5SYzJxdTJEY3ozaEQ1UDhuUWc2NmcyOVFPWEhUdW1rR2JSZkRDWkVrNzhiUEV1U3NIMzRNTEltbnhWWnd1bkZldEw4TUNMX2ZxRzZZM3dNS1JhM2lIa3BfRXNsemMxRHU5MUV0QlJzTHFiekJ6cF9fQnlkSkVkSjg5bHBSamRFX2NkWnVsbG5IdjFudjlya1lfMVJYOU16ZDlhZzhRN0RXLURzVm9ZajVzM19MTHlB?oc=5",
    "summary": "",
    "image": "",
-   "source": "PBS",
+   "source": "The Times of Israel",
    "region": "IL",
-   "date": "2026-12-01T17:32:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱 🇮🇷 🇺🇸",
-    "also": [
-     "Iran",
-     "United States"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9459b9afd9",
-   "title": "Chuck Schumer promises ‘economic populism’ agenda as US Senate leader",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3plTkhwaklBS0dlZDJDVWNkbU5iQ0ZMZ043VWVwR3V6cktCMXJPd3VxRXprMUlxazBGMUp3Q0diYnlJQnZnSVVLdGxSUnVxLTFsXzJubTRNZzZFdEVJaDE0UE1fSEdUeVBtZjZDLVEzb2owMmxleDAtdDYzaVR4bEhFTnE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Financial Times",
-   "region": "IL",
-   "date": "2026-12-01T16:27:30+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a1829177ca",
-   "title": "What Andy Burnham Can Learn From Spain’s Elections",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelN6YW5LU00ySDFoOEROY0djWm9jRnVucmp4UFVhMnlRakV6NjlKTkpKVTluOUVyVC1uc1NPeXRkdW9SSlpXM29MVTFWSDJoemh1dlFPa0EzOGdaMTVON3BnakY3ZEJvRDFGdEY2azhBMjVVa256QTZSS3FWb3RCb3JLX3pjRGZURXlKRTItQ3h6alhLWVpJUkpwQTRBRVhzTDQ3ZFJNOA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Bloomberg.com",
-   "region": "IL",
-   "date": "2026-12-01T15:56:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Spain",
-    "place": "",
-    "flag": "🇪🇸"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "0a98e98408",
-   "title": "Galaxies collide in a heart-shaped meet cute photo of the day for Dec. 1, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY3g0Y2xHVTZ5QUZkcW9PeWFSaHVQLTU0eGoxeGNBRDhWdkY0STBaNi1IazhjQkc2VTFYdXFYTF9xVXcxQ1ZSQVhMeVdDSXNlOUxCbU9wWVYxZ0UzMkFzVXZ0T0VuMDFCVGRERnVac0dZNzNGd3RaTjBDN3BJMmpQcXUzbm9VSU1NSmpLRDNuQ3UyLTU1SXZ6NENhYjZ3ZGd1YVZfZ21WRUc1RjJ2ZlFPZlJWbjhyWUpHcWs5c3dGbng?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Space",
-   "region": "IL",
-   "date": "2026-12-01T15:00:00+00:00",
+   "date": "2026-12-01T17:26:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -374,55 +446,21 @@
    "topic": "Society"
   },
   {
-   "id": "9e4cf7f5b4",
-   "title": "Rodrigo Duterte's defence dismiss death squad accusations as 'folklore' at ex-Philippine president's murder trial",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10OVVIcUs4bFVBYjRNb2xhTmsyejAtNS1SYWNqUXlBQ042b3BfSWxZcU9BMkk1RlhjSldBNll1NkRfYmp2ajFDb3lJNTJ3TW43WElUZ2I1ZHN6VHM?oc=5",
+   "id": "a1e8c69c0e",
+   "title": "Natural Gas Price Forecast: Warmer Weather Threatens the Rally",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2Vfc2hqMUgwc2VybjJwTnEzRkc1b0U4SEhoWmhPbC1SSVZTVkFzZmR4NEpIa1k4SFZ3ajVnYmZ1Z1UyUmk5VTBoRHZTRF9RSHlrcW02RXRRTVVjcmFjZlp0SV9Hb0xyajA0TzVZX3FGenM3Y0VHWTNSNzVVZDVTM081YkpoS1JjSEpXOHNyQzBVVE1ZZEFzdHZPeGU1MU51ZjFTZzZyYk1BV1IwMFlKNzNn?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
+   "source": "FXEmpire",
    "region": "IL",
-   "date": "2026-12-01T14:11:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Philippines",
-    "place": "",
-    "flag": "🇵🇭"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "6cda445d21",
-   "title": "Eon Raises $250 Million at $7 Billion Valuation as AI Agent Risk Fuels Data Protection Demand",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yU1prZEttSTdvV3A5MTRGMVI0ZFlfWDdhTEp2UTJQVnFPeTVhWDVZYi01SWdUX0lPbElhYXh5QTVuVTk1a3FsMWJqLUdYcG5XdjVfUE5PRDhVZnJqRjg0ZUFPaFhfbHpmSDBRTkoteW9heko0Z2c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BigGo Finance",
-   "region": "IL",
-   "date": "2026-12-01T14:05:00+00:00",
+   "date": "2026-12-01T14:38:10+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
     "place": "",
     "flag": "🇮🇱"
    },
-   "topic": "Tech"
-  },
-  {
-   "id": "b5f1e9ec80",
-   "title": "Israeli series Fauda reportedly to receive movie after final season success",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONkdLa2ZQSGJhZFU4WGZELUMtME96VE5aOXIybWRjWVlBWFo2VnVzU3lnLTdwTmplQ2dEamJoWnpVR3d1clRNMjlCU25IZXlrLVlYZmUyUzlVQmlNNmd5S1kzUWJZS3c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Jerusalem Post",
-   "region": "IL",
-   "date": "2026-12-01T14:04:08+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Entertainment"
+   "topic": "Weather"
   },
   {
    "id": "20291d8073",
@@ -442,14 +480,31 @@
    "topic": "Society"
   },
   {
-   "id": "0eab985cb3",
-   "title": "IDF's Yahalom commando unit expands female combat integration following successful pilot",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzNllYWlhhWkc2eDJMZURSZlBleVpfZEMxSHhxd0d2ZTk0TEtVLVViZDF4cUctWVZ2d0VTa09abWQ5bWhYUUlibVlXSEVUa0hGSjlqZnE2VXZSa1RyYWxCN2pxM2FpX2V4RGMydjJ3?oc=5",
+   "id": "a93dc45451",
+   "title": "Marchand powers to world gold as records tumble in Beijing pool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtPMmZMemFsLVVqeVVIVnZ6SXlndEU3RGxUZTMxUjI0ekRfS1pyV0NMUkxfWkptWGlrMFNoT3FYc3VYZkJXakNtcEtnTHROX1E2dFNLN3A2Wi12N1pmckdWWFUycDVHZXo4STZLeHpnX0l1WG85bEdCVnNmOXhjYlVDTmo5ODUyZjZVRFZITjF2RmJSc0gtMWhvWFJvcU05U0VfMnE1dG9JbmxKd3Zz?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Jerusalem Post",
+   "source": "France 24",
    "region": "IL",
-   "date": "2026-12-01T10:18:11+00:00",
+   "date": "2026-12-01T12:33:21+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "China",
+    "place": "",
+    "flag": "🇨🇳"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "4643caf515",
+   "title": "Wikipedia Reveals the 25 Top Articles Everyone Was Searching for in 2026",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1VfUkhaMXJYaXAxZlhIVVZzUzVTaG9fNXBTZUg5NW5maUxwRFJhOU5laWxmV3NINEhUSFROT3dHcUpqTmZ0WktEbkdyZVZTZm8ybmV1Z01FeUVpZzdBZ2pEenhHSUhjeG5kUUlZZGxKeG53ZmlYLV9MeUNIbDhhamhsRzlheV9jbHBCOFJvc1pFempQWjh0TE1kRVdqTU9kQm9hVzVqYlNNdnBaMUFoV0ptM1BQWXpWRmg3NnVn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo",
+   "region": "IL",
+   "date": "2026-12-01T12:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -476,31 +531,14 @@
    "topic": "Tech"
   },
   {
-   "id": "ac9a40dbdd",
-   "title": "Knesset advances bills repealing legislation weakening AG and politicizing judicial selection",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHdtTzVQWU9weFBvSllBRnc5ekNzMDVtOHFYVWN1STFGSEZTM001NkVJRlE1STh0ekRUbUVZbVRYbTM5bWRiQkZYZy1COFN1NGcyalkya2p4cTc2UGFFZjdLLUZWcHREelhsWi1qMk56cnRLOWl3TnY4Yzh6bWMySWY0MGpISHlPaFdRVWp3bXBOY1BHNXVQME1GSXg3dXZDOF9GR2R2WF9Ub3Z6WlZzTS1Rc2s5UjRnVnU3SNIBwgFBVV95cUxOalo0QmJUNzQteEZFSEhoUmpycHFDQzU4VlNKS0VudjZvZ0ZRWVlIZjJPcGo3OEVNTTVIVUtnNXV2VXB1TjRLeUlrenNRNXI2WkJobE1GWmgxTmFKcWVBcmNVX3AyNnVJaEhnVy1xSUViSWlEMEpvMzZ6Q3dqM0xpckJNdWN0MElQOXZIOHcxWUo4UDMtTlZSTVhuMkpBX25lMENVNnZhdDNsU2lrYUJMQ3ZTaGU4XzM1S3IyOEZ3aGhNUQ?oc=5",
+   "id": "78b7871cbe",
+   "title": "Hubble Spots Milky Way Twin with Classic Galactic Bar: NGC 4394",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHhLQjVUWW9fOEFPSVpLRi1IaUthd0RtbWxGbEttR0U4MGpmLWY0OW5valR1amxLbXNIWU4wWWZxV3hRN3k1S0d2cTRHd2VDcWRWUTZFbjUyLTRRQnVuQ1ZBZE5TZEJhM1JjRU8xWjlmczFmZDZhOTVacWZGU1l2QTBRc25QU1l2b2xWQlNTaVc5eHFXUlpJTg?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Times of Israel",
+   "source": "Sci.News",
    "region": "IL",
-   "date": "2026-12-01T04:54:46+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e5914e7422",
-   "title": "Man accused of intentionally causing deadly Virginia head-on crash faces trial",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2JnU2hJcXRwbFBjWURrTWFiaWlOMHp1dGc4MzJVRU82alozYnhMSXE3WTJvV0dNeXhmdlVsQ2JndGhzMWYwdHRuamNrVnFNWVk0VUpCU2NudGJ1Y2Ftby1lYVV1eW9NVEJGejFJT3hOWkQ1dzRoUzRvRmt3ZFFGTHpvanpaa3BlWVNfR21fQ21LUXBkMkFJbUFjUy1CazZuRzg3ZUIySTZBa3N0WVdyRi1KYWEzSHhyQXRrTTROd2lwMkZoeU44Y1RobEtfQjE4RW9j0gHbAUFVX3lxTE53T2t3Q3hUeGhxRWtoaWRzTlRaeDVfS3d6blAzaFZoUXJySjVJd0tSQWt4LVdqal9iSDc4MFpfQVRQOFROM01vSEdhaHhRRWhIdFdPdHFmYmtvbWotbVFWMm81VlpYR0tHLVhGRTZmZU5PSmlleVRfOVlYTGlDb1pPWjV1TEp5YUJuVXZDUnF6VnJkWG8zUkt2SzMzOTRCc2hnTXpCSkY3QjFiM242ZnRfV1NNWGRDaC1VNUVWeWRzWDBlZ0hfMGRPOF8xZU5SNnRhR0FoTm82SThIYw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NBC4 Washington",
-   "region": "IL",
-   "date": "2026-11-30T23:16:43+00:00",
+   "date": "2026-11-30T23:48:27+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -530,23 +568,6 @@
    "topic": "Society"
   },
   {
-   "id": "f6a67de15a",
-   "title": "Warmer US Weather Forecasts Push Nat-Gas Prices Lower",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUNEZ00yek81Yl9BTnFEM2lMYTJjZ0x6YmpyRmxpeFMxUTNzaVpPN0pHOGh4TkhIZ09pYlhpODR4TUxuOVJtb2lBZjg3ZEg4QWs5V2FpX091emVsOHF1WEVYcWhtNHVRYm5pSHpCWUZVczk5ZUNwVjRBU1BSY2k1ZXlGR245aDc1Zk1yMEtNZVgxbWN0cHJUYjR1R3F5azczOFBSdA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo Finance",
-   "region": "IL",
-   "date": "2026-11-30T20:12:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Weather"
-  },
-  {
    "id": "3eae0c83aa",
    "title": "Out-Of-This-World Experiences To Gift Astronomy Enthusiasts This Year",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmpXczZJVXo2RnpIVG5NUEQ4WDU4dzBpaUlrWUR6WG1vaTJDVWZMa0loNmdfd0RUa1dreVltODBPNDlLaHFiX3hQcnBYdnNpRnpCMENuOXBnQ2duVmRzS1hwSjg3RkVfcW9SbmhUTUEwUUpxZjVOQjhzZV9rY2xINUxaekp5N2NxbFNJdC1rYkdfNFJPZlpuZ19iZi1ROUJIQ0FXbXVJUTdJN2U0bXp6cmVia0JtNDdqUmFNVE5B?oc=5",
@@ -564,14 +585,14 @@
    "topic": "Society"
   },
   {
-   "id": "d9ca176340",
-   "title": "They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjJ1T1pBdWZGOGdVYXJiVk9ELURkNjB2ZmdXYnBtdXVlOWJmOWhqYjFQa2NUQlFSNzYwQXlkbW5uaDVZSmMzWHR2UzJkMjdkMzVDVHdfNG9IaU5FN0psdVo1OHhJQ3R2aUdBbjc3aHNUTEJnaDNYajdNUDFZUGx6WHZ3?oc=5",
+   "id": "f9299d8a8c",
+   "title": "How to watch Top Guns: Inside The RAF season 3 for FREE",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTngwTVZPd3k0aWFWZTVVZ3ppU2lOWVQzNGRUamtnX0N6dHVXN2tpQkJUUUdqXzJ0cHIxUmplRzVmcTNFUmpzbzZiY1cxcE1qY2pxWVIwcXJQNkktRGtHcUR3RlFfNmFxbzZkQnRVOHN3Vm1zU2g0eEZqYVRWb29NSkNocW9YbkoyeURsOXNlYnM3Zw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Medical Xpress",
+   "source": "Yahoo",
    "region": "IL",
-   "date": "2026-11-30T18:40:01+00:00",
+   "date": "2026-11-30T17:51:42+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
@@ -581,48 +602,14 @@
    "topic": "Society"
   },
   {
-   "id": "34f9cb8e8a",
-   "title": "Remarks by USG DiCarlo to the Security Council on the Middle East [as delivered]",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVW94aGtBTTVQT1hhRGZBYXpvMjhUOGxxdmxzZXQ1Q2FFeW5ZU0ZoN3dkV0xRaHVpcDVnR01mZmdVaERoUkVwcjJMelI2T1kwWTFpeVVTcDRFblF0M3dkSS1XS3pSYlBUSVltcWFndFhZNml4SGlGZm15Mk9VN0pqSW1YWE4wNXUwRHdyZ01vRXM0TGxWYWgybjdtNkRMUzhmMUUtMHlva1lCYXJ5QnlTYl9JOG5XZw?oc=5",
+   "id": "d82cdc6379",
+   "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2dOZ015d1hEdldLcmt3dEQ0MzZPRFM0RHVGbUtmV0lrM0RpbFZUYUZPTGwxRF92R3lIeVJSd0ZnOGtwREhaeV9QTWFKZE9ySUNadUFvRlNtRjJSZkZwMXFiWTBLcnpsOWZpZ0ZpZmlnUlg2RjZKNll2NG05ZVhId1RZbzRpM0dQa3ZYQmh1ZGZjeHEwTlhJVXo4aTFNUWM1a2N6RmtJdWRWUm9rVExrM3pEdmVhN2g3bG9j?oc=5",
    "summary": "",
    "image": "",
-   "source": "DPPA",
+   "source": "Space",
    "region": "IL",
-   "date": "2026-11-30T15:35:32+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4ca2e40f24",
-   "title": "Is it morally acceptable to commit crimes in GTA 6? A rabbi weighs in",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RWF9iVm5yQlhJbEdYTHRUSWJWblhjaF9INTdiM0hna1RIRGFoaEg5b29qUE5TVXFjblpwMjlBdmY1OEw5Sk16eGhQVnNkNXFsRnZsR1VReEhzYnhYNHM5bU1JX01fMjg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ynetnews",
-   "region": "IL",
-   "date": "2026-11-30T15:13:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "55dc9ad1b9",
-   "title": "What’s in the Pipeline for Chronic Pain?",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkJBLWswcjNQN0tBTnhuUDJ6czk4cEVlamhkM3FMeGk1eVVuTEp5cjhkRUN3RTA2U24yZzUwTE5WUnpOUWkwd3EwM3NrMk5yZ3VlUGxRSmdSR3JGRjc4b0E2cmo2OHl5UlRvQ01HZ095czZpUm9xaWV5eUpCT3g0UEZTVQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Medscape",
-   "region": "IL",
-   "date": "2026-11-30T07:40:05+00:00",
+   "date": "2026-11-30T17:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
