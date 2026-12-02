@@ -1,47 +1,37 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 21/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 92 stories
+OK   Ada Derana: 85 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 29 stories
-OK   Daily Mirror: 100 stories
+OK   EconomyNext: 36 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 39 stories
-OK   Daily News: 84 stories
-OK   Sunday Times: 7 stories
+OK   Newsfirst: 29 stories
+OK   Daily News: 88 stories
+OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 7 stories
 OK   Google Top Stories World: 55 stories
-OK   BBC World: 25 stories
+OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 95 stories
+OK   AP News: 96 stories
 
-Biggest stories right now: US billionaire investing magnate Warren Buffe (11 outlets) | Warren Buffett, US investor who built Berkshi (8 outlets) | UN says Israel and Hezbollah may have committ (7 outlets) | Sir Michael Caine, British Film Legend, Dies  (7 outlets) | North Korea's Kim Jong Un arrives in China fo (7 outlets)
+Biggest stories right now: US billionaire investor Warren Buffett dies a (11 outlets) | North Korea and China pledged closer ties in  (8 outlets) | UN says Israel and Hezbollah may have committ (7 outlets) | Sir Michael Caine, British Film Legend, Dies  (7 outlets) | US House passes landmark energy permitting bi (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [2 outlets]: Heavy rain advisory issued as up to 100mm rainfall expected in Norther
-    important (also on Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: AI did not reply with JSON: ''
+* Newswire [1 outlets]: Gem businessman found dead in Belihuloya hotel
+    important (serious news) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -50,22 +40,31 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: Details array includes unsupported claims: investigation ongoing, no further details made public, case handled by Samanalawewa Police; Blurb claims 'police investigating suspicious circumstances' not 
+    attempt 2 rejected: Spoken field includes claim 'No further information about the investigation or next steps is provided in the report' which is not stated in the article.; Subject field claims 'Society' which is not me
     -> no cards; posting with the site's own summary
-* Daily Mirror [1 outlets]: Insulting the war victory is an insult to the motherland: Mahinda Raja
-    important (serious news) - researching
+* Ada Derana [2 outlets]: Man arrested for allegedly obtaining passport through forged documents
+    important (also on Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: Man arrested with over 3 kg of Kush narcotics in Kotahena
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: details[1] adds 'into the seized drugs' and 'Further investigations are continuing,' which are not explicitly stated in the article; spoken adds 'now' and 'into the drugs,' which are not in the articl
-    cards OK (attempt 2, written by openrouter)
-* Ada Derana [3 outlets]: Parents sue Google to bar Gemini AI tools from classrooms
-    no AI summary: saving the rest of today for important news
-* Hiru News [2 outlets]: Sri Lanka records all-time high November tourist arrivals
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: spoken: adds "Sri Lanka's" — the country is never named in the article; spoken: final sentence "The investigation remains active as authorities review the forged documentation" is not in the article; 
+    -> no cards; posting with the site's own summary
+* Ada Derana [3 outlets]: Heavy rain advisory issued as up to 100mm rainfall expected in Norther
     no AI summary: saving the rest of today for important news
 * Newswire [3 outlets]: IMF Executive Board to consider Sri Lanka’s seventh review today
     no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: World Buddhist Sangha Council adopts four resolutions on Buddhism and 
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: Excise Department surpasses 2026 revenue target one month ahead of sch
+    no AI summary: saving the rest of today for important news
+* BBC World [5 outlets]: China tested a new space-based weapon, Pentagon says
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Papua New Guinea rejects Bougainville’s bid for independence
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 5 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
