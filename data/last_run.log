@@ -1,10 +1,10 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 79 stories
+OK   Ada Derana: 84 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 28 stories
+OK   EconomyNext: 27 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 28 stories
@@ -15,60 +15,23 @@ OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 7 stories
-OK   Google Top Stories World: 59 stories
-OK   BBC World: 24 stories
+OK   Google Top Stories World: 63 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 98 stories
 
-Biggest stories right now: China's Xi vows 'firm support' to Kim on firs (9 outlets) | Kim Jong-un's Train Reaches Beijing For His F (8 outlets) | UN says Israel and Hezbollah may have committ (7 outlets) | Construction Begins on 38.5km Kurunegala–Gale (6 outlets) | Australia Imposes US$1,000 Onshore Visa Fee (6 outlets)
+Biggest stories right now: China's Xi vows 'firm support' to Kim on firs (9 outlets) | Kim Jong-un's Train Reaches Beijing For His F (8 outlets) | UN says Israel and Hezbollah may have committ (7 outlets) | Warren Buffett, famed investor and philanthro (6 outlets) | Ford to end car production in Germany after n (6 outlets)
 
-6 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* WSJ [1 outlets]: Stock Market Today: Nasdaq Ticks Higher at Open as Markets Continue to
+* The Island [1 outlets]: UN up to old tricks again: OHCHR bombshell statement coincides with P’
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* NBC News [4 outlets]: Dispute over plane seized by Alaska for illicit beer shipment lands at
-    important (also on AP News, Al Jazeera, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    -> no cards; posting with the site's own summary
-* Axios [2 outlets]: House Democrats face 11th-hour standoff on energy permitting before ta
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Fox News [2 outlets]: John Wayne Airport to be renamed after Orange County board vote
-    important (also on The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: the number 40 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -77,65 +40,25 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 2 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: Trump hails talks with Eisenkot as Israeli opposition leader closes in
-    important (also on AP News, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* Al Jazeera [3 outlets]: Protests erupt in Beirut over Hezbollah explosives case
-    important (also on AP News, Ynetnews) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    attempt 1 failed: AI did not reply with JSON: ''
+    cards OK (attempt 2, written by openrouter)
+* CNBC [6 outlets]: Warren Buffett, the billionaire sage of investing, dies at age 96
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: 63 die from electrocution in Sri Lanka in first 10 months of 2026
+    no AI summary: saving the rest of today for important news
+* EconomyNext [3 outlets]: Sri Lanka cabinet approves $100mn ADB loan, $2.5mn grant for agricultu
+    no AI summary: saving the rest of today for important news
+* The Washington Post [4 outlets]: Supreme Court wrestles with arguments over seizure of Alaska pilot’s a
+    no AI summary: saving the rest of today for important news
+* The Guardian [3 outlets]: Young people furious after Democrats pick Schumer as majority leader: 
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Mass trial of El Salvador ‘gang members’
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 2
-  photos: 7 too small to look sharp, using the clean cover
+  photos: looked up 24, found 4
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
-
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 90 story pages for Google)
-
-Countries: IN 36, PK 37, BD 38, US 38, GB 37, IE 36, CA 38, AU 38, NZ 33, SG 37, MY 37, PH 38, AE 38, IL 38, NG 38, KE 36, ZA 35, GH 34, FR 34, DE 34, JP 8, IT 33, ES 34, BR 33
+  Fact Base: 9 facts and 0 people saved
+  meaning check: 15 stories judged by openrouter:openrouter/free
