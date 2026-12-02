@@ -1,50 +1,34 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 71 stories
+OK   Ada Derana: 64 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 29 stories
-OK   Daily Mirror: 99 stories
+OK   EconomyNext: 28 stories
+OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 23 stories
 OK   Daily News: 92 stories
-OK   Sunday Times: 3 stories
+OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 9 stories
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
-OK   BBC World: 32 stories
+OK   Google Warnings LK: 10 stories
+OK   Google Top Stories World: 55 stories
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: VIDEO: Warren Buffett dies at 96 (11 outlets) | Sir Michael Caine, British Film Legend, Dies  (7 outlets) | North Korea and China pledged closer ties in  (6 outlets) | Watch: How Warren Buffett became a billionair (6 outlets) | US supreme court hears challenge to assault w (5 outlets)
+Biggest stories right now: VIDEO: Warren Buffett dies at 96 (10 outlets) | North Korea and China pledged closer ties in  (6 outlets) | Watch: How Warren Buffett became a billionair (6 outlets) | Thai appeals court upholds former PM Thaksin' (5 outlets) | China tested a new space-based weapon, Pentag (5 outlets)
 
-7 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: CCTV footage released of attack on Kaduwela Mayor
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 1, written by openrouter)
 * NBC News [1 outlets]: Ohio county finds hundreds of missing ballots that appear to change an
     important (serious news) - researching
     news search: 0 results, 0 about this story
@@ -59,16 +43,6 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: Card calls it a 'first commercial circular-cage fish farm' and says it harvested, but article says 'first commercial circular-cage fish farming pilot project' and 'second harvest'.; Card says 'upcomin
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
     gemini failed (AI error 503: {
   "error": {
     "code": 503,
@@ -77,13 +51,96 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 2 rejected: The blurb states the pilot 'harvests 2.5 tonnes', but the article says 'nearly 2.5 tonnes'; dropping 'nearly' slightly changes the yield claim (the spoken and key_facts entries correctly keep 'nearly'
-    -> no cards; posting with the site's own summary
+    cards OK (attempt 1, written by openrouter)
 * Newswire [3 outlets]: Sri Lankan marine biologist Asha de Vos named among 2026 UN Champions 
-    no AI summary: saving the rest of today for important news
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 rejected: the number 3 is not in the article
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 2 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
 * Daily News [3 outlets]: Kapila Perera approved as Sri Lanka’s new ambassador to China
     no AI summary: saving the rest of today for important news
-* BBC World [3 outlets]: Ugandan music legend Jose Chameleone dies aged 47
+* BBC World [3 outlets]: German embassy in Kyiv damaged as eight killed in Russian drone attack
     no AI summary: saving the rest of today for important news
-* The Guardian [2 outlets]: Supreme court hears oral arguments in key assault weapons case – US po
+* Al Jazeera [3 outlets]: White House: Lutnick to testify at ‘rescheduled’ US Senate panel heari
     no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 7 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini:gemini-2.5-flash not available (AI error 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/)
+  headline translation failed (no AI available for writers (last error: AI error 404: {
+  "error": {
+    "code")
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code")
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code")
+  Fact Base: 9 facts and 1 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check failed (no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code)
+
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 92 story pages for Google)
+
+Countries: IN 38, PK 36, BD 38, US 38, GB 37, IE 37, CA 37, AU 38, NZ 36, SG 36, MY 37, PH 37, AE 0 (FAIL), IL 36, NG 35, KE 38, ZA 35, GH 34, FR 33, DE 33, JP 7, IT 34, ES 34, BR 33
