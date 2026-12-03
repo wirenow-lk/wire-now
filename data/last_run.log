@@ -1,82 +1,57 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 85 stories
+OK   Ada Derana: 83 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 33 stories
+OK   EconomyNext: 32 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 18 stories
-OK   Daily News: 99 stories
-OK   Sunday Times: 10 stories
+OK   Daily News: 85 stories
+OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 14 stories
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
-OK   BBC World: 35 stories
+OK   Google Top Stories World: 69 stories
+OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Nepal declares thousands missing in August fl (6 outlets) | US billionaire investor Warren Buffett dies (6 outlets) | ADB Approves US$102.5 Million Financing Packa (5 outlets) | Norway ousts Nobel Peace Prize chair in rare  (5 outlets) | German embassy in Kyiv damaged as 25 killed i (5 outlets)
+Biggest stories right now: Norway drops Nobel Peace Prize chair in unpre (7 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (6 outlets) | Nepal declares thousands missing in August fl (6 outlets) | Former MP Buddhika Pathirana arrested (5 outlets) | ADB Approves US$102.5 Million Financing Packa (5 outlets)
 
 7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Minister Wasantha Samarasinghe under fire over killing wild elephant r
+* Daily News [1 outlets]: Kandy SC Vice President Janaka Pathirana dies
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: details[1] claims 'rising elephant deaths' not in article (article states 'increasingly concerned about elephant deaths'); spoken claims 'the comments are irresponsible' not in article; spoken claims 
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 2, written by openrouter)
-* Ada Derana [2 outlets]: 2 dead after small plane crashes into home and bursts into flames sout
-    no AI summary: saving the rest of today for important news
-* Daily Mirror [3 outlets]: Tech companies issue urgent call for advanced security over AI threat
-    no AI summary: saving the rest of today for important news
-* Tamil Guardian [2 outlets]: IMF releases US$340 million to Sri Lanka despite missed reserve target
-    no AI summary: saving the rest of today for important news
-* Newswire [2 outlets]: 9 Sri Lankan players shortlisted for IPL 2027 auction
-    no AI summary: saving the rest of today for important news
-    could not post: <urlopen error [Errno 104] Connection reset by peer>
-* The Guardian [2 outlets]: Russia strikes shopping centre as it bombs Kyiv for third consecutive 
-    no AI summary: saving the rest of today for important news
-* Reuters [2 outlets]: Hershey to expand protein bar market share with $2.8 billion Built Bra
-    no AI summary: saving the rest of today for important news
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [1 outlets]: Third Shift Media strikes Gold at ‘Campaign Asia Agency of the Year’ A
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Washington Post [3 outlets]: Fort Hood shooter asks Supreme Court to halt execution, set for Saturd
+    important (also on AP News, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* Financial Times [3 outlets]: Jared Kushner sues book publisher over alleged billions in Gulf paymen
+    important (also on Al Jazeera, The Guardian) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: Al Jazeera, The Guardian
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -85,7 +60,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: the name/word 'Crown' is not in the article; the name/word 'Gulf-funded' is not in the article; the name/word 'Russia-Ukraine' is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -94,3 +69,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
