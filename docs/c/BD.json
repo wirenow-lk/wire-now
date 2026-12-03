@@ -1,17 +1,88 @@
 {
- "updated": "2026-12-02T22:59:55.163309+00:00",
+ "updated": "2026-12-03T01:01:11.686675+00:00",
  "code": "BD",
  "name": "Bangladesh",
  "stories": [
   {
-   "id": "864bbea540",
-   "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUt2SkIteVZOZmtkUk00d2JsaWp5M1J2NEZhaXBLZnRyTU1tbHphSUdIWG1jT0N1NzZ5VU1WSTEybHM0c2pEbEVOMVBhLVZzYTU1U1RrSUJGMXZfaS0zeXhoemJqaGRrQW5qQnRVYkRfNjhqRmo1UGJWcnNrdlZhSUd1d2czdUk?oc=5",
+   "id": "d1c621b5dd",
+   "title": "Strike in Kyiv kills 10, damages another European diplomatic building",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdC1NQzBjZUZNdXY3MG9WMW1mbVZTemJvX2kzeG5reU5TemhCTC1CTjJQUmFuRnAxV1gxU3V5RnBYZ3h0cVZndXlxSjM0ZWlOODgwa0xnMW1OcmtQeF9GaEZjaUw5akc2UkVKbHBuSExnWWR4Nk9UT3BZRUVaQjhuR3FqUzUybVkyanlOQWY4OHU1ZFRSSS0xZ3BmeWJTTmZYQ1NiLUhzeXNna0U?oc=5",
    "summary": "",
    "image": "",
-   "source": "WSJ",
+   "source": "The Washington Post",
    "region": "BD",
-   "date": "2026-12-02T22:45:00+00:00",
+   "date": "2026-12-03T00:51:04+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ukraine",
+    "place": "",
+    "flag": "🇺🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1345394ee4",
+   "title": "Chi McBride, actor known for roles in \"Boston Public\" and \"Hawaii Five-0,\" dies at age 65",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHUxbFV0NXFrR3ZrZkJzZk5TMnJPT0R6RHhIM2NkQXh4NTVISmt1VXQ2aTM2S2dsVmdkc3FpTUhBYThtQnkycFRDUWtPSXVBM1NWNU5NRmpuOGZuY2VXYzZCcjkxVFpjMGNtNDlJb3RwbGktak02RFZKQm1BZFh1aHBWcFc5TUg4OGpzZUxHZTk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS News",
+   "region": "BD",
+   "date": "2026-12-03T00:49:17+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "96514ee16d",
+   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The New York Times",
+   "region": "BD",
+   "date": "2026-12-03T00:09:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Iran",
+    "place": "",
+    "flag": "🇮🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "52344d4f35",
+   "title": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AP News",
+   "region": "BD",
+   "date": "2026-12-02T23:57:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Iran",
+    "place": "",
+    "flag": "🇮🇷 🇰🇼",
+    "also": [
+     "Kuwait"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "22c6fa2c41",
+   "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0hKMU5hZ3ZSYTM5d25VaWxLelUyLWFTXzJCcllKVkFzSTU5b1lEblRobGNXWnZzaVE0V3AzTVYtWG9uc2xpT2ZQNTlRU00zQnRtSG1KdUpyUUpEdDJBQVRMVndfVDRja1pUQkJsczkxNWJndDJDclhJcWpOem9JeXNHZ09MUUZm0gGOAUFVX3lxTE9SU1dZejNDOUxuamdKTmNyZWFIMk11QzMyOGtmUU1jV3FaV25sa3UxV1c5c1dVM1kzZ2JfNGtoOGluRnFJVXJJMlBWclBHZzNXcU0zcWF0dkxjaHo3NGJMbnZSdS16RE9YeS1BZ2ZvRVJjZXFESTU3YTZ0cllMZlk2ODB6U2dsczRZTVV0bmc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNBC",
+   "region": "BD",
+   "date": "2026-12-02T23:49:08+00:00",
    "coverage": 1,
    "location": {
     "country": "Bangladesh",
@@ -21,14 +92,48 @@
    "topic": "Tech"
   },
   {
-   "id": "3d30a18cd2",
-   "title": "Maceo Parker, legendary saxophonist with James Brown, P-Funk and Prince, dies at 83",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2F5blhDTUxTT0Jad2hiUlVKVVd1bW53WUZFbjFkMk55RDlUVDc5am9UbFF4Wk5ma0lMczEyQm1QZkw2QWlnWnJVZzhreUIyRmlJWk4yQ1NIQlVieWlJc18zc1dyc0l3NHBLenFoelpGdDVNRFFBMEQzLUk3SkJwVC1XdU9ZNHZhUmRZeTVjcXJrVjBBTUtRTVRhbGdXRkNtd2lMdGhtZ2VzV0pTd25WNGx2WkV3bEVfMFlnNk04TmhkQzQ2OGc?oc=5",
+   "id": "2f5c97d9d7",
+   "title": "Federal appeals court rules the execution of Fort Hood gunman can proceed",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Washington Post",
+   "source": "NBC News",
    "region": "BD",
-   "date": "2026-12-02T22:35:41+00:00",
+   "date": "2026-12-02T23:36:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "87f00a48b1",
+   "title": "NATO’s fear of escalation divides allies on responding to Russia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVFiZFRTWVEzcDdSN3FUU3dGTVVtdDBjZ2U3aUpabGg0dlRmRVhQSHZOZlczcW9vNnYzcC14SnZ2S3h3ODNBWnladHF2SWdLMHpvMmdUQTZHS01ZN0RaVXZoeHJDSlViUTNHRm53UjB2VHBHR1ZEOHVOc0FmZXFBTThuN29rY0doVHZaLXZnSzJpaThHZXdXd0ZFWFloOHBfcTlzSC1MOA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "POLITICO.eu",
+   "region": "BD",
+   "date": "2026-12-02T22:33:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "39eda307f1",
+   "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3pNc09EZzFFSEpKQmVDbnhiU0ZEOHBaek1rbVVtcW9WQV9tTnFwb0FIU09jSnNKbk9DeHlheDVxQWJ4c2h4Q3hTbG9Vd2Nyd2FMUzR6bTBmMnJwaEdPd1FNZEZuemwzSmUyQ0RXOF9pakVJNDdIOVRVUHd2d1I1N2JtaEVxVlc3X2xoZkdLVzZxbmZmNnhBTmtleG1vS1pmSTFpUDc2bm9HSFUtUjUwdnBnOF9yM3g4UWVub2NFcUpFM2sz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NPR",
+   "region": "BD",
+   "date": "2026-12-02T22:32:14+00:00",
    "coverage": 1,
    "location": {
     "country": "Bangladesh",
@@ -38,23 +143,104 @@
    "topic": "Society"
   },
   {
-   "id": "fa445d9d8d",
-   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5",
+   "id": "dda9babda5",
+   "title": "US Supreme Court weighs state bans on assault-style rifles",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85aFhaeUh5YUJTUXR1eDNzR2xUenRXUjVCMHVCTW9GeWo3OHlIWGg1UkRCOHN5NEE1ZkhqeW9DN3Y0Q2hfekZ5aFA1ci1HVnEtNjBySjQtZEFYd3M?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "BD",
-   "date": "2026-12-02T22:23:32+00:00",
+   "date": "2026-12-02T22:20:42+00:00",
    "coverage": 1,
    "location": {
-    "country": "Germany",
+    "country": "United States",
     "place": "",
-    "flag": "🇩🇪 🇺🇦 🇷🇺",
-    "also": [
-     "Ukraine",
-     "Russia"
-    ]
+    "flag": "🇺🇸"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "5f98603cb4",
+   "title": "Taylor Swift on Women in Hollywood Leadership: “A Woman Experiencing Extended Success Is Still Viewed as Quite Suspicious”",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObk92bW1LNGxqbTIyVXRXYUV6aWNUbTZ1aE4yTDI1UXNvamNucHBsS21iQU56ZHN2Z2tPRHQ2VG5DbzBFYmxyMUhIZDJIU0I4a3I2ZTNNd0JybGdBR05xTk12WXdsZHp6cUdYQjhfYS1ncmlwMEVYc2d1MnJjVVJTRF9lT1FKS0FFdUo0ekY5dVVvcnRZc1BwVGh6SmF5TkFkM2pXVWQ1MA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Hollywood Reporter",
+   "region": "BD",
+   "date": "2026-12-02T22:12:28+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "3f0e5e5465",
+   "title": "Donald Trump called Chuck Schumer to offer congratulations",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3kzOVAwMmdfcDVCcEZwUVMtTFNKRnh0TF9Tc2hCYUo3TVMxZF8zS0V0UVdwMjEzaHFqemx1VG1fb0lIeHA0YURlQUJVcFhzVXJLUU9TZ0VIcDBKc28xRkJJM0R2bjEyUnhCRWRmY2xxYzFVR1ZIYjdiUnhZVENzX2c5WGdIM2U0Q2NMVEoxaw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Politico",
+   "region": "BD",
+   "date": "2026-12-02T22:09:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "765c7f58a9",
+   "title": "This new COVID variant is spreading fast. What to know about \"Perijove\"",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Z3R2OFpROTNWc1FqRlNubzFCaTZuOG4zRDRoM2NKRXlNTUZYWnc0bFV1d3BuTkpfWGZsQmg4WFZQcDVVSjZwUHZOZFQ3VXI5MmgxZS1VMTQya2xWcXdONnctSDZ5NTU5bnNoOVJoRU5GQ0drajBycQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Axios",
+   "region": "BD",
+   "date": "2026-12-02T22:06:28+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "96eeec3d29",
+   "title": "Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVXzBpcWZnQ01aNTgxNU9Yd0pmamhFdWJpUjRIU2pMR2NhdngxNHlqWkxhSXdFb0FwQVRIeEM2ZzNNOEg4LUk1dTM0MTFWSnRXZ2pFanU4ZmY3WVRwS1Iw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Nature",
+   "region": "BD",
+   "date": "2026-12-02T22:03:37+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d2274bfd76",
+   "title": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AP News",
+   "region": "BD",
+   "date": "2026-12-02T21:59:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
    },
    "topic": "Society"
   },
@@ -80,23 +266,6 @@
    "topic": "Society"
   },
   {
-   "id": "332a8c4db8",
-   "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXlXQ1dWUUt6NnpfY1lYQU4tZnJoRUxfU1cyWkprMTdfN1hiZjNlbzZubGJGMW1NR0hrYXlHcGVhSnJudGJHdkpkRXJWWERYWUlrSnhUWWlxNFFnWW96MVo4RkhHVGU5UllXRFN0X0w1enZmZFpQSkRNdVB2eEViajI0Mkp5am1ocU9uMzRsYXJxcXRzdjR3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "BD",
-   "date": "2026-12-02T21:56:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "e66e3a67cc",
    "title": "Taking Ozempic after common cancer surgery tied to lower recurrence risk",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3g2X3dsQkc4S3E4V2RocWFyNjh1OEFnV3JpVklmMXJwVkJubW9QS09KdjFYUmFqVS1nWFJDMGdseUd5cWNUenFYMHpXeHAxelZNbjlTSjA5VS15VllfbXFkcnVQLVRuV1BXTEVtbEQtcXNDSl9TbXN1SEFjZnNkTl9uWVM0UHRrZjRWQmNTTjNCNkVWcWxFb0hoVjBXeFV2TkHSAacBQVVfeXFMTXBVTVVmTkF5SDJ6VVpPQlZlQV9XaEJaZlNMb21sWHhpdnoybFpRYnd4VWFTYnVzYW8taUtpZ3VwTWI5ekEwWVlseWFPVlk2WG95ZTBBYlBIU0VxLUR1c2tNOG1GdWRkdHZabzI1aVItVHlnZlUxQWhUSzlxYUVURm5VcXc3VmJMdVd0Z0pfcWlndEk2ZkdocjUwakx3YXhOeDN4RzEyVWs?oc=5",
@@ -114,14 +283,14 @@
    "topic": "Society"
   },
   {
-   "id": "cdf17a549f",
-   "title": "Trump administration proposes school meal overhaul",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUxQd1Q1c0owbnF6QUxzcXZkUGhxUV8xekpaQWxZVUtuWjdzTG9QRTlLSk94R3RHQTcwdXhGMUd5ZG9GaXZ0NmxtWW5sMVNxWjQtTV9BRlI5N3I2UGVHcnlzRDU5LXhSX1ZtbHhzWWgxa0E4WVVkbDJnX011OXdiai13?oc=5",
+   "id": "615b48556f",
+   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3NrenRjV2JmX2pWekxSOVJhMGpsaGtXLXNTSC0yU2VKRDUxTmcyUXlKcU9veVZJc1plWkdGZjlIM0J5R0tRSWwwcXZKTnVjRWpBUi1SWkIxc1lFeG1XOE45VkdzdGtkek5rMDBVc0pIUlBhSU1jZ2tQbWJIa3hsaFlB?oc=5",
    "summary": "",
    "image": "",
-   "source": "Politico",
+   "source": "CNBC",
    "region": "BD",
-   "date": "2026-12-02T21:46:00+00:00",
+   "date": "2026-12-02T21:28:02+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -131,70 +300,53 @@
    "topic": "Society"
   },
   {
-   "id": "b313177786",
-   "title": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MdVJfT3FaeGtQRWNkZEFVRldZdzZ5UXdiM01BNGh0cUFTN1o4QkdGN0FvdzJGVkdCYTBDUWVndTdZOGdQT01YRTFfb0ZOTW1sd2JqNFQ3ZGlzZFpPX1YzeWxLeE42cnl2UmdZWEo5R2s?oc=5",
+   "id": "c21aa82edf",
+   "title": "World's largest wildlife crossing opens in California",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1Bkc2hIM0dMSnVCTlpGbjZnTFI5bl94Z1V0ejNLQktOaXRWQXhvdlhlcHplSERjck9fc1VRX1F1NjV2bzVUNkVBZjFMUmY3QTJzNXRXLWhRaldJNGgxdldoTUVGYkNIVjZEV2ZDUkRJWm1UZUlVUHBaNmxyWFlzTFZsa0MxeWE0SEpDYUkyTVUxZw?oc=5",
    "summary": "",
    "image": "",
-   "source": "The New York Times",
+   "source": "Euronews.com",
    "region": "BD",
-   "date": "2026-12-02T21:45:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "746e34989f",
-   "title": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQXdUSHItSFVBOGxQcmZUYjFwcDhld0hvZ3FZVnh2VmtZc0IzdnVMeW94MHNadUVRUzlGb2lYMVF3RnkwWEY2WXdtOFNMRGMtQVRNenQtT1NGcks1ZndnQmw0LWhsak5R?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Deadline",
-   "region": "BD",
-   "date": "2026-12-02T21:43:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "98ead3a747",
-   "title": "Veterans of '94 MLB strike impart wisdom to current players",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXQ3NDlXTGdNdVJLLVNVYjRuQVJSUE1JSlZMVFI2WENTVm1CeXZjYl9zbUhfaGVfVTVQS1pBV183NEVCZ3BCRU5ISktKRjRSQzBYVXhtdEtxRVJZaGxxVzJvVU1oV0ljQW1NOTFkWWdfRDE5N2drMktOYWlKdUhrSkVLa2x5SDNCNnZaWER2dFJhOTRGTTRlZ0UwTVdOQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN",
-   "region": "BD",
-   "date": "2026-12-02T20:47:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f50ae9ee3b",
-   "title": "Live Updates: Transportation Secretary Sean Duffy Testifies Before Congress on FAA Ground Stop",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSOFNCUG5UQjk5VGJBcmpLZWNjeGVjWjYtLWdRdTRJSU01dDRwYVZyUmt1b0tXeVpVTnRFX1BLSzZkc2l1dDBPck5NUUZ4MnhuLUNzUFMyclYxbktqdThpVV9uNHlJMUkxUnVsT0hFclZCd09nZHA3Vw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The New York Times",
-   "region": "BD",
-   "date": "2026-12-02T20:35:39+00:00",
+   "date": "2026-12-02T21:00:38+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e15d744e2a",
+   "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNUl1UVN4X1o4YXBMNGNOcTJfNWc1anZ1dEpjZ3VkQ0tMdG9GZjU0NnJaYi1VTWFHUE8xTFNzZ3J5Wm9mbzdQcmxHMVBXRVY0NnlJakFmSHQ0akpvRDZ6am1FRkw4alhibzdpdVVhNlV6XzNCWTR6OFc0Zi1yazhrZGZldjRXZS0wTWd2R19ubVJzUlFfOHFmLUkwRGlnS3YxaWVWZ0JJWmFRQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "TechCrunch",
+   "region": "BD",
+   "date": "2026-12-02T20:53:33+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "673eb137b7",
+   "title": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSl9GazM0V1BXbWhDQm1TVVBwLTBzam9qRUJZY21mc2hvWHhCVnJhbVpCMVBVU3Jyc2xfTGZUMVQ1R2tyQlcxSjRXNXphNGtvbHU5aDNSMHQ4SVUzQzhqWHJ2QVhrbWJnTkk1aGVTWGFqcUhvQ25kQ3Q5eXl4WXJHUWNKWHpWdDBUbllQZG9KSmtxMFFPaUNFNUNYd1pONEZtZEE3VF93?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The New York Times",
+   "region": "BD",
+   "date": "2026-12-02T20:51:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
    },
    "topic": "Society"
   },
@@ -216,19 +368,53 @@
    "topic": "Tech"
   },
   {
-   "id": "f0d1cd6319",
-   "title": "The hack that super-tough tardigrades use to survive total dehydration",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pTldpbE5WSGVqR2o1N3pEdlNvSWJFYVRBZUlJMFY5cFJXMzkyX052bEhLM2YwYnFScDZPT2NHU3pRZUszUm15OVMwV3drYzF5SkwyT1l5RFpFaEZtSDBr?oc=5",
+   "id": "01d08eaf22",
+   "title": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1fVGNoWXFBY2lFMkdSNmJJMVczaFBtdVBfSW4xU3drZWlTdmRQanJzWUhPM3BPbllQaGlrLTNOMEFEWmRlSXJNYjJfSHR3YkZRVTR2UEVpTS05TXlqUEZUelJHVGNSZzlPVWY0SDE4TGltVkVqSklQOUlSTUlMTW0wWktXZGNVcHBGNVNMMmdGTm81ZEpkV0dkT1N2YTgtTllXZUNXT184MTNiT0NkX0NRbkZDUHJBTVZNbGdfTUVqRnEyTE9UbA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Nature",
+   "source": "Bloomberg.com",
    "region": "BD",
-   "date": "2026-12-02T20:21:09+00:00",
+   "date": "2026-12-02T20:23:59+00:00",
    "coverage": 1,
    "location": {
     "country": "Bangladesh",
     "place": "",
     "flag": "🇧🇩"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "eaeb091e53",
+   "title": "With MLB lockout underway, union head accuses owners of trying to \"bully and break\" players",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1Q5LUtRcURBaTNRWVl2TFlQdVkyYV9wcXdSZFFNU1RCcWpDYzhuQlNUV1BJQk9scGFWMlUxZ3pWSWRaUzZpMjZiSGNDRGVSSnhzNExEZW1BdmZpMjV6TEc2ak9ia05kTHZJU1AzLXpoTmdQTV9VV2ZvTGFkSEVreU5yRDVoczMw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS News",
+   "region": "BD",
+   "date": "2026-12-02T20:22:48+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6404a39606",
+   "title": "NASA data shows Kelvin waves raising sea levels off Southern California coast: ‘This is the biggest El Niño we’ve seen’",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSGNLdnNIZXhqSmNROUIwcVhWV3JtaU0zY2VJMGVGQkVjSjktTF8wRkgza3FzVHBXZncwalVCRHNyLWdKTzdLdjF4NmVYNnNyZHgwV3JKSnIzZXVhQ01FdjgxZG5wV1JjeVdnRWUwRFlxeHNwUlBLd0tCdWh4QdIBgwFBVV95cUxNdWFHUnJIdlFfbllXNElZeDJETEFjQnY2cW9XS0drcmdNVnVtTkN3QkVaUW15YkJqckY4RHBtbm1TNGhYQUpQbnZBSmlJMDdoT2VhYi0tdTFDUmNhSklGcUlkMW1GQUNKdDNNR1dNM1FFSEJKeWRYZ2pqWWdyQXFnUlFlSQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "KTLA",
+   "region": "BD",
+   "date": "2026-12-02T20:14:51+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
@@ -250,74 +436,6 @@
    "topic": "Tech"
   },
   {
-   "id": "6ce7b356b7",
-   "title": "El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFFsUWJUV3lFQkZEUW9FMHJhMWtIc3BKQWQzSTM4RDJOYVRJR1pleU4weFhYZUJFcUtLSXBlaHpLX2JSSzNrb2JuMW9IeDE0UzFsTkN5Ql9iekVWTnQ5RjEwd3YwckJ3UXFzTjVCZWRZNmRMUjQ3UnRod2c1MW9hQmFmajJZV0Rsem9sRVoyTFp2WTZfUU5vSkZBT1p3OFMtYUpDaGdOVHR4NnNfU0QzZFEyT3B1RjFzMnRPdGt1bVV1SURfa0JWMVRhcHVuTlJQN1ltRDhTONIB3AFBVV95cUxNWTVJOFlYWkZiLTlveG1fcHZ2SnZ3TU1pT0RObVJtbFVhTUZ5dGdRSklVU1U2QVdmTkxZaFBvM3l0YkY4anhNUXZNRHhUR1JUYi1vMVNPSUd4d0ZTWFhOOEJEV01hcWNGUEtpZ2tLcnA4b0UwVTF6Y3NTelZZek16Tk9rZEplQWl2T1JwZ1NnSkxpelVFS2d5QTloN1oxQmZKSWtLRGhOTzJYT28xc2FEWFdadnVjTF9PeWtpYmVqZUJXeHZITUlzOG8xUTJ3RjFjNUNNM1VSYzJsdk5C?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC7 Los Angeles",
-   "region": "BD",
-   "date": "2026-12-02T19:38:23+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ba7aed14f5",
-   "title": "The Rockefeller Center Christmas tree lighting: How to watch, what time it starts and what to know",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGtCSGtiVUpVR0xqU1VleWQzWjc0cFJoNmVPU1ZoaWM5dWZqejZXQnN4V0dRcjFIUmhEb3RlMTRtZDZPb194U0NpdHBpZ2EwSENTdENUWVFCU05SNUJaM3l2ZWJDRDZndVR1LVNLdERVRUt5bEpqMHA1ZkpDVWtCM0p2YS1xbmx6MzdGUVpKaVJId2IzcUJqa1NVbzVRSHlsdXgyWU9aLUFLd1VJR0VTNnlrR3pIMDF4VlE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NBC News",
-   "region": "BD",
-   "date": "2026-12-02T19:18:30+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f892866875",
-   "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NPR",
-   "region": "BD",
-   "date": "2026-12-02T19:11:42+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "62c80f0145",
-   "title": "The Hollywood Reporter's Women in Entertainment Gala red carpet: Taylor Swift, Mckenna Grace, Cara Delevingne and more",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN01DTk16WGxQcDRORTFtQ2d1cWtEcmhDNGxmLXE4LUZ0WTFVeFhVaE5vcEJTTUJZRFNYdEJrV2IyeHQ2ZHJMVElndGZCbmNhUDlBZUR0ZUp6Nm9HdUdTQ1E0a3QzSEM2Mnp6S2ZZdkIxdl9qa1pNZlFMOEMzSm40ZTNsbDhWRThMNUpMUWFmNXZRSVdvc2xkREZqM2FOTWExdXRfcDNsTThGLW05cG9NUW5KbFhZTC12UHp1dnFxQVVhSDVKUTN2WGgyN2hoOHl6Zm1ZYzN2Tm1KTkw5MS1HVnhLZS1Mc1Bp?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Page Six",
-   "region": "BD",
-   "date": "2026-12-02T19:08:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Entertainment"
-  },
-  {
    "id": "603716fd7b",
    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdmFuWlNENV96LVpJY1RJNjItaHd0REFwNG4zZUIzWlBvWWVQVTF2WDJvdE5JLWhOQzFiSllkVUIyNzJzRExPNnJZS0gxY2k4MnFCa2pBOER4M0g5V0p3LUlyaFhHR2lEc0FqV1FHWWcyTDg?oc=5",
@@ -335,19 +453,36 @@
    "topic": "Tech"
   },
   {
-   "id": "068c1c3baf",
-   "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFJMZUR6aU9LcjJVT0p2T1FGU09oVzN1aWFrWVA3YkpfbVB4S0RtbDVHUzJIRnIybXNXY0llQ3ljc0NrWWg1d1NVMzkxTk5PdmxRRzhJVTBNOXl0WlBicmVGRWpDeWZfc0MwRDRCelgwTmR3aUdyS3pHM3EwQ05sdE5n0gGHAUFVX3lxTE15NFdoWEQ3RjFzSFRYbHpFeTV0TTlqOGJzY3dEeTBmdGlMWXFFRDluQkRkQmpoaG9aOWEzYVVVZ1p5bXBMYVBNSkx5NUZkWHdRME9Rel93QXdzX25NMi1wbEptVlY0U3l6X1YzaUdKYWpYazVlRXNVNUZGYmVCbUlRVjlUTGJFNA?oc=5",
+   "id": "6201109b01",
+   "title": "Apple’s HomeView just got a new software update to version 27.2.2",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTk0ZVlTWmxwZVh5TUtjRzZENUF0UWxTaTMweVZ4V1d0elVJUF9NZzRzVllSWWJsOXlsc25wYW00aHo3WXVKYWgxTHdyR1FXMjNKbFFSbXFMMkxlUDlNbFhoVUhOVXpwREJ1YzhXanUtek1nZDR4a3Ixd1FRMkh4VHJXSC1PdW5faFBzdy1DOHVvaUp1QkpfY00xWks?oc=5",
    "summary": "",
    "image": "",
-   "source": "CNBC",
+   "source": "9to5Mac",
    "region": "BD",
-   "date": "2026-12-02T18:46:30+00:00",
+   "date": "2026-12-02T18:44:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Bangladesh",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇧🇩"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "263bf9883f",
+   "title": "Duffy admits FAA lacked oversight in tussle with Duckworth",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeU90MmZpUkFoRnl3RDEtbjVaZDlFZER0T3pjMXFJWjlQNjJNRjc5OWJBazRtaVNuSG9kVldxQVFOZW0yMkRjNFcyZnEyQlNhOHk2QzV5eFYwU3BMV1BRLWxrUGRkelkwRFJJQlB3bEJqajl0R1hXQWVyb0MzbWx2TFF3dEdCTUs5bk8wbVB4ZmbSAZYBQVVfeXFMTnBuYkc0ZXdkbTR6aXRqTDZlY0pHWUhTS0lXSWt3bDVHLWNab1hNcWVnR2ZtcS1ZTU42N1NKaWEwTDF2VG1zWUhxMS15NkQzVFZqM3F3T2JKdVNoUWJxN190S1k2dTBMVllZVjBwNXpqS0ZfYkNRSzFTRGlUMFdqbVdwTXIyOFFvVDJVaGZTNlhMdzN4VHln?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Hill",
+   "region": "BD",
+   "date": "2026-12-02T18:35:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
    },
    "topic": "Society"
   },
@@ -369,57 +504,6 @@
    "topic": "Society"
   },
   {
-   "id": "30e246afc2",
-   "title": "Supreme Court conservatives appear skeptical of AR-15 rifle bans",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNak5QT2xRUWpPeS1kUHQ4aTRXbkhwNWNGaThsQ09DbktQNXpoNUNBOTVUT0FaRGhYUHVMR1pCVWVqR3VKbWNEWWdaMEc1SGRrYm1BcG8tOUFKb2RLOGswdkVSckR3M1NPSnBCYXRfTHBwMDV5RGFWX2o5VXVkSGJkcHdsb0s5TlhqZlJWYlNfNzJvQlFmeDg1ZEdVY1NLUi05SGFCejN4bjNCTXRUenRDcTQ5V2VTS3pv?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NBC News",
-   "region": "BD",
-   "date": "2026-12-02T18:27:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "3d585e6e75",
-   "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGIxY1ZpV2NERGlCMThiU0VpajRjU3Z1RFVMeXg3UUJtbWVpcG1wb29RWjRyNTVJYkpBUm1yUWI4eUVvLVNQYWR2X3hxR0xibXZrTFE4WFg1RUZoQmFBTWZIYWdqSWM1aC1KSWVVUnJOWnRvYzV3M1BPQlhBSE9Pa1JQUlJWSGpFVzBHV3VBOGlDbDgxZmU4bWt2ZWFueWRkeWlEaVFkb1V2OEFfd25nNW5xLTc1OWhBQktKOVM1SGRUbU5RYnRUbm5uY2F5c25mdDAxOWRMeHh6QkE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AP News",
-   "region": "BD",
-   "date": "2026-12-02T18:26:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "93e69dce65",
-   "title": "The World’s Largest Wildlife Crossing Is Opening Near Los Angeles",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Nbnp5bUJSM2dLNEgyU3lhVk9jNm9UbzUwRjNGR1pkMDFMZlZtRlh3b3QtX0pRWWNBYm9vQklVbnZSYjBfd2lZdE9SUWROV0Z1S2lRaFpOVDJLcEZBUHFQNHR0bm41NE4yUDIxazNDdkJ0MnYxOHNCZUhTQUw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The New York Times",
-   "region": "BD",
-   "date": "2026-12-02T18:16:11+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "c2a9013815",
    "title": "How Sir Michael Caine had the last laugh with his film flops",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lSFJkbDNxaklUTFk1eGpuWkhvQXNsOTRmdUxUYTY4NTJvdXVQSmU0bHpKLWIzOXFSYl95bHpnRURua2dwaVlIWlV2eHYtYXZwQjJ5RWRVaUNaR1E?oc=5",
@@ -435,6 +519,23 @@
     "flag": "🇧🇩"
    },
    "topic": "Entertainment"
+  },
+  {
+   "id": "bbb155bb25",
+   "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS29heUlUbDBnaDRaaXdrbEhVQ2FyeEVBQm9CNWdLTHdrSWpVZWtzMFRfUVFTdGx1MmN4ZUVJU0lBRWpsNThHTVdhcHhQdlktUG9EanMybi11MzJMMGlkUDl5cVBLV0ZMTkVGQzdaT0JWQWxCdU9sMzV3SktfcFpsMEMybUd5UENydEd5X1FlbUxUWUFaaVlfVTdVdXlJRUxKOW9nR09KbWRzUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AP News",
+   "region": "BD",
+   "date": "2026-12-02T17:58:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
   },
   {
    "id": "2f963c56d0",
@@ -454,43 +555,6 @@
    "topic": "Society"
   },
   {
-   "id": "e452bd9a42",
-   "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZU9sMVl0YzhWRV9oV00zeF9kX0JKaEY3RGpSM3M1TjNreUMxY0c3ZzkwYl9MQnp5eEo0b0U2MjJBSHRIeS1oX2lJR1pZY2s1MVZaeTRIZHlIV0RRSnBIc2g5dWxWaEJHUDUwdHViX21DUG04SEV4Mm5wMFVfZmVjMkV5Sl80bkhHN2EwQ191b1A0NHBKT1BvQl9kMFJfTlB3b2c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "DW.com",
-   "region": "BD",
-   "date": "2026-12-02T17:38:24+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺 🇺🇦",
-    "also": [
-     "Ukraine"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3f97fb6250",
-   "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXpHQ2wyNENoWUV4MWNuVkZtOEltTTZURXRucHhZWGRhQ21wSFE3QjdKeFBWQ24zdUJHZlFabE5LY3hRSVoycVlRcGVUbmhhblBRelJFeWdJVHUzSXBoYXBHNDNKdVRQVlYxNkM5cFJra0JYRzZISk1vWjdmWkNSX3BpckxWeWNIWFpSUk1wN1B1NWRwTFRRRTFBb3ljbExUa3ZSN3g0RXhOX0lkYkpHRU5KUXRsVEt5SDZmSUhUbU4?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CBS Sports",
-   "region": "BD",
-   "date": "2026-12-02T17:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Sports"
-  },
-  {
    "id": "639e48a171",
    "title": "What the CFP rankings got wrong about Alabama, Auburn and UCLA",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUNSekIxNVNxQWljaHFWeko0ZU84bm9mWk43Z1NpNkUtYTNXdFQ1bnBZcWhLRHNTeXl4R0xFUHZWTTVQZ2VQVXM3RGRFbWpJQjdkeTBMN2RIM21RbWJpS0xKelNPSDhOZ0Z3OWxJbHNnVEU5N3dsVWRaTlRnT183aERyVXF5amw0cV9rVjZWV1Z6ampwOEZYX0tkcUVfRGNPOW5GeWlvbXNyUldzSTcySTVYQ09ZQTlnQWJIaw?oc=5",
@@ -499,6 +563,23 @@
    "source": "USA Today",
    "region": "BD",
    "date": "2026-12-02T17:14:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bangladesh",
+    "place": "",
+    "flag": "🇧🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "524f538fc5",
+   "title": "Aaron Rodgers-Mike McCarthy fallout: More details emerge from quarterback's exit from Steelers",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUWxqZVpRWEY0TlJkSC1qLW9ESlFrZUY0U2daZUNiYTNFdzVEVmc5cTR3V25XNXcwOEhQdDJBUGF4bDFlYjdGVURBNlZFRXdyelVJUlJycUdSYW4xVk9HZFVEVnp3UElKc01yS3YyckVkUlBkYjljaXdVRm9ZSkNtQ0JUclBxOWJkZWRLb1E1SVZ6Y0hDc2pkc3VTclBsUUZ3djR0UzBNenoyN1pUeHJEUDZ5dzBJbDd3RVRmbl8xNU8tbnpmU1RLdmNnRHJnZTB1ODlEdnVZWmRjTExxbHphdWxrSHdnWlhzZXpuLTExaw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "BD",
+   "date": "2026-12-02T16:19:07+00:00",
    "coverage": 1,
    "location": {
     "country": "Bangladesh",
@@ -542,57 +623,6 @@
    "topic": "Society"
   },
   {
-   "id": "0298b2fb3a",
-   "title": "14 runners arrested after sponsor posts video near ancient desert artwork",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcE8xblJsTlZLcXFGQzJRdzlULTNfZGlBanRSUWk3Ry1KcGJIdUp6aVItMkl3RHdjSUNzc2lyeEliVkR2TlRlRE9ORWtMa2JvT3cwMWhCTEdQUHMtazlGQzBoQkZfeTFrQjkxVnFWVFNGQU5WelNvY3VsSWlDUDdQZkJhMm51VGEzdlFvcTBYenBBTHZ0MVpkWTllTWRlYjc2eDJVZUJtS010aVR4NExBRFVfcmR5R25R0gHMAUFVX3lxTE16WUkyTmVMa3JaeFdNb0dPdTZ1clVFa3kyazIzQzVFS1dmRlBoREd6SWFuekVrUk1udW1BM2J0Z2RWcEx3ZzlwdnZQTjBqa1RqZ1gwMklYSW9UWlFkckRXN2tSQkh5bnI4OHNBTHNuQ1hyUk9oWWo5TTRpLURwZzg4amstUEZic2daY09DMFZ1WVdSN1dqcWFIZXNsTHI3Vjg0aUk5NVZ3UEZfbjN4eFNWb0RNZHctSDgtaU9tRHdqXzZCOEF3MzhWcG1RMQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Cleveland.com",
-   "region": "BD",
-   "date": "2026-12-02T13:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "08cfd3ae5a",
-   "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlhqczJQUnR0bWltWGMySXNDMmdhUDJ6dDNTeE41aTl6UnVZbkZxN1I4dkd0SW9XdkhPY1dXWEtfbG9aaXltVUx2UXBoMG9UYlVGeUI0dWtPOExhaU5MYlVhY1JJdHliaWpQQnhUcTV5cWFaMGhJaGtwT3NDM210cXVsZGlET0NwMmNDdXpISzFEX0Q4TjBsVFBKNWEtcEFDWEc2Y1BnY2VLdVBfaTlwdURqR1BWQlFw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NPR",
-   "region": "BD",
-   "date": "2026-12-02T12:59:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "5418b6e092",
-   "title": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2lDOFlWZUtaTk5KYW9KNHFRbW1qLUE2YWVnYm5CY3U3aXFRcmhXaDRMRFhGd3NIQjJYNXlzMFNKVzFBdEtZVFFfMk5EaHpzajlNeFVvcURidUhaRmExZXNXVDJ1QUI1UUhSTmNNMzZvQjFEYngyNTlfMFdxcDlqdXduWTg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "9to5Google",
-   "region": "BD",
-   "date": "2026-12-02T12:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Tech"
-  },
-  {
    "id": "54dca61d14",
    "title": "Do adults need a measles booster vaccine? It’s complicated.",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjZjMTczdGJHSUdfVkZaYnlZTnVGUFg0eVE2NEpnR1hoT2h0cGMtcWJiMnc4ZWkyUWViR0ZBYnpvZUxMSGVBcGZpSnhEUVZKNGdVV2N3V0pvenNwWk5TWVdvU2tER21nbGxMSlVhWGtURVJCUW1rZjA2S3NodkJFdDhoWUo5dHM5cEtnZWp2bVNNNzU3bDRGOVlfbkVWcTJUZG5PbldKVjc4d3NyZ3lmRW8wdw?oc=5",
@@ -610,48 +640,14 @@
    "topic": "Health"
   },
   {
-   "id": "bcc4d07d04",
-   "title": "Google upgrades Android security and scam protection features",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0Y2ejhKYlJtZm1hTTBTazVUaDNSX2VfNXpJRjVSWHJEd2FOSGZ2QWVFTVlDUjV5RDdIVlZwb0FjNV9FQ2ZSbGo3bVRSamZON3RvdmFMckRDSGR5Ukp5NERRSlNjOUZOUVZJVVNRU3lBV2tBSTZ3MWFVem5NdGMxcmppbzZIcUF0enVWQUlNUHZUaG50NTE5cTFJdmZjQ05fN3BkZ2kzUVh0Q3M?oc=5",
+   "id": "33d5b3b8f6",
+   "title": "‘Holiday gift from the cosmos’: Colorado stargazers can witness a supermoon and meteor shower with 40-50 shooting stars per hour in December",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdVQ3RUUxTXlwZnFxdS1rbzEyTHk1YXpybTc4U3NZdEd5V3NIa3FlWkZDWlBuTmMyRHRaWDAtS3dhQ0Z2Sk42S0hqMFJjYi1iZU9GWWFnRWViVjBhVEJXOWdKN09ndnBMOUNXaDRTT3ZuRFNLUm9RU2x2eEZvcWd0Z0JNSGtlT0RsbS1VSFdDVQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "BleepingComputer",
+   "source": "SummitDaily.com",
    "region": "BD",
-   "date": "2026-12-02T08:54:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "2645705135",
-   "title": "Tissue reconstruction with generative AI",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdWxsVl9vMnoteW9qUzg0bk5UNFZRc1hqeVBOblRzTmtSM2RXUE9yN2lfR1hYdER1TlZLZ1ZnbWcyVFllcU5PejZOb0pMQ1hrRzRMTXIzbS1pd1VicHZF?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Nature",
-   "region": "BD",
-   "date": "2026-12-01T13:03:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "708b60ec40",
-   "title": "HIV infections rise in several countries as prevention funding falls",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "BD",
-   "date": "2026-12-01T10:21:55+00:00",
+   "date": "2026-12-01T20:43:02+00:00",
    "coverage": 1,
    "location": {
     "country": "Bangladesh",
