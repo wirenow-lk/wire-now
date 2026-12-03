@@ -1,10 +1,10 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 23/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 24/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 81 stories
+OK   Ada Derana: 83 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 37 stories
+OK   EconomyNext: 35 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 18 stories
@@ -14,53 +14,24 @@ OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 10 stories
+OK   Google Warnings LK: 12 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 33 stories
+OK   BBC World: 35 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 100 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Nepal declares dead thousands of people missi (7 outlets) | Live: Nvidia CEO Jensen Huang to face US Sena (6 outlets) | US billionaire investor Warren Buffett dies (6 outlets) | SLC announces ODI and T20I squads for 2026 to (5 outlets) | Former MP Buddhika Pathirana arrested by CID (5 outlets)
+Biggest stories right now: Nepal declares thousands missing in August fl (7 outlets) | US senators grill Nvidia CEO Jensen Huang ove (6 outlets) | ADB approves US$102.5 million package to tran (5 outlets) | Investing titan Warren Buffett dies at 96 (5 outlets) | Sri Lankan marine biologist Asha de Vos named (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: One person dies and four injured in van-train collision in Vavuniya
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [3 outlets]: Ex-SJB MP Buddhika Pathirana Arrested Over Money Laundering Allegation
-    important (also on Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* India's News.Net [1 outlets]: University of Melbourne combines AI and physics to strengthen landslid
+* Newswire [1 outlets]: IOM donates drone tech to NBRI for disaster assessment
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [3 outlets]: CID arrests former MP Buddhika Pathirana
-    important (also on Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [4 outlets]: Sri Lanka Name ODI and T20I Squads for India Tour, Sonal Dinusha and S
-    important (also on Ada Derana, Hiru News, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -69,7 +40,11 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 1 failed: AI did not reply with JSON: ''
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: what_happened first sentence misstates 'gave' and 'boost its disaster assessment work' instead of 'donated' and 'strengthen its disaster assessment and geospatial capabilities'; details first detail s
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -78,32 +53,33 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* Hiru News [3 outlets]: Speaker endorses Foreign Terrorist Fighters Prevention Bill
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by openrouter)
+* Newswire [2 outlets]: Shooting incident reported in Madampe
     no AI summary: saving the rest of today for important news
-* Al Jazeera [6 outlets]: Live: Nvidia CEO Jensen Huang to face US Senate hearing over China tie
+* Hiru News [2 outlets]: Suspect arrested and released on police bail over alleged threat to GM
     no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Four killed in Russian attack on Kyiv shopping centre
+* Daily News [3 outlets]: Sri Lanka and France move to strengthen Indian Ocean maritime security
+    no AI summary: saving the rest of today for important news
+* Hiru News [3 outlets]: Vatican panel faults Catholic Church for 'gaslighting' abuse victims
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: SC gives AG two months to submit human-elephant conflict prevention pl
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t ta
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
-numbers: weather unavailable (<urlopen error _ssl.c:994: The handshake operation timed out)
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 8 facts and 0 people saved
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-  meaning check: 15 stories judged by openrouter:openrouter/free
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-  meaning check: 15 stories judged by openrouter:openrouter/free
-
-Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 93 story pages for Google)
-
-Countries: IN 36, PK 37, BD 38, US 0 (FAIL), GB 38, IE 34, CA 36, AU 38, NZ 0 (FAIL), SG 0 (FAIL), MY 37, PH 37, AE 38, IL 34, NG 35, KE 35, ZA 35, GH 0 (FAIL), FR 33, DE 34, JP 10, IT 31, ES 34, BR 34
