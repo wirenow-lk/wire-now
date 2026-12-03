@@ -1,45 +1,64 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 62 stories
+OK   Ada Derana: 74 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 33 stories
-OK   Daily Mirror: 97 stories
-FAIL Hiru News: HTTP Error 429: Too Many Requests
-OK   Newsfirst: 17 stories
+OK   EconomyNext: 39 stories
+OK   Daily Mirror: 98 stories
+OK   Hiru News: 100 stories
+OK   Newsfirst: 16 stories
 OK   Daily News: 99 stories
-OK   Sunday Times: 4 stories
+OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
-FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
+FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9658
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 10 stories
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
-OK   BBC World: 30 stories
+OK   Google Warnings LK: 8 stories
+OK   Google Top Stories World: 56 stories
+OK   BBC World: 29 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Nvidia’s top lawyer contradicts CEO Jensen Hu (6 outlets) | German embassy in Kyiv damaged as 25 killed i (6 outlets) | As Rubio warns Ukraine war could spread, how  (5 outlets) | US Supreme Court conservatives skeptical of b (5 outlets) | Warren Buffett dies at 96, Nvidia’s Jensen Hu (5 outlets)
+Biggest stories right now: US billionaire investor Warren Buffett dies (8 outlets) | German embassy in Kyiv damaged as 25 killed i (7 outlets) | Navy arrests seven more Indian fishermen for  (5 outlets) | Sri Lankan marine biologist Asha de Vos named (5 outlets) | US Supreme Court conservatives skeptical of b (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [3 outlets]: Amber weather alert: Heavy rains above 100 mm expected in several area
-    important (also on Ada Derana, Daily Mirror) - researching
+* Hiru News [1 outlets]: Record-beaking El Niño to persist into 2027, WMO warns of extreme heat
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [1 outlets]: Advisory issued for severe lightning
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [4 outlets]: Amber weather alert: Heavy rains above 100 mm expected in several area
+    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newsfirst [3 outlets]: Sri Lanka Arrests 17 Indian Fishermen for Illegal Fishing Near Delft I
-    important (also on Daily Mirror, Newswire) - researching
+* Hiru News [3 outlets]: Sri Lanka Palestine solidarity group condemns reported attacks on Chri
+    important (also on AP News, CNN) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [3 outlets]: SriLankan Airlines Marks Decade in Gan Island
+    important (also on Ada Derana, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -47,8 +66,85 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    gemini failed (AI error 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 rejected: caught should be apprehended; for illegal fishing should be for engaging in illegal fishing; crossed should be had crossed; performing should be engaged in; in should be within (for territorial waters
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: Key fact claims flights provide onward connections to Asia, but article only lists specific subregions (Southeast Asia, the Far East, the Indian Subcontinent) and does not explicitly mention 'Asia'.
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by openrouter)
+* Newswire [5 outlets]: Navy arrests seven more Indian fishermen for illegal fishing in Sri La
+    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by openrouter)
+* AP News [4 outlets]: Court upholds 5-year prison sentence for former South Korean first lad
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Sheikh Hasina says return to Bangladesh could be delayed
+    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 rejected: the name/word 'Cokes' is not in the article; the number 2024 is not in the article; the number 2024, is not in the article
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 2 failed: AI did not reply with JSON: ''
+
+Top 10: 1 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 6 too small to look sharp, using the clean cover
+numbers: weather unavailable (<urlopen error _ssl.c:994: The handshake operation timed out)
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 17 facts and 1 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
