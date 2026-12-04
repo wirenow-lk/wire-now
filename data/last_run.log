@@ -1,41 +1,41 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 58 stories
+OK   Ada Derana: 57 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 26 stories
-OK   Daily Mirror: 100 stories
+OK   EconomyNext: 25 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 21 stories
-FAIL Daily News: HTTP Error 429: Too Many Requests
+OK   Newsfirst: 20 stories
+OK   Daily News: 92 stories
 OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 9 stories
-OK   Google Top Stories World: 62 stories
+OK   Google Warnings LK: 10 stories
+OK   Google Top Stories World: 64 stories
 OK   BBC World: 38 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-FAIL AP News: HTTP Error 429: Too Many Requests
+OK   AP News: 94 stories
 
-Biggest stories right now: US senators to grill Nvidia CEO Jensen Huang  (6 outlets) | Norway ousts Nobel Peace Prize chair in rare  (5 outlets) | GMOA to launch 24-hour strike in three provin (5 outlets) | Five dead in serious incident at Russian nucl (4 outlets) | At least 62 killed in Indonesia's Papua riots (4 outlets)
+Biggest stories right now: Five killed in fire at Russian nuclear resear (7 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (7 outlets) | Norway ousts Nobel Peace Prize chair in rare  (6 outlets) | 12-hour water cut in several areas including  (5 outlets) | GMOA doctors go on strike in three provinces, (5 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: NSO assures stable electricity supply despite rising demand during 202
+* Newsfirst [1 outlets]: STF Seizes 31 Mobile Phones and 21 Laptops in Raids, Five Arrested
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [3 outlets]: Land allocated to 23 investors for Rs. 3.7 billion in new industrial p
-    important (also on Daily Mirror, Hiru News) - researching
+* Newswire [4 outlets]: Train services to Badulla expected to resume by January 15
+    important (also on Ada Derana, Daily News, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -45,7 +45,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 400,
     "message": "Request contains a)
     gemini failed (The read operation timed out)
-    attempt 1 rejected: the number 3.7 is not in the article
+    attempt 1 rejected: the name/word 'Railways'' is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -54,27 +54,3 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 rejected: Ministry presented land allocation letters; Spoken says projects could generate 953 direct employment opportunities; Spoken says the Ministry said it is ready to work closely and provide facilities; D
-    -> no cards; posting with the site's own summary
-* Newswire [4 outlets]: Wasantha Samarasinghe expresses regret over remarks on elephants
-    no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Surge signs Billion-Rupee Forward-Deployed Engineering Agreement with 
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Indonesian police report at least 62 people killed in Papua unrest
-    no AI summary: saving the rest of today for important news
-* BBC World [4 outlets]: Five dead in serious incident at Russian nuclear centre, officials say
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
