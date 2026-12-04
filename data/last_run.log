@@ -1,109 +1,37 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 11/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 49 stories
+OK   Ada Derana: 51 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 22 stories
+OK   EconomyNext: 19 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 18 stories
-OK   Daily News: 92 stories
-OK   Sunday Times: 9 stories
+OK   Daily News: 93 stories
+OK   Sunday Times: 11 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 7 stories
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
-OK   BBC World: 37 stories
+OK   Google Warnings LK: 6 stories
+OK   Google Top Stories World: 52 stories
+OK   BBC World: 32 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 96 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Five killed in fire at Russian nuclear resear (8 outlets) | Takeaways from a combative Senate hearing for (7 outlets) | Former MP Buddhika Pathirana remanded (6 outlets) | Russia’s claims over ‘fake’ Burnham-Macron ca (5 outlets) | Minister Wasantha Samarasinghe’s apology won’ (4 outlets)
+Biggest stories right now: Five killed in fire at Russian nuclear resear (8 outlets) | UK, France ambassadors summoned by Russia aft (6 outlets) | What’s next for Nvidia and its beleaguered CE (6 outlets) | Former MP Buddhika Pathirana remanded until D (6 outlets) | Hong Kong court finds ex-husband and in-laws  (5 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Forensics student jailed for 25 years after copying Dexter TV series m
-    important (serious news) - researching
+* Hiru News [2 outlets]: Haldummulla Rani relocated to Lunugamvehera after gunshot injuries
+    important (also on Newswire) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [4 outlets]: Failed feasibility studies limit Ruwanpura Expressway to Ingiriya, RDA
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 rejected: the name/word 'Ingiriya-Ratnapura' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* Hiru News [3 outlets]: Train services to Badulla expected to resume by January 2027
-    important (also on Ada Derana, Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily Mirror [4 outlets]: Minister Wasantha Samarasinghe’s apology won’t do any good: MP
-    important (also on Ada Derana, Ceylon Today, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Reuters [6 outlets]: What is Russia's Sarov nuclear arms research centre, where five staff 
-    important (also on BBC World, Daily Mirror, Daily News, Hiru News, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, BBC World
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 rejected: the name/word 'Ukraine' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 2 rejected: the name/word 'Western' is not in the article
-    -> no cards; posting with the site's own summary
-* The Guardian [5 outlets]: Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsen
-    no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -115,11 +43,10 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "message": "This model is curr)
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+* Newswire [3 outlets]: NSO says it expects to meet electricity demand without power cuts in e
+    important (also on Daily Mirror, Hiru News) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -134,47 +61,89 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
+    -> no cards; posting with the site's own summary
+* Daily Mirror [5 outlets]: Buddhika Pathirana remanded until December 18
+    important (also on Ada Derana, Daily News, Hiru News, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (503)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    gemini unavailable this run (AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    -> no cards; posting with the site's own summary
+* Newswire [2 outlets]: COPF approves pay revision proposal for PUCSL members
+    important (also on Daily News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* The Guardian [3 outlets]: Venezuela opposition figure Edmundo González returns from exile after 
+    important (also on AP News, BBC World) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, BBC World
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* The Guardian [3 outlets]: Riots linked to Papua independence movement kill at least 64 in Indone
+    important (also on Hiru News, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 12 too small to look sharp, using the clean cover
+  photos: 8 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Factcheck.lk failed (HTTP Error 429: Too Many Requests)
-    gemini failed (The read operation timed out)
-    gemini:gemini-2.5-flash not available (AI error 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/)
-  headline translation failed (no AI available for writers (last error: AI error 404: {
-  "error": {
-    "code")
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-  meaning check failed (no AI available for checkers (last error: AI error 400: {
-  "error": {
-    "code)
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 97 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 97 story pages for Google)
 
-Countries: IN 38, PK 38, BD 38, US 38, GB 36, IE 35, CA 35, AU 35, NZ 35, SG 36, MY 36, PH 36, AE 38, IL 34, NG 32, KE 33, ZA 37, GH 31, FR 32, DE 34, JP 6, IT 30, ES 34, BR 34
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
+Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 35, CA 35, AU 36, NZ 34, SG 37, MY 36, PH 36, AE 38, IL 36, NG 34, KE 34, ZA 33, GH 28, FR 31, DE 34, JP 10, IT 32, ES 34, BR 34
 
-World Pulse not made this run: no AI available for writers (last error: The read operation timed out)
+Posted today's Top 10 round-up
+
+World Pulse not made this run: no AI available for writers

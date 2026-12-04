@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-04T14:13:03.854504+00:00",
+ "updated": "2026-12-04T15:25:47.666119+00:00",
  "code": "US",
  "name": "United States",
  "stories": [
+  {
+   "id": "13da258859",
+   "title": "NASA's Europa Clipper slingshots around Earth on its way to the Jupiter system",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFhINF9OTHRTckV1VmJoaHBmbkdpZzgxNkxqNUxRZlBZWWtoeFNHRFY3c09MVUxfSWxXZ1VFMGtsVm9aZlRoRjJLdW9TTzNJOXc1QlhkMGFyTzZ2a045QUZSclFweUJaVGdMOHlvbWRsVW5DQnVoZkZGLTJrNjlmT0hOUXVHV0lQaFNjSllBZGZFdlRDZXl4c1NxQ2VnSk9FQ3JjZnJ4bS1BX0hHRXJuTVhvcWt1SzY0Sm9rbE5MT0lnY3d6cGFSa3JEbkE3RjBjRmpvb0wtTHhoeTQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Space",
+   "region": "US",
+   "date": "2026-12-04T14:40:10+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
   {
    "id": "6417ddd139",
    "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
@@ -11,7 +28,7 @@
    "image": "",
    "source": "Yahoo Finance",
    "region": "US",
-   "date": "2026-12-04T14:09:51+00:00",
+   "date": "2026-12-04T14:37:20+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -19,6 +36,57 @@
     "flag": "🇺🇸"
    },
    "topic": "Tech"
+  },
+  {
+   "id": "5b14dd2f42",
+   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "US",
+   "date": "2026-12-04T14:22:53+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "b840f295e9",
+   "title": "Amanda Seyfried cringed too in THAT ‘You Can See Everything’ dinner",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzBJaGxya0RrTmExUTF2UXVGanNmdmhwOTF4NHNETDJ4Y3JuR2k1bmxqcTVhSkZSVlRaLV9aUXc2VV9GTW13SkdsOUVXUnByVzRSSVA2RmdKZU1DZE5Xbm5BZHh4ck9iSF8xektEdmZpbnBfblROTndnQUNqX1lWQkw4Nmw0WEYtamtqRVc2dmVFcmlZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNN",
+   "region": "US",
+   "date": "2026-12-04T14:05:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "77721e06d7",
+   "title": "The Kindle is finally a great gadget",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubmltVDlsdmRQTGFVaXNZRmNGaTh5Yl92VjlGcE9VczhySHNyYkM1bGJIbFNRMlA0U3hPUkZBb3dKVGpsQ3Z4Yk5LUXVBWklnTkdxaHZpcTRYZVdzM3VsdGZDY1pQdDBnVlFlT294LThpbEU3amVXOWZZNHI?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Verge",
+   "region": "US",
+   "date": "2026-12-04T14:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
   },
   {
    "id": "cd18009f21",
@@ -38,36 +106,70 @@
    "topic": "Society"
   },
   {
-   "id": "c349708815",
-   "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+   "id": "3279cd6f59",
+   "title": "‘Selling Sunset’ star Christine Quinn engaged to boyfriend Thomas McGarrity amid messy divorce",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaTNxMVRQc2xGRVAxNzc5ZHJrOTJjUk9wNWdUQjZFYWJlLUxZalcwX1F3aEFlUEFNSXdJczhhOWdZMkR2Nk9RMDMtVzVnNjVhNzRXVXk5dW55OUxteUVmNUJSNHlkQlU4bVhuanhwN2ttNjdiX0ZkeEd1TFMxM0xBd0c4enFqX0xyWkxmNTlxTTRsWmozVGZtcGIyYVpIUi1LcW1FWlM2RnY3TmZZc3FjRFk5bERmekJIbTZKZQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Reuters",
+   "source": "Page Six",
    "region": "US",
-   "date": "2026-12-04T13:21:09+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e98376d2b9",
-   "title": "Head of Nobel Peace Prize committee won't get second term in rare move with global implications",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU1B4NTBBdU1aWk1hQjZHWkhzeDdNMnlaME5YYlkwOFliLXlpYXpZbWZ3b0tHQjNURGg1REhuajdlY0JtaDNVUWloV1VGS0Y0SUotbkc3OWJRcmdqczF2Y0k4LVBlellBN190dlhFVWVuNU50V09zMUtZZG0xRENGSWJkazRZU3drenZlOVBn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AP News",
-   "region": "US",
-   "date": "2026-12-04T12:53:00+00:00",
+   "date": "2026-12-04T13:22:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e00fce93c8",
+   "title": "Winners and losers of the Red Wings matching Simon Edvinsson's offer sheet",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkNJY0NDRWRObXZlWDNBYlNfNVNPZ1dUUE1JbjItWEgyd0hXMHJwQjYwT0p1UVRTRXV2czcyaUJZcy1IVlZMT3pTQ2pSOW1WRExmTkFXMEppdEJnRERLYUtpWGlZb0Vyc1hhdFFwTnN3NkRubUp6dVVZUUcyVzFKOFZFLWxJY2pDb1lsb2NPWVVnWDZ1UGdLQlUyamdtbFhKa2pVVW1uYTRZczFZOXhvLU5adnFqWE5sdWI5MEZjRDBhQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ESPN",
+   "region": "US",
+   "date": "2026-12-04T13:12:03+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "93644c0d2a",
+   "title": "Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption 'Immediately'",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekwtcG14a00wb2wtaHl1bEg5WDV4bEVUODBPNEIybmdJLU5hRTdIamptbWxUNFo1M2JVMkFCb1BpSjlJWmc0WWNiUFF1WUFfMERONEN2RWtQMFhjYW00SmxvSWk5aFZDVzh5cHRFam5TZjZmRVFPcmFMVll2UWVGV0lkbmRMajEzTGpBdHI5U3pEejZBNUV2NmsyZzJOamRSaXR2VklMZXNiOE0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "PCMag",
+   "region": "US",
+   "date": "2026-12-04T13:00:34+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "0b7bcd5623",
+   "title": "Russian officials say fire at nuclear research facility kills 5, media blame accidental gunpowder detonation",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmFSVlRKQlhqOXVXcFBFRzVPM25CU3pKU1hwa3JITmlTQ3pmcWliTkxFX3dpc2lPWGM5LXpza2UyN0RZa2d0Si1HdC1keDZfamdWYU1pSU1hdmpDMjhkdEprR0haOU9YMGp6U0l1VXBkNXEtcWFWcUFoTFFUNXVVSGxR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS News",
+   "region": "US",
+   "date": "2026-12-04T12:37:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺"
    },
    "topic": "Society"
   },
@@ -126,31 +228,14 @@
    "topic": "Society"
   },
   {
-   "id": "6f6478d279",
-   "title": "Huang meeting kicks up storm between House Intel leaders",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjB3RklWNEdCQ3Fyblp2bHJDb29RSzNfRXJqYnY3TEZPRUhkMko4M2hkVVBZTjd4N3NGVXpzS0xyVmt6MXZFUTMweWE1UGhEZXJ6V01GMDloVko4NTZZaUhscmlxUVZGY005bE5NYjlPMVNFTEdYSGdjdVN3cXZTbUQ2REZ3bUpZd0pDNUZB0gGTAUFVX3lxTE5fSWdSMjFfTV9SanVTbF9OYUY0X0pnNE9mM1liRUxoaW9DZVYzVlZ3UE9MSGhfeEt1SFJtZnl6M21nNzR4RFgwcGM4VmhSY3hlVks5MmQ1MExadzFCaTh6RnlEb1RmcktaclFCMGVKVlFidS0wQUZvWTJjWXFHZlBHNlhVZ3BzZTZ6d3dWYzhUMlpaaw?oc=5",
+   "id": "dc5e219068",
+   "title": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty | Austin Sarat",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWdzLVlDWEh5T3hSN1Vpb004dGZ6RUdqV2QwYW56eUxEQ3lBX2dWemNyRnNtaXBXNFBxR29HQWxZVGZmRWZBN21qVkl1VGw3QkhNLUVRejZtc2ZCRmlfSFk4UFlMLUJMUzVlLWJjUmJtdkdHQ3ZhVDNsMXVpSGZseERjVWNMUmVvdWZ1RA?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Hill",
+   "source": "The Guardian",
    "region": "US",
-   "date": "2026-12-04T11:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Weather"
-  },
-  {
-   "id": "1e942b8387",
-   "title": "The 10 Best TV Shows of 2026",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlRkZ0hLQjd3aGQ4NWZNSW8wSlpCTUN4RzdENVIxQ0Ywbk85RTJESVhSRHZ5ZnNCeDRqTTJKdWZqeWdoUnoyZzJLcW8xZXVMZFlxU0ZDbFpOcG5iMFdFaEdpSmNrMzJhdTI5Q1o2NGxPbGV1VFNCVTJNbktxXzJRdmh5NXEyMEtkNkl3eDJSd210Y2QzTzZJOVoxYmllbGMxN09wU1R4X3JiUUI0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Slate",
-   "region": "US",
-   "date": "2026-12-04T10:50:00+00:00",
+   "date": "2026-12-04T11:02:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -160,21 +245,21 @@
    "topic": "Society"
   },
   {
-   "id": "5b14dd2f42",
-   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+   "id": "d3efe031f7",
+   "title": "Ranking the 10 college football conference championship games",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcklzY2diZk9xMkdaSlR6NFgzcTlCQlcxZHZYajBJQmxteE56Z2JRQXFBLVEwRTRGbVc0Y0ZxeXl6SXlBc1NoaXRNc25nUHZ0QXFmc01oY3VmWDRrcFliSTNjQ09qSWtHZ0duVWJnWFpteXhvWkdaRkE1MU5VaUhNYUVHZFlidHpBYjQtUjh6eDItcGxGZUVUMjl5SFloNk9sd096Z1QxRUI5UQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Reuters",
+   "source": "The New York Times",
    "region": "US",
-   "date": "2026-12-04T10:26:59+00:00",
+   "date": "2026-12-04T11:00:23+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
-   "topic": "Tech"
+   "topic": "Sports"
   },
   {
    "id": "a3e82d2753",
@@ -231,6 +316,40 @@
    "topic": "Society"
   },
   {
+   "id": "5152a0e2df",
+   "title": "Lawrence O’Donnell Stunned By Something He Hasn’t Seen From Republicans In Years",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXkwdE11NDA3YTNKOE9kSFctNEE0TExWUGFRSDVvbUpIcC1ldDlEbXZIVmR6cExveVNmbHdaUVRfMEM3XzMxOW9pTkxqSVNXaTZ2OU8xRFhtYldWS0wxUHZoUXZGb0tpVk05MGZXR21TV0pIdktMcGlnZFZoNGpUemtTNlo3OWlYUlZKWjFBN0NXN3BJcjNqNmtNRdIBoAFBVV95cUxPNUgyXzFmZ2E4YllrblhPR0ZIWWtWcXIySU54c1cxYjc4NG8tZ1JVVkFzeGVnd3k5LW9NcFNnQjFEM2xadHRMeFlhYVo5SFcxV1UybFhOc1g1NDdJM1FwZTRnZ3BjNWdJa1A3OVBPVDRZZENwbXk0OXMyNndXeDBQWHBhTXphUzJ0ZS1BQV9YQWhnTmtJV3NjSEw1OFBCWWVS?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "HuffPost",
+   "region": "US",
+   "date": "2026-12-04T09:51:37+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f8da90f175",
+   "title": "Raskin, Blumenthal demand Trump reverse directive barring federal contractors from talking to Congress",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORFlTb0dTdzZKM2VrYnFtcm9MTUlOZnRkdEcwOG9zTEh6Um5zMVJoQ0MwRjc3aTFXTFNGb1Q4UjRwRjRHNG1RRjVpRm85amJSb1VDUnFQaHBaSEJJcmNxVl95YlB6d1F3SXNfVXJzbkZrZXRBVGVLMDd3ZExOc0tpSFg4QUwzc0hvUmRTTnNqejVOSjRwcGRCdjhBRnFUalUzU2swSm9kOVpLbUFQbGc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Politico",
+   "region": "US",
+   "date": "2026-12-04T09:45:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "f6dac649f1",
    "title": "France and Britain row with Russia over Macron-Burnham call",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDNYRVBQQUNxVG9DMHhtVDZjdGxlY2VvRExMSWhYa3FLWXBWNi1Yekw3aWZWQzBOZHIya1o4ckpfLU5ETW5HOEpVS0pyZ1o3aWhWcGpoVGxXaUp0a2tMOHFzN0g4VThGNlEtVHBGMzN6RU04dl9GOW9tWVdreHc0eXNocUFGcTQ1YnpaTmtyQ2lhTnFmN2dhamlleUFvX2xMTmhUYS05dTJOZw?oc=5",
@@ -252,31 +371,14 @@
    "topic": "Society"
   },
   {
-   "id": "e7969bd18e",
-   "title": "Indonesian police report at least 62 people killed in Papua unrest",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
+   "id": "d043d4b163",
+   "title": "Trump signs energy and infrastructure permitting bill into law",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Al Jazeera",
+   "source": "Reuters",
    "region": "US",
-   "date": "2026-12-04T08:08:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Indonesia",
-    "place": "",
-    "flag": "🇮🇩"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "3807b5c666",
-   "title": "California’s death penalty is unconstitutional, state attorney general says",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXFIN1BhLXJBY0U2UHd6MnpLSloyTzhiNGtyc3NLM0VrTHl5TUJOeTJwNnRKNEpnWXdsbVdyR1RpazUtb19KQ1dlQTkwbGRxMlBfNm5LSjlxRlhzbFVpc2xGZWNCUm1CWlhWYlRUdjlRZDFPRUJnWVhVeTFiR0ZKZS00TVhEZnBsMDg3YWpVVFFtTGItVFluRVIzaUVPTklFQ0tNbk1saFZndXhJMWVMWUZmaExiVXJqT0s1blNvSERic0U?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Washington Post",
-   "region": "US",
-   "date": "2026-12-04T07:48:22+00:00",
+   "date": "2026-12-04T07:54:20+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -286,31 +388,14 @@
    "topic": "Society"
   },
   {
-   "id": "495e84bb24",
-   "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SY3JEVmliN3ppdS1TaHJlc1NRRDNmUUp1Q1F0YWhTQXZmU25TUTNDMVNNUllEWnNGc1FFTVJhZDJqQXdWUldQcnZQQ3VGQlNRWUtsSTBOc2FIcDdZeUVtanFLdFVBODFJeHl5N09rNA?oc=5",
+   "id": "c648054f2f",
+   "title": "Sources: MLBPA to start stipend payments amid lockout",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTQ3U200X3VZaGdpdVJjbE1IMzhGU2Q2d0VNU0toRzRhbHZielVZd3k3TXB3eE82ejJLVkVOT0RFZFc2YW5ncTRBV3U1eU0xVUFhY0w5YkNkTDNmWHUyUURrT1VOUWJ6cXJ4Mlp4T3dWanFUOUtNUURaVDFMM2V6dEdKelJvOFh3SzZWWEFqbUFYeHBUYnc?oc=5",
    "summary": "",
    "image": "",
-   "source": "Science Daily",
+   "source": "ESPN",
    "region": "US",
-   "date": "2026-12-04T07:36:40+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "99525f6c48",
-   "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSS1BeVVnSFVfWEQzLVFKdVp0M3AyRHVuaDNPeXZzX1VVQkxjTjh3NXhfRFpOSVNQWkhXMkpUZlVLVFNKUEtPVG1pRFhjT1poSzdTVmJobjRYTjhFVEtMNTZPUVN1WXFhaE1oRWYxMDE2bUhhYjRRTWp0bzFWX2FtNHJSaw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AP News",
-   "region": "US",
-   "date": "2026-12-04T05:40:00+00:00",
+   "date": "2026-12-04T07:08:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -337,38 +422,38 @@
    "topic": "Society"
   },
   {
-   "id": "2ac1ed44db",
-   "title": "Illinois Senate, House approve Chicago Bears stadium authority bill to send to Governor JB Pritzker",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlZIUEdjNWJUbFgtdXVBek0xcEdra292WkxWZkN4dUJyWXZuaXhZOFpSakFBWV9GTFM2N0VkMERPZVdabFBOUkxrNk15aC0zeWlDT0lDZzRuQk0taTZCa083YmFZS1UxdGRVcVV0YlR3eHpuNzlwYndQbEtFQWVhellOYWRGVWZtZUtSR1RoNG5IOVY3MGhEMlJlTzBDdWhZcGVETUhlakJTV2JLaHdaQ0RGZi1Cc3gtS3c4OWYwTnRXblNiSEHSAcsBQVVfeXFMTlZ0UllfcUI1Vkp2clYtYWpval8zSXlhRmdSSlY4R3J2b21TdE11dnBLZ2xZRXItcUhEQ0hLb1NvVDJQVG4tck5ZNDBSSHZaRlpIWFY1QUkyUy1UR3pJdGV1WnVVZkdNdmxOYTUxNUhUSXlIREdlYzFNQVB0U2NvcXJyREI1Mzh6SUI4bnh2OUlNS0gySUs0SExucHZQNkdrVXg5T0s4S2hHcFZ4bEZIZ2tTcDB0c0paZnJmUkIzc1hKUjNuZUllT1VuaWM?oc=5",
+   "id": "b317725c36",
+   "title": "Thursday Night Football: Chiefs stymie Rams 17-10",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnZsYTNLV2l5MkNVS3gzUFhQbnlJYk95a3ZnTkhXV3VBU1d0LVViTjVmT3J3Tkg2dnd4LVhMNmlLSkhTOUUwYl9BT1A5OXdBRWpkUTMzSTdfUTJMLWdPV1NGdzBCMlhaeXViSjhCdWlGdm5abzFxR3ZoaThSSTRKYXBJdnQwaHlRb213YTVGQ2h4ZWFHcW4tMzQtREdER0NEWkNoT0hqUnJmMno3?oc=5",
    "summary": "",
    "image": "",
-   "source": "ABC7 Chicago",
+   "source": "NBC Sports",
    "region": "US",
-   "date": "2026-12-04T05:05:20+00:00",
+   "date": "2026-12-04T04:21:26+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
-   "topic": "Society"
+   "topic": "Sports"
   },
   {
-   "id": "02c3ff10a9",
-   "title": "Rob Manfred says MLB owners won’t view 60 games lost as a lockout deadline - The Athletic",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakpLTDg4b0tXVTVKcEpoaUxDNFJMN010SjRxdWJneXpiVEp1VFJ3WVh5c1pqYXZOMEhYWFpBZzRDOS1Qc1dlNjJIcmpBdVRpVXhLdzlwQ2VYbDFQMWt2N2FtRkRwV2tCczFGNzlxeXo5Nl9UZjBqR0xaVlpFbkJFLTRUMnhCQjlPYjl3alY1b1V1R2hSQnRURlJoNjVHZ1VLbDZRWA?oc=5",
+   "id": "7f2488c1ac",
+   "title": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVS1MLXZNbjRPWTYxcmJ2SGZoUUNxZ0d5eDVVWFkyZ2NSbFZ0M19GWUNqU2Qzb3AtbTZHdnJmeEJGeDJSdHpvMC0yQ3lJbWhSSmRXT1BlSHZDbDQ1TzQ3a2EyZ2JWUm9sWkFYRk1EbzkwMTc4SnZ6NVlnbkNmNExYMkZJNFFNYk5nZlVmTnczNloyaWNIOGs5S1p3Q2I4MEpWVmVockEwbw?oc=5",
    "summary": "",
    "image": "",
-   "source": "The New York Times",
+   "source": "9to5Google",
    "region": "US",
-   "date": "2026-12-04T04:26:10+00:00",
+   "date": "2026-12-04T04:15:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
-   "topic": "Society"
+   "topic": "Tech"
   },
   {
    "id": "c0d748963e",
@@ -388,23 +473,6 @@
    "topic": "Society"
   },
   {
-   "id": "bb4f0a4a3e",
-   "title": "Canadian streamer detained by ICE days after ‘little ride down’ L.A. River during storm",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2RJamQyZjA5Tm55MkktaFNOQ2dCRjQ4QVp0dGpMaXlKd1UxNk50dVk1TlRZZVp2ejlMYjBORVZtcVd4Y3dDZ0pQcVU3VnRBTjNlZEpaMFZfZ1pWTkJrRWhHclFxdU1YU09QQWJuLWp5UkJjT19ocWowTUt2ZGdSYkJlTTFMQmVjUm5WTHEwclNfOF94ZnpJRFA5ZnJXbUFHUXEwZGtrQ3NZNWMwR3dMWjZtUnVxbzd6UHNzSENLTXZrbTBfNVY5MEFfWFVxc0tZ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Los Angeles Times",
-   "region": "US",
-   "date": "2026-12-04T03:47:23+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Weather"
-  },
-  {
    "id": "bc1e0902c8",
    "title": "Judge orders ICE to release Princeton Ph.D. student with pending asylum claim",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5",
@@ -413,6 +481,23 @@
    "source": "NBC News",
    "region": "US",
    "date": "2026-12-04T02:41:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "29063796aa",
+   "title": "Missouri man dies of alpha-gal syndrome after eating cheesesteak",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3F3MHZoYTM3VGpmWW0zLVFZVnhua0NoWXB5YU1sbVRMVEV5WWU2ZUJIakhjSlF2cnVCRENKdUhBeXEzTklybDk5SnhQNkItNG1TYkR1SEVkN3BEbWRQR2ptVF9YWHBXRmxkeFBLTm9QM1pMa212cnhPSTYwbjlabm0xVm1UM1B4bWVtNXlYQWVkNzTSAZgBQVVfeXFMUExHemlUVU5nbW5wUm1DbHZMNlZJNkNWRldPTE5HNThqSEdqVWFQa1hPZWtxdmp5R05DZHdQV2puT2dQMjhQYVY2Ym4wamVvWjdjN1pIajg5djNjU25rYS1KRmdzcVhpUnhqbkcyUXNMaGhKTmZnZTVoaGpnOWQ3aEhrUklvRWhjTjNlOVlHeDRWSmwxWVdGNXY?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "FOX4KC.com",
+   "region": "US",
+   "date": "2026-12-04T02:13:23+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -439,106 +524,38 @@
    "topic": "Tech"
   },
   {
-   "id": "4be3ae90a8",
-   "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR19zYkR6dmR4Q0FVT2JNYUNHaV9BMGhQS1V0OG1DT3JWQkdYakhNU0pzUGRucnl1a2ZLdHk5Q2tkMWM3OHprbXh0Zm5NSHA5cW1DZ05tOGZqd1hTUmFlcUN2RVNUN3g3NlJKVkdxalFndVhtVjdnTS1ZQXBVcF8xaUNKZkpzbDZPbjYzX25PV19NQW1MNFcxSHVRVDBmX2xiZ1B6WGpqTU4wVE1hZTVkV3lmOXJMRHBJMDNhNFl3a05GNDVSY0pEcW5FbFdpOXZPQmoyRTlQQV8?oc=5",
+   "id": "0bdcae0798",
+   "title": "Oregon Supreme Court upholds most of Measure 114 gun law - Oregon Public Broadcasting",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Politico",
+   "source": "OPB",
    "region": "US",
-   "date": "2026-12-04T01:06:00+00:00",
+   "date": "2026-12-04T00:54:38+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
-   "topic": "Society"
+   "topic": "Politics"
   },
   {
-   "id": "d1d5bc69eb",
-   "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFJqQmZESjJya0tGc1lCOE9FeXdlNmg0QjJmdVpYb2M2NXJDQXcwdDlRbUNHWVFmbzByRFBtVXE1VmU0TGFacWVXaVhERjJvZHlrQWNhbVJKVkJZTjBYbGxZR2Vabl81U3hPRXh6RkVFRTE4cktjbkhCWWtzZkdEVGl3M1NHaHRpT2huMjUtRVpCU1FCUlkxSEZBWFppd1pPOHpqc0xPM3hJVmN5?oc=5",
+   "id": "046d2991f6",
+   "title": "As measles surges, doctors in 'new territory' with newborn infections",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak54eUJBZWJkM1p4Qmdja1RUbERvT2IwRHBlRU5BbURKaVZ5VDBRV3B2OHprNFdCZ29jZHZzYlItdmN6ZWozazBtZzhDNG8wZThGZTNRR21KSy1zdHYwbHZ6YWs5NGw3RDZYeHQtdVBsNnlKNTRkM2NhNDJyTWtpSzZpSUFodkY2bTJWWFYwWk0xOWNpR1prbC01T0JLZ093bnJHYUpHRFJia2UyNWdva25NTQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Ars Technica",
+   "source": "USA Today",
    "region": "US",
-   "date": "2026-12-03T22:27:30+00:00",
+   "date": "2026-12-03T21:54:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "dda44f965d",
-   "title": "NASA’s Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGlwZi1TZXVhWDFQN29ITEtJZTF1N2hhOFNDd0VPeUUxRUh6TlRKYzVnRm96dER0bXFWeFBQbi1LODNvZjZCbGw2Z3pSaFVlRkNYV21lRURwVEhTZE1temFEVHl2WkFkOW1KX2tnQWtKZXpMeGExdENjLUxQVnVRbGFhcjFIX1VGcFZPRkFsVG5rMEdPenF5Ng?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AP News",
-   "region": "US",
-   "date": "2026-12-03T21:55:50+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ef395577bb",
-   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdFJ4OEZnZ0x3eTFoNGx5endnNXJvN2l0Vjk0QkVDal9XZmJtdXl1dXpuTU5wVktkUUc0U1F0WFF3VWhuYXZiS2FkeHRyX1JzUnR2WkxEQTNCU1hPd05rUElJT256V0RsX3pTM19zM2I1ZGRCWXpSVA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "US",
-   "date": "2026-12-03T21:53:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "47ac8b7de1",
-   "title": "Apple accuses Jon Prosser of withholding evidence as leaker seeks one-year trial delay",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTzlnT2VqOHBpWUttZ2tKY1ZOcnpqTmZHZHhuNU1zNWg4bVJGN1NscDZKUnJfbTRDT2N3Z05MQjBKeU4xT19HU2VMdkN4WXpLTnJmMXV6eVR6OWNDVllwX2hUdW1IQXQ2cjVvWk05V2d1dGtZV2NLSjROazVtMWVZenVVRnljQVM3ZjV4d1c1LWo4b3A5ODNueERaZ0xoeVJBeTk1SG44UUV1ZzJiQzNIMnBrMEZrQTJpWFE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "9to5Mac",
-   "region": "US",
-   "date": "2026-12-03T20:43:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "ddda73e2e2",
-   "title": "Google gives Googlebook OS some much-needed attention in big December update",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2F0Y3RQajlhMlM3M3dwWGhTMk1LRGxrb2pQcEJDRU5aOUQtTm5PaHczUEJmTm82OVB6ckpQc0EzNUpJcmVkaVI2cUcxMFQyN1l4XzdJRXc2SEhIbi1wMk5ZdGNfNTliSGpWVTlqZi1pWVBWYmwwU2NJbmltTU5ud0tKVEFvRjNITE5OY2wwYzA5ZFg3OFE2cG1EekJkWVRNd21NU29BNjBrTkp3NnNzTWNMLXhDdWRIUUdxRm9B?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ars Technica",
-   "region": "US",
-   "date": "2026-12-03T20:01:42+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Tech"
+   "topic": "Health"
   },
   {
    "id": "f36b0cfa21",
@@ -549,23 +566,6 @@
    "source": "9to5Mac",
    "region": "US",
    "date": "2026-12-03T19:11:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "72c0ae6ca2",
-   "title": "Bitcoin Dives, Cybersecurity Stocks Jump On Cryptography Warning",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVFpJVl9wdVZIRWMzWTlBS1RLT3pZSV9xcG5yNVBVTjJxZ0NaakNJY0tQbFU2eGRHU2FqUmxCUmx4a1RtVG9KRFRiYWN3eTA2NjgtY0NIZmRpUUdhbWgxYUtVd2VrMXVBU3ZhcENLaGUxX3ZDcHFSWmRSeDdjZzZPVlFqSm4xakUyZkE4Y0c4eFRZTVBPYlNicG5scGlDWlYxX1l5WTQ0STlGNlBiQWJYdVBJZmtGeHgwTk9tNWJoWUZxRDF6Y205UWtfMlR3YU9qM0tCX0dKZnUySmtkLWNpQ2JHRQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Investor's Business Daily",
-   "region": "US",
-   "date": "2026-12-03T17:57:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -592,36 +592,43 @@
    "topic": "Society"
   },
   {
-   "id": "ca21fd357f",
-   "title": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT1hNb0VjcFZ5Z3dBZkE2M3RlSTdQRWZENl93d09Pb0J0NUNWZXVHUUNyVnIwQ3lEY1ZrRTNvVjlsQzRmY1ZHamxZSDFhQmJCNk0tSHkxcHlUT25DSHdvMWtLam9oczlCQmdaWjhvbUJhYkdtem5UX1BZMXhfSHZ4S0JKZDhsWlJMcEpNUHF2ZXJKQjk3?oc=5",
+   "id": "1e28e7cc9b",
+   "title": "Russia strikes Ukraine’s cities because of front-line failures",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSLUVKOUtIbWhLQjRKWDhTRHpBVUpHV25DWmlaTDVMWFRoT0twWmtFeV84SlUzbFF6bXNSbGFUVVhZdmppUzQ2N2wyOVU3aFh5dkdCNUF4OVc1YVZIamhMbzU5ekNOclM2c3VGMkcwakRMUUJSTFNxZVBGLWtZQjEwSWJFUkI4LW5tY3Mxc2NfaVpnd2JzcTMxVGVFLXViZHpISlJLblg?oc=5",
    "summary": "",
    "image": "",
-   "source": "ESPN",
+   "source": "The Economist",
    "region": "US",
-   "date": "2026-12-03T15:25:00+00:00",
+   "date": "2026-12-03T15:03:33+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Russia",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇷🇺 🇺🇦",
+    "also": [
+     "Ukraine"
+    ]
    },
    "topic": "Society"
   },
   {
-   "id": "f111788b07",
-   "title": "Nick Reiner plans to sue psychiatrist, alleging medical care led to parents' killing",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjJ6clY0ZzRDN0RFbFpYYlIwbE8yc1lNM0g0S2pxNXhQOG52VVN3ZTJQYmw4YlpXckJQWlhnWlJwMGw2bTRMMzZPSlBrSmk0bDFVTjhRSG9rWXpHOVFHSk1mTkVDa0NOdWg2LVVkRnVyenVRaEp5Y1VSeHhIZUtNcFN0b3N2QVh3ZVNVaTJiMDlPMFk4Z0J5X1Fzb2RLVGZ5N19WX0VpVTdXMk9sb1pwWGVpeGZXcUxQX29nUjF5aGV4N0RrMkFOOTM3S0JKNnZzdHE5a0djc3hTUnNvQUxuV3Y3dlo2WWU1TmfSAfIBQVVfeXFMTm4tamo1VXZWT25lWjdfdFNpX1ctdUJfQjM1N2V2UTRYZk9oTjZSQU5TSjZfYlRYejF0UUtZeTE1My1sX1dPRmdCd1N3Q1g1ZVBFNDZDYl9saEtCYU9mcENaeWlKZVhmRV9xOEZPUlNhRDVoZnhmREVDZTJhU2VxVHlocENWcUp6RkgxUnRFbzFSLXgxN0VPdmMyQllFbVl3b1JVNHhWb2ZxMG56dlZLYkF6NkZIV2RYR09JZHZCa1QzRHJGYWM3eVdiUlRIVTFpWlo0elk5dWhtU3RMNndGQl9DSWJBdWoyV1I3T0oxRW5DSnc?oc=5",
+   "id": "63098000a3",
+   "title": "Russia threatens Poland over proposal to shoot down missiles over Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUlKd2wyRzRZV1lrQXBld09sTmJRRUQxRDE0LWhmRnJZU3E2a2JmX2NrZldHZzZJc1RLTGdlQVJ0RHo3MXlUNW1Ya1kwSjdBcDNIVDAzOFRfVjNfOV9hOE5PRHFac1pxaEJYNjV4NGg2cDJIM2F5TU1Qd2U5X3VpWVJBWWRhZVJrZHlfVHl0dl94M0o0Tk9BTU9hU3Flc0lqUjFodHE4TmIwQQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "NBC Los Angeles",
+   "source": "POLITICO.eu",
    "region": "US",
-   "date": "2026-12-03T11:52:13+00:00",
+   "date": "2026-12-03T13:40:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Russia",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇷🇺 🇵🇱 🇺🇦",
+    "also": [
+     "Poland",
+     "Ukraine"
+    ]
    },
    "topic": "Society"
   },
