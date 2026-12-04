@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 83 stories
+OK   Ada Derana: 79 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 23 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
+OK   Newsfirst: 16 stories
 OK   Daily News: 89 stories
 OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 13 stories
-OK   Google Top Stories World: 65 stories
+OK   Google Warnings LK: 11 stories
+OK   Google Top Stories World: 53 stories
 OK   BBC World: 38 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,42 +23,25 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Norway drops Nobel Peace Prize chair in unpre (8 outlets) | Nepal declares thousands missing in August fl (7 outlets) | Nvidia CEO Jensen Huang testifies before US S (6 outlets) | Navy seizes two more Indian fishing trawlers  (6 outlets) | ADB approves $102.5 Mn package for Lanka’s ag (5 outlets)
+Biggest stories right now: What we learned from Jensen Huang's tense Sen (8 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (7 outlets) | Norway ousts Nobel Peace Prize chair in rare  (7 outlets) | Nepal declares thousands missing in August fl (7 outlets) | Navy seizes two more Indian fishing trawlers  (6 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Seattle Times [1 outlets]: Live: WA’s I-638 prompts Seattle student protest as King County awaits
+* Ada Derana [1 outlets]: Man from Kandy arrested over alleged Rs. 2 million investment fraud
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The New York Times [1 outlets]: Sacramento Kings fire coach Doug Christie after 2-19 start - The Athle
+* Rolling Stone [1 outlets]: Blueface Arrested for Alleged Domestic Violence in Beverly Hills
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [3 outlets]: Tech companies issue urgent call for advanced security over AI threat
-    important (also on AP News, BBC World) - researching
+* NBC News [1 outlets]: North Carolina father and sons accused of luring and illegally killing
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 rejected: Ciaran Martin's 'grotesquely irresponsible' comment is attributed to BBC Radio 4's Today programme in the card, but the article states he made the comment separately and then spoke on the Today progra
-    attempt 2 rejected: the name/word 'CEO' is not in the article
-    -> no cards; posting with the site's own summary
-* Daily News [2 outlets]: Musaeus and Peterites under 16 hockey champions
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
 * Daily News [2 outlets]: Parliamentary Select Committee seeks views of experts on electoral sys
@@ -66,19 +49,43 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* NBC News [3 outlets]: Navy commander among 4 Syrian officers killed in Houthi attack in Saud
-    important (also on AP News, Reuters) - researching
+* The Island [2 outlets]: COPF proposes uniform remuneration for members of all commissions
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* AP News [3 outlets]: Jensen Huang faces bruising questions over affairs, chip smuggling at 
-    important (also on Al Jazeera, BBC World) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: BBC World, Al Jazeera
-    attempt 1 rejected: In details, the card quotes Trump as saying Republicans “should do whatever they want to do,” but the article says “should do whatever they want to do to feel comfortable”.; In details, the card says 
-    cards OK (attempt 2, written by openrouter)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by openrouter)
+* Politico [2 outlets]: Minnesota’s Jake Johnson becomes the 260th House Democrat after recoun
+    no AI summary: saving the rest of today for important news
+* NBC News [4 outlets]: Navy commander among 4 Syrian officers killed in Houthi attack in Saud
+    no AI summary: saving the rest of today for important news
+* BBC World [3 outlets]: Number of billionaires hits record high, report says
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 7 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 8 facts and 1 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check: 15 stories judged by openrouter:openrouter/free
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
