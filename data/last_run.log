@@ -1,47 +1,36 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 78 stories
+OK   Ada Derana: 73 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 21 stories
+OK   EconomyNext: 24 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 16 stories
+OK   Newsfirst: 17 stories
 OK   Daily News: 89 stories
 OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 11 stories
-OK   Google Top Stories World: 57 stories
+OK   Ceylon Today: 0 stories
+OK   Google Warnings LK: 9 stories
+OK   Google Top Stories World: 64 stories
 OK   BBC World: 38 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 96 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: What we learned from Jensen Huang's tense Sen (8 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (7 outlets) | Norway ousts Nobel Peace Prize chair in rare  (7 outlets) | Nepal declares thousands missing in August fl (7 outlets) | GMOA to stage 24-hour strike in three provinc (6 outlets)
+Biggest stories right now: Nepal declares thousands missing in August fl (7 outlets) | GMOA launches 24-hour token strike in three p (6 outlets) | Nvidia CEO Jensen Huang acknowledges chip smu (6 outlets) | Former MP Buddhika Pathirana arrested (5 outlets) | Norway ousts Nobel Peace Prize chair in rare  (5 outlets)
 
-7 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Government hails IMF review as proof of economic stability and pledges
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Sri Lankan workers attacked on their way home from work
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [3 outlets]: Heavy rain above 100 mm expected as low-pressure area moves closer to 
-    important (also on Daily News, Hiru News) - researching
+* Hiru News [3 outlets]: Russell Brand lodges appeal after rape and sexual assault convictions
+    important (also on Page Six, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -49,35 +38,41 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
+    attempt 1 rejected: Claim that crimes took place across London locations including Choice FM, Hammersmith Apollo, Channel 4 is unsupported.; MTV employee is changed to MTV worker.; Missing 'in London' for Southwark crown
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: North-Central province omitted from showers/thundershowers regions list; Date (04) missing from today's showers/thundershowers timing; Strong winds generalized to 'several provinces' instead of specif
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 2 rejected: details: 'gradually settling' changes article's 'gradually establishing'; details: 'Rainfall above 100 mm is possible' changes article's 'likely'; details: 'fairly heavy rain above 75 mm possible' cha
+    attempt 2 rejected: would not comment further should be would not comment on the details; it would not be right should be it would not be appropriate; As the matter is still subject should be As the matter remains subjec
     -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: High tariffs cost Sri Lanka $10 billion in untapped annual exports, IM
+* Newsfirst [3 outlets]: First Phase of 700-Machinery Distribution Program for Local Government
     no AI summary: saving the rest of today for important news
-* Newswire [2 outlets]: Sri Lanka’s Kaitlyn De Zilwa breaks decade-old national swimming recor
+* Daily News [4 outlets]: 2026 school third term ends today; new academic year begins January 4,
     no AI summary: saving the rest of today for important news
 * Al Jazeera [4 outlets]: Trump signs permitting bill for development despite environment concer
     no AI summary: saving the rest of today for important news
-* AP News [5 outlets]: Jensen Huang faces bruising questions over affairs, chip smuggling at 
+* AP News [4 outlets]: Jensen Huang faces bruising questions over affairs, chip smuggling at 
     no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 2 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check: 15 stories judged by openrouter:openrouter/free
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
