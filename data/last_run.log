@@ -1,71 +1,42 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 11/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 51 stories
+OK   Ada Derana: 47 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 19 stories
+OK   EconomyNext: 21 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 18 stories
-OK   Daily News: 93 stories
+FAIL Newsfirst: HTTP Error 429: Too Many Requests
+OK   Daily News: 92 stories
 OK   Sunday Times: 11 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 6 stories
-OK   Google Top Stories World: 52 stories
-OK   BBC World: 32 stories
+FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
+OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Five killed in fire at Russian nuclear resear (8 outlets) | UK, France ambassadors summoned by Russia aft (6 outlets) | What’s next for Nvidia and its beleaguered CE (6 outlets) | Former MP Buddhika Pathirana remanded until D (6 outlets) | Hong Kong court finds ex-husband and in-laws  (5 outlets)
+Biggest stories right now: Takeaways from Nvidia CEO Jensen Huang's gril (8 outlets) | Five killed in fire at Russian nuclear resear (7 outlets) | UK, France ambassadors summoned by Russia aft (6 outlets) | Former MP Buddhika Pathirana remanded (6 outlets) | What we learned from Jensen Huang's tense Sen (6 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Haldummulla Rani relocated to Lunugamvehera after gunshot injuries
-    important (also on Newswire) - researching
+* Udaipur Kiran [1 outlets]: Bhilwara SHO and Reader Constable Arrested in ₹1.25 Crore Bribery Case
+    important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* Newswire [3 outlets]: NSO says it expects to meet electricity demand without power cuts in e
-    important (also on Daily Mirror, Hiru News) - researching
+    article too short for cards
+* NBC News [4 outlets]: Takeaways from Jensen Huang’s hearing and November jobs report could s
+    important (also on AP News, BBC World, Reuters) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Daily Mirror [5 outlets]: Buddhika Pathirana remanded until December 18
-    important (also on Ada Derana, Daily News, Hiru News, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -77,35 +48,46 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: COPF approves pay revision proposal for PUCSL members
-    important (also on Daily News) - researching
+* Daily Mirror [3 outlets]: Yal Devi train to operate daily from December 8
+    important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: Venezuela opposition figure Edmundo González returns from exile after 
-    important (also on AP News, BBC World) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, BBC World
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: Riots linked to Papua independence movement kill at least 64 in Indone
-    important (also on Hiru News, Reuters) - researching
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Sri Lanka and Indonesia sign letter of Intent on defence cooperation
+    important (also on Ada Derana, Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
+* AP News [5 outlets]: Russia summons UK and French ambassadors over alleged Macron-Burnham t
+    important (also on Al Jazeera, BBC World, Euronews.com, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (503)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* AP News [3 outlets]: Ex-Trump adviser John Bolton will be sentenced for sending classified 
+    important (also on NPR, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -113,6 +95,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (503)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -120,30 +103,20 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
+  photos: looked up 24, found 2
+  photos: 11 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 97 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 97 story pages for Google)
 
-Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 35, CA 35, AU 36, NZ 34, SG 37, MY 36, PH 36, AE 38, IL 36, NG 34, KE 34, ZA 33, GH 28, FR 31, DE 34, JP 10, IT 32, ES 34, BR 34
-
-Posted today's Top 10 round-up
+Countries: IN 38, PK 38, BD 38, US 38, GB 38, IE 35, CA 37, AU 37, NZ 34, SG 37, MY 36, PH 36, AE 38, IL 36, NG 34, KE 32, ZA 32, GH 32, FR 31, DE 34, JP 12, IT 32, ES 34, BR 34
 
 World Pulse not made this run: no AI available for writers
