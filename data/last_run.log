@@ -1,10 +1,10 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 79 stories
+OK   Ada Derana: 78 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
+OK   EconomyNext: 21 stories
 OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 16 stories
@@ -15,77 +15,69 @@ OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 11 stories
-OK   Google Top Stories World: 53 stories
+OK   Google Top Stories World: 57 stories
 OK   BBC World: 38 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 100 stories
+OK   AP News: 96 stories
 
-Biggest stories right now: What we learned from Jensen Huang's tense Sen (8 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (7 outlets) | Norway ousts Nobel Peace Prize chair in rare  (7 outlets) | Nepal declares thousands missing in August fl (7 outlets) | Navy seizes two more Indian fishing trawlers  (6 outlets)
+Biggest stories right now: What we learned from Jensen Huang's tense Sen (8 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (7 outlets) | Norway ousts Nobel Peace Prize chair in rare  (7 outlets) | Nepal declares thousands missing in August fl (7 outlets) | GMOA to stage 24-hour strike in three provinc (6 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Man from Kandy arrested over alleged Rs. 2 million investment fraud
+* Hiru News [1 outlets]: Government hails IMF review as proof of economic stability and pledges
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Rolling Stone [1 outlets]: Blueface Arrested for Alleged Domestic Violence in Beverly Hills
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* NBC News [1 outlets]: North Carolina father and sons accused of luring and illegally killing
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Parliamentary Select Committee seeks views of experts on electoral sys
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [2 outlets]: COPF proposes uniform remuneration for members of all commissions
+* Hiru News [2 outlets]: Sri Lankan workers attacked on their way home from work
     important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Heavy rain above 100 mm expected as low-pressure area moves closer to 
+    important (also on Daily News, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
+    gemini failed (The read operation timed out)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    cards OK (attempt 1, written by openrouter)
-* Politico [2 outlets]: Minnesota’s Jake Johnson becomes the 260th House Democrat after recoun
+    attempt 1 rejected: North-Central province omitted from showers/thundershowers regions list; Date (04) missing from today's showers/thundershowers timing; Strong winds generalized to 'several provinces' instead of specif
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini unavailable this run (AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    attempt 2 rejected: details: 'gradually settling' changes article's 'gradually establishing'; details: 'Rainfall above 100 mm is possible' changes article's 'likely'; details: 'fairly heavy rain above 75 mm possible' cha
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: High tariffs cost Sri Lanka $10 billion in untapped annual exports, IM
     no AI summary: saving the rest of today for important news
-* NBC News [4 outlets]: Navy commander among 4 Syrian officers killed in Houthi attack in Saud
+* Newswire [2 outlets]: Sri Lanka’s Kaitlyn De Zilwa breaks decade-old national swimming recor
     no AI summary: saving the rest of today for important news
-* BBC World [3 outlets]: Number of billionaires hits record high, report says
+* Al Jazeera [4 outlets]: Trump signs permitting bill for development despite environment concer
     no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 7 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 8 facts and 1 people saved
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-  meaning check: 15 stories judged by openrouter:openrouter/free
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
+* AP News [5 outlets]: Jensen Huang faces bruising questions over affairs, chip smuggling at 
+    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
