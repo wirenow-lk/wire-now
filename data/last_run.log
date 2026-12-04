@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 57 stories
+OK   Ada Derana: 51 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 25 stories
-OK   Daily Mirror: 99 stories
-OK   Hiru News: 100 stories
+OK   EconomyNext: 26 stories
+OK   Daily Mirror: 100 stories
+FAIL Hiru News: HTTP Error 429: Too Many Requests
 OK   Newsfirst: 20 stories
-OK   Daily News: 92 stories
+FAIL Daily News: HTTP Error 429: Too Many Requests
 OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 10 stories
-OK   Google Top Stories World: 64 stories
+OK   Google Warnings LK: 11 stories
+OK   Google Top Stories World: 60 stories
 OK   BBC World: 38 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,29 +23,39 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 94 stories
 
-Biggest stories right now: Five killed in fire at Russian nuclear resear (7 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (7 outlets) | Norway ousts Nobel Peace Prize chair in rare  (6 outlets) | 12-hour water cut in several areas including  (5 outlets) | GMOA doctors go on strike in three provinces, (5 outlets)
+Biggest stories right now: Five killed in fire at Russian nuclear resear (7 outlets) | Hong Kong court convicts ex-husband, in-laws  (6 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (5 outlets) | Norway ousts Nobel Peace Prize chair in rare  (5 outlets) | Thousands missing after Nepal’s catastrophic  (5 outlets)
 
-6 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
+* Newsfirst [1 outlets]: “We Came All This Way, But There Are No Doctors”: Patients Bear the Br
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
 * Newsfirst [1 outlets]: STF Seizes 31 Mobile Phones and 21 Laptops in Raids, Five Arrested
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [4 outlets]: Train services to Badulla expected to resume by January 15
-    important (also on Ada Derana, Daily News, Hiru News) - researching
+* Newswire [2 outlets]: Train services to Badulla expected to resume by January 15
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 rejected: the name/word 'Railways'' is not in the article
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: details[0] says repairs to the upcountry line 'are underway' to meet the Badulla target; the article only says plans are underway to restore services following repairs, not that repairs are underway.;
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
