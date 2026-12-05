@@ -1,73 +1,86 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 37/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 38/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 49 stories
+OK   Ada Derana: 50 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 21 stories
+OK   EconomyNext: 23 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
-OK   Daily News: 64 stories
+OK   Newsfirst: 16 stories
+OK   Daily News: 62 stories
 OK   Sunday Times: 8 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 4 stories
-OK   Google Top Stories World: 57 stories
-OK   BBC World: 34 stories
+OK   Google Warnings LK: 5 stories
+OK   Google Top Stories World: 55 stories
+OK   BBC World: 32 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Pilot rescued after US fighter jet downed in  (8 outlets) | Ex-Trump adviser John Bolton jailed for misha (6 outlets) | Truck fire in China kills 26 in Fujian highwa (5 outlets) | Trump Chooses Michael Waltz to Be White House (5 outlets) | Harshitha Samarawickrama appointed Sri Lanka  (5 outlets)
+Biggest stories right now: Ex-Trump adviser John Bolton jailed for misha (7 outlets) | Pilot rescued after US fighter jet downed in  (7 outlets) | Trump names UN envoy Mike Waltz as White Hous (6 outlets) | Truck fire in China kills 26 in Fujian highwa (5 outlets) | US Supreme Court clears way for first US mili (5 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily Mirror [3 outlets]: 119 foreign nationals arrested in cybercrime raid in Colombo
-    important (also on Daily News, Newswire) - researching
+* AP News [1 outlets]: ICE officer shoots a man near a San Antonio strip mall
+    important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* NPR [4 outlets]: Nvidia's Huang said 'I do not recall' 138 times when questioned by the
+    important (also on AP News, BBC World, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    attempt 1 rejected: the name/word 'Democratic' is not in the article
+    gemini failed (AI error 400: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 rejected: Details claim the Minister of Public Security said the total number and link, which is not stated in the article; Key_facts claim the Minister of Public Security said the arrests, which is not stated 
-    attempt 2 rejected: key_facts must have 4 to 8 points covering every main point of the article
-    -> no cards; posting with the site's own summary
-* The Island [3 outlets]: Uninterrupted power supply assured for first quarter of 2027
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by gemini)
+* Newswire [2 outlets]: Sri Lanka elected Vice-President of global landmine convention
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: Card adds 'safely' to landmine destruction; article only says 'destroyed'.; Card says landmines were 'eliminated across the country'; article says 'destroyed more than one million landmines since 2002
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by gemini)
+* Daily Mirror [2 outlets]: Engages private sector on wildlife conservation-infra development inte
     no AI summary: saving the rest of today for important news
-* Daily Mirror [2 outlets]: Sri Lanka women make history with first Carrom World Championship titl
+* Al Jazeera [3 outlets]: Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold
     no AI summary: saving the rest of today for important news
-* Hiru News [2 outlets]: Pigeon Island coral reefs face mounting pressure from boat fuel emissi
+* The Guardian [2 outlets]: Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana
     no AI summary: saving the rest of today for important news
-* AP News [6 outlets]: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat 
-    no AI summary: saving the rest of today for important news
-* The Guardian [5 outlets]: Trump picks Mike Waltz as next White House press secretary
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 6 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check: 15 stories judged by openrouter:openrouter/free
-  meaning check: 15 stories judged by openrouter:openrouter/free
-
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 100 story pages for Google)
-
-Countries: IN 37, PK 34, BD 37, US 37, GB 37, IE 34, CA 35, AU 36, NZ 34, SG 36, MY 38, PH 38, AE 37, IL 37, NG 36, KE 34, ZA 33, GH 29, FR 33, DE 33, JP 5, IT 32, ES 34, BR 34
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
