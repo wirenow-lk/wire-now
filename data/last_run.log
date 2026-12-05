@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 43/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 45/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 47 stories
+OK   Ada Derana: 42 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 23 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 14 stories
-OK   Daily News: 59 stories
+OK   Newsfirst: 12 stories
+OK   Daily News: 60 stories
 OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 3 stories
-OK   Google Top Stories World: 65 stories
+OK   Google Warnings LK: 2 stories
+OK   Google Top Stories World: 66 stories
 OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,50 +23,22 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: US: Trump appoints UN ambassador Mike Waltz a (9 outlets) | Pilot rescued after US fighter jet downed in  (9 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Ex-Trump adviser John Bolton jailed for misha (6 outlets)
+Biggest stories right now: US: Trump appoints UN ambassador Mike Waltz a (9 outlets) | Pilot rescued after US fighter jet downed in  (8 outlets) | Supreme Court declines to pause firing squad  (8 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
 
-8 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Why did Archchuna resign? Court case and likely successor in focus
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 1, written by gemini)
-* Daily News [2 outlets]: Another suspect arrested over 169kg heroin seizure
+* Hiru News [2 outlets]: Batman's bike from The Dark Knight sells for £450k
+    important (also on Ada Derana) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [2 outlets]: Six spill gates opened at Deduru Oya Reservoir
     important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* AP News [1 outlets]: Even without a livestream, military execution of Hasan for killing 13 
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The New York Times [3 outlets]: Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony
-    important (also on BBC World, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: The place 'Washington' is not mentioned in the article.; 'testified' is not used in the article; it says 'said'.; The card says 'Alibaba Cloud used Nvidia technology' but the article says 'potentially
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -76,39 +48,104 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 2 failed: no AI available for checkers (last error: AI error 400: {
+    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
     -> no cards; posting with the site's own summary
-* Hiru News [3 outlets]: Special dengue control programme set for December 7 to 12 amid rising 
-    no AI summary: saving the rest of today for important news
-* Ada Derana [2 outlets]: CoPF approves Rs. 31.8 billion in supplementary estimate
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: The Gambia votes for new president with incumbent Barrow leading in po
-    no AI summary: saving the rest of today for important news
-* BBC World [2 outlets]: Five killed and foreign hostages seized in militant attack on Pakistan
-    no AI summary: saving the rest of today for important news
+* Hiru News [2 outlets]: Government tax revenue rises 15.4% to Rs. 4,655 bn in first ten months
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [2 outlets]: Gaza families face winter storms in fragile, flooded tents
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+* The Guardian [4 outlets]: Twenty-six killed in China after truck catches fire in expressway tunn
+    important (also on Al Jazeera, Hiru News, Reuters) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, Al Jazeera
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini unavailable this run (AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
   photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-  headline translation failed (no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code")
+  headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  Fact Base: 9 facts and 1 people saved
+  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 102 story pages for Google)
 
-Countries: IN 37, PK 35, BD 37, US 37, GB 38, IE 34, CA 36, AU 35, NZ 34, SG 35, MY 35, PH 37, AE 37, IL 38, NG 34, KE 33, ZA 33, GH 27, FR 32, DE 33, JP 9, IT 32, ES 34, BR 34
+Countries: IN 37, PK 35, BD 37, US 37, GB 37, IE 34, CA 34, AU 36, NZ 34, SG 36, MY 37, PH 37, AE 37, IL 38, NG 35, KE 33, ZA 33, GH 28, FR 32, DE 33, JP 7, IT 32, ES 34, BR 34
