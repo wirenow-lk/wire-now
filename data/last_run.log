@@ -1,70 +1,39 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 34/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 37/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 47 stories
+OK   Ada Derana: 49 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 21 stories
-OK   Daily Mirror: 98 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 22 stories
-OK   Daily News: 67 stories
-OK   Sunday Times: 7 stories
+OK   Newsfirst: 17 stories
+OK   Daily News: 64 stories
+OK   Sunday Times: 8 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 4 stories
-OK   Google Top Stories World: 56 stories
-OK   BBC World: 35 stories
+OK   Google Top Stories World: 57 stories
+OK   BBC World: 34 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Pilot rescued after US fighter jet went down  (9 outlets) | Ex-Trump adviser John Bolton jailed for misha (6 outlets) | Harshitha Samarawickrama appointed Sri Lanka  (5 outlets) | Truck fire in China's Fujian highway tunnel k (5 outlets) | Trump pardons Billie Holiday nearly 80 years  (5 outlets)
+Biggest stories right now: Pilot rescued after US fighter jet downed in  (8 outlets) | Ex-Trump adviser John Bolton jailed for misha (6 outlets) | Truck fire in China kills 26 in Fujian highwa (5 outlets) | Trump Chooses Michael Waltz to Be White House (5 outlets) | Harshitha Samarawickrama appointed Sri Lanka  (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Three-day hospital protests announced by GNOA over Budget 2027 allowan
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [1 outlets]: Emergency preparedness and coordination urged to protect Sri Lanka’s d
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: 43-year-old man killed in clash at Kalutara musical show
-    important (also on Ada Derana) - researching
+* Daily Mirror [3 outlets]: 119 foreign nationals arrested in cybercrime raid in Colombo
+    important (also on Daily News, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [3 outlets]: 169kg of heroin discovered buried underground at house in Kelaniya
-    important (also on Ada Derana, Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [5 outlets]: Harshitha Samarawickrama replaces Chamari Athapaththu as Sri Lanka cap
-    important (also on Ada Derana, Daily Mirror, Daily News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: the number 10 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -73,32 +42,32 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 2 rejected: the number 10 is not in the article
+    attempt 1 rejected: Details claim the Minister of Public Security said the total number and link, which is not stated in the article; Key_facts claim the Minister of Public Security said the arrests, which is not stated 
+    attempt 2 rejected: key_facts must have 4 to 8 points covering every main point of the article
     -> no cards; posting with the site's own summary
-* Newswire [3 outlets]: Litro keeps December gas prices unchanged
-    important (also on Ada Derana, Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The statement 'There is no word yet on what happens after December' is not found in the article.
-    attempt 2 rejected: Card describes Litro Gas Lanka as 'state-owned' / 'state supplier'; the article does not state its ownership.; Card says prices for 'all domestic cylinder sizes' will not change; the article only list
-    -> no cards; posting with the site's own summary
-* Al Jazeera [4 outlets]: Fire breaks out in Chinese traffic tunnel, kills 26
+* The Island [3 outlets]: Uninterrupted power supply assured for first quarter of 2027
     no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Trump mocks California county, renames forest after John Wayne
+* Daily Mirror [2 outlets]: Sri Lanka women make history with first Carrom World Championship titl
     no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: the name/word 'UAE' is not in the article; the name/word 'WSJ' is not in the article; the number 2024 is not in the article
+* Hiru News [2 outlets]: Pigeon Island coral reefs face mounting pressure from boat fuel emissi
+    no AI summary: saving the rest of today for important news
+* AP News [6 outlets]: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat 
+    no AI summary: saving the rest of today for important news
+* The Guardian [5 outlets]: Trump picks Mike Waltz as next White House press secretary
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
   photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
   meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check: 15 stories judged by openrouter:openrouter/free
+
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 100 story pages for Google)
+
+Countries: IN 37, PK 34, BD 37, US 37, GB 37, IE 34, CA 35, AU 36, NZ 34, SG 36, MY 38, PH 38, AE 37, IL 37, NG 36, KE 34, ZA 33, GH 29, FR 33, DE 33, JP 5, IT 32, ES 34, BR 34
