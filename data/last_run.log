@@ -1,17 +1,17 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 73/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 78/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 44 stories
+OK   Ada Derana: 45 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 18 stories
-OK   Daily Mirror: 99 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 13 stories
-OK   Daily News: 54 stories
+OK   EconomyNext: 19 stories
+FAIL Daily Mirror: HTTP Error 429: Too Many Requests
+OK   Hiru News: 96 stories
+OK   Newsfirst: 14 stories
+OK   Daily News: 53 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 1 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 4 stories
@@ -21,41 +21,35 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 100 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: From 'Signalgate' to White House press secret (8 outlets) | Pilot rescued after US fighter jet downed in  (7 outlets) | Supreme Court declines to pause firing squad  (7 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Why has Trump granted a posthumous pardon to  (5 outlets)
+Biggest stories right now: From 'Signalgate' to White House press secret (8 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Supreme Court declines to pause firing squad  (6 outlets) | Former Trump adviser John Bolton sentenced to (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Parliamentary seat of Ramanathan Archchuna declared vacant following r
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [1 outlets]: Why did Archchuna resign?
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* CNN [2 outlets]: Mangione apologizes, says he’s not a hero in letter asking judge for n
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Low-pressure system to pass close to Sri Lanka’s southern coast in com
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: Landmark Sri Lanka Cricket Bill passed with amendments
-    important (also on Ada Derana) - researching
+* Ada Derana [1 outlets]: Police arrest alleged gunman and accomplice over Matara shooting
+    no AI summary: saving the rest of today for important news
+* Hiru News [1 outlets]: “Thank you, my voters!” – Archchuna posts “I’m gone” message after res
+    no AI summary: saving the rest of today for important news
+* Hiru News [1 outlets]: JFK assassination was payback, mob boss’s nephew behind Travolta film 
+    no AI summary: saving the rest of today for important news
+* Ada Derana [2 outlets]: Parliament to debate ‘Sri Lanka Cricket Bill’ today
+    no AI summary: saving the rest of today for important news
+* Hiru News [1 outlets]: Hiru News 06:55 AM | 2026-12-05
+    no AI summary: saving the rest of today for important news
+* Hiru News [2 outlets]: Government raises financial thresholds for public contracts
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [2 outlets]: What’s next for Lebanon; could Hezbollah clash with the government?
+    no AI summary: saving the rest of today for important news
+* AP News [2 outlets]: Gambians vote with marbles for the next president, with incumbent Barr
+    no AI summary: saving the rest of today for important news
     search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (503)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -67,36 +61,12 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "message": "You exceeded your )
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* Hiru News [1 outlets]: WEF identifies fastest-growing and declining jobs by 2032
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs 
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* Reuters [2 outlets]: Man Utd v Coventry delayed after protesters stop United team bus at tr
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -107,7 +77,6 @@ Top 10: 0 fully explained
   photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -117,6 +86,6 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
 
-Countries: IN 0 (FAIL), PK 35, BD 38, US 38, GB 35, IE 33, CA 37, AU 36, NZ 33, SG 0 (FAIL), MY 32, PH 38, AE 38, IL 38, NG 35, KE 34, ZA 33, GH 31, FR 33, DE 32, JP 7, IT 0 (FAIL), ES 33, BR 33
+Countries: IN 37, PK 34, BD 38, US 38, GB 34, IE 34, CA 37, AU 35, NZ 33, SG 33, MY 34, PH 36, AE 38, IL 37, NG 36, KE 32, ZA 33, GH 29, FR 32, DE 31, JP 9, IT 32, ES 33, BR 34
 
 World Pulse not made this run: no AI available for writers
