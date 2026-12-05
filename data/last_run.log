@@ -1,57 +1,48 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 42 stories
+OK   Ada Derana: 44 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 19 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 99 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 50 stories
+OK   Daily News: 24 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 1 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 7 stories
-OK   Google Top Stories World: 69 stories
-OK   BBC World: 25 stories
+FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
+FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
+OK   BBC World: 23 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 FAIL Reuters: HTTP Error 429: Too Many Requests
-OK   AP News: 96 stories
+OK   AP News: 87 stories
 
-Biggest stories right now: Pilot rescued after US fighter jet downed in  (6 outlets) | From 'Signalgate' to White House press secret (6 outlets) | Truck fire in China's Fujian highway tunnel k (6 outlets) | Nine killed in Baloch separatist attack on Pa (5 outlets) | 119 foreign nationals involved in online scam (5 outlets)
+Biggest stories right now: Supreme Court declines to pause firing squad  (7 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Trump says U.N. Ambassador Mike Waltz to be n (6 outlets) | Three foreigners among eight killed in milita (5 outlets) | 119 foreign nationals involved in online scam (5 outlets)
 
-6 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* CBS News [1 outlets]: Man in surgery after being shot by ICE agent in San Antonio
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily Mirror [1 outlets]: Weekly fair premises to host sports activities on non-market days
+* The Hollywood Reporter [1 outlets]: ‘Violent Night 2’ Eyes Third Place at Box Office as ‘Spider-Man: Brand
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The Washington Post [1 outlets]: CDC issues long-awaited measles alert as outbreaks widen
+* The Hacker News [1 outlets]: OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found Du
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [1 outlets]: Weekly alcohol drink count could impact your lifespan in unexpected wa
-    normal news - one-paragraph summary
+* NPR [3 outlets]: 'I am certainly not a hero.' Luigi Mangione pens apology letter ahead 
+    important (also on AP News, Al Jazeera) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Guardian [2 outlets]: Russian drones target people gathering round Christmas tree in Zaporiz
-    important (also on The Kyiv Independent) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -64,10 +55,16 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     -> no cards; posting with the site's own summary
-* BBC World [2 outlets]: Hezbollah says it is launching political movement to defend its existe
-    important (also on Al Jazeera) - researching
+* AP News [2 outlets]: A Chinese immigrant chef dies after an NYC subway attack, 12-year-old 
+    important (also on PBS) - researching
     news search: 0 results, 0 about this story
-    read 2 articles: BBC World, Al Jazeera
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [2 outlets]: Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal
+    important (also on The Hill) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
@@ -75,9 +72,6 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
@@ -86,27 +80,30 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 8
-  photos: 6 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 15 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 102 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
 
-Countries: IN 37, PK 33, BD 35, US 35, GB 35, IE 34, CA 37, AU 33, NZ 34, SG 33, MY 34, PH 37, AE 35, IL 36, NG 36, KE 34, ZA 32, GH 33, FR 33, DE 33, JP 10, IT 32, ES 33, BR 34
+Countries: IN 36, PK 34, BD 36, US 36, GB 34, IE 34, CA 35, AU 33, NZ 34, SG 33, MY 34, PH 37, AE 36, IL 37, NG 35, KE 34, ZA 34, GH 33, FR 33, DE 33, JP 12, IT 32, ES 34, BR 34
