@@ -1,46 +1,59 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 23/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 31/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 47 stories
+OK   Ada Derana: 50 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 20 stories
+OK   EconomyNext: 21 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 17 stories
-OK   Daily News: 64 stories
+OK   Daily News: 63 stories
 OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 7 stories
-OK   Google Top Stories World: 56 stories
+OK   Google Top Stories World: 54 stories
 OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 429: Too Many Requests
+OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Former MP Buddhika Pathirana remanded till De (6 outlets) | Five killed in explosion at Russian nuclear c (5 outlets) | Jensen Huang faces bruising questions over af (5 outlets) | Wasantha Samarasinghe regrets remarks over el (4 outlets) | SJB union leader further remanded over CPC ov (4 outlets)
+Biggest stories right now: Five killed in explosion at Russian nuclear c (6 outlets) | Takeaways from Nvidia CEO Jensen Huang's gril (6 outlets) | What we learned from Jensen Huang's tense Sen (6 outlets) | US F-16 fighter jet crashes near Strait of Ho (5 outlets) | Ex-Trump adviser John Bolton jailed for misha (5 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* 5 EYEWITNESS NEWS [1 outlets]: Off-duty Elko New Market police chief dead after Minneapolis shooting;
+* Ada Derana [1 outlets]: Duo arrested in Mahabage with foreign-made pistol and ICE
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The Hollywood Reporter [2 outlets]: 2027 Critics Choice Nominations Revealed: ‘The Odyssey’ Leads Film Nod
-    important (also on AP News) - researching
+* The Island [1 outlets]: Kaduwela fire deaths could have been averted: Sajith
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: the number 90 is not in the article
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 2 rejected: The why_it_matters statement is not clearly stated in the article.; The blurb statement about local council delays causing the lack of a fire unit is not clearly stated in the article.
+    -> no cards; posting with the site's own summary
+* The New York Times [1 outlets]: Ohio State withdraws from bowl consideration, citing injuries, NFL Dra
+    important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The Island [2 outlets]: ComBank retains No. 1 position in Business Today’s new Top Corporates 
+* The Island [2 outlets]: Plastic-free Sri Pada pilgrimage planned
     important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
@@ -48,62 +61,32 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    cards OK (attempt 1, written by gemini)
+* The Island [2 outlets]: Uninterrupted power supply assured for first quarter of 2027
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* The Island [1 outlets]: Sri Lanka’s IMF commitments: A Hobson’s choice
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* BBC World [2 outlets]: Cuba condemns plane dropping leaflets for 'violation' of its airspace
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* The Guardian [2 outlets]: Four Texas sheriff’s deputies and 18-year-old wounded by gunfire durin
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by gemini)
+* The Island [2 outlets]: Lanka, Indonesia strengthen defence ties
+    no AI summary: saving the rest of today for important news
+* AP News [3 outlets]: Trump says he doesn't expect Putin to attend Florida G20 summit but Ru
+    no AI summary: saving the rest of today for important news
+* The Guardian [4 outlets]: US F-16 fighter jet crashes near strait of Hormuz, US official says
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (429)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 7
-  photos: 10 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
-
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 97 story pages for Google)
-
-Countries: IN 36, PK 36, BD 38, US 38, GB 38, IE 36, CA 37, AU 36, NZ 31, SG 37, MY 35, PH 35, AE 38, IL 37, NG 35, KE 32, ZA 32, GH 27, FR 34, DE 33, JP 13, IT 32, ES 32, BR 34
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
