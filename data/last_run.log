@@ -1,37 +1,70 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 33/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 34/80 used today
 
-FAIL Google Top Stories LK: HTTP Error 503: Service Unavailable
-FAIL Ada Derana: HTTP Error 503: Service Unavailable
+OK   Google Top Stories LK: 37 stories
+OK   Ada Derana: 47 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-FAIL EconomyNext: HTTP Error 503: Service Unavailable
-FAIL Daily Mirror: HTTP Error 503: Service Unavailable
-FAIL Hiru News: HTTP Error 503: Service Unavailable
-FAIL Newsfirst: HTTP Error 503: Service Unavailable
-FAIL Daily News: HTTP Error 503: Service Unavailable
-FAIL Sunday Times: HTTP Error 503: Service Unavailable
+OK   EconomyNext: 21 stories
+OK   Daily Mirror: 98 stories
+OK   Hiru News: 100 stories
+OK   Newsfirst: 22 stories
+OK   Daily News: 67 stories
+OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 503: Service Unavailable
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-FAIL Ceylon Today: HTTP Error 503: Service Unavailable
-FAIL Google Warnings LK: HTTP Error 503: Service Unavailable
-FAIL Google Top Stories World: HTTP Error 503: Service Unavailable
-OK   BBC World: 37 stories
+OK   Ceylon Today: 1 stories
+OK   Google Warnings LK: 4 stories
+OK   Google Top Stories World: 56 stories
+OK   BBC World: 35 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 503: Service Unavailable
-FAIL AP News: HTTP Error 503: Service Unavailable
+OK   Reuters: 100 stories
+OK   AP News: 100 stories
 
-Biggest stories right now: Ex-Trump adviser John Bolton jailed for misha (2 outlets) | Trump says pilot of F-16 jet downed near Stra (2 outlets) | Donald Trump posthumously pardons jazz great  (2 outlets) | Iran war live: US Air Force F-16 crashes near (2 outlets) | Burnham and Macron rebuke Russia’s ‘crude dis (2 outlets)
+Biggest stories right now: Pilot rescued after US fighter jet went down  (9 outlets) | Ex-Trump adviser John Bolton jailed for misha (6 outlets) | Harshitha Samarawickrama appointed Sri Lanka  (5 outlets) | Truck fire in China's Fujian highway tunnel k (5 outlets) | Trump pardons Billie Holiday nearly 80 years  (5 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: 74-year-old woman dies in Beruwala house fire
+* Hiru News [1 outlets]: Three-day hospital protests announced by GNOA over Budget 2027 allowan
     important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [1 outlets]: Emergency preparedness and coordination urged to protect Sri Lanka’s d
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [2 outlets]: 43-year-old man killed in clash at Kalutara musical show
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: 169kg of heroin discovered buried underground at house in Kelaniya
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [5 outlets]: Harshitha Samarawickrama replaces Chamari Athapaththu as Sri Lanka cap
+    important (also on Ada Derana, Daily Mirror, Daily News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: the number 10 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -40,26 +73,32 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* Newswire [1 outlets]: FIFA President Gianni Infantino sends encouraging message to Sri Lanka
+    attempt 2 rejected: the number 10 is not in the article
+    -> no cards; posting with the site's own summary
+* Newswire [3 outlets]: Litro keeps December gas prices unchanged
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The statement 'There is no word yet on what happens after December' is not found in the article.
+    attempt 2 rejected: Card describes Litro Gas Lanka as 'state-owned' / 'state supplier'; the article does not state its ownership.; Card says prices for 'all domestic cylinder sizes' will not change; the article only list
+    -> no cards; posting with the site's own summary
+* Al Jazeera [4 outlets]: Fire breaks out in Chinese traffic tunnel, kills 26
     no AI summary: saving the rest of today for important news
-* Newswire [1 outlets]: SL-linked Reliance bottler clarifies expired ingredient controversy
+* Al Jazeera [4 outlets]: Trump mocks California county, renames forest after John Wayne
     no AI summary: saving the rest of today for important news
-* Newswire [1 outlets]: Beneath the tiles: 169 kg of heroin uncovered in Kelaniya house (Video
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: Iran war live: US Air Force F-16 crashes near Strait of Hormuz
-    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: the name/word 'UAE' is not in the article; the name/word 'WSJ' is not in the article; the number 2024 is not in the article
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 24
-  photos: 15 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Factcheck.lk failed (HTTP Error 503: Service Unavailable)
-  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 503: Service Unavailable)
-  fact check feed Watchdog failed (HTTP Error 503: Service Unavailable)
-  fact check feed AFP Fact Check failed (HTTP Error 503: Service Unavailable)
-  Fact Base: 9 facts and 1 people saved
-  meaning check: 7 stories judged by openrouter:openrouter/free
-
-Website updated: 38 Sri Lanka + 75 world stories (2 with cards, 100 story pages for Google)
+  meaning check: 15 stories judged by openrouter:openrouter/free
