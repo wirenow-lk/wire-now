@@ -1,68 +1,112 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 80/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 44 stories
+OK   Ada Derana: 42 stories
 OK   Newswire: 20 stories
-FAIL The Island: The read operation timed out
-OK   EconomyNext: 23 stories
-OK   Daily Mirror: 100 stories
-OK   Hiru News: 95 stories
-OK   Newsfirst: 14 stories
-OK   Daily News: 52 stories
+OK   The Island: 10 stories
+OK   EconomyNext: 19 stories
+OK   Daily Mirror: 99 stories
+OK   Hiru News: 99 stories
+OK   Newsfirst: 13 stories
+OK   Daily News: 50 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 1 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 6 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Warnings LK: 7 stories
+OK   Google Top Stories World: 69 stories
 OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 98 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
+OK   AP News: 96 stories
 
-Biggest stories right now: From 'Signalgate' to White House press secret (7 outlets) | Fort Hood attacker's execution set to go ahea (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Former Trump adviser John Bolton sentenced to (5 outlets) | Pilot rescued after US fighter jet downed in  (5 outlets)
+Biggest stories right now: Pilot rescued after US fighter jet downed in  (6 outlets) | From 'Signalgate' to White House press secret (6 outlets) | Truck fire in China's Fujian highway tunnel k (6 outlets) | Nine killed in Baloch separatist attack on Pa (5 outlets) | 119 foreign nationals involved in online scam (5 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Why did Archchuna resign?
-    no AI summary: daily limit reached
-* The New York Times [1 outlets]: Ohio State-Alabama, and every bowl matchup like it, is gone and never 
-    no AI summary: daily limit reached
-* Hiru News [1 outlets]: Hiru News 09:55 PM
-    no AI summary: daily limit reached
-* Warhammer Community [1 outlets]: Saturday Pre-orders – Head behind enemy lines on Armageddon
-    no AI summary: daily limit reached
-* Al Jazeera [2 outlets]: Manchester United vs Coventry: Masked protest stops team bus delaying 
-    no AI summary: daily limit reached
-* Reuters [2 outlets]: Saudi-led coalition launches response as Houthis threaten Riyadh sites
-    no AI summary: daily limit reached
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 6 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 429: Too Many Requests)
-  translated 30 headlines (gemini:gemini-flash-latest)
-  translated 30 headlines (gemini:gemini-flash-latest)
+* CBS News [1 outlets]: Man in surgery after being shot by ICE agent in San Antonio
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [1 outlets]: Weekly fair premises to host sports activities on non-market days
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Washington Post [1 outlets]: CDC issues long-awaited measles alert as outbreaks widen
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [1 outlets]: Weekly alcohol drink count could impact your lifespan in unexpected wa
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [2 outlets]: Russian drones target people gathering round Christmas tree in Zaporiz
+    important (also on The Kyiv Independent) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-  headline translation failed (no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code")
-  summary translation failed (no AI available for writers)
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-  meaning check failed (no AI available for checkers (last error: AI error 429: {"error":{"message":"Rat)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+* BBC World [2 outlets]: Hezbollah says it is launching political movement to defend its existe
+    important (also on Al Jazeera) - researching
+    news search: 0 results, 0 about this story
+    read 2 articles: BBC World, Al Jazeera
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 102 story pages for Google)
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 8
+  photos: 6 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  meaning check failed (no AI available for checkers)
 
-Countries: IN 37, PK 35, BD 37, US 37, GB 35, IE 32, CA 36, AU 34, NZ 33, SG 33, MY 35, PH 37, AE 37, IL 37, NG 37, KE 34, ZA 34, GH 31, FR 31, DE 33, JP 11, IT 32, ES 34, BR 34
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 102 story pages for Google)
 
-World Pulse not made this run: no AI available for writers
+Countries: IN 37, PK 33, BD 35, US 35, GB 35, IE 34, CA 37, AU 33, NZ 34, SG 33, MY 34, PH 37, AE 35, IL 36, NG 36, KE 34, ZA 32, GH 33, FR 33, DE 33, JP 10, IT 32, ES 33, BR 34
