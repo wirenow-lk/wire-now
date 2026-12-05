@@ -1,14 +1,14 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 16/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
 
-OK   Google Top Stories LK: 37 stories
+OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 45 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 16 stories
+OK   EconomyNext: 23 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 93 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 24 stories
+OK   Daily News: 23 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 1 stories
@@ -16,36 +16,36 @@ FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 6 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 24 stories
+OK   BBC World: 23 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 98 stories
-OK   AP News: 83 stories
+OK   AP News: 81 stories
 
-Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | Who is Mike Waltz, Donald Trump’s new White H (8 outlets) | Three foreigners among eight killed in milita (7 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
+Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | Watch: What we know about attack on Pakistan  (8 outlets) | Who is Mike Waltz, Donald Trump’s new White H (8 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
 
-5 new stories to post
+4 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Hill [1 outlets]: CDC releases measles alert as cases climb
+* The Verge [1 outlets]: Yo, one of the most pointless apps ever, is back
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Reuters [1 outlets]: OpenAI, Anthropic speed up efforts to prevent cryptography attacks
-    important (serious news) - researching
+* Politico [1 outlets]: Beshear calls on DNC to ‘change’ super PAC pledge
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Variety [1 outlets]: Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48
-    important (serious news) - researching
+* The New York Times [1 outlets]: College football bowl projections: How Ohio State’s opt-out alters the
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Reuters [2 outlets]: Ghana, South Africa edge closer to 2027 Women’s World Cup spot
-    important (also on The Island) - researching
+* Al Jazeera [2 outlets]: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -59,34 +59,21 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     -> no cards; posting with the site's own summary
-* AP News [2 outlets]: Iran says war with US remains volatile as leaders at Doha Forum voice 
-    important (also on PBS) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 102 story pages for Google)
 
-Countries: IN 37, PK 34, BD 36, US 36, GB 35, IE 32, CA 34, AU 32, NZ 34, SG 33, MY 34, PH 36, AE 36, IL 37, NG 35, KE 33, ZA 33, GH 30, FR 32, DE 33, JP 12, IT 32, ES 32, BR 34
+Countries: IN 37, PK 33, BD 37, US 37, GB 34, IE 32, CA 34, AU 33, NZ 34, SG 33, MY 35, PH 36, AE 37, IL 37, NG 36, KE 32, ZA 33, GH 31, FR 32, DE 33, JP 11, IT 32, ES 32, BR 33
