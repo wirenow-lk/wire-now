@@ -1,17 +1,17 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 19/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 21/80 used today
 
-OK   Google Top Stories LK: 38 stories
+OK   Google Top Stories LK: 37 stories
 OK   Ada Derana: 45 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
+OK   EconomyNext: 21 stories
 OK   Daily Mirror: 99 stories
-OK   Hiru News: 93 stories
+OK   Hiru News: 92 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 23 stories
+OK   Daily News: 22 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 1 stories
+OK   Lanka Puvath: 2 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 6 stories
@@ -21,32 +21,36 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 98 stories
-OK   AP News: 81 stories
+OK   AP News: 80 stories
 
-Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | Watch: What we know about attack on Pakistan  (8 outlets) | Who is Mike Waltz, Donald Trump’s new White H (8 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
+Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | Watch: What we know about attack on Pakistan  (8 outlets) | What you need to know about new White House p (8 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets)
 
 4 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Verge [1 outlets]: Yo, one of the most pointless apps ever, is back
+* TechCrunch [1 outlets]: Jensen Huang does not recall
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Politico [1 outlets]: Beshear calls on DNC to ‘change’ super PAC pledge
+* Deadline [1 outlets]: ‘16 And Pregnant’ Star Whitney Purvis Gets 20 Years For Involuntary Ma
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The New York Times [1 outlets]: College football bowl projections: How Ohio State’s opt-out alters the
+* 247Sports [1 outlets]: Georgia football releases official depth chart for SEC Championship
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [2 outlets]: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
-    important (also on Hiru News) - researching
+* AP News [5 outlets]: People gather outside Fort Hood ahead of Nidal Hasan’s scheduled execu
+    important (also on Al Jazeera, CBS News, Hiru News, Reuters) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -61,6 +65,10 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
@@ -72,8 +80,9 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 102 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
 
-Countries: IN 37, PK 33, BD 37, US 37, GB 34, IE 32, CA 34, AU 33, NZ 34, SG 33, MY 35, PH 36, AE 37, IL 37, NG 36, KE 32, ZA 33, GH 31, FR 32, DE 33, JP 11, IT 32, ES 32, BR 33
+Countries: IN 36, PK 31, BD 36, US 36, GB 34, IE 32, CA 34, AU 33, NZ 35, SG 32, MY 35, PH 36, AE 36, IL 37, NG 35, KE 32, ZA 35, GH 31, FR 33, DE 33, JP 8, IT 31, ES 32, BR 34
