@@ -1,13 +1,13 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 38/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 40/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 52 stories
+OK   Ada Derana: 50 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 21 stories
-OK   Daily Mirror: 98 stories
+OK   EconomyNext: 24 stories
+OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
+OK   Newsfirst: 15 stories
 OK   Daily News: 62 stories
 OK   Sunday Times: 8 stories
 OK   Lanka Business Online: 10 stories
@@ -15,84 +15,97 @@ OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 4 stories
-OK   Google Top Stories World: 55 stories
-OK   BBC World: 32 stories
+OK   Google Top Stories World: 58 stories
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Pilot rescued after US fighter jet downed in  (8 outlets) | Trump appoints Mike Waltz as new White House  (7 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | US Supreme Court clears way for first US mili (6 outlets) | Truck fire in China kills 26 in Fujian highwa (5 outlets)
+Biggest stories right now: Pilot rescued after US fighter jet downed in  (9 outlets) | Trump picks Mike Waltz as next White House pr (8 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | US Supreme Court clears way for first US mili (6 outlets) | Ex-Trump adviser John Bolton jailed for misha (6 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily Mirror [1 outlets]: The strike reveals inconvenient truths
+* Newswire [1 outlets]: Archchuna announces resignation from Parliament
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: what_happened: 'as a lawmaker' not in article; article specifies 'as a Member of Parliament'.; blurb: 'as a lawmaker' not in article; article specifies 'as a Member of Parliament'.; details[1]: Claim 
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 2 rejected: Detail 1 adds the word 'directly' when saying Archchuna handed his resignation letter to the Secretary General; the article only mentions he handed it over, without stating it was done directly.; Key 
+    -> no cards; posting with the site's own summary
+* Ada Derana [1 outlets]: Ramanathan Archchuna resigns as Member of Parliament
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [1 outlets]: 119 foreigners arrested in Colombo over suspected online scams
+* EconomyNext [1 outlets]: Sri Lanka minister admits West Asia war caused only 2.2-pct inflation 
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* NPR [4 outlets]: Nvidia's Huang said 'I do not recall' 138 times when questioned by the
-    important (also on AP News, BBC World, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: the name/word 'Democratic' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 2 rejected: the number 260 is not in the article
-    -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: Sri Lanka targets doubling fish export revenue by 2030
-    important (also on Hiru News) - researching
+* Daily Mirror [2 outlets]: Keep AI under human control or risk extinction, Anthropic investor war
+    important (also on BBC World) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
+    attempt 1 rejected: the name/word 'Canada' is not in the article; the number 2 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: Department of Fisheries and National Aquaculture Development Authority incorrectly listed instead of Department of Fisheries and Aquatic Resources as stated in the article.
+    cards OK (attempt 2, written by gemini)
+* Newsfirst [3 outlets]: Rumesh Tharanga Sets New Meet Record at 50th National Games 2026
+    important (also on Daily News, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [3 outlets]: Chris Hemsworth charged at by man at Avengers event
+    important (also on Ada Derana, BBC World) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 2 rejected: plans used instead of aims; export earnings used instead of revenue; fish and fishery products used instead of fish and fishery product exports; introduced used instead of launching; dedicated used in
+    attempt 1 rejected: Key fact says 'charged with public nuisance' but article says 'charged with causing public nuisance'; Key fact states Angela Bishop was hit in the chin by her own microphone as fact; article says she 
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 2 failed: AI did not reply with JSON: ''
     -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: A. Puvitharan sets new men's pole vault record at 50th National Sports
+* Reuters [3 outlets]: Trump says he does not think Putin will attend G20 summit
     no AI summary: saving the rest of today for important news
-* AP News [3 outlets]: An Army firing squad is set to execute Nidal Hasan for fatally shootin
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Baloch separatists take hostages from Reko Diq copper mine in Pakistan
+* Reuters [2 outlets]: Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages hel
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 2
+  photos: looked up 24, found 1
   photos: 4 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 9 facts and 1 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check: 15 stories judged by openrouter:openrouter/free
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
