@@ -1,24 +1,44 @@
 {
- "updated": "2026-12-05T21:29:42.489831+00:00",
+ "updated": "2026-12-05T22:19:21.318633+00:00",
  "code": "PK",
  "name": "Pakistan",
  "stories": [
   {
-   "id": "552140a81a",
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
+   "id": "d78ebb36f9",
+   "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFJvLXJWM1RmWUZrTm44NWRwUklULTlSc0stNlRabTFPRTEtUGNmdHctbGU0WkNGR0t5QURIMDlqNE9JV3JlR2FmbjBmbnI5Rl9JcW9McWZ3MGVjUjdzV2ZXaU45Z3JFSXhiTkJIM2FqN3RjckhJY3JHNjdUU3NVREF2bkJta1ZPcy1OOW53c25lY3ExaGxCdF8ySTBfWENlNE5OdDItTENFMWMwU2Y0cWg0bjVXTVdmR0dTa2xoTHk?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
+   "source": "WSJ",
    "region": "PK",
-   "date": "2026-12-05T19:04:15+00:00",
+   "date": "2026-12-05T21:35:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇺🇸 🇮🇷",
+    "also": [
+     "Iran"
+    ]
    },
    "topic": "Society"
+  },
+  {
+   "id": "c58d13d344",
+   "title": "Hezbollah chief vows more protests against Lebanese government",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "PK",
+   "date": "2026-12-05T19:36:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Lebanon",
+    "place": "",
+    "flag": "🇱🇧"
+   },
+   "topic": "Politics"
   },
   {
    "id": "b5bf956f42",
@@ -28,7 +48,7 @@
    "image": "",
    "source": "Al Jazeera",
    "region": "PK",
-   "date": "2026-12-05T18:56:15+00:00",
+   "date": "2026-12-05T18:58:51+00:00",
    "coverage": 1,
    "location": {
     "country": "Saudi Arabia",
@@ -38,19 +58,23 @@
    "topic": "Society"
   },
   {
-   "id": "53f5aebe7e",
-   "title": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnFWY3MyZi1jaE8ycmZEV3MwekwydXgxTlZqYThKVW1NcWVxWDBUTkVXclFPVTF1ZEFjSzNpXzBFNUxEOXpyaV9xYzh5RmYtejAxUHpJUHZXd18yVmlKUUs5Y0d5ejRxbFUxZXlMLU53T0xfdTdoeWFmNWUyeERnV0dDTTRHaXV5Q2lYT2k0ZWN6UWNUbjdvOWZUUEdYOFZEQVVPZFJUWFp4MHA1N3ZkMkhnaWx6a2h5Zm93djBB?oc=5",
+   "id": "4312311408",
+   "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "WSJ",
+   "source": "Reuters",
    "region": "PK",
-   "date": "2026-12-05T18:56:00+00:00",
+   "date": "2026-12-05T18:58:12+00:00",
    "coverage": 1,
    "location": {
-    "country": "Pakistan",
+    "country": "Australia",
     "place": "",
-    "flag": "🇵🇰"
+    "flag": "🇦🇺 🇿🇦 🇵🇰",
+    "also": [
+     "South Africa",
+     "Pakistan"
+    ]
    },
    "topic": "Society"
   },
@@ -97,7 +121,7 @@
    "source": "RADIO PAKISTAN",
    "region": "PK",
    "date": "2026-12-05T18:11:14+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "location": {
     "country": "Pakistan",
     "place": "",
@@ -143,23 +167,6 @@
    "topic": "Tech"
   },
   {
-   "id": "e340899dca",
-   "title": "Low vitamin B5 levels found in breast milk of 55% of Karachi mothers",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamxOVzRMQ3dySGx3YkFOcDBiRHNuVGNvUXc3NmliY0Z6YmlIamtxR2p0TkJMNS00NnNRNzBJVnpfSG5Lb2FyZW5FbnI3UVdYSkZ3azlDUEtieWVPb0o3TnFSTl9nZThxSmdXZ3A2ZUc2bjRnSXVrSkxJdEFVWENQNnljc2ZaX2VvZHg3QnlncmpMbkJJUHFMaTBvTENONDM5Q2ZUZE1PaGpEQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Geo News",
-   "region": "PK",
-   "date": "2026-12-05T13:51:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "7ec975b72a",
    "title": "China’s Tianwen-2 probe collects first samples from Earth’s quasi-moon asteroid",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNUk5bS1XQVl0TGJ4RnljRS1FaE4xcng0VEIzQkp5bTRSaHAxdEk4ZTlqUVdnUFd1X0tHbVBUZTN5UXltRzlhUmF3SzdtTGlyeTFKeEtKSmpsMVNkeFpUM0FMVDktZWlkZm1zdG4zYVRHdWgzUlZjNTdHeTE4OEZ1a0lBN3lxVlBQakZ0RzB0NVFnME9Nbk9ndjNGNGJoaDgyVnRrWFRwQnFieVlmNWhkUENQRndPNnpaMzJEaHRwN0V1eHprNUQ5ZmJ30gHKAUFVX3lxTFBjTzloMktWU002V3doNVhyd0FVNEhGS1BaRnVpSTJ2SlpZcV9WdTNpeWw2SlpKYmc0d2VoNVByYW9qQW9GYUlURWVPTE81SXd4SXNsTlcxUVdsQ2ljVDdoVEFJQVdnei0tOFJPd0t4VW9VQmFsR3pfTzFUbXV1VFlVTUVGYkszVjFoeDV3NmR2SzZTYU1HcTFKQjNBNVZyak9IU2x0QVl3RlFiMUpiMno2dVBMRHN2TkEzdVBLcVRGWkU3NVNHVnl4SVE?oc=5",
@@ -173,23 +180,6 @@
     "country": "China",
     "place": "",
     "flag": "🇨🇳"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8c5f393e4d",
-   "title": "Bitcoin down 13.8% at $41,399",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "PK",
-   "date": "2026-12-05T13:15:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
    },
    "topic": "Society"
   },
@@ -226,6 +216,23 @@
     "flag": "🇦🇺"
    },
    "topic": "Sports"
+  },
+  {
+   "id": "02aad8864d",
+   "title": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXVoRVVsZkVVdktUTHlsSXZyOHRqckFwNUcxZWdEUjBKaksweEsxcGFLVGw4QjhKQTVPTFJ5dHJCLVMzM2JVVEk3Y0xNZFBxSkR3ajVIaDJsdy1ZZFhOQXlBTUNwWjJlSnRtZjlRVG8tanJ2V0p5YU9XSW9jdmZ1T3JFRVN5eWRybFZhclYtTmVNQzZ0Ml92NUkxSW1SeFFUMWpmX2ZyZEtlb2tYNkJtS0NLTQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Bloomberg.com",
+   "region": "PK",
+   "date": "2026-12-05T12:30:07+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
   },
   {
    "id": "6c7b1e80ae",
@@ -381,6 +388,23 @@
    "topic": "Health"
   },
   {
+   "id": "b9f9cf03ed",
+   "title": "KMU summit calls for inclusive HIV services, action against stigma",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSk13d2dJRVFyU0hKMDlwM203bTVoVHBsTU1NZTBGdUEzM3hJdTZuNmJLQ0JlSDJ5b2ZRM0lYWmI0cFZfLTUtN2JRbFRUNW55V04zX0dVMmRZeUEwZ0JJd0N1T3JuSE1ZczdxY0hqVU50Q3Nra05iUUt6Wnlzc0JweU0yQlg3eHF3cHFYcmhPUjJXY1p1bUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Nation (Pakistan )",
+   "region": "PK",
+   "date": "2026-12-05T02:50:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "18f23997ae",
    "title": "Gaia finds hints of a third planet around the nearest star",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEJzSXllWkVrNUh5SEZKMk1abm12REUtTE1yWXM2R1hwOHR2NHRmT24tYmlvY1dUWGtBeXRYSGt1U2E2elRvNUtaNVlNZ0xCTG8xeEExZE1VOENFODVmcGlWdHRiSzlfa2Jza3JXNi1QOVJlTVE3SUpJYzJmMkFPRzB0dEM0QQ?oc=5",
@@ -415,9 +439,9 @@
    "topic": "Society"
   },
   {
-   "id": "79fde75ec9",
-   "title": "Saudi deployment doesn’t mean joining ME conflict: FO",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JM3MzU0tqRTBuYlFHR1NxNlM4M1pWaTVub2lubXhuRnp2UXZDWHN6U1NQWnRQX2ZhLTdLM294S0hGUU1zLXFVMA?oc=5",
+   "id": "28d38aece5",
+   "title": "PM renews peace bid as Pezeshkian ready for US talks",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0bk1MQTNHLUJoblFqbUVQdDgzMlc5M1NWMEFQNGdkS1RyMGYyOVJ0bHhoZFJvbHBMZzhvZXhZbHlVaF84SDZBSA?oc=5",
    "summary": "",
    "image": "",
    "source": "Dawn",
@@ -425,26 +449,9 @@
    "date": "2026-12-05T00:20:28+00:00",
    "coverage": 1,
    "location": {
-    "country": "Saudi Arabia",
+    "country": "United States",
     "place": "",
-    "flag": "🇸🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "c06458b229",
-   "title": "Novel covalent organic framework membranes separate three ions in one step",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04S2tBMjZFRFRmdWNJUlgxUnB3bFpVdzdFTHEyaHh2TW94d3RobGZEZ0tCU1pYbm1zNFhvOGJxXzZ6akxMbnR0dGZtZnFENnRtNXJseXE5UG9qdnYxcVo2eHFjVDlqd0dpMW9UbWlSYjFxZTRncDZj?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Phys.org",
-   "region": "PK",
-   "date": "2026-12-04T21:40:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
@@ -500,25 +507,21 @@
    "topic": "Tech"
   },
   {
-   "id": "427ab5bc98",
-   "title": "Pakistan PM offers to host Iran, US talks in Islamabad",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONk9RakYwcUNZdXdYMlVKUmhiVV9WWnBxelVYX09qYllrRkFwcGZLZVh4LXJEZG04TnBPcmg2SGNLX2xnSUxuQ2IxYmpKLXNSMWQza3plOEN0dUZ5TGM5RGpwanBGWTF1X2VfY0QzOTRSQXZkRWpJTXBpSG50YzlFNmdZenE2WmRZQWlIbzZEZk4ycDA5c3NUTzI2ejZSMzRLc0pfSw?oc=5",
+   "id": "b3197284fe",
+   "title": "TBA vs TBA Live score - Bhutan Tri-Nation T20I Series 2026 December 19, 2026 3rd Place play-off in Gelephu",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUlNvVk1ZQjlvbFRRck9GNDBialBUcGpVUDM1eGszVDJSRndlX2tXV0o5dS12UmJuazZqV2RzVzB2eE1qYzlqaXpDRV81TUdMa3UyTmdObmxIbmhIbHVtQUw1cGNVUGVRd2RmdXJmMlMwd2JvdF9DU242UWNFUGExV0tLYm1qczBtNHByUTJma1JMMnRXRUs1MEkyUXgtenFEMVBvYWxkdUotVGdGTmxWbFhwbzRPLTlmMS1Eb0tjY2NaOG5TdVl3c04tUGRNXzQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Reuters",
+   "source": "Cricinfo",
    "region": "PK",
-   "date": "2026-12-04T15:32:51+00:00",
+   "date": "2026-12-04T17:16:26+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
     "place": "",
-    "flag": "🇵🇰 🇮🇷 🇺🇸",
-    "also": [
-     "Iran",
-     "United States"
-    ]
+    "flag": "🇵🇰"
    },
-   "topic": "Society"
+   "topic": "Sports"
   },
   {
    "id": "210025ee45",
