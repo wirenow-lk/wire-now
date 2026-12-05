@@ -1,21 +1,22 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 52/80 used today
+getMe failed: <urlopen error [Errno 104] Connection reset by peer>
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 58/80 used today
 
-OK   Google Top Stories LK: 38 stories
+FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
 OK   Ada Derana: 44 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 25 stories
+OK   EconomyNext: 23 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 11 stories
-OK   Daily News: 57 stories
+FAIL Newsfirst: HTTP Error 429: Too Many Requests
+OK   Daily News: 55 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 3 stories
-OK   Google Top Stories World: 68 stories
+OK   Google Top Stories World: 67 stories
 OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,16 +24,15 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: From 'Signalgate' to White House press secret (9 outlets) | Pilot rescued after US fighter jet downed in  (8 outlets) | Supreme Court declines to pause firing squad  (8 outlets) | Truck fire in China kills 26 in Fujian highwa (5 outlets) | Harshitha Samarawickrama appointed new captai (5 outlets)
+Biggest stories right now: From 'Signalgate' to White House press secret (8 outlets) | Supreme Court declines to pause firing squad  (8 outlets) | Pilot rescued after US fighter jet downed in  (7 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Why has Trump granted a posthumous pardon to  (5 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [2 outlets]: One lane of Kandy–Mahiyanganaya road reopened following rockfall
-    important (also on Newswire) - researching
+* Newswire [1 outlets]: One killed in shooting in Matara
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -47,9 +47,73 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 400,
     "message": "Request contains a)
     -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: Harin backs SriLankan Airlines staff, urges management to restore cut 
-    important (also on Hiru News) - researching
+* Ada Derana [1 outlets]: One person killed in shooting at Eliyakanda
+    important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Sri Lanka’s Anojan who faced death sentence in Saudi Arabia released f
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+* Hiru News [2 outlets]: Schoolchildren technology access guided by paediatricians and psychiat
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [2 outlets]: Samudra Devi train engine derails between Maradana and Colombo Fort
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [2 outlets]: Festive season musical shows: Police announce guidelines and time limi
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+* AP News [2 outlets]: Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [2 outlets]: MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cogni
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -63,26 +127,14 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    -> no cards; posting with the site's own summary
-* News24Online [2 outlets]: 6 players who missed out of India's squad for Sri Lanka series
-    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Reuters [2 outlets]: China-linked hackers behind AI-powered breaches at US agencies, NYT re
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: Reko Diq attack: Can Pakistan protect its biggest mining bet?
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -93,23 +145,11 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
+  photos: 8 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -120,4 +160,6 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
 
-Countries: IN 38, PK 35, BD 38, US 38, GB 35, IE 34, CA 36, AU 34, NZ 34, SG 35, MY 36, PH 37, AE 38, IL 37, NG 35, KE 34, ZA 32, GH 30, FR 32, DE 33, JP 8, IT 32, ES 0 (FAIL), BR 33
+Countries: IN 37, PK 35, BD 38, US 38, GB 34, IE 33, CA 36, AU 34, NZ 31, SG 36, MY 34, PH 37, AE 38, IL 37, NG 35, KE 34, ZA 32, GH 30, FR 32, DE 32, JP 9, IT 32, ES 33, BR 33
+
+World Pulse not made this run: no AI available for writers
