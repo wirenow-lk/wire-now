@@ -1,51 +1,47 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 78/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 79/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 45 stories
+OK   Ada Derana: 44 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 19 stories
-FAIL Daily Mirror: HTTP Error 429: Too Many Requests
-OK   Hiru News: 96 stories
+OK   EconomyNext: 23 stories
+OK   Daily Mirror: 99 stories
+OK   Hiru News: 99 stories
 OK   Newsfirst: 14 stories
-OK   Daily News: 53 stories
+OK   Daily News: 52 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
+OK   Lanka Puvath: 1 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 4 stories
+OK   Google Warnings LK: 6 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 28 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 99 stories
+OK   AP News: 100 stories
 
-Biggest stories right now: From 'Signalgate' to White House press secret (8 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Supreme Court declines to pause firing squad  (6 outlets) | Former Trump adviser John Bolton sentenced to (5 outlets)
+Biggest stories right now: From 'Signalgate' to White House press secret (7 outlets) | Fort Hood attacker's execution set to go ahea (6 outlets) | Pilot rescued after US fighter jet downed in  (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Former Trump adviser John Bolton sentenced to (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Police arrest alleged gunman and accomplice over Matara shooting
+* Edition.mv [1 outlets]: Effects of low pressure system, but no cyclone expected
     no AI summary: saving the rest of today for important news
-* Hiru News [1 outlets]: “Thank you, my voters!” – Archchuna posts “I’m gone” message after res
+* Daily Mirror [2 outlets]: Patients turned away as doctors’ strike disrupts hospital services in 
     no AI summary: saving the rest of today for important news
-* Hiru News [1 outlets]: JFK assassination was payback, mob boss’s nephew behind Travolta film 
+* Edition.mv [2 outlets]: Bad weather ahead, NDMA urges caution
     no AI summary: saving the rest of today for important news
-* Ada Derana [2 outlets]: Parliament to debate ‘Sri Lanka Cricket Bill’ today
+* Newswire [1 outlets]: Vehicle import surcharge removal: Deputy Finance Minister responds to 
     no AI summary: saving the rest of today for important news
-* Hiru News [1 outlets]: Hiru News 06:55 AM | 2026-12-05
+* Al Jazeera [2 outlets]: Stones thrown at Venezuelan opposition leader Machado’s convoy
     no AI summary: saving the rest of today for important news
-* Hiru News [2 outlets]: Government raises financial thresholds for public contracts
+* Al Jazeera [2 outlets]: Polls close in The Gambia as Adama Barrow seeks third term
     no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: What’s next for Lebanon; could Hezbollah clash with the government?
-    no AI summary: saving the rest of today for important news
-* AP News [2 outlets]: Gambians vote with marbles for the next president, with incumbent Barr
-    no AI summary: saving the rest of today for important news
-    search failed: not well-formed (invalid token): line 1, column 41
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -55,37 +51,52 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini:gemini-2.5-flash not available (AI error 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/)
+  headline translation failed (no AI available for writers (last error: AI error 404: {
+  "error": {
+    "code")
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+  summary translation failed (no AI available for writers (last error: AI error 503: {
+  "error": {
+    "code")
+    gemini unavailable this run (AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+  summary translation failed (no AI available for writers (last error: AI error 429: {
+  "error": {
+    "code")
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
 Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
 
-Countries: IN 37, PK 34, BD 38, US 38, GB 34, IE 34, CA 37, AU 35, NZ 33, SG 33, MY 34, PH 36, AE 38, IL 37, NG 36, KE 32, ZA 33, GH 29, FR 32, DE 31, JP 9, IT 32, ES 33, BR 34
+Countries: IN 37, PK 35, BD 37, US 37, GB 34, IE 32, CA 36, AU 34, NZ 34, SG 33, MY 34, PH 37, AE 37, IL 37, NG 37, KE 34, ZA 32, GH 30, FR 31, DE 31, JP 7, IT 32, ES 34, BR 34
 
 World Pulse not made this run: no AI available for writers
