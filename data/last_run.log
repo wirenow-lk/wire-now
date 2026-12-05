@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 45/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 52/80 used today
 
-OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 42 stories
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 44 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
+OK   EconomyNext: 25 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 60 stories
-OK   Sunday Times: 3 stories
+OK   Newsfirst: 11 stories
+OK   Daily News: 57 stories
+OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 2 stories
-OK   Google Top Stories World: 66 stories
+OK   Google Warnings LK: 3 stories
+OK   Google Top Stories World: 68 stories
 OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,20 +23,14 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: US: Trump appoints UN ambassador Mike Waltz a (9 outlets) | Pilot rescued after US fighter jet downed in  (8 outlets) | Supreme Court declines to pause firing squad  (8 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
+Biggest stories right now: From 'Signalgate' to White House press secret (9 outlets) | Pilot rescued after US fighter jet downed in  (8 outlets) | Supreme Court declines to pause firing squad  (8 outlets) | Truck fire in China kills 26 in Fujian highwa (5 outlets) | Harshitha Samarawickrama appointed new captai (5 outlets)
 
 5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Batman's bike from The Dark Knight sells for £450k
-    important (also on Ada Derana) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: Six spill gates opened at Deduru Oya Reservoir
-    important (also on Ada Derana) - researching
+* Ada Derana [2 outlets]: One lane of Kandy–Mahiyanganaya road reopened following rockfall
+    important (also on Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -53,47 +47,9 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 400,
     "message": "Request contains a)
     -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: Government tax revenue rises 15.4% to Rs. 4,655 bn in first ten months
-    important (also on Ada Derana) - researching
+* Newswire [2 outlets]: Harin backs SriLankan Airlines staff, urges management to restore cut 
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: Gaza families face winter storms in fragile, flooded tents
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-    -> no cards; posting with the site's own summary
-* The Guardian [4 outlets]: Twenty-six killed in China after truck catches fire in expressway tunn
-    important (also on Al Jazeera, Hiru News, Reuters) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, Al Jazeera
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -107,8 +63,26 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
+    -> no cards; posting with the site's own summary
+* News24Online [2 outlets]: 6 players who missed out of India's squad for Sri Lanka series
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Reuters [2 outlets]: China-linked hackers behind AI-powered breaches at US agencies, NYT re
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [2 outlets]: Reko Diq attack: Can Pakistan protect its biggest mining bet?
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -119,6 +93,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -128,24 +104,20 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 6 too small to look sharp, using the clean cover
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 102 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 102 story pages for Google)
 
-Countries: IN 37, PK 35, BD 37, US 37, GB 37, IE 34, CA 34, AU 36, NZ 34, SG 36, MY 37, PH 37, AE 37, IL 38, NG 35, KE 33, ZA 33, GH 28, FR 32, DE 33, JP 7, IT 32, ES 34, BR 34
+Countries: IN 38, PK 35, BD 38, US 38, GB 35, IE 34, CA 36, AU 34, NZ 34, SG 35, MY 36, PH 37, AE 38, IL 37, NG 35, KE 34, ZA 32, GH 30, FR 32, DE 33, JP 8, IT 32, ES 0 (FAIL), BR 33
