@@ -1,4 +1,4 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 9/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
 
 OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 61 stories
@@ -8,53 +8,46 @@ OK   EconomyNext: 14 stories
 OK   Daily Mirror: 33 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 58 stories
-OK   Sunday Times: 85 stories
+OK   Daily News: 57 stories
+OK   Sunday Times: 86 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 26 stories
-OK   Google Top Stories World: 62 stories
+OK   Google Top Stories World: 70 stories
 OK   BBC World: 34 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 95 stories
-OK   AP News: 82 stories
+OK   AP News: 81 stories
 
-Biggest stories right now: Fort Hood shooter Nidal Hasan dies by firing  (7 outlets) | Israel’s Gadi Eisenkot says he has formed a g (6 outlets) | Democratic Senate leader Chuck Schumer will n (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Landslide warnings issued for vulnerable area (6 outlets)
+Biggest stories right now: Fort Hood shooter Nidal Hasan dies by firing  (7 outlets) | Democratic Senate leader Chuck Schumer will n (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Landslide warnings issued for vulnerable area (6 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (6 outlets)
 
 5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Independent [2 outlets]: Pete Hegseth told some soldiers to film execution of Nidal Hasan for p
+* NBC Sports [2 outlets]: Shedeur Sanders throws second TD pass, Browns lead Bengals 21-10
     important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [1 outlets]: IMF urges Sri Lanka to tighten fiscal discipline, accelerate economic 
+* The Hollywood Reporter [1 outlets]: Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utte
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* EconomyNext [1 outlets]: Sri Lanka eyes non-borrowing IMF monitoring after March EFF exit
+* The New York Times [1 outlets]: The South Braces for More Tornadoes After Severe Storms Battered the R
     normal news - one-paragraph summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Reuters [2 outlets]: US-registered government plane leaves Moscow after brief stop, flight 
-    important (also on The Moscow Times) - researching
+* Al Jazeera [2 outlets]: Brazil Supreme Court backs law that could slash Bolsonaro’s prison sen
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [3 outlets]: Houthi drone strikes iconic Riyadh tower
-    important (also on Ada Derana, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -67,7 +60,14 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     -> no cards; posting with the site's own summary
+* Al Jazeera [2 outlets]: Five children killed as landslide buries family home in Ecuador
+    important (also on AP News) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -76,6 +76,25 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -93,4 +112,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 109 story pages for Google)
 
-Countries: IN 38, PK 33, BD 37, US 37, GB 35, IE 34, CA 37, AU 35, NZ 34, SG 32, MY 34, PH 34, AE 37, IL 35, NG 36, KE 31, ZA 33, GH 33, FR 31, DE 32, JP 9, IT 31, ES 31, BR 32
+Countries: IN 37, PK 33, BD 37, US 37, GB 34, IE 35, CA 35, AU 35, NZ 34, SG 31, MY 35, PH 34, AE 37, IL 33, NG 35, KE 31, ZA 33, GH 32, FR 32, DE 33, JP 11, IT 32, ES 29, BR 32
