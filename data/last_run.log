@@ -1,106 +1,79 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 31/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 34/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 36 stories
+OK   Ada Derana: 33 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 27 stories
-OK   Daily Mirror: 100 stories
+OK   EconomyNext: 25 stories
+OK   Daily Mirror: 86 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 13 stories
-OK   Daily News: 15 stories
-OK   Sunday Times: 71 stories
+OK   Daily News: 13 stories
+OK   Sunday Times: 88 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 2 stories
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 8 stories
+OK   Google Warnings LK: 9 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 24 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 99 stories
 OK   AP News: 78 stories
 
-Biggest stories right now: The Firing Squad Execution of the Fort Hood K (9 outlets) | Sri Lanka Cricket Bill passed in Parliament w (7 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (6 outlets) | Mike Waltz vows to be a fighter for Trump as  (6 outlets) | Iran's Revolutionary Guards say they hit 5 ta (5 outlets)
+Biggest stories right now: US executes Fort Hood shooter by military fir (9 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (7 outlets) | Sri Lanka Cricket Bill passed in Parliament w (7 outlets) | Mike Waltz vows to be a fighter for Trump as  (6 outlets) | Iran's Revolutionary Guards say they hit 5 ta (5 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Several recent cases of filicide have experts worried. Why does a pare
+* Newswire [1 outlets]: 73-year-old woman dies after being assaulted by son
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Sunday Times [1 outlets]: Sri Lanka’s laws and social media are failing child sexual abuse victi
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Low-pressure area near Sri Lanka’s southern coast likely to develop fu
-    important (also on The Island) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    attempt 1 rejected: Place is 'Kahawala, Bingiriya' instead of 'Kahawala area of Bingiriya'; 'attacked' instead of 'assaulted'; 'during a domestic dispute' instead of 'following a domestic dispute'; 'she passed away early
+    gemini failed (AI error 400: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* Hiru News [2 outlets]: Police warn of 'No Amnesty' after Colombo cybercrime raids
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Sri Lanka announce 15-member women’s squad for Australia series
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (429)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'France' is not in the article; the name/word 'Private' is not in the article
-    attempt 2 failed: AI did not reply with JSON: ''
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    attempt 1 rejected: The spoken segment includes unsupported claims about 'fans and officials' and that the administration will 'look very different,' which are not stated in the article.
-    attempt 2 rejected: The spoken card says SLC is the "sport's governing body," which is not clearly stated in the article.; The spoken card refers to a "parliamentary session," which is not stated in the article.
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by gemini)
+* Sunday Times [1 outlets]: Police seize fake BMW EV; arrest suspect in vehicle smuggling ring
+    no AI summary: saving the rest of today for important news
+* Sunday Times [1 outlets]: Grazing land disputes, cattle shootings push Batticaloa farmers to the
+    no AI summary: saving the rest of today for important news
+* Yahoo Sports [2 outlets]: No. 6 Miami's fourth-quarter fake field goal backfires as No. 7 Wake F
+    no AI summary: saving the rest of today for important news
+* ESPN [2 outlets]: Bob Chesney bullish on UCLA's future after Big Ten title game loss to 
+    no AI summary: saving the rest of today for important news
+* Daily Mirror [2 outlets]: Vehicle excise revenue rises 18% to Rs. 411.1 billion
+    no AI summary: saving the rest of today for important news
+* AP News [2 outlets]: Southern California’s famed Roscoe’s House of Chicken and Waffles susp
+    no AI summary: saving the rest of today for important news
+* The Guardian [2 outlets]: More than 1.5m Meta accounts removed in first year of Australia’s unde
+    no AI summary: saving the rest of today for important news
 
 Top 10: 1 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
+  photos: looked up 24, found 0
   photos: 8 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   Fact Base: 9 facts and 0 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
   meaning check: 15 stories judged by openrouter:openrouter/free
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+  meaning check: 15 stories judged by openrouter:openrouter/free
+
+Website updated: 150 Sri Lanka + 75 world stories (7 with cards, 109 story pages for Google)
+
+Countries: IN 37, PK 35, BD 36, US 36, GB 33, IE 32, CA 30, AU 34, NZ 31, SG 34, MY 31, PH 34, AE 36, IL 37, NG 37, KE 32, ZA 33, GH 31, FR 32, DE 33, JP 10, IT 31, ES 33, BR 31

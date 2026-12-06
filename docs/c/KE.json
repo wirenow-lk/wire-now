@@ -1,17 +1,102 @@
 {
- "updated": "2026-12-06T05:40:03.101084+00:00",
+ "updated": "2026-12-06T07:58:05.381116+00:00",
  "code": "KE",
  "name": "Kenya",
  "stories": [
   {
-   "id": "744afaa324",
+   "id": "0b7c217f23",
+   "title": "Marlyne Barrett, Chicago Med actor, dies at 48",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzVzdHpmcVpvYU11TFg0bW10am5vSVpISXVUZVYtRWhORUNVY1JmLW1RQWwybHR4cjBISlFmaktrQlI2MzNXb2cyRzY5b21TTXhVUnpTWlk1XzF0elQ1NVhlRi1TVzh2UE9uelV3dmNJdk1ZMXBnc3owOEF3TkpTNEZVSzBPUFhLLThoTktUcmo5NVBEWWQ5bmg0Q3JLRExs?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "KE",
+   "date": "2026-12-06T07:28:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "2f33f25161",
+   "title": "Mitochondrial DNA reveals 10 gene arrangements in a group of Asian snakes | Newswise",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTklRQXBrcjRnMjFLZWdlZHRfSlBsbEtwMFE0X2p5cHR0aFAtZWhyWHlhMUQwWUVHa0YtWEhTbG5fcEoyM3M2UVJ3TU85ei0wX2VGdDZPUHVsUW5LR1lrVFZMMVNnRjdiZGhEZ0lidDFPUmpDUUo0SVhVM2hQZzZqLUtzZ1p4Rmp3VnB4WTFXeGNHSUQyMVhQQ3FYMlVHVG5YWWtaTVBEV0QzSXPSAasBQVVfeXFMTU5JUUFwa3I0ZzIxS2VnZWR0X0pQbGxLcDBRNF9qeXB0dGhQLWVoclh5YTFEMFlFR2tGLVhIU2xuX3BKMjNzNlFSd01POXotMF9lRnQ2T1B1bFFuS0dZa1RWTDFTZ0Y3YmRoRGdJYnQxT1JqQ1FKNElYVTNoUGc2ai1Lc2daeEZqd1ZweFkxV3hjR0lEMjFYUENxWDJVR1RuWFlrWk1QRFdEM0lz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Newswise",
+   "region": "KE",
+   "date": "2026-12-06T06:45:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "580be2a31b",
+   "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzVGdlUENlZVN0aGVtT21lRWkteU03MFM0NXFzUk9sVzRKX2wzSVhFdFZ4U1VzWi14WDBNc0UtMVVaUVRmbEFNdzhsTERpWlAwa3pMOVREdGZ3MDc5VzRZb09sZmhlU20tRDU0OWl3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Science Daily",
+   "region": "KE",
+   "date": "2026-12-06T06:40:43+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "86421a191c",
+   "title": "Salasya: Sifuna's 2027 presidential bid is overhyped",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE5zUDl5aEtlb0lTQ0dyVXhIdWRoMmREczV4aGI4c1k4Y2tpcHU2V3VXZW5NUlNKaEZ1OTlSTnY1ejhUdHRaTmwtNzM4amF2UDhHR3RaZU95S2dXNnhydXkzN2wxZVdZZGxOTWxWNWtHMk1zWjZyOW1WMGN0a0Q0TmcxUVcwZWVyYWw4TnNfRFFHcGItWFd1UA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "www.the-star.co.ke",
+   "region": "KE",
+   "date": "2026-12-06T06:33:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "5634a2686c",
+   "title": "Man Utd protesters stop team bus leaving Carrington in effort to see Coventry game called off",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZVRfQWpMYXpRTnFtNndaZGRYUkx3UERSRVVmRGtDbThCZ0dkT3R3VzBhWGJ1SWo0Y0NhUXpTMFRqSjdFQ0YweGo2WDZUeTBvUDA0c3FiNzRxY050WnNBdll4Qi1SZmZ1MWl4MWVmTi1xNGJpak1jZG5pdUduazdXdWFHZkY3TU5LS3UzWUk3c3RBZlR2V3hGdGNfVGlfQUNzSkJCZElHTTJZdzFyd2owRl9JQUdKQ1FOb2RQSGV6LWZ2ZzdKbnlGUFd2TkdiQ1RNcmE4U1lDcnptQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky Sports",
+   "region": "KE",
+   "date": "2026-12-06T06:26:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "8f1d504b1a",
    "title": "Fostering a self-transcendent experience and physiological synchrony through group numadelic virtual reality in a randomized controlled study",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zSG9rRUVyeWl5cldNcXFjYkFEcHFOLU1CNkFfam1fSVNkUFh0S2VzV0d1dV9YNWNZdUdOUFVGemRXRWdIeXZjZXlMYXV0UVpxOGxkN2QtTkF5TWhZNnBF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NXFFSFRoUndFZVFha0FTYUtWMEhacHBuMV9kZGhieTlzRDBxelZGQ1NRNFRjSE9GajNhRGNwZGxPMnlCbFItRFF4cGtpNW5hcm5zaDNISDVYNS1KSDZnckJNOFQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Nature",
    "region": "KE",
-   "date": "2026-12-06T04:15:20+00:00",
+   "date": "2026-12-06T06:10:31+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
@@ -21,14 +106,48 @@
    "topic": "Society"
   },
   {
-   "id": "7288e8fbb6",
-   "title": "OpenSSH Switches Default ssh-keygen Keys to ECDSA NIST P-384",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjVoWWVaUmpwYWFtekFDX1QzektFMlZhaGRlN2JjQ3FIZk5OVWVnSGFEODhDdml3clJ2RTVZc1JQWTVRLTM3S3drd3VPcG9fczk1TTNfM3BKTl8wYjJEaW83Q0RHdUdmUUlzQkNpdGxEYWItMkY1ZExBZHdjb3o0bGJBalNJVEZq?oc=5",
+   "id": "d1b545ccdb",
+   "title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6UzdGaUtQQTllQ2tiX2NzdU5Oczk2NlZqVTh5MnpqMl9YYjFWTGpmbHhjSkxIY0t4amp5akxRLUVvUFE3ZzNpcXFXR0pkMkxicW1n?oc=5",
    "summary": "",
    "image": "",
-   "source": "MLQ.ai",
+   "source": "National Institutes of Health (NIH) | (.gov)",
    "region": "KE",
-   "date": "2026-12-06T04:02:27+00:00",
+   "date": "2026-12-06T05:57:21+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Japan",
+    "place": "",
+    "flag": "🇯🇵"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "4632c61dad",
+   "title": "Five suspects in Sh234m US student aid fraud detained for five days",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVVYX0dkM3FVRzR5VmdoalFnSjRFR3pYTkpuYXg2Q2hETzN0UkVOVjlwSlRfWnQ1UDg4TUhvUGpvZ2dLVHRwaGNsZHdLTi1HNEUwVlRDdmE4SEduN0RlLUVBbVB0QVZQWDluNDByRl85REY5NTZlREN6bURmUXdzS3p4OFduVkQwS3YwaGdXSm5SUjdjTUg5WTRjWjc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Star, Kenya",
+   "region": "KE",
+   "date": "2026-12-06T05:44:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e2cdc098b8",
+   "title": "Sifuna's rise exposes Kenya's political old guard as parties face uncertain future",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEstWWhKV21RTExWQVN1WTJEV2NrQTVRRHBfTURQbEtHWkd2dHlybHM1Q1V0elBMcWFDZGtPUWNpZnZQam1DWWI3bHRpYjQ2cExZNGlIalBtZUZkSnVSdURCNWY4TnlxMHdyQmhDR3VOVThCOEREOTBvRmVsbFBGX0hMZGtPRlFlVFpuQjZINFpyaUlSMnEzWHlndFZEYzNDV3REamtMNWFsaVJ3SUhHU1NrUVdCemVPX2tSb3lCVEZ4UzZaMUgtQTY3Y3Y0TmZ5OTRXZDBOMmRvMVIzWnBxUU1acw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Standard",
+   "region": "KE",
+   "date": "2026-12-06T05:13:39+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
@@ -38,19 +157,19 @@
    "topic": "Society"
   },
   {
-   "id": "65ccdcb648",
-   "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkpzVlBwTVFSLVNjai15Mk9GdmNsaXd4YzlwVk9CVEVLcHRFYXBiOW9GNmxFX0xSRXRBRUlUSjdGdUtwTTRMOVFRTU1NWWdNVm5tSHZOVVREbHBnZjd2UmN3TTEyUWFzUmJqUm8xWXR4dVNhMldqVGhuanhlMS1sNlRR0gGCAUFVX3lxTE02SnNWUHBNUVItU2NqLXkyT0Z2Y2xpd3hjOXBWT0JURUtwdEVhcGI5b0Y2bEVfTFJFdEFFSVRKN0Z1S3BNNEw5UVFNTU1ZZ01Wbm1Idk5VVERscGdmN3ZSY3dNMTJRYXNSYmpSbzFZdHh1U2EyV2pUaG5qeGUxLWw2VFE?oc=5",
+   "id": "cdda3cf610",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkd0UWFGQWZFT3JlN0N1NlUtbHZpZ0ZRUGpjdVJPS2tmZU9EYWFnRmR5djNIbDdLbko5XzZDS0x5bXpZTVlSM3lld2dhWkxvTkROU25iT2twek5PZkdOOFBjVENkYmM3alFFWkZPaW5wQmFSQ1NXZmp3bFZWZ3hSTVh0QlE0S0ZNcHd1REVvWFpWTXNiOVRnNHhRSGFScEFacC05SHk1NA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Science X",
+   "source": "The Star, Kenya",
    "region": "KE",
-   "date": "2026-12-06T03:30:23+00:00",
+   "date": "2026-12-06T04:47:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Kenya",
+    "country": "United States",
     "place": "",
-    "flag": "🇰🇪"
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
@@ -63,23 +182,6 @@
    "source": "KBC Digital",
    "region": "KE",
    "date": "2026-12-06T03:05:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "707aef008e",
-   "title": "Green synthesis of MgO-CuO nanocomposite for rapid visible-light photocatalytic degradation of direct Red 31",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BQzMzMzBLcktfOVUxQy1CcFNaNURhRVp0Z2F4QkVVMkdMdkJvVmdCbGNZY3pjSHg0QzQwUkI5blhvaGJmdGFBRkZ2MkxzUFcwTEtxb1B5ak91dGM3TTZF?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Nature",
-   "region": "KE",
-   "date": "2026-12-06T03:04:08+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
@@ -106,23 +208,6 @@
    "topic": "Economy"
   },
   {
-   "id": "1e7798d0ce",
-   "title": "Gun for hire or his own man? Ugenya MP David Ochieng, the man giving ODM sleepless nights in Nyanza",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSTMtSko5NXdUM2t5ZnJfOFY4X3cxdV9YRE1fNllfUld5ZEZRTi0teTJwc2hKZ0l3NVMyVEhYNENtVlZmN3FxNGlXZHE2bGsxUmVjWUJvbFNsVnhKd1JMYUdaNHBPRC1KYXQ1SlZfQlZvY3JuYk1xekFiX3hNcVIxMXc2c244TXM4cm4wSzhKZUFWSVVJcVlQcG00NERKOXlUek5NX052ald2RmFFbU5INXdfYTZ2b25yVHMwTkVVa2dOQjNLVzZieDYtMVBLTEl5UUxqNHV6bmNuLXlnQS1lWnBB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Nation",
-   "region": "KE",
-   "date": "2026-12-06T03:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Politics"
-  },
-  {
    "id": "866b32c1ba",
    "title": "Inside Sifuna-Kalonzo battle for Gachagua's Mt Kenya voting bloc",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3B1cHBsX3MxVVU3a1ZqWXV3SGlHZ1RBOTVRSFNYS2V6RDhNazhJRkd0SEZsb3BxZmhJUy1qWURGYWxmMFhJYng3V01ZTDdXa1FuaTdnVFNtSXNyZjJaV1RXSWtWX25GOXdINDhQUzhfQ0ZpVjFLVDJMTmJOMGJpR3drdlE5cUFEWXZZLXBpSHlsNHFTZEg3dkx5TFI3NUdURzQ5ZFVfSTcwblpXMUg5Vi15SXRhUQ?oc=5",
@@ -147,7 +232,7 @@
    "image": "",
    "source": "Space",
    "region": "KE",
-   "date": "2026-12-06T02:41:02+00:00",
+   "date": "2026-12-06T02:39:38+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -157,14 +242,14 @@
    "topic": "Society"
   },
   {
-   "id": "6cbe787002",
-   "title": "Weaponised polling skews opinion and influences (Siasa)",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHF5VlNZOVZPS2daam05N1FGM2E0MkJUMUgzLWZJRVNxZkRzMzBaZkx4RnFQdFdPSEE4NkZxbTRoR2hScTJLWHB0bUVjem1sTzJ5dTVoTmFBbE5NeVlvVlBaVWc5SHlDUWZCQTFQakxQbl95RmFxeHlQeVBESFhzSG9IX28tXzF1TFZab2pnSWQzUzlScG4tMUZEbkl1UQ?oc=5",
+   "id": "743cd20133",
+   "title": "Will Generic Lenacapavir Access Change Gilead Stock Narrative",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc18tV3NEdl92UmVjNlAtU3J3Vng2RGh4emtWc2ZRdHFYWHI1UGpzbVgzSG9hRlNQeU9oX25NWkt1NEpPeHJVM0F1c2lITXhVejl5MXNvWGRHZGp0TjlSMk1TcDlKTjFUTjBVdXAzSld1UUxmajdSYjRNelRmNWhxT0hRSC1DMXhYVDhkeC1FVXFoZXhlYzVGQ0Z5S0tGRWpBVnlBMEJIWjRZaFpKZnBIVjRLVldsY2N2SmtrUlpORHc0SVZUbGZHblo2S2hXRUFuQVZRNF9CZG9YMkpMUGo5WGNuNNIB6AFBVV95cUxNdVIxQWNrRHpRQ1oyclplV3NOeVFzNWM4S252X1BZVzFTWUtBb3dtLVZzNmp0dS0wRTcyRVhBUUZmRGhrT1cyRjVYUUgxdjNTSjNnRHlKT2trSzlXd0ppdDhpMlBqRExmZTFxR1V5a09MdFV6b1l6WEg3ekt5QkNZaU82MVZTNVB4QXQ4S19QMUl2TlJ2ODVEY2dnaFlNanJRRmpDQUc2SnA5WUFqdVRmUm9UeWRHR1FPWWVWektvWWNmU0o3ZjVaUEE1TkJWUUFnajRZdVpPcG9IWEp0azFOdEo1bUo3cG1K?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Star, Kenya",
+   "source": "Simply Wall St",
    "region": "KE",
-   "date": "2026-12-06T02:14:00+00:00",
+   "date": "2026-12-05T22:11:09+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
@@ -174,31 +259,31 @@
    "topic": "Society"
   },
   {
-   "id": "de8844dc7d",
-   "title": "Ex-GitHub Chief Hires 14-Year-Old, as AI Natives Start Gunning for Veteran Programmers' Jobs",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jVkpvRGo0ZWgxZkZYSGhzSTl0M29oV3hDdlZVM3ZUSy1fUUJHUW5uc3Bvd2Y0Z2tZSDdYeTJjaVB4a1FjY2lOSzgzVUUzeE5TYVYwLVYxQ0x4emIzVnZwdUR2ZEVYbFFSUUUxemlxazRjTHZOQ0E?oc=5",
+   "id": "add5b12dfd",
+   "title": "Ndolo does it again! Fencing queen makes history for Kenya at world event",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGFybGFmZzBBbzBNSGpPampjRGpwVUVTWk9KY2UtbExLRElMUVl5N0RETU1uM0ZfYzVYaHZSU3BIWndMNS15ZFRfZDN4Y3JicFBQbV9hU0Z2cW5LcXRSdUR5MHJuZ1RPNlNaUW1ObmtaU1FIZ0x1aWt4b254T2ljaFY3RktJbXZZSTVyLWt1bGg1bkd2NUlLMjFoSUdQWmc?oc=5",
    "summary": "",
    "image": "",
-   "source": "BigGo Finance",
+   "source": "Capital FM Africa",
    "region": "KE",
-   "date": "2026-12-06T02:05:00+00:00",
+   "date": "2026-12-05T21:04:08+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
     "place": "",
     "flag": "🇰🇪"
    },
-   "topic": "Tech"
+   "topic": "Society"
   },
   {
-   "id": "81d4a7d112",
-   "title": "Manchester City player ratings vs Brentford: Erling Haaland penalty not enough as Igor Thiago strikes late",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWNKNFoyUzg5X1NjSUxxNEJ2VzJtX01hcHFWMHRDeGhabHlaOTk5M3VGZzM2WDRFb0JGWnVSMUdZa2RYYzNOcy1aMjlLVG1TUUpiQms4aG91RjhINjdIcFZCaGlDUU43LXlZUVVDS0JvMlV5LXZOZGpUUEN6a1NZT0Fpb01NZXBpYXdMZk1Ub3pLRkhBdUYyT2lEZ285LVZwcHJqamJHbF9sMVJyWS1yZ3Zn?oc=5",
+   "id": "4a5242723f",
+   "title": "Emery delighted with Aston Villa’s ‘courage’ after dramatic late comeback to draw with Crystal Palace",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNS1BcEJPWlNrcHRjTkRtdmE0a3VYVWJsRGVVc2ZNT29XVkMtUmJ6SG1mZkgwa01rTHNMcDNYV255QjVJWEdnaUYtUGdWeVVHM1BIeUVLQkk4aTNtenhhcktrZTJmTV90RjkyMzFKSjIxd0F5UjJrRjRLb19CRWtPamFfWmJUU2RqdVFfc0cwY1R5OTZJOFE?oc=5",
    "summary": "",
    "image": "",
-   "source": "Goal.com",
+   "source": "Yahoo Sports",
    "region": "KE",
-   "date": "2026-12-05T22:12:58+00:00",
+   "date": "2026-12-05T18:54:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
@@ -225,23 +310,6 @@
    "topic": "Society"
   },
   {
-   "id": "392bb998c3",
-   "title": "Man Utd vs Coventry to kick off at 4:35pm after delays due to protests",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbmxHcGdLZ2lBYmdxd3pxdXluMmxsX2RSWTVRbnI1dEZVWm0zOWZjNGZpU2c4WlRMbVY4TUhhdzM2eTNad29ROW5RMEV1Z2dEVkV6VGtma3R4Y0wtcHRNVGpmUnNCZm14TWoxaXI0RWZoU2RvcGFSWg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Squawka",
-   "region": "KE",
-   "date": "2026-12-05T15:54:28+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "acb5aff444",
    "title": "'They were better than us' - Iraola questions Bradley Barcola booking after Liverpool's Chelsea loss",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXBMVk9MeXVURG0tNmNDTjNKTVFUcnRHbnBrMHVkNWhBMWxZaUlZbXNnek44SDZ2X0pyT0EyWDM3Mk5qRGNiUUNTR25vb2FnUDFEclNudlV6VS1pZmFSaEMtR3luaUZ2eFFSa2dqbkFXQVVCcnNaSGxEMW13MHIzMnFBS1FYLWtsNmFVMlRraUVHUi1fSEVIMnJpdWRlUVhveTQyUWMwQTFmUW1SZEhfMWh3SGdDS0Z5NDJfS2Fmems1WE1Cb3JBdEhR?oc=5",
@@ -259,31 +327,48 @@
    "topic": "Society"
   },
   {
-   "id": "5958345d1f",
-   "title": "Ruto and Kindiki dismiss Gachagua's Mt Kenya sway during Tharaka Nithi and Meru tour",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaUxUSWNxNEhFX2o0MFJYLXUyWllzOUpMYzJjanZ5TVJUSHdpZ1JjWjFzV3JzT1JaRE0zaVhYZXVwUFBBdGdGd292bmFvZ180bElkLXFiMjJqMzhTN0ZYemF1REJaMlNRZVE2cTRpVGtueXAxdmZQS1hFcnFrTUJmSERHRVFMOFdic0NSdlMxYTFxc25HTmphMFgwTHdkWHpmYTYwblV1dlh5WTJTazlRdlAxRWNMTWI4RGlaN2ttanctdDNGMGJFTFVtS2dKd3dmUWpkYjMzVDZSLVBCUHRB?oc=5",
+   "id": "776224c554",
+   "title": "Gachagua reacts to Ruto's move to give Mudavadi expanded role in Executive",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTNob1NuYnJhU1ZqaG1GcUdxbEQwN0pqRXdtb3VTdTBvUXc3OGNWZDRldUJwazRDd0Z0WHQyRVRKT0hfV1FIOVh3YUtWeVM0UTJhVEN5dTJTQk1POS1WRHVXWmo0WC1hdVRhNGt3VUlWdzY3VmF3cllaekZERmhDaWhRX2RZZXQxalpTc19wRE9vSFJVMzZOTlFzWUM4aGlnal8yU0hNdzRBeEZNQ2g3Vg?oc=5",
    "summary": "",
    "image": "",
    "source": "The Standard",
    "region": "KE",
+   "date": "2026-12-05T15:31:55+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "218d1a92de",
+   "title": "Brentford vs Manchester City - Prediction, where to watch, kick-off time and line-ups 05-12-2026",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTW1zQzBnYjFsdm1BQ2diaHZqZm4zR3RmUGNfekhyYmZma011OTJoZ25TLUMxYWkxV1d5NDNvVVN2VjZSSFRGM2piSWZjQ3lSLXNJRncxVk5jb0ZKZkM2aGppRkdUNWh6OGVZVVhXR1BnRGVSNnpERkdfamc0WEpzMTBzSWFEYV9JOTlFNzRQVQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "OneFootball",
+   "region": "KE",
+   "date": "2026-12-05T14:10:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Kenya",
+    "place": "",
+    "flag": "🇰🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2a782f1a00",
+   "title": "Ruto and Kindiki dismiss Gachagua's Mt Kenya sway during Tharaka Nithi and Meru tour",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTWpEd01BMXROY0Izd29XQ21rOHk3U3gtWkFYVUdib1JWOEdWcTZyMGRvWHhDVFZpT1pMTmJaNzN3dlF4dkkzNk03aXlacjFMUkVmd05SN2dFUWVlU1pqRmN0eUVCVXhOVjF0dEZTTlVrUW1JeHZrejRGU0lmTEROZ2Y3N3U5a1h4ZFVoMjFlZmtFai1FUXpNWENUeTNkQy1yTnZvNWd3b0F5UklwR1A0N0oyN3pZU2szOXNrVlNQdDlnRV8zWTJpdEZxdWZ6RDlxNlBfd0EyWEFvRkZDNnQ3Qmt1VUt2eVhSRTJvODVXYmlkWFR3WUE4YnRzWjJtVGp6?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "standardmedia.co.ke",
+   "region": "KE",
    "date": "2026-12-05T12:12:46+00:00",
-   "coverage": 2,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "6fc22ddfc5",
-   "title": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ19kNnY5MFVwRWtsc0drN0FCY1dYc01veEc2ZVFMOHczNWRUZGhBazZvRTVSZk9kempZYzBtM0I1VFVLcVVaZFRUWnozTTB4a2s1MnhOTWpRY3VQTmhJU3g5VjNYd01ONzctZHRBdXdZOTMtMXZSYTJwVkcxVnhkZF9QbFN3RVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNN",
-   "region": "KE",
-   "date": "2026-12-05T11:30:15+00:00",
    "coverage": 1,
    "location": {
     "country": "Kenya",
@@ -293,19 +378,19 @@
    "topic": "Society"
   },
   {
-   "id": "df4c5d9344",
-   "title": "Kenya among partner countries invited to 2026 G20 Summit",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmFqYVJKLVhYSzh6ZWFTTHhYYmN0Q2xlMmdYWE8tbmRMS0QtLVNQTTJiWmFYVFZBSG1uejdlNmdLNnB2Ul82V3lEcFFfUUhsRlB2bXNRSkQwWHp6VllNRlNTVHZpRHJmRm1BMkJzT1c0Yk91cDAtSEM5bW5LRWFrRjdBNEZKblBNeTdITlk3UGxQZHJfbi01TWJScmQ1bkNm?oc=5",
+   "id": "439e7735ae",
+   "title": "Barcelona vs Celta Vigo: Lineups, Prediction, Betting Tips & Odds",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcE93SnAzalBlSUdwb2V4XzlWajllZ2l1UXFKX3gwX0o5cWZwS3BxRzM0ajFVeW1TQ0ExSnYtTmgzRTNjbFh5TkxSRFNtVDNMc3E1cjFhRzlHQ25yZVBDbkc5c0xEaDFzbjdrNURCRFhxbmtQZFBwT1JOajlkejlEVW0yWjFjQUsyYU55RXF6SUdldlpWVFhXSU00eHJybW10Y0doY1hVMmJwc1B1akc4a3g0c1FfOEdTVk5KZzk0dWdudw?oc=5",
    "summary": "",
    "image": "",
-   "source": "www.the-star.co.ke",
+   "source": "WhoScored.com",
    "region": "KE",
-   "date": "2026-12-05T10:42:00+00:00",
+   "date": "2026-12-05T12:04:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Kenya",
+    "country": "Spain",
     "place": "",
-    "flag": "🇰🇪"
+    "flag": "🇪🇸"
    },
    "topic": "Society"
   },
@@ -325,6 +410,23 @@
     "flag": "🇺🇸"
    },
    "topic": "Society"
+  },
+  {
+   "id": "2c1e85067d",
+   "title": "Charting the Global Economy: US Employers Reduce Payrolls",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjNrOE1XWVB2VDBmYWtoLVVjS0RsNVRLa1ZtS0s3T2QzaXNHMktnT3FSeFk2by1JMTlQMmtuRUJEVGtvNGViVEpnd3NJUDFPeXpYRWdWdkFQbFk5UkRFd1V1R2xRSUhFaVlZQ1dWak5hT3RIbXVCU0xqRklfR0JPTU5aLVpXV1g1MFd6MUxGaUdKbEZuaDJEcTY1XzJTdWtnRHNuTGRlWVJ3QzBqdkRZQkxqOU1ZbmtFUWc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Bloomberg.com",
+   "region": "KE",
+   "date": "2026-12-05T10:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Economy"
   },
   {
    "id": "5afff31315",
@@ -359,57 +461,6 @@
     "flag": "🇰🇪"
    },
    "topic": "Entertainment"
-  },
-  {
-   "id": "741c824680",
-   "title": "Valencia Marathon Welcomes 36500 Runners for 2026 Race",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2QkZWNWtBSUI0dXBOZGJFR3BnWHhWUVVsdkk4N0NjaTVBdHNYTUZWU3NYcS1XYzhrMHNIaGFXbEZWRXlMYnlsQ016TUxOS2ZyRjdmQ09Db2twSzRQOHhtZW42NA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "cwibc.co.id",
-   "region": "KE",
-   "date": "2026-12-05T08:14:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "c28d6328e4",
-   "title": "IG Kanja, UK hold talks on security ahead of 2027 elections",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWRsSjZHZmx0UTBMQm5oajl3ODdKWnVTT2VEbWFZX0Qyel9EVVFEZTBnblpfbmV2eWp2WWlpWmlRUzNfdGROWmsxQ2xWaWFnVy1aLTVkNG56RmZxZ0gzZlVJLTE1b0lSaFNEUGlCbDFHZ29fTUNiNVhjdm1OSzdMN1pHZmZmdE5ySDNEZUxnRVdjR1JPQ1E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Star, Kenya",
-   "region": "KE",
-   "date": "2026-12-05T05:27:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "6d6144a164",
-   "title": "Labor Market Runs Out of Steam",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CSS1CSFhaYkkzZHdxNldRWEJWbmZvbGlnTHlVcU45amZTWndHcEl2OTI3YnZGV1gzc2tfYk5GTlZlTVRoSDE4djNVY3lzXzJNZEd4VU1ZeGlIblp6UkhmZDFwT2VjdllqSlZ1VHFTMzBObjByUGc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "kpmg.com",
-   "region": "KE",
-   "date": "2026-12-05T04:19:24+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Society"
   },
   {
    "id": "359d897433",
@@ -495,23 +546,6 @@
     "flag": "🇰🇪"
    },
    "topic": "Politics"
-  },
-  {
-   "id": "dbf59be8cd",
-   "title": "Facing Reality: Health Needs a Place in Climate Adaptation Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSV9KbGRMLWFYMkxicV9iMlB2cTFDbS1xdUFZR2NWU3EtcnVYRWVlSldqWWgtbmxDa3ZzZDBmdWwydkFsaGhUc1VCN0tZX20xcHJPcXpZYkNvb3NYN3ZQUGJHSnJVNGZFTU15blJXMGtlbVMyZi02aGhwajl0bzVNOEZhWDRMSEFFclFnUkNIOGZRcE12dERPVjVPVlgtQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Global Green Growth Institute",
-   "region": "KE",
-   "date": "2026-12-04T11:48:23+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Kenya",
-    "place": "",
-    "flag": "🇰🇪"
-   },
-   "topic": "Health"
   }
  ]
 }
