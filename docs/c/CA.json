@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:20:02.275594+00:00",
+ "updated": "2026-12-06T21:20:12.683907+00:00",
  "code": "CA",
  "name": "Canada",
  "stories": [
@@ -11,12 +11,88 @@
    "image": "",
    "source": "CBC",
    "region": "CA",
-   "date": "2026-12-06T19:27:16+00:00",
+   "date": "2026-12-06T20:40:02+00:00",
    "coverage": 1,
    "location": {
     "country": "Israel",
     "place": "",
     "flag": "🇮🇱"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "c5b1382526",
+   "title": "Pakistan accuses Indian spy agency of planning attack at Canadian-backed mine",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVkZTX3pPY081cWlLZHNQR3JCbzBPZXRaOFBOeTh0cjMyb0ZJMld4S0VmbFZzeW5mRm1mSzUySVdGWVdtMXNZc2pnYWN4bmpzdXZFMkdvcV9HWFlZTURrbTVlU3N3WDNsZnFYSTl1TGtZQjRrdUh5bjMxNGh5MUtFNFR0UVhtMmxaTWZzeDRHZ3o?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Global News",
+   "region": "CA",
+   "date": "2026-12-06T20:34:38+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰 🇮🇳 🇨🇦",
+    "also": [
+     "India",
+     "Canada"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b19ffea12c",
+   "title": "One of two men wanted in Perth homicide arrested in Ottawa",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmtKSGd5c0pUUGx5YkdvalZqWEhsajlMQWVQdmdxMjh1Y3pWREVBMWp3RWMwQkNUVE8zUGZxU0pOSURlaFQ2elk0LWh4UlY4LUJsS1dXblBiREo4bEtWVEZkdll5NWw0MjNPUHh4TTRhNnVaVnVSRU1zTkhPdzJWcG5TT0ZCMmRPTEJFWVdBMmVCd09IS2tuZ0o1X0hfdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-06T20:26:33+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a82b8c8c32",
+   "title": "American choir’s rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQV95TXBFaUhsVVo5dVRPR1Y1YUliOUlKaGsxekgtTzdtaUluWGFJMEZjRnZLQVFnS2JBX3lfQlduVDVDdnRSakx5X25XZVpHQThfV0tMQ0JMUUh6RXlCRklocGpZWjVwd2sxZk1JY0xpRzdpQzl1QnZmR2NBa0JTeVJSa1hab3JVTkFMajI4V0NhZkpfOVNWZ0w4dTdDbnZSa3BwT0x2a2ZmM3p6bHk4Vk5aTm9xRkRqWXI4bUtzMFdiMktTU1E1WlF0Qlk1UEpZc0E?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-06T19:46:04+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸 🇮🇳 🇨🇭",
+    "also": [
+     "India",
+     "Switzerland"
+    ]
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "f356ba6461",
+   "title": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3N0RW9KX1NyZ3piQTJLc2R5cXRBZDRYbTVPcHk5OWZkWGxGLW96Nl93U21vMERiTVd3d3J2UzFsd2F4cENYZnZsV1BGUDUxanFxZGRLQ1dYaVFYRmprUHNXenZadnlDUlFTajhmZFBlZ1FGMlNFTEVoODVrVzZQOTRla1Q1X0pIXzlCVUtFX1FvcHlDaHdVMG5QTDE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-06T19:32:03+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
    },
    "topic": "Politics"
   },
@@ -55,38 +131,38 @@
    "topic": "Society"
   },
   {
-   "id": "9c0f5f84c2",
-   "title": "Canadian cheese recalled over potential health risk",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFEwQXBnc3ZmckVGVnJ5cjZuY1lJTjFQeUFFN2dWZU9Zc0ZJdFpuZ3N3c2V5QkI1ZTVBQ1psN3hpdGMyVTl1azF1aTFOVTFScHp5dUJ2VkpSaFRrNUUwYk1zNjM2MnQyR3liNE95UERHTy1jUnVxR09SdEk3ZUhSNG5Ic2dZeG1KMFlzT01B?oc=5",
+   "id": "d91fd8e97d",
+   "title": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0swdk93TnVldGtSTnFYNXlkbkgwR2VFcmQ2QlVXLXZZNTM3TG1EWjJZX25CWlZEWW9XUGdtZHhCTGxuekNMSl90Q2FGX0RXZC13QXhzUnNSTFJscl9MRTJnVHgzZlJUNnVfVkZMSWdwdlVCcjViSUZuTngxUHNmMFFrejdKWmZVX0ctbEVSalV2a3lnVFE?oc=5",
    "summary": "",
    "image": "",
-   "source": "CTV News",
+   "source": "CBC",
    "region": "CA",
-   "date": "2026-12-06T19:02:04+00:00",
+   "date": "2026-12-06T18:50:15+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Health"
+   "topic": "Society"
   },
   {
-   "id": "3e08008dbe",
-   "title": "Canadian man missing for days in Latvia found dead in Riga canal: state police",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclhKUXl6Z0ZXQ1M0MUxzeEpLZWZUdnhKZG9UTklmQ1ZIem9ka2VRV1k1T3B5dmhOTHJkcldhNUR6NFBHcTZzV2p6bnVhTlFoQ1I1RG5FUE41ajdCa2MxS0Q5c2JTVmp0ZEFmWGZHYkZMMU8xNUF4a3dEcWtmVHJJdlFoZU1qYTQzQTBQTU1hSjRySFNUTGNpeV9iZTVnVFA2S3VCdVY0SmV0LS11Vmp1RWhGdGhENnFGc192OGk2QQ?oc=5",
+   "id": "a65ea42cad",
+   "title": "Why it seems everyone’s sick with a mystery virus that isn’t covid or flu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzJQZ0M1TklRLVlyVjRKVGFic1ZXMUdGX3FSd0FMMngwa01EUUFBYkRQZ3pSb0Fiem1JZVpyeHN6bzBfMHlaSm1fRGlOQmczVnlDRXhSTGxMcTYxcWdUMTNJZ2Q2YmYxdHROOUZRWHliaERhb1lNYWt5N3E0ZFZYY2c1bGNPQnZRQm83MEs5UWxQcGtpaklXOGxRU1A2Tm1pekx3Q19vRG42RW5xaW9raHZIcG1nMmE2X2ZwT2ZR?oc=5",
    "summary": "",
    "image": "",
-   "source": "CP24",
+   "source": "The Washington Post",
    "region": "CA",
-   "date": "2026-12-06T18:46:12+00:00",
+   "date": "2026-12-06T18:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Politics"
+   "topic": "Society"
   },
   {
    "id": "edf761ee47",
@@ -106,6 +182,23 @@
    "topic": "Society"
   },
   {
+   "id": "eb1d7da38e",
+   "title": "Canadian man missing for days in Latvia found dead in Riga canal: state police",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEh1aXJpb0tETmpzeXRmZXhBazcwODg4dlJpbTYtWHp4YkZqU0c2aXlDQ3NhekJGeFVYc2F4alNvMkNlM09PTWtIQ2o5RTFXNXlaX1lPdG82SlZocUo2eXFOT3h1bFowXzctY3ZlRjNXR3htQWMyRS1ub1ZkNmRNT1JhT1VkSnE4YTE0MFNzQVVDRjlJTFE4VVR6NFltOUIzVlZqNVlpdVpKNi04V1FhYzBSdnNjRzMx?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CityNews Toronto",
+   "region": "CA",
+   "date": "2026-12-06T17:54:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Politics"
+  },
+  {
    "id": "5d0159eab6",
    "title": "‘Chicago Med’ Cast Mourns Marlyne Barrett’s Death in Emotional Tributes",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vRlF6bDYwN0ZHM0VIbzZ3NUt1TVFIYndNRnRCaGw4clZVbFltNy0wSk9LbjFkUE5ndm9kQm9takg2eFlyLTY4bHN0aVRFSnBJd0lrREdUcFNoRnJVc09hcw?oc=5",
@@ -119,23 +212,6 @@
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f356ba6461",
-   "title": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3N0RW9KX1NyZ3piQTJLc2R5cXRBZDRYbTVPcHk5OWZkWGxGLW96Nl93U21vMERiTVd3d3J2UzFsd2F4cENYZnZsV1BGUDUxanFxZGRLQ1dYaVFYRmprUHNXenZadnlDUlFTajhmZFBlZ1FGMlNFTEVoODVrVzZQOTRla1Q1X0pIXzlCVUtFX1FvcHlDaHdVMG5QTDE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CTV News",
-   "region": "CA",
-   "date": "2026-12-06T17:18:35+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
@@ -191,6 +267,23 @@
    "topic": "Society"
   },
   {
+   "id": "4d162af786",
+   "title": "Premier League releases full ruling in Man City case that implicates key individuals",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHdlVHkwdjNXSnVBMnJuNjVsOVNjREcwRDh2Um5ZdElVRVhzWnQ1SUpTUjNrYUNobXBuX2s4TV9jckpkcDlvRVlOcGZ5WVd1UjRpVmdPSEQ2OHh1d2lZNnhaVTR3S2hNa3REcmlQcVdJdmhrZXN1bFJta0NOdjZWbk1CVFZXMU9tZU0xanlMSWpfS0FWVlFTR21FcEhkNEEtakVXOEhXRkQwUmU4QjZhbVhTeFRKVGFYRjk1OFlEZDA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "TSN",
+   "region": "CA",
+   "date": "2026-12-06T14:56:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "0baef79f3d",
    "title": "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXVER2lOQ3NFbm1fazJYMVE5QWFoN0NVN0tMN01jVk55QTdHSXc2M0RZRnhuUm13a2tGdkI5bzFCd0ZpUjZpNGdJRUtPZ2tJUjZGVG41REpEcE5lU3NlRmNDRHhxQkxOR0dfSE00TkRCRVd4MEdnd3JQNEtQUkl4cXBHNVBhdW9H?oc=5",
@@ -225,21 +318,21 @@
    "topic": "Society"
   },
   {
-   "id": "e9cb3d6a20",
-   "title": "Canadian miner Barrick suspends Pakistan operations after deadly car bomb attack",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVFBvNldvdkUzY1BVUWdUY2k5TjlVUDBzVFctRnhPOVZvWTJXRXoxWUNncTBDenZpUGZmZjFiOWw3WGFKU2JBTUM3ZzUxWEVuYzd5ZF8tWXdVdG82cy1vSmNaNVBpM3ZGcWFMYm40Uk5fSDNXb1hNeFZiRDNVbzNTX2N3TFBxS2Zmbms2cy1JTmU5TnVYMWl6aF9maVdTNkZZek8ySHBDS1E5NUNYRWpvSFk2ZllaSVZ3?oc=5",
+   "id": "c6b5be76ad",
+   "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYktJWFJ3aHN4OFU4OTJLT0tHT0U2dTFYWUNEcE5uWW5lV01nTUxjanNNR1BMYjg4NWNPYkpRUjdTcVRKb0xPdGxoYkJPZThlQXFOZGRLUE04enlEZG5aSUZfck5uUnBXQVc0SHdvUlhtWUtJR1RxMVFHdTE5TExKX1QzaHFRb3BKOXgySDlyY2F0U2NRM0NuRTF6cWZHYTg0bmdfd1Iya9IBrAFBVV95cUxQN3VGejRhOHc4a0tPRF9wRDE3cEstRk9JYklYYlpwTXJYenNyQnFFVUNrQkFObUZXTkVvMWl2S3Y1WDFBQVgyVkN4ZklpNHRjZTFSTFBnX0NrSFNnUVM0U2pxS1Y5LXZJeU1PTi1jbkJDUWNpWjRfYkNhZm00NjFSQzNtcmJDT0NBNXFhSkJ4S3NyTE9mdUhaSmJmZ3NOcFliUGwzQXVCSGd4WG5w?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Globe and Mail",
+   "source": "Al Jazeera",
    "region": "CA",
-   "date": "2026-12-06T13:09:20+00:00",
+   "date": "2026-12-06T13:45:17+00:00",
    "coverage": 1,
    "location": {
-    "country": "Canada",
+    "country": "United States",
     "place": "",
-    "flag": "🇨🇦 🇵🇰",
+    "flag": "🇺🇸 🇮🇷",
     "also": [
-     "Pakistan"
+     "Iran"
     ]
    },
    "topic": "Society"
@@ -253,23 +346,6 @@
    "source": "Sportsnet.ca",
    "region": "CA",
    "date": "2026-12-06T13:04:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "6a848b5ab3",
-   "title": "Slovenians vote in referendum on contentious reform package",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakNJb3ZhbVFEZm1GVnVDUG1TVE1TQ25CTG9YdGZMLTlmeTNWV3FUeThKTmJnU3c5Y3BEM1dtaVJEa3VHeGJ3bEVEaFE0ODY2cWt2dzlDTXQyTWt6VkxTd2x0dWtuVklGbUlzRFBwNTVZa1VPWUc2dlhnZkJfckV4NmU3TjVzbkZELXBaVFpPdTNHbzgzbG1hYU1TLWttMG9Ud0xZcHBwZjdQUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Globe and Mail",
-   "region": "CA",
-   "date": "2026-12-06T12:54:37+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -294,23 +370,6 @@
     "flag": "🇬🇧"
    },
    "topic": "Health"
-  },
-  {
-   "id": "a751bbfb8f",
-   "title": "At 69, I’m exactly the age at which my mother, father and brother all died. Is death snapping at my heels?",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVJWaTBHR2pLNmRJTEgwcUZQT1diTVpkZWk1VmdkOVJzSWVMcDMxSWlrSXlYTXRuVERBbE9kYW90NzQyNnRFempzYmYwdFNZYS02cGlxNEpxeGhSNVlacXBvTUtLdFoyMjIyajlUVndTck1IUGxiSGhtUFZFT0p1dkNTZWpuOEpWa1VZSmpOZjZtMTFNaHZ4WEd0ajhERmdwa0gwVGtnczJPVzQ2YngtVDE1NHRWa2tSdWhjdXpKcHFlVFdR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "CA",
-   "date": "2026-12-06T12:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
   },
   {
    "id": "f1451b516b",
@@ -381,14 +440,14 @@
    "topic": "Society"
   },
   {
-   "id": "b0b9273055",
-   "title": "Remembering Those Lost in the Montreal Massacre",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JWjczOU53VXFPdG1aR2tVd2tVbXRudG1HNFRXX0FkUmJLcnNJcF9PS1AzYVVJc0tFVTNtdU1FdnRGa2xHUmhQaXBDdw?oc=5",
+   "id": "b410da143a",
+   "title": "B.C. trials will remove Fallopian tubes along with the gallbladde­r",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00SDB3b3V1S0xfekRfekdJd3RGLUNpVDhWZlFoTlhoWVBubzBjcmxnV20tSFg3QU85cHVkUkxIblZnektNdkhsQkZZLUVvOEQxc2ZjMTJRekg0NmxkWXJZTkp2MU1TM1NDUm5VMnJOWmV2RGNvOHRwYTZVaE1adw?oc=5",
    "summary": "",
    "image": "",
-   "source": "VOCM",
+   "source": "PressReader",
    "region": "CA",
-   "date": "2026-12-06T09:49:00+00:00",
+   "date": "2026-12-06T05:22:28+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -398,14 +457,14 @@
    "topic": "Society"
   },
   {
-   "id": "8ee9a84ce8",
-   "title": "Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0lMNmtZazdWa0JKYldMRWtCY2tfYkJoV0I4bTdCY3k0NS1XaXg5YTVGRnhUMlo3LXVQTi1lcjRsZ2Q3MFBiZ0JCV1IyVkcyOWdqeU8zN2FPMnMyYkpkV3p5aUxqNkl1TVFzeXB0ckc0R245Tkxpekw3U09tOFdEMGhtZ2c5SjJmYUtNdWZjOS1OdnlvdzEzOEVfODA5Y1k1eVE?oc=5",
+   "id": "8bf44cd255",
+   "title": "Ullmark nets shutout as Senators beat Lightning",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNlFpLVFLVnRISkhXM0V5M2lZZVRpU3Jsdzg1aWdFb1M4Sy1GVzRVTnFTNVJmaUtLalV0SGIzVEpTc2NpWGltcWhMczBoeEJGYnhNNFdIamJnbzh6c1h6a0tQNVNzWnpWazRzc2x3blF1bTBpaXdwcVBiMV91aGRFbzBtdTZUQQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "CBC",
+   "source": "TSN",
    "region": "CA",
-   "date": "2026-12-06T03:27:43+00:00",
+   "date": "2026-12-06T02:59:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -449,40 +508,6 @@
    "topic": "Society"
   },
   {
-   "id": "105f218d06",
-   "title": "Shania Twain lends voice to PWHL 'Hockey Night in Canada' debut",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHo4LUNEWTV6eVVMYTNvRkhYY0RGbUNtVUlUN1IwM1VZcDFlUDZxcW91Q3Jia0JsQ1FLOWFmSFMyM1hVUTFBdnBibVlhNUxLTXBSZTBkcUp4UTc2clRYSnNTY3Q3TlpGYXRpTm82RllDdHFCTnJDcnhqRDdSNFE1UzlJdHZZVVhsQk10dDZQZXY4TW5JdGNCaGJxRGlibUZjVFJTTUREdVhJRWc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CTV News",
-   "region": "CA",
-   "date": "2026-12-06T01:42:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "28407c29d8",
-   "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkhkOHdSeDlHeVdnSjdaWWJyV1M2cFc3aDdMVEhsSnFxakxWY0lmeEw5V2JjamxiV1pDWlNMN1diMFJLMXVfV3JRcWJ6cklYd3Z0TGxzd2pRUHZxcVRzZmhZaXpZdmExNG00c05kSlVzd3JzMms2VEFMMVhHbnpBdFY3Vk9JTlpEWlptRkx3R0Z6U29IN2V2TV9faUhDeXNDeHFCcURmUkjSAa4BQVVfeXFMTko5ZHRJUlY3N3ZjSkk1dGZBbkRTMm00MG1zSG44bUUzN05Oc3Blb0ZGTEczYWkwTlc5eFV5a19CNGZ5a1ZuT2JGVGxIRXZRWFJ3REVmOGJiSUJZOFBpbjlicllYZlJ2TlU1eHlOY1pEdklBU0VSb2FjMUxZWFZMcDZCUXJJUlFTZDlybFNkNGQwc1NFbVFzZGUtZFN3T2R3azdaUG5qdUhseFRua013?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "CA",
-   "date": "2026-12-06T01:09:26+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "China",
-    "place": "",
-    "flag": "🇨🇳"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "c9d9b045ff",
    "title": "Scientists Found a Hidden Star Spinning 261 Times a Second, With a Math Trick",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcEU4ZDFQZXFjTmpPNjJpMlc4aGlvbnVJMzBvWHU5MHhrelR0emhZQkwxRG5iLUxCS3YwVHRwN19WV1h6aG9jSEJRNldrQ0VPMmhxNWp6YXI4cWExMkxVRDR1aTEzNllBbGJPLXVxUV9IYWZIQ3lFQkI4TS0wUXFRVllGUmF3a0N6RmJiRmU1WW80YzFweTFQSXNrUHZ5RzBPS3FqSTJoaC0xd1Q5d1FqVG1GRHBsVlU?oc=5",
@@ -500,6 +525,23 @@
    "topic": "Society"
   },
   {
+   "id": "e739ae06c5",
+   "title": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaW5BcjlXa2xTeXpjWU1GZjZiSG1HRl9GZnlkekx3S1BLWnlxXzFSZV9oeThqYlJjdzZrbWVQbTlfWFp5V2V4cXhCX2RGNGhad2hhblh0c203RV9VWi1ZRTAwOEJXdnp2QzlsTDNhWlJRMzBGNDJ1b1hzSU5ueEZUVmhqWXdyX2FzX0FYcnI4Y0tPMDFkQXNfSDZETXY0Yms?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-06T00:04:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Entertainment"
+  },
+  {
    "id": "49cb5c75f4",
    "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzlwLU1aSmJqaEdWT0J4b2NtSFBLSWV3cTBNSHB6SEZkcnJrOU5nUlBJVjJKRFkwTWpCUjZ2VkZUWU1PWmY1b2I3OVhWUENxQ0dpVHF3NWxqUE8zMkpaa1lXczN4VkxTYnc5cnBKcXlUVWFsLVlRVzNmdC04TTV1ZlNOeV82QmhvTEw2YlhHTEpYSWJZWDZlX2xnb0ZYUkhKcnAyV1psZ1diYW9EZTVjZVhEZG0wb2cwbHB4MmVn?oc=5",
@@ -515,40 +557,6 @@
     "flag": "🇨🇦"
    },
    "topic": "Tech"
-  },
-  {
-   "id": "82653f6a80",
-   "title": "'It's surreal': B.C. man survives crocodile attack in Mexico",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zVUVGUTF2bUhndk5UblROcjREYkJoSlpmYWN2UEcyZjJyNHBhME96ZURPTHg2MjdpN0dFci02Zi1TSUhjZzlSbGFoSHBKQWZRNjVsc3ZOZmt4eEM3VEItNjdBT0c3S1RDWHI4QzNudmJSdURfVmhTenY1UQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CBC",
-   "region": "CA",
-   "date": "2026-12-05T22:40:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Mexico",
-    "place": "",
-    "flag": "🇲🇽"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8805a61dd8",
-   "title": "CBC faces questions over prize-winning submissions alleged to be likely AI-written",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1R3TlZTT1d6ZHZjVnJSRGZ6UEoxMm5CTEc4blB4OGVFdWpmbVZCVUVReDFnaHM3amdjSXRHN3JCWENJNUdmVDlxNC1vd1Jrd0R2TmtoN1dlT1QzRTduQVM5NGtLbVluUzhOSnBZZlNmMU0yS0RwdFhOcGFEVmhfLU81S0Y1Y0hwa041eDZNNzVwbFFSS0Z0SXU1eGNMdURLZFpBU1M1cDNYVUNrVVctQkQ1b3ViZVVfOVRwcw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "National Post",
-   "region": "CA",
-   "date": "2026-12-05T21:47:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
   },
   {
    "id": "c12bc2c2a7",
@@ -587,6 +595,40 @@
     ]
    },
    "topic": "Society"
+  },
+  {
+   "id": "c35003680f",
+   "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oWnM4TVd3UGNEajBjQmJyWWJkNUJxN0lmQ2EyaVQwaEpMaHFMdjVQLUl4ZUxXazI0OFRvRUR1R2Y2WGNUanpaUEpkQXFCY2hyNXVocjN4YU53akZLaVRXWTdB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Polygon.com",
+   "region": "CA",
+   "date": "2026-12-05T14:37:32+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ecd131164a",
+   "title": "How the AI Cyberattack on the Government of Canada has left defence contractors vulnerable",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDV2dE4zbWhsODVNVG5pMDlBNEVHc21rZXpjc3BOV2ZHSS00dnZaM3hZM2pKaVFRSkN3bDRPN0FwSEdHN1pfSkNLVm1UaFVQelhFbHJIVk1jbEUyVVhLU3JtS1QydWczSEJlWTZEWks2TXhBLVFqRWtqTXpveGQxbEwtbVVsaVpkTXBmUTQySjFsVTdSMGNqcFRpQVdqZWJMN2F6ZjlWWkQwZzIzX3NaUW1lNTdvdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-05T13:39:36+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Tech"
   },
   {
    "id": "07265184f6",

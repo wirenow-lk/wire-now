@@ -1,7 +1,7 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 9/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 64 stories
+OK   Ada Derana: 61 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 14 stories
@@ -15,61 +15,46 @@ OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 26 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Top Stories World: 62 stories
 OK   BBC World: 34 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 93 stories
-OK   AP News: 80 stories
+OK   Reuters: 95 stories
+OK   AP News: 82 stories
 
-Biggest stories right now: Fort Hood shooter Nidal Hasan dies by firing  (7 outlets) | Democratic Senate leader Chuck Schumer will n (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Landslide warnings issued for vulnerable area (6 outlets) | Five oil tankers catch fire in Strait of Horm (6 outlets)
+Biggest stories right now: Fort Hood shooter Nidal Hasan dies by firing  (7 outlets) | Israel’s Gadi Eisenkot says he has formed a g (6 outlets) | Democratic Senate leader Chuck Schumer will n (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Landslide warnings issued for vulnerable area (6 outlets)
 
-7 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: Police to enforce strict curfew times for musical shows, carnivals
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Police roll out safety guidelines to prevent holiday accidents, drowni
-    important (also on Ada Derana) - researching
+* The Independent [2 outlets]: Pete Hegseth told some soldiers to film execution of Nidal Hasan for p
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Breaking News, Latest News and Videos [2 outlets]: Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GO
-    important (also on The Washington Post) - researching
+* Daily News [1 outlets]: IMF urges Sri Lanka to tighten fiscal discipline, accelerate economic 
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* EconomyNext [1 outlets]: Sri Lanka eyes non-borrowing IMF monitoring after March EFF exit
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Reuters [2 outlets]: US-registered government plane leaves Moscow after brief stop, flight 
+    important (also on The Moscow Times) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [2 outlets]: Sri Lanka make history with double gold and bronze at World Lifesaving
-    important (also on Newsfirst) - researching
+* Al Jazeera [3 outlets]: Houthi drone strikes iconic Riyadh tower
+    important (also on Ada Derana, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Sentenced Anojan Sivarasa welcomed home at the BIA
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* AP News [2 outlets]: Wake Forest cracks the top 5 in the AP Top 25 for 1st time; Georgia is
-    important (also on CBS Sports) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [3 outlets]: Israel coalition live: Eisenkot reaches agreement to form new governme
-    important (also on Axios, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -84,22 +69,6 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -124,4 +93,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 109 story pages for Google)
 
-Countries: IN 38, PK 33, BD 37, US 37, GB 36, IE 33, CA 35, AU 35, NZ 34, SG 34, MY 33, PH 34, AE 37, IL 34, NG 36, KE 31, ZA 32, GH 33, FR 30, DE 33, JP 6, IT 31, ES 31, BR 33
+Countries: IN 38, PK 33, BD 37, US 37, GB 35, IE 34, CA 37, AU 35, NZ 34, SG 32, MY 34, PH 34, AE 37, IL 35, NG 36, KE 31, ZA 33, GH 33, FR 31, DE 32, JP 9, IT 31, ES 31, BR 32
