@@ -1,60 +1,56 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 68/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 73/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 60 stories
+FAIL Google Top Stories LK: HTTP Error 503: Service Unavailable
+FAIL Ada Derana: HTTP Error 503: Service Unavailable
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 13 stories
-OK   Daily Mirror: 30 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 12 stories
-OK   Sunday Times: 87 stories
+FAIL EconomyNext: HTTP Error 503: Service Unavailable
+FAIL Daily Mirror: HTTP Error 503: Service Unavailable
+FAIL Hiru News: HTTP Error 503: Service Unavailable
+FAIL Newsfirst: HTTP Error 503: Service Unavailable
+FAIL Daily News: HTTP Error 503: Service Unavailable
+FAIL Sunday Times: HTTP Error 503: Service Unavailable
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 503: Service Unavailable
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 26 stories
-OK   Google Top Stories World: 70 stories
-OK   BBC World: 26 stories
+FAIL Ceylon Today: HTTP Error 503: Service Unavailable
+FAIL Google Warnings LK: HTTP Error 503: Service Unavailable
+FAIL Google Top Stories World: HTTP Error 503: Service Unavailable
+OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 96 stories
-OK   AP News: 82 stories
+FAIL Reuters: HTTP Error 503: Service Unavailable
+FAIL AP News: HTTP Error 503: Service Unavailable
 
-Biggest stories right now: Flood warning issued for low-lying areas alon (6 outlets) | Landslide warnings issued for vulnerable area (6 outlets) | U.S. military executes Fort Hood shooter by f (6 outlets) | What brought down the US F-16 over Hormuz: Ir (5 outlets) | Iran's Revolutionary Guards say they hit 5 ta (5 outlets)
+Biggest stories right now: One year on from Bondi Beach shooting, Austra (3 outlets) | New Yorkers march to honour immigrant chef ki (2 outlets) | Democratic Senate leader Chuck Schumer will n (2 outlets) | Australians honour Bondi victims one year sin (2 outlets) | Wasana’s risky expressway adventure: Mahout r (1 outlets)
 
-6 new stories to post
+3 new stories to post
 
-    reddit: Reddit not reachable from here
-What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Gampola residents protest demanding urgent repairs to Cyclone Ditwah-d
-    important (serious news) - researching
+What people are saying: looked up 0, 0 stories with Reddit discussions
+* Newswire [1 outlets]: Deputy Minister’s name displayed on coconut fronds: Police receive com
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Dried chilli prices surge by over Rs. 1,000 per kg within four weeks
-    important (also on Ada Derana) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [1 outlets]: Ceylon Chamber Import Section leads dialogue on Lanka’s next trade pol
-    no AI summary: saving the rest of today for important news
-    could not post: <urlopen error [Errno 104] Connection reset by peer>
-* Daily Mirror [1 outlets]: Oshala Herath urges Elections Commission to hold off on filing Archchu
-    no AI summary: saving the rest of today for important news
-* The Independent [2 outlets]: Five years into the Ukraine war, Putin’s meat grinder is losing more R
-    important (also on Ada Derana) - researching
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+* Newswire [1 outlets]: Jayasuriya joins ‘Walk with your Doctor’ initiative in Galle
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* AP News [2 outlets]: Pakistan accuses Indian spy agency of orchestrating deadly mine attack
-    important (also on BBC World) - researching
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
+    -> no cards; posting with the site's own summary
+* Newswire [1 outlets]: Wasana’s risky expressway adventure: Mahout reveals what happened
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -69,45 +65,34 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "message": "You exceeded your )
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 6 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
+  photos: looked up 24, found 24
+  photos: 10 too small to look sharp, using the clean cover
+numbers: weather unavailable (HTTP Error 429: Too Many Requests)
+    reddit: Reddit not reachable from here
+What people are saying: looked up 1, 0 stories with Reddit discussions
+  fact check feed Factcheck.lk failed (HTTP Error 503: Service Unavailable)
+  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 503: Service Unavailable)
+  fact check feed Watchdog failed (HTTP Error 503: Service Unavailable)
+  fact check feed AFP Fact Check failed (HTTP Error 503: Service Unavailable)
   headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 109 story pages for Google)
+Website updated: 30 Sri Lanka + 75 world stories (4 with cards, 109 story pages for Google)
 
-Countries: IN 38, PK 37, BD 38, US 38, GB 36, IE 33, CA 34, AU 33, NZ 32, SG 35, MY 35, PH 34, AE 38, IL 34, NG 35, KE 33, ZA 33, GH 31, FR 31, DE 33, JP 10, IT 33, ES 30, BR 33
+Countries: IN 0 (FAIL), PK 0 (FAIL), BD 0 (FAIL), US 0 (FAIL), GB 0 (FAIL), IE 0 (FAIL), CA 0 (FAIL), AU 0 (FAIL), NZ 0 (FAIL), SG 0 (FAIL), MY 0 (FAIL), PH 0 (FAIL), AE 0 (FAIL), IL 0 (FAIL), NG 0 (FAIL), KE 0 (FAIL), ZA 0 (FAIL), GH 0 (FAIL), FR 0 (FAIL), DE 0 (FAIL), JP 0 (FAIL), IT 0 (FAIL), ES 0 (FAIL), BR 0 (FAIL)
 
 World Pulse not made this run: no AI available for writers
