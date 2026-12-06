@@ -1,54 +1,47 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 27/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 31/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 35 stories
+OK   Ada Derana: 36 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 24 stories
-OK   Daily Mirror: 99 stories
+OK   EconomyNext: 27 stories
+OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 17 stories
-OK   Sunday Times: 69 stories
+OK   Newsfirst: 13 stories
+OK   Daily News: 15 stories
+OK   Sunday Times: 71 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 2 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 7 stories
+OK   Google Warnings LK: 8 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 98 stories
-OK   AP News: 76 stories
+OK   Reuters: 99 stories
+OK   AP News: 78 stories
 
-Biggest stories right now: US executes Fort Hood shooter by military fir (8 outlets) | Sri Lanka Cricket Bill passed in Parliament w (7 outlets) | Three foreigners among eight killed in milita (6 outlets) | Mike Waltz vows to be a fighter for Trump as  (6 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (5 outlets)
+Biggest stories right now: The Firing Squad Execution of the Fort Hood K (9 outlets) | Sri Lanka Cricket Bill passed in Parliament w (7 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (6 outlets) | Mike Waltz vows to be a fighter for Trump as  (6 outlets) | Iran's Revolutionary Guards say they hit 5 ta (5 outlets)
 
-8 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Man Utd end winless run after protest delays kickoff, Man City and Liv
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [1 outlets]: Port City worker arrested in Nelundeniya with 340 seashells, including
+* Hiru News [1 outlets]: Several recent cases of filicide have experts worried. Why does a pare
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [1 outlets]: Hiru Mega Blast draws record crowd in Mahawa
+* Sunday Times [1 outlets]: Sri Lanka’s laws and social media are failing child sexual abuse victi
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [3 outlets]: 40 Sri Lankan women deported from Kuwait over domestic work-related is
-    important (also on Ada Derana, Daily Mirror) - researching
+* Ada Derana [2 outlets]: Low-pressure area near Sri Lanka’s southern coast likely to develop fu
+    important (also on The Island) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -59,36 +52,55 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 429,
     "message": "You exceeded your )
     cards OK (attempt 1, written by openrouter)
-* Newswire [2 outlets]: Rs. 600 million five-storey medical ward complex opened at Kalpitiya B
-    important (also on Hiru News) - researching
+* Hiru News [2 outlets]: Police warn of 'No Amnesty' after Colombo cybercrime raids
+    important (also on Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by openrouter)
-* Newswire [2 outlets]: Low-pressure area near Sri Lanka: Very rough seas expected from Pottuv
-    important (also on SunOnline International) - researching
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: Sri Lanka announce 15-member women’s squad for Australia series
+    important (also on Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: details[0] says the warning was about sea conditions 'around the island'; the article limits it to parts of Sri Lanka's southern and eastern coastal waters.; details[2] and spoken say fishing/naval co
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (429)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'France' is not in the article; the name/word 'Private' is not in the article
     attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* BBC World [3 outlets]: Surfer dies in shark attack in eastern Australia
-    important (also on Reuters, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: BBC World, The Guardian
-    cards OK (attempt 1, written by openrouter)
-* The Guardian [2 outlets]: Putin unlikely to consider Ukraine peace deal until at least end of wi
-    no AI summary: saving the rest of today for important news
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    attempt 1 rejected: The spoken segment includes unsupported claims about 'fans and officials' and that the administration will 'look very different,' which are not stated in the article.
+    attempt 2 rejected: The spoken card says SLC is the "sport's governing body," which is not clearly stated in the article.; The spoken card refers to a "parliamentary session," which is not stated in the article.
 
 Top 10: 1 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
   photos: 8 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 26 facts and 1 people saved
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  Fact Base: 9 facts and 0 people saved
   meaning check: 15 stories judged by openrouter:openrouter/free
-  meaning check failed (AI did not reply with JSON: '')
-
-Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 107 story pages for Google)
-
-Countries: IN 37, PK 33, BD 37, US 37, GB 33, IE 0 (FAIL), CA 0 (FAIL), AU 34, NZ 32, SG 32, MY 32, PH 34, AE 37, IL 37, NG 36, KE 30, ZA 32, GH 31, FR 32, DE 33, JP 7, IT 31, ES 32, BR 32
