@@ -1,37 +1,39 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 37/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 42/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 44 stories
+OK   Ada Derana: 47 stories
 OK   Newswire: 20 stories
-FAIL The Island: The read operation timed out
-OK   EconomyNext: 27 stories
-OK   Daily Mirror: 34 stories
+OK   The Island: 10 stories
+OK   EconomyNext: 23 stories
+OK   Daily Mirror: 37 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 14 stories
-OK   Daily News: 10 stories
+OK   Daily News: 11 stories
 OK   Sunday Times: 88 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 29 stories
+OK   Google Warnings LK: 26 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 24 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 99 stories
 OK   AP News: 68 stories
 
-Biggest stories right now: US executes Fort Hood shooter by military fir (9 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (6 outlets) | Sri Lanka Cricket Bill passed in Parliament w (6 outlets) | Five inmates escape from custody in Angunakol (5 outlets) | Three foreigners among eight killed in milita (5 outlets)
+Biggest stories right now: US Army executes Fort Hood shooter Nidal Hasa (7 outlets) | Anojan Sivarasa Returns To SL: Saudi Arabia’s (6 outlets) | Sri Lanka Cricket Bill passed in Parliament w (6 outlets) | Iran claims five oil tankers explode, catch f (5 outlets) | Israel says it killed a top Hamas militant in (4 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: €3,550 meant for father’s funeral goes missing: Police come to family’
-    important (serious news) - researching
+* Newswire [3 outlets]: Kandy-Matale road closed in Akurana due to flooding
+    important (also on Ada Derana, Daily Mirror) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -40,50 +42,22 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
     -> no cards; posting with the site's own summary
-* Ada Derana [1 outlets]: Flood warnings issued for low-lying areas in Ampara and Batticaloa
+* Hiru News [1 outlets]: Charles O’Rear, photographer behind Windows XP’s iconic Bliss wallpape
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [2 outlets]: Amber advisory issued for severe lightning in evening or night
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Around 40 Sri Lankan domestic workers facing hardships in Kuwait repat
+* Ada Derana [1 outlets]: 21 major reservoirs and over 20 medium-sized reservoirs spill amid hea
+    no AI summary: saving the rest of today for important news
+* Daily News [2 outlets]: Kaushalya Narendran to succeed Archchuna in Parliament
     important (also on Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [2 outlets]: Wall Street prepares to pull an all-nighter on stock trading
-    important (also on Financial Times) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily Mirror [2 outlets]: Six senior Police officers transferred
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [3 outlets]: Iran says it seized US sea drone that rescued downed F-16 pilot
-    important (also on BBC World, The Washington Post) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-    -> no cards; posting with the site's own summary
-* Al Jazeera [2 outlets]: Lebanon’s Aoun urges calm after days of pro-Hezbollah protests
+* Ada Derana [1 outlets]: Vehicle prices could decline if 50% import duty surcharge is removed: 
+    no AI summary: saving the rest of today for important news
+* BBC World [2 outlets]: Crowds gather on Bondi Beach to mark anniversary of mass shooting
     important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
@@ -100,13 +74,9 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 503,
     "message": "This model is curr)
     -> no cards; posting with the site's own summary
+* The Guardian [2 outlets]: Chuck Schumer to step aside in 2028 after bid to oust him as Senate De
+    important (also on AP News) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -120,11 +90,14 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
+    -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -134,53 +107,40 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "message": "Request contains a)
     gemini failed (The read operation timed out)
     attempt 1 failed: no AI available for writers (last error: The read operation timed out)
-
-Top 10: 1 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 7 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 503: {
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini:gemini-2.5-flash not available (AI error 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/)
-  headline translation failed (no AI available for writers (last error: AI error 404: {
-  "error": {
-    "code")
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-  summary translation failed (no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code")
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-  summary translation failed (no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code")
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-  summary translation failed (no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code")
+    "code": 400,
+    "message": "Request contains a)
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-  summary translation failed (no AI available for writers (last error: AI error 429: {
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {
   "error": {
-    "code")
+    "code": 429,
+    "message": "You exceeded your )
+
+Top 10: 1 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 8 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 109 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 109 story pages for Google)
 
-Countries: IN 38, PK 36, BD 38, US 38, GB 33, IE 32, CA 32, AU 34, NZ 34, SG 34, MY 33, PH 33, AE 38, IL 36, NG 36, KE 32, ZA 32, GH 29, FR 32, DE 33, JP 7, IT 31, ES 32, BR 33
+Countries: IN 38, PK 36, BD 38, US 38, GB 33, IE 32, CA 35, AU 35, NZ 34, SG 34, MY 33, PH 32, AE 38, IL 35, NG 36, KE 32, ZA 31, GH 29, FR 33, DE 33, JP 8, IT 31, ES 30, BR 33
