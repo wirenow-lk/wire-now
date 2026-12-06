@@ -1,110 +1,59 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 62/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 68/80 used today
 
-FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
-OK   Ada Derana: 59 stories
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 60 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-FAIL EconomyNext: HTTP Error 429: Too Many Requests
-OK   Daily Mirror: 29 stories
+OK   EconomyNext: 13 stories
+OK   Daily Mirror: 30 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 13 stories
+OK   Newsfirst: 12 stories
 OK   Daily News: 12 stories
 OK   Sunday Times: 87 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-FAIL Ceylon Today: HTTP Error 429: Too Many Requests
+OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 26 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 97 stories
-FAIL AP News: HTTP Error 429: Too Many Requests
+OK   Reuters: 96 stories
+OK   AP News: 82 stories
 
-Biggest stories right now: Anojan Sivarasa Returns To SL: Saudi Arabia’s (6 outlets) | Sri Lanka Cricket Bill passed in Parliament w (6 outlets) | Flood warning issued for low-lying areas alon (5 outlets) | Landslide warnings issued for vulnerable area (5 outlets) | Iran's Revolutionary Guards say they hit 5 ta (5 outlets)
+Biggest stories right now: Flood warning issued for low-lying areas alon (6 outlets) | Landslide warnings issued for vulnerable area (6 outlets) | U.S. military executes Fort Hood shooter by f (6 outlets) | What brought down the US F-16 over Hormuz: Ir (5 outlets) | Iran's Revolutionary Guards say they hit 5 ta (5 outlets)
 
-5 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Manchester City charges: 958-page ruling details over £830m in hidden 
+* Hiru News [1 outlets]: Gampola residents protest demanding urgent repairs to Cyclone Ditwah-d
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [2 outlets]: Dried chilli prices surge by over Rs. 1,000 per kg within four weeks
+    important (also on Ada Derana) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [1 outlets]: Ceylon Chamber Import Section leads dialogue on Lanka’s next trade pol
     no AI summary: saving the rest of today for important news
-* Daily Mirror [2 outlets]: Delhi High Court issues notice to AR Rahman and ’Ramayana’ makers
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* Daily Mirror [1 outlets]: Oshala Herath urges Elections Commission to hold off on filing Archchu
+    no AI summary: saving the rest of today for important news
+* The Independent [2 outlets]: Five years into the Ukraine war, Putin’s meat grinder is losing more R
     important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [1 outlets]: Electricity tariff revision proposals for Q1 2027 to be submitted with
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: France’s Le Pen to meet Italy’s Meloni with eyes on European alliance
-    important (also on France 24) - researching
+* AP News [2 outlets]: Pakistan accuses Indian spy agency of orchestrating deadly mine attack
+    important (also on BBC World) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: the name/word 'MEP' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 2 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Al Jazeera [2 outlets]: Fighting flares in battle for control of Somalia’s southern city of Ba
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (429)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -118,8 +67,22 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
+    -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -132,8 +95,8 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
 
 Top 10: 1 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 8 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
@@ -141,11 +104,10 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (6 with cards, 109 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (5 with cards, 109 story pages for Google)
 
-Countries: IN 38, PK 33, BD 38, US 38, GB 36, IE 32, CA 33, AU 33, NZ 32, SG 36, MY 35, PH 31, AE 38, IL 35, NG 36, KE 32, ZA 32, GH 31, FR 31, DE 33, JP 9, IT 33, ES 32, BR 31
+Countries: IN 38, PK 37, BD 38, US 38, GB 36, IE 33, CA 34, AU 33, NZ 32, SG 35, MY 35, PH 34, AE 38, IL 34, NG 35, KE 33, ZA 33, GH 31, FR 31, DE 33, JP 10, IT 33, ES 30, BR 33
 
 World Pulse not made this run: no AI available for writers
