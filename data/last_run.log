@@ -1,20 +1,20 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 23/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 37 stories
+OK   Ada Derana: 40 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 22 stories
+OK   EconomyNext: 23 stories
 OK   Daily Mirror: 99 stories
-OK   Hiru News: 97 stories
-OK   Newsfirst: 11 stories
+OK   Hiru News: 100 stories
+OK   Newsfirst: 10 stories
 OK   Daily News: 19 stories
-OK   Sunday Times: 1 stories
+OK   Sunday Times: 68 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 2 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 7 stories
+OK   Google Warnings LK: 8 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 23 stories
 OK   The Guardian: 45 stories
@@ -23,22 +23,48 @@ OK   CNN: 29 stories
 OK   Reuters: 98 stories
 OK   AP News: 75 stories
 
-Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | What you need to know about new White House p (8 outlets) | Three foreigners among eight killed in milita (7 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets) | Harshitha Samarawickrama replaces Chamari Ath (6 outlets)
+Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | What you need to know about new White House p (7 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | Three foreigners among eight killed in milita (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
 
-4 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Northeast monsoon established: 5 areas to watch out for heavy rain
+* Newsfirst [1 outlets]: Two Arrested Over Fatal Shooting in Matara
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Sunday Times [2 outlets]: Man shot dead in Eliyakanda area, Matara
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Sunday Times [1 outlets]: Fun and flood for tourists in Dambulla
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Sunday Times [2 outlets]: Parliament passes landmark SLC Bill without a division
+    important (also on Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [1 outlets]: Eisenkot expected to announce he has formed a government today
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [1 outlets]: Five inmates of Angunakolapelessa Prison escape after court appearance
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [2 outlets]: Five oil tankers catch fire in Strait of Hormuz, Iran says
     important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: AI did not reply with JSON: ''
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -47,29 +73,9 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 2, written by openrouter)
-* The Island [1 outlets]: Wins for Expo Lanka, South Asian Technologies, SLIM and DPGC on Saturd
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    attempt 1 rejected: the name/word 'Technologies'' is not in the article
-    cards OK (attempt 2, written by openrouter)
-* Hiru News [1 outlets]: Bitcoin falls to $41,399 as cryptocurrency sell-off deepens
-    no AI summary: saving the rest of today for important news
-* The Guardian [2 outlets]: ‘His life was not cheap’: New York City march honors chef slain in sub
+    cards OK (attempt 1, written by openrouter)
+* Al Jazeera [2 outlets]: Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 3
-  photos: 7 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 429: Too Many Requests)
-  fact check feed Watchdog failed (HTTP Error 429: Too Many Requests)
-  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
-  Fact Base: 18 facts and 0 people saved
-  meaning check: 15 stories judged by openrouter:openrouter/free
-  meaning check: 15 stories judged by openrouter:openrouter/free
-
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 104 story pages for Google)
-
-Countries: IN 36, PK 32, BD 37, US 37, GB 35, IE 33, CA 33, AU 35, NZ 35, SG 29, MY 32, PH 37, AE 37, IL 36, NG 34, KE 30, ZA 34, GH 32, FR 33, DE 33, JP 7, IT 29, ES 32, BR 33
