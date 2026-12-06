@@ -1,17 +1,17 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 25/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 26/80 used today
 
 OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 40 stories
+OK   Ada Derana: 37 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
+OK   EconomyNext: 20 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 10 stories
-OK   Daily News: 19 stories
-OK   Sunday Times: 68 stories
+OK   Newsfirst: 9 stories
+OK   Daily News: 21 stories
+OK   Sunday Times: 70 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 2 stories
+OK   Lanka Puvath: 1 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 8 stories
@@ -21,49 +21,33 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 98 stories
-OK   AP News: 75 stories
+OK   AP News: 79 stories
 
-Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | What you need to know about new White House p (7 outlets) | Harshitha Samarawickrama replaces Chamari Ath (7 outlets) | Three foreigners among eight killed in milita (6 outlets) | Truck fire in China kills 26 in Fujian highwa (6 outlets)
+Biggest stories right now: Supreme Court declines to pause firing squad  (9 outlets) | Sri Lanka Cricket Bill passed in Parliament w (7 outlets) | Trump says U.N. Ambassador Mike Waltz to be n (7 outlets) | Five inmates escape from custody in Angunakol (5 outlets) | Three foreigners among eight killed in milita (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newsfirst [1 outlets]: Two Arrested Over Fatal Shooting in Matara
+* Daily News [1 outlets]: Landslide warnings issued for five districts as heavy rains continue
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Sunday Times [2 outlets]: Man shot dead in Eliyakanda area, Matara
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Sunday Times [1 outlets]: Fun and flood for tourists in Dambulla
+* Sunday Times [1 outlets]: Highway and missing ramps
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Sunday Times [2 outlets]: Parliament passes landmark SLC Bill without a division
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [1 outlets]: Eisenkot expected to announce he has formed a government today
-    normal news - one-paragraph summary
+* Sunday Times [1 outlets]: Ill winds blow in ‘Black Protest Week’ to signal the coming turbulent 
+    important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [1 outlets]: Five inmates of Angunakolapelessa Prison escape after court appearance
-    normal news - one-paragraph summary
+* Newswire [3 outlets]: Anojan Sivarasa arrives in Sri Lanka following release in Saudi Arabia
+    important (also on Ada Derana, Daily News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: Five oil tankers catch fire in Strait of Hormuz, Iran says
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -73,9 +57,23 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* Al Jazeera [2 outlets]: Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal
+    attempt 1 rejected: Details include 'The island welcomed his return following the resolution of the case' which is not in the article.; Key fact 1 omits 'and Prophet Muhammad' and changes 'insulted Islam and Prophet Muha
+    attempt 2 rejected: Key_facts[0] says 'returned to Sri Lanka' but article says 'returned to the island' (place not named).; Key_facts[1] says 'early morning' but article says 'early this morning'.; Multiple instances of 
+    -> no cards; posting with the site's own summary
+* Newswire [1 outlets]: Pineapples to prevent pregnancy? Jeevan raises alarm over false claims
+    no AI summary: saving the rest of today for important news
+* Newswire [1 outlets]: Prime Minister visits Jewels 2026 International Gem and Jewellery Exhi
+    no AI summary: saving the rest of today for important news
+* AP News [2 outlets]: No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era 
+    no AI summary: saving the rest of today for important news
+* Reuters [2 outlets]: China fires water cannon at Philippine vessel in South China Sea
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 6 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
