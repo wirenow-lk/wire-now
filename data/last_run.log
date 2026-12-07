@@ -4,80 +4,36 @@ OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 67 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 11 stories
-OK   Daily Mirror: 35 stories
+OK   EconomyNext: 12 stories
+OK   Daily Mirror: 38 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
-OK   Daily News: 59 stories
-OK   Sunday Times: 57 stories
+OK   Newsfirst: 10 stories
+OK   Daily News: 57 stories
+OK   Sunday Times: 56 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 26 stories
+OK   Google Warnings LK: 25 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 36 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 94 stories
-OK   AP News: 72 stories
+OK   Reuters: 98 stories
+OK   AP News: 71 stories
 
-Biggest stories right now: Israel's Eisenkot announces new government, s (6 outlets) | Search for missing MH370 plane resumes, famil (5 outlets) | Israeli military kills chief of Hamas' armed  (5 outlets) | US Senate Democratic leader Chuck Schumer to  (5 outlets) | Flood warning issued for low-lying areas alon (5 outlets)
+Biggest stories right now: US Senate Democratic leader Chuck Schumer to  (6 outlets) | Israel's Eisenkot announces new government, s (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Israeli military kills chief of Hamas' armed  (5 outlets) | Landslide warnings issued for vulnerable area (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Part of Deeghawapi Stupa collapses following heavy rain
+* Newswire [1 outlets]: Sajith proposes 3 areas for investigation into Deeghawapiya Stupa coll
     important (serious news) - researching
     news search: 0 results, 0 about this story
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 rejected: place not specified; why_it_matters not specified
-    attempt 2 rejected: spoken claims 'ancient Maha Stupa' but article only says 'historic'; spoken states 'No word yet on why the structure gave way beyond the heavy rain' which is not in article; spoken states 'no injuries
-    -> no cards; posting with the site's own summary
-* Hiru News [1 outlets]: Nurses plan three days of protests at selected hospitals
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [3 outlets]: Kevin Godley: 10cc star and music video pioneer dies aged 81
-    important (also on Ada Derana, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* Daily Mirror [2 outlets]: Rock and earth slip blocks Kandy–Mahiyanganaya road
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-    could not post: <urlopen error [Errno 104] Connection reset by peer>
-* Hiru News [2 outlets]: Moragahakanda Reservoir opens one spill gate as water levels near capa
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: Special police security in place as GCE O/L examination begins tomorro
-    important (also on Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [3 outlets]: Israeli opposition leader Eisenkot forms a government. What’s next?
-    important (also on BBC World, Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
+    gemini failed (The read operation timed out)
