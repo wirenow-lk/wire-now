@@ -1,46 +1,37 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 24/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 26/80 used today
 
-FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
-OK   Ada Derana: 70 stories
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 73 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 20 stories
 OK   Daily Mirror: 98 stories
-OK   Hiru News: 100 stories
+FAIL Hiru News: HTTP Error 429: Too Many Requests
 OK   Newsfirst: 18 stories
-OK   Daily News: 58 stories
+OK   Daily News: 60 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 31 stories
+OK   Google Warnings LK: 34 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 31 stories
+OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 85 stories
+OK   AP News: 90 stories
 
-Biggest stories right now: Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Flood warning issued for areas along Amban Ga (6 outlets) | Israel's Eisenkot announces new government, s (6 outlets) | Search for MH370 plane which vanished 12 year (5 outlets) | US military says F-16 jet downed by ‘incorrec (5 outlets)
+Biggest stories right now: Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Israel's Eisenkot announces new government, s (6 outlets) | Elon Musk's Tesla and SpaceX call off talks o (5 outlets) | Flood warning issued for areas along Amban Ga (5 outlets) | Pentagon to drop the term ‘friendly fire’ aft (4 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Times Now [1 outlets]: Cyclone Alert Over Bay Of Bengal As ISRO Satellite Captures Cloud Form
+* Newswire [1 outlets]: 11- year- old schoolboy dies in tipper lorry accident
     important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [4 outlets]: US Embassy issues weather alert for American citizens in Sri Lanka ami
-    important (also on Hiru News, Newswire, U.S. Embassy in Sri Lanka (.gov)) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -49,65 +40,3 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 1 rejected: the name/word 'American' is not in the article; the name/word 'Americans' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 2, written by openrouter)
-* Newsfirst. [3 outlets]: Flood Alert: Three Areas at Risk as Amban Ganga Water Levels Set to Ri
-    important (also on Newsfirst, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 rejected: the name/word 'Lankan' is not in the article; the name/word 'Sri' is not in the article; the number 3 is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 rejected: details adds an unattributed claim that officials emphasized vigilance, which is not stated in the article; blurb states water levels rise as fact, but the article says they could rise suddenly; spoke
-    -> no cards; posting with the site's own summary
-* Daily News [3 outlets]: Depression Near Sri Lanka to Bring Heavy Rain and Strong Winds
-    no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Government Dental Surgeons to stage 24-hour strike in three provinces
-    no AI summary: saving the rest of today for important news
-* Newswire [4 outlets]: Former Official Residence of Mahinda Rajapaksa handed over to Digital 
-    no AI summary: saving the rest of today for important news
-* Reuters [4 outlets]: Wall Street's 23-hour trading era ramps up pressure on rivals
-    no AI summary: saving the rest of today for important news
-* BBC World [4 outlets]: Elon Musk's Tesla and SpaceX call off talks over mega-merger
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 8 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Factcheck.lk failed (HTTP Error 429: Too Many Requests)
-  Fact Base: 8 facts and 0 people saved
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
