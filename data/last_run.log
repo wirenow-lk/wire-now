@@ -1,12 +1,12 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 26/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 73 stories
+OK   Ada Derana: 74 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 20 stories
+OK   EconomyNext: 21 stories
 OK   Daily Mirror: 98 stories
-FAIL Hiru News: HTTP Error 429: Too Many Requests
+OK   Hiru News: 100 stories
 OK   Newsfirst: 18 stories
 OK   Daily News: 60 stories
 OK   Sunday Times: 1 stories
@@ -21,17 +21,100 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 90 stories
+OK   AP News: 97 stories
 
-Biggest stories right now: Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Israel's Eisenkot announces new government, s (6 outlets) | Elon Musk's Tesla and SpaceX call off talks o (5 outlets) | Flood warning issued for areas along Amban Ga (5 outlets) | Pentagon to drop the term ‘friendly fire’ aft (4 outlets)
+Biggest stories right now: Israel's Eisenkot announces new government, s (7 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Flood warning issued for areas along Amban Ga (6 outlets) | Tesla and SpaceX end talks over merger that w (5 outlets) | US military says F-16 jet downed by ‘incorrec (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: 11- year- old schoolboy dies in tipper lorry accident
+* Sri Lanka [2 outlets]: Deduru Oya nears flood level as reservoir releases 19,400 cusecs - Dai
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The New York Times [2 outlets]: Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* www.utkalpost.com [1 outlets]: Cyclone in Odisha likely around December 9, IMD issues warning!
     important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* NBC News [3 outlets]: Golden Globes nominations: ‘The Odyssey’ and ‘La Bola Negra’ lead the 
+    important (also on AP News, Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: Elimination of Rabies and Registration of Dogs Bill Passed in Parliame
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [2 outlets]: Stonehenge to hold weddings from 2027
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* BBC World [4 outlets]: Fighter jet downed near Hormuz was 'friendly fire' incident, US milita
+    important (also on Ada Derana, Daily Mirror, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: AI did not reply with JSON: ''
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by openrouter)
+* Al Jazeera [3 outlets]: French billionaire Bollore slapped as he arrives at court for trial
+    important (also on France 24, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: The claim that the slap occurred outside the Paris court is not stated in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
