@@ -1,39 +1,69 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 22/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 67 stories
+OK   Ada Derana: 64 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 12 stories
-OK   Daily Mirror: 38 stories
+OK   Daily Mirror: 56 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 10 stories
-OK   Daily News: 57 stories
-OK   Sunday Times: 56 stories
+OK   Newsfirst: 13 stories
+OK   Daily News: 58 stories
+OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 25 stories
+OK   Google Warnings LK: 24 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 36 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 98 stories
-OK   AP News: 71 stories
+OK   Reuters: 95 stories
+OK   AP News: 69 stories
 
-Biggest stories right now: US Senate Democratic leader Chuck Schumer to  (6 outlets) | Israel's Eisenkot announces new government, s (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Israeli military kills chief of Hamas' armed  (5 outlets) | Landslide warnings issued for vulnerable area (5 outlets)
+Biggest stories right now: Israel's Eisenkot announces new government, s (6 outlets) | Flood warning issued for low-lying areas alon (6 outlets) | Search for missing MH370 plane resumes, famil (5 outlets) | US Senate Democratic leader Chuck Schumer to  (5 outlets) | Landslide warnings issued for vulnerable area (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Sajith proposes 3 areas for investigation into Deeghawapiya Stupa coll
-    important (serious news) - researching
+* Hiru News [1 outlets]: Met department issues red warning over depression in Southwest Bay of 
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [2 outlets]: Part of historic Deeghawapi Maha Stupa collapses amid heavy rains
+    important (also on Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
+    gemini unavailable this run (AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    attempt 1 rejected: Card claims location 'in Sri Lanka' but article only states 'Deeghawapi Sacred Site' without specifying the country.; Card describes site as 'a sacred Buddhist site' but article does not explicitly st
+    attempt 2 rejected: what_happened: 'collapsed' should be 'has collapsed'; what_happened: 'after' should be 'following'; what_happened: 'and scaffolding' should be 'along with the scaffolding'; details[0]: 'collapsed' sho
+    -> no cards; posting with the site's own summary
+* Newswire [2 outlets]: Red alert issued as low-pressure area intensifies into depression near
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: O/L Exam begins tomorrow under special arrangements
+    no AI summary: saving the rest of today for important news
+* Daily Mirror [2 outlets]: Rock and earth slip blocks Kandy–Mahiyanganaya road
+    no AI summary: saving the rest of today for important news
+* Newsfirst [2 outlets]: MI6 Chief Warns of Major Cyber Disruption as AI Threats Grow: 'Act Now
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Ex-general Eisenkot forms Israeli government. What’s next?
+    no AI summary: saving the rest of today for important news
+* Reuters [3 outlets]: Another American aircraft brought down US F-16 jet near Strait of Horm
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 5 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
