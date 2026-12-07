@@ -1,86 +1,50 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 73 stories
+OK   Ada Derana: 74 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 22 stories
-OK   Daily Mirror: 98 stories
+OK   EconomyNext: 25 stories
+OK   Daily Mirror: 100 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 17 stories
 OK   Daily News: 70 stories
-OK   Sunday Times: 1 stories
+OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 39 stories
+OK   Google Warnings LK: 40 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 91 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Eisenkot says he has formed government to rep (6 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Search for Malaysia Airlines flight MH370 res (6 outlets) | Mahinda Rajapaksa’s former official residence (5 outlets) | Elon Musk’s Tesla and SpaceX end merger talks (5 outlets)
+Biggest stories right now: Eisenkot says he has formed government to rep (6 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Search for Malaysia Airlines flight MH370 res (6 outlets) | Trump administration diverts $300m TikTok set (5 outlets) | Mahinda Rajapaksa’s former official residence (5 outlets)
 
 5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* NBC News [2 outlets]: Tornado injures at least 25 in Arkansas as dangerous storm system push
-    important (also on AP News) - researching
+* Daily Mirror [2 outlets]: Yan Oya Reservoir spill gate openings increased
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [2 outlets]: Why is the search for MH370 flight resuming after 12 years?
-    important (also on CBS News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* Daily News [2 outlets]: Air quality drops across several regions
-    important (also on Newsfirst) - researching
+* Daily Mirror [2 outlets]: Stonehenge to hold weddings from 2027
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The Guardian [4 outlets]: Notre Dame in Paris unveils controversial new stained-glass windows
-    important (also on AP News, BBC, BBC World) - researching
+* Ada Derana [2 outlets]: Indian High Commission issues travel advisory for Indian nationals in 
+    important (also on Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, BBC World
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    -> no cards; posting with the site's own summary
-* Al Jazeera [4 outlets]: Trump administration diverts $300m TikTok settlement to DC projects
-    important (also on BBC World, NBC News, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -89,25 +53,24 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+* AP News [3 outlets]: Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%
+    important (also on Hiru News, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [3 outlets]: Teen, 17, charged with murder over killing of chef in New York subway
+    important (also on BBC, BBC World) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, BBC World
+    attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -119,7 +82,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
 
 Top 10: 1 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
+  photos: looked up 24, found 0
   photos: 6 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
@@ -127,4 +90,4 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 109 story pages for Google)
 
-Countries: IN 37, PK 36, BD 36, US 36, GB 38, IE 37, CA 36, AU 38, NZ 35, SG 35, MY 36, PH 36, AE 36, IL 36, NG 37, KE 33, ZA 36, GH 36, FR 34, DE 33, JP 9, IT 32, ES 34, BR 34
+Countries: IN 38, PK 35, BD 36, US 36, GB 38, IE 36, CA 36, AU 37, NZ 34, SG 35, MY 36, PH 35, AE 36, IL 34, NG 36, KE 34, ZA 35, GH 37, FR 34, DE 32, JP 9, IT 32, ES 33, BR 34
