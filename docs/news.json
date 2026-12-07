@@ -1,30 +1,77 @@
 {
- "updated": "2026-12-07T19:59:05.048076+00:00",
+ "updated": "2026-12-07T20:57:00.087703+00:00",
  "channel": "@wirenow_lk",
  "bot": "wirenow_news_bot",
  "sri_lanka": [
   {
-   "id": "6ffa2fcd2b",
-   "title": "Hiru News 06:55 AM",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iVXI0Vkh6Y1dOajZkbExzRkZTUkllRFJzMGFoSmVTTFhIWGJRdVhFMjJzZy1BWVNQcnY2b0xGTzdPT2tLSDNNSERqcHpveHRTYjVQUXlmQzNtcDg?oc=5",
+   "id": "f92407a28b",
+   "title": "Hiru News 09:55 PM",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZ1lZSUU3TEVQcXpFWjRzLWNzTUxIcGI1X3Izbl80MnhUY3d2YjFDSFo0TEZGYjNRd0txZ1UxMWxsNTVtZjVtaC1YdGZRU0hOZXo5UDF4Y2xjdWs?oc=5",
    "summary": "",
    "image": "",
    "source": "Hiru News",
    "region": "sri_lanka",
    "date": "2026-12-07T19:56:48+00:00",
    "coverage": 1,
-   "topic": "Society",
-   "location": {}
+   "topic": "Entertainment",
+   "location": {},
+   "tr": {
+    "si": {
+     "title": "හිරු ප්‍රවෘත්ති රාත්‍රී 09:55"
+    },
+    "ta": {
+     "title": "ஹிரு செய்திகள் இரவு 09:55"
+    }
+   }
   },
   {
-   "id": "202e694edb",
-   "title": "HNB Life’s Fitch rating upgraded to A+(lka)",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmF4UFh4bEJtcWpYbUhDTDE5RzkySkc5NnljTnhKTF9jb1dtbG4xR0ZodlhJOXV0cTNqRV9Vb2FKWUpKUlJDaEMtSlp6anl5NnlCREYwajVLVzF3cUVhWDNDcEJfaklQb1FIcnFNUHpNUTNDSG9ZMTlHSjVreFpGemZPNWRyV1hBakdySW1yay1LeW8?oc=5",
+   "id": "3fd7301609",
+   "title": "Bay of Bengal: Depression May Turn Cyclone by December 9",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDZvQVQ1bU0zeTVRZ1o2N21jNkdUVXhRbnRZY214R2xZQ2YyZTA5YS1CZmppNGg4N0dzNC1CUGQ2ODdEUDkxV194dlJoRFV3TjhpZUhFYW9keHlZX2VvV3N5TWotQ3lhTmdlUElGeWhqNG1GRVY3ZFpna05EY2pHSk1Wbl82aFpNclhqQUNHdC14UDg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "theopenpress.in",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:53:55+00:00",
+   "coverage": 5,
+   "breaking": true,
+   "topic": "Weather",
+   "location": {},
+   "more": [
+    {
+     "source": "Mathrubhumi English",
+     "title": "Fresh cyclone threat over Bay of Bengal by December 9: Tamil Nadu, Kerala, Andhra Pradesh on alert",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamdhWGxuMTUzR0t2TGNKMk51ZWpRQmNzMm95M01qZTIxVGNXbFJBSlJXbVdYdUF4YXRUVGR2U3FsM0ViZlpSQTBSSTJkcVkxVzZCOWsyYl9sYkU5UFdSUXVnWnRXUEZYQ3ZtRG1URDhiMkR6VUZReWVlV0FEOXo4SG9DZmw0bl9CY001dHhYZHRfaW9NYmJPNVNpZXlkNGV1NEREZDVyMnBIVGE4TFdyVVgzV0dFQnIxcl9HcTVtTnpSWG1WNGw5TU5hanpYWlpZXy05Qlk3QVJBa3FwZGpad9IB5gFBVV95cUxPWFZIU2pZRTFwZ0hlN2g2UmM1RktzSVNBZWVmMmctYTdQN2x0UTY3eE9TYWUyLUowVTE5Y2JQN1NiMG8wSlExMmlKWmhONGI5S2ViMVFTd2lYanRwVmdDa1lIemNmRnJBT0pfUjF0SDNZSC1OUWszb3QwLVlBWVZQYWFwekkycExmYjNNV2F4Z2F5OFk0SUYxN01SZjlzWWE4TnNqNnZlU21MbzVCV2lDRG5DZFhMbDZuX3pfZ1d6djBxOGdZZWtLVUYwNlBfemg1SjkzTXEwVElIcEY5Rnd1TkJTdUl5UQ?oc=5"
+    },
+    {
+     "source": "The Economic Times",
+     "title": "Weather tomorrow, December 8: Heavy rain alert issued as depression over Bay of Bengal moves towards Tamil",
+     "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOb2RXTThKZlRwQnJXMzF4djFWWW42LXRLRlA4NE5VdkpfeFl3ZW1pTEk1bmhlX2E3QWhUdklJV2JTV1V5Wkg4Z2NGQzM5d2ZFVkJieGE2cnN2Z3pOck45bkRXMk1paldQeGxWN1RVNWRzYXFUYTRYX1dsMGJ6SFJPZVRmcHhPWTlRT1dPOExieWVhZU14X251NmMwSWVraWRQcUNidEx0M1l6UG42ZTByaTBKNzJ1bWZxUlNWTHpoakJ5MkphY2htZVRaNkp2VkFyd0VqWGpzQ2stclk2bVVvd0xpejBNYm9xb3B4QXg2RVAxU2wtdXdYWTlIcThEcXNRUUlRazNkY21rWkVUd3lZX3ZmTkZhUFlOZ2ctUDlKT3VEdHh3QngxdnBfUnc5XzVGdWFPVjdMVWplWElUM1ItSmsxMS0zdUNMRThLU9IB0gJBVV95cUxQVU9tUk1xT3dEaklkTTE2YXZ4THpzZzQyLW5wNnU0ZjFLWGpxMEM1UjVUcnNqU2ozV0w3bEg1eDJBRUV1amUzRHgxMHl3MEtwTjdxM1NZTGpaU0FFREtmQjNIWVBYUThoOW9lQUdrLTJ0LWxTMXR5VWEzTjB0OUtiMnN5NXpTYXVDclpPR0dMWWFYU1NZNWJ5WXhSNmViYUVpTnYtaWd6ZmlOZm5vbXhaTHlQZFNqUWh1aXAwYnBPNTlfVUp1cGdnVFVLb09aZ003ZDdpeUxNRUJoT2d6aFJEUmVDbG9uMk5lWUttV25TQ1FBemJhR2lKQ1I2S2J0d1N3bUp0MGJCdzZyV0dsUjFUSGFUbUFjVVpHekdlb3NUdFB3RUs4SmsyMFhMTF91aElVczg4Vl9RTW83akY4SzZ4MVFfRlhjdE1kaDY4NjUzTGthZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6165ba1cba",
+   "title": "Air quality drops across several regions",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWg3TTZWLW5tYW82VXE4eTEta3ZRXzNpWVdRMGdDM0czWjNDeGpfTGs2aVBvXy1XTTIwcDFMRzg1dTZnRDktLW8xb3diS0xzLVZFVkg3T0ZLUGJCVUFEb19Qa25SMjlvSmJsaDVPRDZYM3JBQWtlOGVRWFpnelBfdHB1RUtMdDJuZ0pJREcwWlplU0hYYm8zY0l6VQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:47:44+00:00",
+   "date": "2026-12-07T19:50:48+00:00",
+   "coverage": 2,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "3f0f2ad5b1",
+   "title": "House GOP leaders prepare to advance bare-bones funding bill",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaURZZ0xIc3ZNQnpYbkM0VlFlSEJYNVRWcUdSUDlZYzNHV2FrTHpDVjNsTXNXeUdRQWRmVm1FS2FzR0N0WTVLRjAyNDdlX3BEVWxWZnR4SjhYVDhkZFhON3pobEZPQjJ4bDRRU2N2N2lZMnhWYjQ5ZW10NFhYM2JJMnZPTGppV2VvZnhwZA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Politico",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:48:14+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -53,6 +100,19 @@
      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
     }
    ]
+  },
+  {
+   "id": "5ff97d7a43",
+   "title": "Justices Seem Receptive to Parental Rights in Case Over Trans Minors",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUtoRWg5U09wc0t5a19DVlI5cGN1MmtGempKbUc0Um1qbi03MC02Q2NhZ3FndzhUTnR3WEk3R3dxbDN2S1NPYUFlRnVycTBqU2tEUzB3cC1Ma3hieHdTS09YamNhRkhHYlN2bndnVU16c3BVUV9wOVRFdVU2QWVLVGJDNXA4c2o2NElhRXd4VmlSdlFxSWpjNFdR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The New York Times",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:43:35+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "aa11218b77",
@@ -100,9 +160,16 @@
    "source": "Newswire",
    "region": "sri_lanka",
    "date": "2026-12-07T19:10:04+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "topic": "Society",
-   "location": {}
+   "location": {},
+   "more": [
+    {
+     "source": "CBS News",
+     "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5"
+    }
+   ]
   },
   {
    "id": "5d05d06224",
@@ -119,30 +186,44 @@
    "location": {}
   },
   {
-   "id": "3fd7301609",
-   "title": "Bay of Bengal: Depression May Turn Cyclone by December 9",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDZvQVQ1bU0zeTVRZ1o2N21jNkdUVXhRbnRZY214R2xZQ2YyZTA5YS1CZmppNGg4N0dzNC1CUGQ2ODdEUDkxV194dlJoRFV3TjhpZUhFYW9keHlZX2VvV3N5TWotQ3lhTmdlUElGeWhqNG1GRVY3ZFpna05EY2pHSk1Wbl82aFpNclhqQUNHdC14UDg?oc=5",
+   "id": "a1067dc4d1",
+   "title": "‘The White Lotus’ Eyes All-Star Final Season With Returning Cast",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUEdid2pDeDJvcE11ZHRlTmthS2hIZC1VODA3NUFKSDZWbFprSnF1cDlLOUlIR3RMZGloZzBFYlh6cHFRRnRMT01iZ2VlVkpEVUVtNkVZU09SR1pJRklnSk1Fc2ZyOHZmdzNXWEk3RjdpQUE1MlZWemNNUXFRMV80dkNxQWZlakpfOE15cjMzVURyTWJrNERvc08yTXM?oc=5",
    "summary": "",
    "image": "",
-   "source": "theopenpress.in",
+   "source": "The Hollywood Reporter",
    "region": "sri_lanka",
-   "date": "2026-12-07T18:30:35+00:00",
-   "coverage": 5,
+   "date": "2026-12-07T18:55:50+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "577afe0033",
+   "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3Y4UkZVVDdOSV9SVWFwaUEzbFgtOTE4Mm9ES3ZQS0k0cUIzaXRUUHBRbWNqcjEtSjJuOW9ldS1Jb1czRGZCcDR6ZUdmQUdTNjYzY0tJNk5heXdscFlxRU81N2ZzZnhZTk1OUC04dHY5ZWJqRlpLV09xSkFKX0tvbEx3alJnZ3c3WlQ1TkFzNFRSVjZiY1pBOU9XcHcyeEdoU25CNHFSRGRqVEd4Wl9sQzNsTTd1LTNCQXkzbWxXdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T18:52:09+00:00",
+   "coverage": 2,
    "breaking": true,
    "topic": "Weather",
-   "location": {},
-   "more": [
-    {
-     "source": "Mathrubhumi English",
-     "title": "Fresh cyclone threat over Bay of Bengal by December 9: Tamil Nadu, Kerala, Andhra Pradesh on alert",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamdhWGxuMTUzR0t2TGNKMk51ZWpRQmNzMm95M01qZTIxVGNXbFJBSlJXbVdYdUF4YXRUVGR2U3FsM0ViZlpSQTBSSTJkcVkxVzZCOWsyYl9sYkU5UFdSUXVnWnRXUEZYQ3ZtRG1URDhiMkR6VUZReWVlV0FEOXo4SG9DZmw0bl9CY001dHhYZHRfaW9NYmJPNVNpZXlkNGV1NEREZDVyMnBIVGE4TFdyVVgzV0dFQnIxcl9HcTVtTnpSWG1WNGw5TU5hanpYWlpZXy05Qlk3QVJBa3FwZGpad9IB5gFBVV95cUxPWFZIU2pZRTFwZ0hlN2g2UmM1RktzSVNBZWVmMmctYTdQN2x0UTY3eE9TYWUyLUowVTE5Y2JQN1NiMG8wSlExMmlKWmhONGI5S2ViMVFTd2lYanRwVmdDa1lIemNmRnJBT0pfUjF0SDNZSC1OUWszb3QwLVlBWVZQYWFwekkycExmYjNNV2F4Z2F5OFk0SUYxN01SZjlzWWE4TnNqNnZlU21MbzVCV2lDRG5DZFhMbDZuX3pfZ1d6djBxOGdZZWtLVUYwNlBfemg1SjkzTXEwVElIcEY5Rnd1TkJTdUl5UQ?oc=5"
-    },
-    {
-     "source": "The Economic Times",
-     "title": "Weather tomorrow, December 8: Heavy rain alert issued as depression over Bay of Bengal moves towards Tamil",
-     "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOb2RXTThKZlRwQnJXMzF4djFWWW42LXRLRlA4NE5VdkpfeFl3ZW1pTEk1bmhlX2E3QWhUdklJV2JTV1V5Wkg4Z2NGQzM5d2ZFVkJieGE2cnN2Z3pOck45bkRXMk1paldQeGxWN1RVNWRzYXFUYTRYX1dsMGJ6SFJPZVRmcHhPWTlRT1dPOExieWVhZU14X251NmMwSWVraWRQcUNidEx0M1l6UG42ZTByaTBKNzJ1bWZxUlNWTHpoakJ5MkphY2htZVRaNkp2VkFyd0VqWGpzQ2stclk2bVVvd0xpejBNYm9xb3B4QXg2RVAxU2wtdXdYWTlIcThEcXNRUUlRazNkY21rWkVUd3lZX3ZmTkZhUFlOZ2ctUDlKT3VEdHh3QngxdnBfUnc5XzVGdWFPVjdMVWplWElUM1ItSmsxMS0zdUNMRThLU9IB0gJBVV95cUxQVU9tUk1xT3dEaklkTTE2YXZ4THpzZzQyLW5wNnU0ZjFLWGpxMEM1UjVUcnNqU2ozV0w3bEg1eDJBRUV1amUzRHgxMHl3MEtwTjdxM1NZTGpaU0FFREtmQjNIWVBYUThoOW9lQUdrLTJ0LWxTMXR5VWEzTjB0OUtiMnN5NXpTYXVDclpPR0dMWWFYU1NZNWJ5WXhSNmViYUVpTnYtaWd6ZmlOZm5vbXhaTHlQZFNqUWh1aXAwYnBPNTlfVUp1cGdnVFVLb09aZ003ZDdpeUxNRUJoT2d6aFJEUmVDbG9uMk5lWUttV25TQ1FBemJhR2lKQ1I2S2J0d1N3bUp0MGJCdzZyV0dsUjFUSGFUbUFjVVpHekdlb3NUdFB3RUs4SmsyMFhMTF91aElVczg4Vl9RTW83akY4SzZ4MVFfRlhjdE1kaDY4NjUzTGthZw?oc=5"
-    }
-   ]
+   "location": {}
+  },
+  {
+   "id": "5b747696a7",
+   "title": "Apple releases iOS 27.3 RC for iPhone",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tWUZSdEJtdEJybFM1Zl93Z0o1ZkJpcDhhbV9za3BxWlBYeHotU2U3OFBlVGItTlRfa3VYUHExd25NZzVHb2tEMFNQVmxSb3RsY3B1X0NKMDNOQUkzVGxVbUpoUjFUQTFLY1N6RHcySkt0cTVBQU42Zw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "9to5Mac",
+   "region": "sri_lanka",
+   "date": "2026-12-07T18:20:00+00:00",
+   "coverage": 1,
+   "topic": "Tech",
+   "location": {}
   },
   {
    "id": "249f46939b",
@@ -165,44 +246,6 @@
    }
   },
   {
-   "id": "9be8ed3c49",
-   "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjdNdG51RWN0a0h2SFhPSEtDekxrRU1TRFQtV1Y5U0lNa1E4THNxY0lYbjVsaGh4UnJxaDdWdmtrclRZQTdiakZyZFl5ajBueE40VGp5Skc2b3dlNmk1ZUF0TV9oTU1sNmpRZUNIbWhWS0ZtZ3BsMXNXZm1KVGhNdDhYdmpsTUdyM2NUczlJRzhxM05CeHEtLUlzM1gwT3M2dzZrSExkWlYtMkllbXc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "sri_lanka",
-   "date": "2026-12-07T18:09:00+00:00",
-   "coverage": 3,
-   "topic": "Society",
-   "location": {},
-   "more": [
-    {
-     "source": "AP News",
-     "title": "‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5"
-    },
-    {
-     "source": "Ada Derana",
-     "title": "'The Odyssey' tops 2027 Golden Globes nominations list with 9 nods",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zcks4aEIzNjA5eDFvMVBvazVyRjBDMUl0eXRmMUNJZVI5cDF5QlFTOFJFQXB2bXFwSDVDcEpUUEx0MVZ4cmZv?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e011418301",
-   "title": "Gadi Eisenkot’s poisoned chalice",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iUlJkX29tcDBPb3lZUFpPeGNuRzBScnRDUFVrTGpISWFuejBnYVBJNVZSempzSGstS1Zaay1hUFU4VFl3bFBqNmg0NTZOcGpNS2MyYVg3NUNrSWdJODZoS3FVRERGMVBnUUJSSnBVMHhPSEZwQnNxQ2MzUDLSAYIBQVVfeXFMT0xuUV9OOGtfaXNNcEtUb2czR1dkZjVGUmZaY29YVHVWTFhOcGw5MmlUWnUxTGFsTXZOSTlCWklSNjUyeTVjSGZQZDROaGF5R0d6OElXTWFxZW5LcXQzR1VjZWktc1FqTnV4bUQ3SXBDUXRsY2IxS0E3aU8yWEpXT0s2QQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "sri_lanka",
-   "date": "2026-12-07T18:06:26+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
    "id": "9b2d37d143",
    "title": "One lane of Kandy–Mahiyanganaya road reopened after removal of fallen earth and rocks",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLWTdPbzZjV3piOURNWVc5TGtwaWRfM1RsdjU1LXZmczhyVHlPd2VnMklVYm5hYkg5Rkd1TlJTQ2czQWhIbU5J?oc=5",
@@ -222,9 +265,26 @@
     {
      "source": "Daily Mirror",
      "title": "Rock and earth slip blocks Kandy–Mahiyanganaya road",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLW9SdlNoNXNnVzZHV3VraUg5cFRCQ2dsZThfM0hLOHRBR0MwcUw4bTVkUnIxd1A4TDZ0Unk2UE1IcTdrUWh4RzYxX093bnhpTFI0TEVlV19FcDdFRlNGNy12TmwyOTVuSGJUTXNrbXRSR0lnNnNrVjVXQnJFMnFIaE40OGhjVXIzdG1FWDV5bnJ1TW94NVd4Y1kwOUN5emhQNHV4NS1qVVcwNHF1?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjNyX1FqMnV6cXNuT2Y4TTN4VWg4WTJNWk1BUnItdVJ4NVZkMDFRNlQ0a3R5THpxb0N1a2NwVm5PeWZPcUZUTklMeVhYWjEyMDRvRjVRU3BwRDhjMWxFbHhVT0c2TWlrTXFpVTRCano5dFhqbVg3X0xhLXlLMjVDWmtqX0pxWUJ1SUhnZWVjbTlvVk1ybkhmeUM0bmJxTjdnTEdqcw?oc=5"
     }
    ]
+  },
+  {
+   "id": "163cc3db86",
+   "title": "Supreme Court case could let states tighten voter proof-of-citizenship laws",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjBaN2dvVUV6d2V0RzB5SU04d1p6TGlwTFFCaTJtSUlTdk9oU1dfREJVekM3QXJqN1QxbjZVek9IX1pZWEpjdHFGUS1ZWVFaTzdodDkwcDBOTHdaYWVyNVQ1YUo2cUxyZHBkeUpmUUxhNnVzbzBfZjlCaEpHNU5PTW5UMloyT0FSOS1jcG9TVFh2Rm1NSXE4SWRDNzZYRGNVUGFRbWJrTkpDRUYxSmhZYWh3WEZySFl5b0VEbEstdXpieHZDUVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Washington Post",
+   "region": "sri_lanka",
+   "date": "2026-12-07T18:00:00+00:00",
+   "coverage": 1,
+   "topic": "Politics",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
   },
   {
    "id": "0d25fab41d",
@@ -244,45 +304,6 @@
    }
   },
   {
-   "id": "dc5770e783",
-   "title": "Sunday Aftermath: The Bills’ speed bump, Shedeur Sanders’ big day, and more",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGxlTWNucHBOV3hfMmluOVhHMmFnYlQ2cWRDWEFXMXF5a0tKUnBpdm5QMUhOQXA5a0l2S3AzME14NU5tTFgxdUZfdEV1SnlZc0J1akpwaHl1T2NWdEt0bXNQNUlRMHdfVERuRU9mWnY4U1l6a2pVVVFfVVhHN0xJN29YUlFwUUU5cmEwejlSM1dqRlNKak1zODZ0dVZnVXJKS0Y3eEVpYlpVWVVnOW5aWGQ3OFBnZTJQT1E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NBC Sports",
-   "region": "sri_lanka",
-   "date": "2026-12-07T17:54:33+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "d4956c13e5",
-   "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkMtUkNqOVJrQ2tCd01tS19OcXdMZmRtNUdTSTMzLWNVdy0wQnl4OUtNakhtWmc0MDI0Mm1vN0xZQWd0UGhybWlLTFJ3Ym9GQ29HZWhjdU84R25kSm4xVklLWVdXNFlBSmxZUHRtVlNBZUdoN3Zjc0Z1QmFXRlItbXBJQ1ROTFVOMFprME42WTlncUV4SXNqMjRfT29pZHlBVXl2SXhoQjJSbjB4NE41enJQOFg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ars Technica",
-   "region": "sri_lanka",
-   "date": "2026-12-07T17:52:54+00:00",
-   "coverage": 1,
-   "topic": "Tech",
-   "location": {}
-  },
-  {
-   "id": "ca3058faab",
-   "title": "Latest odds to be Michigan's next coach: You won't believe who's 100-1",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTFcyQU1xakVFcGRVUWhpOXdTd1E3UFd5cVY3ajQzNk5OaFgzVHN0M1daeUNoZWFZQUpXeWhPTC1UT3JaaDI4SktkTlREWmc4TWVTQnlVTHVINkcxa2lyV2hrd2hXcV9MWjhoUVh0RWEyOHVJR1prb083YU9oSmZYRVBKR3hNdnhQQ0M1WEpYTFYyMkVhMlcwQWZEU0ZTNlYtVDVRMS1VZm03NTNVZ01YX0tKUGFRdUg3TlJSVjdjMlFWVXZZR1dNRV9TemF1Q1VzS09BUDNGcU56RXhCS0RaOFRWZlFHY2oteWgtbktWc0xjR2hacjZJdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Detroit News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T17:37:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
    "id": "557959ec22",
    "title": "Venus May Have Lost Its Habitability Far Earlier Than Scientists Thought",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazViTzlSMVpiZTIxN29jSkVOQzQxLXZrQ1Izb3dnQ1RCNl9XTFdycXdMYTZ6X0djMzdFZGw2Tmdqbk8zVjg1bjhmZDY3Ty16TjA2SV9tNHZkX24tSFFfWmZPemhCcWZVQ0tLV25uM293Z1ZuZzlxQ3Z3cHNJQTZCVnBQdHVTSDUtZno4V0xEcW5CMzNCM2RSZnRia1RBSW9DUDNwNXlRcWFmMjRab1JycW8wLWp1RUpuTlpKdTE3QlBVSkVXb3c?oc=5",
@@ -296,27 +317,27 @@
    "location": {}
   },
   {
-   "id": "3f0f2ad5b1",
-   "title": "House GOP leaders prepare to advance bare-bones funding bill",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaURZZ0xIc3ZNQnpYbkM0VlFlSEJYNVRWcUdSUDlZYzNHV2FrTHpDVjNsTXNXeUdRQWRmVm1FS2FzR0N0WTVLRjAyNDdlX3BEVWxWZnR4SjhYVDhkZFhON3pobEZPQjJ4bDRRU2N2N2lZMnhWYjQ5ZW10NFhYM2JJMnZPTGppV2VvZnhwZA?oc=5",
+   "id": "aea7a455de",
+   "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGkyanhzTFU5TzhNblExYTIzSG9leWxwVDh6ZUV6RVpkTjV0Nm83LWhXWlBDLXpBN3ltY05lYzlscFJxd1RlTEVKeHZaWTFTV2RnYmY2SDRnOV8xblFhaFNrZHdOU0Y5LWk4YS1IUTZ0ejJXWGNCUTBPZEpZSkpLUFJxWFNVdjFMNFE?oc=5",
    "summary": "",
    "image": "",
-   "source": "Politico",
+   "source": "ESPN",
    "region": "sri_lanka",
-   "date": "2026-12-07T17:11:08+00:00",
+   "date": "2026-12-07T17:15:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
   },
   {
-   "id": "5b0e238960",
-   "title": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTR3bi1GLUM2Y2wyLXdLZjdWQ1FnUU5TY3Q0d3pyUWUyZTNQNElabmluamJoWTNtRGtHNjdCWEdNOGlBRUdWMUQwcXJBdjB4TUxzUnJKNkw4dUY4cm8wekphdGl2VXhDMnpJQWIwWHlYbC1NeUNCZTZqRGNJUnN6NVd1NUVoZWxpYTNGa1VFRkg5UE0yM2FVS3dXS0w?oc=5",
+   "id": "6bae616b70",
+   "title": "Reddit is now using age prediction globally",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSl9McXotV2hzZWVGVVozcWFYZVBpTWkyMVhrZ0w4WlhPWVhFY0d6OUVCNVgxUHlUMGYzU2x6ZTJnV0lQbDhzbUM0V0h6RmlWVTF3Q2Etb19wZkxsenlPaW9Dc2ItRUpuUjdSRHJQYms4UENKdEgxTXZTb3pDbVl2TnY1bw?oc=5",
    "summary": "",
    "image": "",
-   "source": "TODAY.com",
+   "source": "The Verge",
    "region": "sri_lanka",
-   "date": "2026-12-07T16:57:58+00:00",
+   "date": "2026-12-07T17:00:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -344,6 +365,39 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWm5iYkNPbDI4M0N5dy0wRHFVdG9pS2t0VFVTd2JTYkpPS0wzRlpUbncyNEFnZEROQ1FLMnZpczZGQm5OVlNuc2VqLWVFWmdoNWNGZWtNcDhUR2ZNbWY3SlF2bDJ5MFRKN2NNSWR6bmZqQU8wVzFuSXNrZVAyWmxMRm4zRWJiSHBPOTdDZHcxYXAydXR3Q0FxYV9vdm5hUQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "39923acec8",
+   "title": "College Football Playoff Power Rankings: Georgia on top, Wake Forest moves up after CFP field set",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3BWbHJrazFPN2hGdmhRNGhHdkFDbDRIcWk2RXl2QUJMTHNOV21RVXUtQjYzd1dYZHJtcFk1ZmJtd25tTFVuckNuNmNTd1owcWxJcXlxcnR1WW01Z2FKWWNzb3JETmxlbXBKc2tiTVIzaFAwN3cya0J3MHlNNUtEOUE5VDk1NUl1bzR1c2xtbk5SUkQzQ2sxN2JTQzUwRlpCOWZJOGh0dHZsdDZSYlJDbw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS Sports",
+   "region": "sri_lanka",
+   "date": "2026-12-07T16:47:00+00:00",
+   "coverage": 2,
+   "topic": "Sports",
+   "location": {},
+   "more": [
+    {
+     "source": "AP News",
+     "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEJ0em5BYUxWNjJGd1d3U1RWM21vdUZxVi1pUlFyZVEydzkzR212dzdVc0ltVGw0aWZYejIyekRPaEJoVWgwV3JIZ18tOFVoa21MTFlvLURTbVZfTzVCbFQxbFpGNGdyVVNDbG9vSFMzSzBfYjQ2cGpLZFdnWWFwWFItbHF6Y3JLWHdaSXhGMHVRQWhYQk5F?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6b9560e0d0",
+   "title": "Jontay Porter claims he wagered $500M over 3 years and that NBA knew about his gambling before he signed with Raptors",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRThxNjBwUXY5dWdxbExuMzRnalJXbFNpZWFNSUxJMTJRWHpjZm92MmNLaXhIR3dzVFFodlRmWlhzNEJlUV9PaEtvc2RyRXprODVIMl8wRm9YRW4yZERKTmJqaEdDRTZTcERFNURVQS1WVFRuRWMwNVk5TG5sRXdxVWdvb2JENWlpUmVBUzkxa1VNTS1scHhYaVcycExfWmFoaFU2Z1MweEJZblhURDN3UjRJTzJUVUhISmd1SDdIdVJneDBsMTktRTFTTk5YWWlwNWxQcDRpZmN3Q2VJUlpmQjV5M2oyaEdTU1JLbDlUVUVkamxTUGlGR3Z0b20?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "sri_lanka",
+   "date": "2026-12-07T16:44:34+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "ba7eecc8f2",
@@ -374,6 +428,19 @@
    ]
   },
   {
+   "id": "2bbe12ad94",
+   "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHBPUUZCU3M4Y0RIaGV3OFkxZldmNGIzS3dHNzdaS2FPR1NIT2V5U2FxSUVzOFRjbFdGT3lNUk91T3ktYVEwaEFYRkQ4Zzk1MVZqRWRnc2VBUXY1STN0cEdQVmt3NHFSaW40OW15Wm5taFI1VkkxemY0Z2Z2SG5UcFI1Mko?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Financial Times",
+   "region": "sri_lanka",
+   "date": "2026-12-07T16:00:14+00:00",
+   "coverage": 1,
+   "topic": "Tech",
+   "location": {}
+  },
+  {
    "id": "46fbc8cb99",
    "title": "The Oil Lesson Warren Buffett Wrote in 1979",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOU1USnpablh5aUJ4dGFVU0JmVmdpVk5QVjRNMnlQbFAxSXQ1Z09ZNko3UEIyeUwwYUZjcWdXN09fM1VtVVZfd2NXOTAzbVp1akFQUXo1YVFJbHh0b0huSFcwVXp2MkM4V185NmduaXo3ZUpBNEpIVFE1YWJIaS1hZkt5R0szMUFtYUdBa1VDVdIBlAFBVV95cUxOZk9mNWhrQ0VORWZyNm9iM1VxWW10UVVMdTRlQTJ6OW04dmxZbkZmYTdJTGhXNVdsTG9SNm1uLVUyS2I4Q1FqOTVIU0NTZkxtMTZlTnQyOVBZa2hLOGNteF9MaTZab0xaTjBXRFNlVkZjWGJ5QWtoMFdKckxkbXo2ZFVrRzdXQ212Uk5kTHN1Mkh0ZXhl?oc=5",
@@ -384,19 +451,6 @@
    "date": "2026-12-07T16:00:00+00:00",
    "coverage": 1,
    "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "1e145445fd",
-   "title": "Deduru Oya nears flood level as reservoir releases 19,400 cusecs - Daily Mirror",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUJ0aDhsSE4xbUw1RzhxR1JhcVNtSDhobHh4TEJVS2FRUnNqRlpZQTI5WTJtamNjR2tfeWxzSFBEWVF1OUlRSjZobWY1YkhJQ1VFako4UDFYekRmTldGZ2xvOUlTVmNhTXlIYjhBQVBlRlRnS01Ic24wTzQ4a1FXSVFGc2JTd2RtU3JkaGx3WEV4ajQ4T2s0WmRKOVl1QTROY3dLN1A0cy16cTN2Tm4tWWZsR1lCMEtJQXY4Q09zQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sri Lanka",
-   "region": "sri_lanka",
-   "date": "2026-12-07T15:58:01+00:00",
-   "coverage": 2,
-   "topic": "Weather",
    "location": {}
   },
   {
@@ -426,29 +480,16 @@
    "location": {}
   },
   {
-   "id": "0719166931",
-   "title": "Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTk5OQ3dOMWlZdGRaelRiS0pfWF94aTNEUDdiU0dSNVFHS0wyRklLLWxUc1lkMUJkSGgwWG41R0pIbEIzRXJkRFJLZHEyT1poWnk4bks1SHI4ODl4blI5M0tnRTdMQndhN0RfU2R5a0h4LWxVWlBsZmxBRUdlQVVjRC02dDNXc2xzTnZzQWJ2bGI3SXly?oc=5",
+   "id": "5074b31a1b",
+   "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
    "summary": "",
    "image": "",
-   "source": "The New York Times",
+   "source": "Al Jazeera",
    "region": "sri_lanka",
-   "date": "2026-12-07T15:07:14+00:00",
+   "date": "2026-12-07T14:21:02+00:00",
    "coverage": 1,
-   "topic": "Economy",
-   "location": {}
-  },
-  {
-   "id": "042a9a5fc5",
-   "title": "Predictions for every game of the 2026 College Football Playoff",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbk5TODBBS09CbG9YRmRNdDl3Z290OE93eU5XcnhQbXVJcXhmN3RZZ0htZUd2SGhtY3FOWmlHLXp2TUstYnFabWZBQlM3UXlUQU1iTGJRQmxzOC0yZENPbm9aWlJmbjJLdHRSOER0ODNGbnpYS3lxN2VhUVdra0V1el8xMkRTQ1FHMGRhVzR1NWlYM0RCcVp0RkpTdTlrQWxmSGF5SEhJYU05dmx1RDZRSUtNZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "SB Nation",
-   "region": "sri_lanka",
-   "date": "2026-12-07T14:45:00+00:00",
-   "coverage": 1,
-   "topic": "Sports",
+   "topic": "Society",
    "location": {}
   },
   {
@@ -463,32 +504,6 @@
    "coverage": 1,
    "warning": true,
    "topic": "Weather",
-   "location": {}
-  },
-  {
-   "id": "cd41886ffd",
-   "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTmJ6emgzaWpoTHhGeFExelpzdUdvRzJpMDctVWZRdHBuQkhJZXM3LXV4N2lrbkdtSi16WjVGRGg2V0RoRVJxNVN4dkdlWFBZTzBKa09xRXlTMHFTZDRERTZraFNqWEQ5R0Q4RjFQM0NOa0ZGVkhGS0VqZzV1Q29LQmJmaEVMODc0NVZqOUpDMnNOOGpxTnB3ZzQzbVJtdGdO?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN",
-   "region": "sri_lanka",
-   "date": "2026-12-07T13:25:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "3a1dfd3b37",
-   "title": "Why Your Next Set Of Tires Might Have Bluetooth",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4c3JrSXEzZkhDdERrdkhEUzl3X2haa2dCV25SRDQzN05mcXNJVm9vXy13bWI3b0FoUTZTS0FyYW9TRDJRdXhfQjFfZUZoZDlCakw0U1RMb0YwZzlIQUNoSi1SQ3Z1NEVvRXhrMlFhQl9sUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Engadget",
-   "region": "sri_lanka",
-   "date": "2026-12-07T12:30:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
    "location": {}
   },
   {
@@ -538,6 +553,19 @@
    "source": "Newsfirst",
    "region": "sri_lanka",
    "date": "2026-12-07T12:13:00+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "bfad145471",
+   "title": "After 85 years, a long-held Pearl Harbor mystery is finally being answered",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZUV1OUk0aWtlYXJkMzVnNHVXcFk1MzEzbll2V1IydHNSX21teTVkSHN5Z1lrR3Q2SmhuRXFQdFhBMEpEMmltc2tobHZWZXpyeXU2c3NTbXZWb3ZBalhZTW1SWXZyQXBiMmVKbWFEUDZicmV5WnViUWlFQWFYdmZEZER4Y2loU28?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "SFGATE",
+   "region": "sri_lanka",
+   "date": "2026-12-07T12:09:48+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -681,48 +709,57 @@
    "location": {}
   },
   {
-   "id": "f92407a28b",
-   "title": "Hiru News 09:55 PM",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZ1lZSUU3TEVQcXpFWjRzLWNzTUxIcGI1X3Izbl80MnhUY3d2YjFDSFo0TEZGYjNRd0txZ1UxMWxsNTVtZjVtaC1YdGZRU0hOZXo5UDF4Y2xjdWs?oc=5",
+   "id": "7fb76c129f",
+   "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "sri_lanka",
+   "date": "2026-12-05T18:58:00+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "6ffa2fcd2b",
+   "title": "Hiru News 06:55 AM",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iVXI0Vkh6Y1dOajZkbExzRkZTUkllRFJzMGFoSmVTTFhIWGJRdVhFMjJzZy1BWVNQcnY2b0xGTzdPT2tLSDNNSERqcHpveHRTYjVQUXlmQzNtcDg?oc=5",
    "summary": "",
    "image": "",
    "source": "Hiru News",
    "region": "sri_lanka",
    "date": "2026-12-07T19:56:48+00:00",
    "coverage": 1,
-   "topic": "Entertainment",
-   "location": {},
-   "tr": {
-    "si": {
-     "title": "හිරු ප්‍රවෘත්ති රාත්‍රී 09:55"
-    },
-    "ta": {
-     "title": "ஹிரு செய்திகள் இரவு 09:55"
-    }
-   }
-  },
-  {
-   "id": "6043315a73",
-   "title": "Chamodi to lead SL at Women’s U-19 Asia Cup",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFJIY3ZzSEpBZGc0NUdubkF1V21CN2FURHBiYlp3NWxuOG9KRnNlZmxxN09xMnNucFQyVzBqR2VxV3Utc1dMYW9iUmxhWjk3djV1YkVoSUtnVnp2N3hYb0V2bzZsdlN0RzBwNEVvM1h2MHJ1NnZZZG5UZUVQUW5TVy1tREl2emJvd1lrWW9ITDFXSHNk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T19:47:31+00:00",
-   "coverage": 1,
    "topic": "Society",
    "location": {}
   },
   {
-   "id": "5350ec68d4",
-   "title": "Devastation from a strong tornado that tore through a small city in Arkansas, in photos",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRVRPN3A1ZGdtVU83WWFUeGp1RVpsYURpaDlPYnhiRmJZUTh1djJJWFVYaEJfRDZMbTc1ZEp0c3RtOS1ydGYyeGd6OWE3ZDI0LVl1Y2J4dlVqRVJhb0F5czVoVEk3Mi1oVXlrUV9NNGh3TktndXh0QXhXd0oxN1ZuUkp4cmx3QzNsaXdENDVPc3hDVUpzRFZ6X1lVR2ItcDlfVU9FMDRvX2lZd0VJMkRWOHRHUjdnQ1oxVHItaXlwX19mZGVrVzlOQnBRVTZOcjBGY1VV?oc=5",
+   "id": "65b0acce82",
+   "title": "Lankan schoolgirls clinch historic Asian rowing Bronze",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQU00VHg4eUhHTFFpSFlOMEFaVjJ4UVZ6UHQyZ3hKUXZGSk9iY0JjVVRpNlpfWEJzQ0xrbWdiOGpEWjdYcFJ5aFZ4dHRIbmJTY2pfdEpOTllfd2lYV1pXTWFnYU1DR2NVVFpVdGhsdmNNQTc1SkFMamotejVJdzhpR3FWNHhxeUpZSGtZQ005dFFzamw4VTdmeUpRc3dfam84bUFNNQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:50:16+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
+  },
+  {
+   "id": "f6d8ea8985",
+   "title": "Golden Globes snubs and surprises from Tom Cruise to ‘You Can See Everything’",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2xpaVRTcHZoMXVHUjJGdEVOUWh2aUozMXJuN3VILTdCejJVLU0tNm5PdUk0Vzh0MS1vOE5FSDBaVmg0dngyQ1cxcWk1QUQ3QkYzQjJod0ZpcGhPX3QzSG4xT1Z4U1BXYzZOX19ka0FRT2poa1RHYVd1T2J5dWRRQVUwQmhZeWczNXQ0bmZ3b0UwOWV1ZlEtVWtR?oc=5",
    "summary": "",
    "image": "",
    "source": "AP News",
    "region": "sri_lanka",
-   "date": "2026-12-07T14:23:00+00:00",
+   "date": "2026-12-07T17:25:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -742,6 +779,19 @@
    "location": {}
   },
   {
+   "id": "0b7bcec5ab",
+   "title": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXF6cjdiVGdKdVQtVktZTDZRYnloZU8zMUFOSFBkNmlhclZkOXNmbjVkaks2MGZXRl94MmxSaTBQWDhHSUg0Q2l5WlNtOW14RUxUb21IdEhGd1JPOHBqWkI2QWVRYWh0cGpXbGJxQ3FGV01QbzBnZVRDRWFOQjBjWFBJcHRQOXlJelRZVU4tVG0tQ0RxdE1UanUxRzRDb1VmTzZMXzZHcw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T11:06:40+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
    "id": "45787ea03b",
    "title": "Sri Lanka raises Cabinet approval, community contract limits for state projects",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1JIM0d0WElkT2dhLXFBdHlWTENMQnZrU0RiQ0V2ZEpUcDRLS1poX1A3anFybFl0WWFhbjlINFNjbFhOdUN4d1JNR3U1d3Z3bEJPajU2eWFRTGpDdDNSc3VtWjNCZGFCOC1GT2MtWWtwV3FNZk9qV3VmTlFHYmo2MGpNWG10SUFUUTI3d2hfRkE3YUh4cDA0dkljY09GMHBydlNaUFB1R0hCcGFSTDhj?oc=5",
@@ -757,32 +807,6 @@
     "place": "",
     "flag": "🇱🇰"
    }
-  },
-  {
-   "id": "7fb76c129f",
-   "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "sri_lanka",
-   "date": "2026-12-05T18:58:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "5074b31a1b",
-   "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "sri_lanka",
-   "date": "2026-12-07T14:21:02+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
   },
   {
    "id": "1202b68b6d",
@@ -805,14 +829,34 @@
    ]
   },
   {
-   "id": "cb7981ab7f",
-   "title": "A love letter to arcades: How I helped make Arcade Dreams",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUNuWm9iUVpIaFplT21qQWl2dXJvVUVnUE1fLVhqUnEtX25PcFo1MTQyY3M5djJGWk8tXzh2bU9tZWYzeUc3bXhxdWt6dUlJVFlNUERjQXdZc0IzeDBCa21zRUtaY2J6SXlDX04xVFlnYzBkMlZJbGx0dlFiaTFLclRKLWVHY05Zc3VwQ1JRQXhaUDBsbk82SklNTmM2bllvYnc?oc=5",
+   "id": "e407bd18f7",
+   "title": "Yan Oya Reservoir spill gate openings increased",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHlSTVRqTElwSndESXRGYkdNTGNMTm91STNJWDk3YkRic3RMd2c5TWFrX1JnS1h4MDQ0U2ZkZ0g2Q3hYR0lQRGE4SldhMjhabUkyMGxSMWVDaFRpajBKcGlhYjdlR0FIQWJjS0dZVTI2cGQ3YUxFMlltcUJDSlVZTnFNWmV2bEYxOFFJcW5wSUJLSDUtYlF0cm1WSGhlaWRIVm5yZjN1WV8?oc=5",
    "summary": "",
    "image": "",
-   "source": "Ars Technica",
+   "source": "Daily Mirror",
    "region": "sri_lanka",
-   "date": "2026-12-07T14:37:31+00:00",
+   "date": "2026-12-07T15:58:01+00:00",
+   "coverage": 2,
+   "topic": "Society",
+   "location": {},
+   "more": [
+    {
+     "source": "Hiru News",
+     "title": "Moragahakanda Reservoir opens one spill gate as water levels near capacity",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQmZIa3gtdDJ5cVJheUdPNWZuQUh1YWswZS00blR0QlU0THl0NzhBdG9DTDZZdEFiYzVFcm5fN3VxVmRWVlFQN0ZTQnNlOHcyOUlpWjlsSVVlelZndkRDUWo4aWdTY2JoM3VzQnVOZDl3NG5Lb0pvdVFRdjBXcldzazVmSFFhUHFtSm1GQklsRFdGdnJDQWk4N3VESE1meXRYUjBHNzk5QnNoOWREWGJfNjBR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "1f62c0b39c",
+   "title": "2026 was the make-or-break year for foldable phones",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDE3dGI1bVFiejljMk0tQ3AteWJOZjY0TzRmNk8taVBZc2VqN3RURTFGTWZhdnc1alVMWnJvcER6eF9RbXp3eFhWa2ZBd21OWXRrZE1uYnFELVJ3cXVyZHdpUGRkaEhZcE0zb2dQbTcyTUJhWUYxRjUzazZEenhLb0FJR3QxLXoyckhqQzlLZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Verge",
+   "region": "sri_lanka",
+   "date": "2026-12-07T13:00:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -831,14 +875,14 @@
    "location": {}
   },
   {
-   "id": "d8eaf54422",
-   "title": "Villeneuve says 'thinking about' Florence Pugh as Bond villain",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGNoTmRMT2QxRzlCdFVaSFFpNEhtVHNRRGo3ZjdIT0hWczJmTV9RYWg2Ym9NYzEySlN5MlUxT09DYVZ6bHZsSUEzZ0IxbDdxR1ZhU2pLMGdGLWpiNEZybm9MQlRxeUpISFRDbGYxTkYwSVZYMXdpaWpfSUhjTVB3eXFkdG5tSHpFZEtOdjNMZ2RWT2tZSGhFUHVBcjVTUnZFbkE?oc=5",
+   "id": "9ca3b3843d",
+   "title": "Telangana issues Nipah virus alert in several districts",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTm9jN2RWcGVhaDlodFh2ZlBGeF8wLXBEY1FXeGhXSGd5d0NIczBqZzEtVHJyVzBMZEdvbDJmcGVBTVJPZklYOE5ramdwMGJkcHdhTmUySnAxT3EwQ1VWVVN1cXV1eGpmSGU2U0VHVFR2aGc3c3J2M19reFhuR19CbGxPUlBHLXRpZlIweVg3SkZZUmd2ZklMb1VCYjZYX1U?oc=5",
    "summary": "",
    "image": "",
    "source": "Inshorts",
    "region": "sri_lanka",
-   "date": "2026-12-07T11:20:27+00:00",
+   "date": "2026-12-07T12:38:40+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -861,21 +905,17 @@
    }
   },
   {
-   "id": "bb755d95d8",
-   "title": "Faiszer calls for greater women’s representation in Parliament",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXF4b1dUN1JsMEN3RU52TWNiZUt3czczanRjMEc0ck1XRkFhbVEyenVRUlcyZUFNVnNNZGdhQlhoZnJSUnJrUEFaU0ZoVzBPN0tERjNmQlVUTmJUMzBOVEpDWjNEakx5QTJUMWVkM0pGMENPdnRPdjlaUlp1SFVwR1JMeHVOeDZuZzN0N3BFbnhYdENUUDIwalhsQURlTU55aV9MZmpQMlRRSURvVVFONWVlMGIxTWc?oc=5",
+   "id": "6275b8f6a6",
+   "title": "Third Vidatha Mini Incubation Centre opens in Bandaragama",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbjNxQjA4dEFuTjBpS3RKY0k3VVE3TncwRFAySE91cFZlQ2FYTk5yeHpGWmk0VW92Vm9KR2tXMFJqd0tvVk5zNUg2bndWbjlTc0JGSW5rNEJTbk1zSEszTl9xb2d6WVpRemYtbUdhQURwRlNzY1JyajdwM0Zsa25iUGFpd3NMWE5NWDN5SGZreVl5NjNmQ0JFbDFqeDVGLWVBMk5sQ0Z1MmVheEE?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:47:13+00:00",
+   "date": "2026-12-07T19:49:38+00:00",
    "coverage": 1,
-   "topic": "Politics",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "c67fbba4ae",
@@ -925,16 +965,16 @@
    "location": {}
   },
   {
-   "id": "0111c78c85",
-   "title": "Stonehenge to hold weddings from 2027",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXlaQXk4ZGtOZGo0VE00X3d5WWxNb1NiREtWR1A0bkFaMlFvb1JJUFlBTHVvVGhDcDk2Q21JaTdFRExDa1ZlNV9RUVBWOURxSjBaMzYzVkhNSnBXLUpSbUNRcVcyNkVBZXJ3OTNEdnVfXzNhUHBGQi1iaDE3amp2ZlNtODROZkp2cU9UbUE5MzQxcU1JWHFwT291TQ?oc=5",
+   "id": "1e145445fd",
+   "title": "Deduru Oya nears flood level as reservoir releases 19,400 cusecs",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUJ0aDhsSE4xbUw1RzhxR1JhcVNtSDhobHh4TEJVS2FRUnNqRlpZQTI5WTJtamNjR2tfeWxzSFBEWVF1OUlRSjZobWY1YkhJQ1VFako4UDFYekRmTldGZ2xvOUlTVmNhTXlIYjhBQVBlRlRnS01Ic24wTzQ4a1FXSVFGc2JTd2RtU3JkaGx3WEV4ajQ4T2s0WmRKOVl1QTROY3dLN1A0cy16cTN2Tm4tWWZsR1lCMEtJQXY4Q09zQQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily Mirror",
    "region": "sri_lanka",
    "date": "2026-12-07T15:58:01+00:00",
-   "coverage": 2,
-   "topic": "Society",
+   "coverage": 1,
+   "topic": "Weather",
    "location": {}
   },
   {
@@ -953,6 +993,19 @@
     "place": "Polonnaruwa",
     "flag": "🇱🇰"
    }
+  },
+  {
+   "id": "d8eaf54422",
+   "title": "Villeneuve says 'thinking about' Florence Pugh as Bond villain",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGNoTmRMT2QxRzlCdFVaSFFpNEhtVHNRRGo3ZjdIT0hWczJmTV9RYWg2Ym9NYzEySlN5MlUxT09DYVZ6bHZsSUEzZ0IxbDdxR1ZhU2pLMGdGLWpiNEZybm9MQlRxeUpISFRDbGYxTkYwSVZYMXdpaWpfSUhjTVB3eXFkdG5tSHpFZEtOdjNMZ2RWT2tZSGhFUHVBcjVTUnZFbkE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Inshorts",
+   "region": "sri_lanka",
+   "date": "2026-12-07T11:20:27+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "8f6062147f",
@@ -1008,25 +1061,21 @@
    ]
   },
   {
-   "id": "f600b5a33e",
-   "title": "28th Presidential Export Awards today",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3FkV0JrS0M4ekQ2b3VmdF8zam9mMmZGU0dfVzNEWVNNbmdPaFViMDJVRUZ6ZGhTMVFnY3I4Q2xqWlMzYndwRk43MzhlY0RVb1ZuTkFDX283amNzMkFacVg2T0lGclV4OU1IWC0zdUJSa3EzSFBYalBSWjBtNVp2ekw3NU53T3RHaDNlT1NxQ1A?oc=5",
+   "id": "0dcaae4c3d",
+   "title": "Report on restoration work to be presented to Parliament soon",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalI2N1lXR1VUblZuazhCMENkcVlNX1dzOUFpTEVzNi1XTlNIT01CNHlLQWNybmVQZGJ3RnVxNzlHSnlGWDhTSnJEQzhTeW8xUlBMV2tseGZZSXU3Ylp5bzFvajNWWV94Ykt1MnQtdTQ1Wld0Z3RYYzg3NDZySENja1BsaFRnRzhYbVJyNHd1RzFYYnRuVFFZWXdrSmFzUDdHMmFacFMtM0R2SE1qUXFtc2lIN0liVGc?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:46:58+00:00",
-   "coverage": 2,
-   "promo": true,
+   "date": "2026-12-07T19:49:22+00:00",
+   "coverage": 1,
    "topic": "Politics",
-   "location": {},
-   "more": [
-    {
-     "source": "Hiru News",
-     "title": "Presidential Export Awards tomorrow",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeldTWTg1WEU5UTlBdUEtLUtuWG1OT3Vvb0ZzV2FVaTh6QWlwVlp4LTBwSlpwRkk1cTBOM2UxRGtpS1M2UU1mbVlvVzdVNVM3VXYzdVktMjhCVndJMTJCSTJ2NnBKT2hxbEJLbnVBU2NHMnRXRl9iWHRySzl6RXA5Q3VGVmxOdw?oc=5"
-    }
-   ]
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
   },
   {
    "id": "a639adeb9c",
@@ -1080,26 +1129,6 @@
    }
   },
   {
-   "id": "99b9c6da0b",
-   "title": "Yan Oya Reservoir spill gate openings increased",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTW93Wl9uU3hfZjJITjRCYlNydW45V1ZlVXhSNkZHd3NmaVV6OVYwSEM1Q2NMcXE5TTczWTNSV1pBNjRVenYzd0w2LXBRcVRUaklHMEVJeTBjS1NJOUtyTkhVQXNEYl8tLVNMNjY2NTlxODExRlloOEFpZkJ0Qm5aZ21SOXJHYjZqWHBaSTlwVHRMUGUzbVBncEo0b1JFbkhY?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Mirror",
-   "region": "sri_lanka",
-   "date": "2026-12-07T14:29:00+00:00",
-   "coverage": 2,
-   "topic": "Society",
-   "location": {},
-   "more": [
-    {
-     "source": "Hiru News",
-     "title": "Moragahakanda Reservoir opens one spill gate as water levels near capacity",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0ZZa1R2dS1uYXo1MFJmWmFULV9WUkNqNjcxTlhmRm8xclVqVDFvbWtnRDNmRWRoYktZUXFpTHZJcWFjS1ZwaWZ3Z21pVjFENlN0QjZlblpFanhzUG5oMGVOQnlYdG04NWR2RXBBY2xZSUVCVzZWR2k1cGhDVEo4TjEzRHdMMEZJVGZOUkJNdXhPSWJjOUg1TF84dm14MXlmVE5EUml0NXREYzZnU2c?oc=5"
-    }
-   ]
-  },
-  {
    "id": "bfac476b89",
    "title": "Archchuna seat caught in legal crossfire",
    "link": "http://island.lk/archchuna-seat-caught-in-legal-crossfire/",
@@ -1144,17 +1173,29 @@
    "location": {}
   },
   {
-   "id": "9ac7ac05e2",
-   "title": "Royal creates Chess history as two teens enter Elite 2250+ Club",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFpiUV83YkowRFh0U0pRYlJJUmFhQkM3VmgtRURab18xZ2lzemRWaFhZMHJIU1VHWEtlX1NHR0p4MTBmZFA4RVB2c0NrUjFvU3lXTkZlYllQUWlRNENSZmJRTVdpREE1LVkxZGtqV3hPR2tzd3JQR3haaHpmVnFFbnpSRzd5Tjg1UGt6Q3dnVmVKd19GNnlJek0xN0U1RHhETGo0em9TWE5CczBvSTY0?oc=5",
+   "id": "cc596abeb5",
+   "title": "SLC election likely within three months",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYjdLMnlrYnpVdXU0d2ZreHlPd2JHSlhGdXc5NGpGTDAwTk1vSWdEWUN3OV9tbEs0NVY3SkNqS3pCRS1FdzlCQjhYLUJwOUU3SFdYSDdzYWNwQ2VYZzVJdW55SDJ6b01ZemNGLWpLQ001M3JXc1Y3OUQ1ZWQ0LVQ5M0lhcUM2c1A5bGhhVjBFVno?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:46:42+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
+   "date": "2026-12-07T19:49:10+00:00",
+   "coverage": 2,
+   "promo": true,
+   "topic": "Politics",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   },
+   "more": [
+    {
+     "source": "Newsfirst",
+     "title": "Sri Lanka Cricket Elections Expected Within Three Months Under New Cricket Reforms",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzJLd25xOUhRanc5UkVQUjFWVS0zMnZDWkVUNWdhNWI1RXZVMEdzRkF0ZGJGQXd4UTNNY0hrSlQzNVQ3SUo1SXBVb0xPY3VPTlN1amxYLS1qeFlOcjQyNEpZTzNCVDJya2Flb0t6dUk1QlI1aVIxZlFyVEh5ZFYyQ0NORHVSczR6UFU3Q3NKSjBGcmtERTNWV1dmcE1XS3ZxNndaR3BwX05NQzR2N3REQmE3QUk0N3ctNXc?oc=5"
+    }
+   ]
   },
   {
    "id": "ace3bce620",
@@ -1207,24 +1248,6 @@
    "location": {}
   },
   {
-   "id": "2452899177",
-   "title": "Sri Lanka Cricket Elections Expected Within Three Months Under New Cricket Reforms",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzJLd25xOUhRanc5UkVQUjFWVS0zMnZDWkVUNWdhNWI1RXZVMEdzRkF0ZGJGQXd4UTNNY0hrSlQzNVQ3SUo1SXBVb0xPY3VPTlN1amxYLS1qeFlOcjQyNEpZTzNCVDJya2Flb0t6dUk1QlI1aVIxZlFyVEh5ZFYyQ0NORHVSczR6UFU3Q3NKSjBGcmtERTNWV1dmcE1XS3ZxNndaR3BwX05NQzR2N3REQmE3QUk0N3ctNXc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Newsfirst",
-   "region": "sri_lanka",
-   "date": "2026-12-07T10:15:00+00:00",
-   "coverage": 1,
-   "promo": true,
-   "topic": "Sports",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
-  },
-  {
    "id": "22e45ab428",
    "title": "“Bourse declines amid subdued holiday season trading”",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzN1Q0dHQUZQYk51SEoxMGloS1Z0Wk56RjRsUHJJWHNNMEE3SU1DSHVnc0RqYXlMRF94Xzc2Q2hpX2FVQm5Rc2l2ZFQxYldqOEZoOHI4ZHlDRFZSWVg3YWFwMUZVUWhlVmRDWmVTWllXbW54RkhOUWhzak1VZEdJblFQN3d5TVZ4WWYwSC1iRktUdkE?oc=5",
@@ -1238,25 +1261,21 @@
    "location": {}
   },
   {
-   "id": "087ae39824",
-   "title": "GMOA on 24-hour token strike today",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjczYkRLRVFQRmRhSlItdl9HcHVMWExtd085OFlXWVAtc0F5WTFGSU80aFdXM1U3cjh2TWpyYm9uNzJWZ3VvNjU4SERWb2FPekVreVM4QUpCZWZYOTlrWjBzQ0JhM2xFOGZWNk9vR21rTTVPVEZKOGZkd1FhSTJtY0EtdlRuVGN3MUxQQU5raTkwMEE?oc=5",
+   "id": "eb59e95e3a",
+   "title": "IMF praises Sri Lanka’s Aswesuma Safety Net amid economic shocks",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkgxVG96eWJ5SmJObnpnVFM1NnZSREdpQUxpampLUFB5bG0wVlF2X0lUWERMZkV6cDFoVWs3NklDcWc5VkNmLVlfVllkYnlueFRZMkFyX2MwWDhITzlKTUluMFZsejRxaktrazlqU2lQOC1LRE8zNFZGODg3WnV5VnNySnlZTUo1QVgtTkM1cW85RXZsVENuSnZMaHpJeURieV9Fb0VVZ2pSR3RVY09xemtYTQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:46:13+00:00",
-   "coverage": 3,
-   "breaking": true,
-   "topic": "Society",
-   "location": {},
-   "more": [
-    {
-     "source": "Ada Derana",
-     "title": "GMOA to launch 24-hour strike tomorrow in three provinces",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04UUlieDJUMnFNNGlwQ3c5c0dZMGFWLXY1elVMMnBsektfbFB5WmN5c2xFN0NIQXdyOTFZVUJLWjBsUEQ0ZnA4?oc=5"
-    }
-   ]
+   "date": "2026-12-07T19:48:59+00:00",
+   "coverage": 1,
+   "topic": "Economy",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
   },
   {
    "id": "e538d24616",
@@ -1291,6 +1310,39 @@
     "place": "",
     "flag": "🇱🇰"
    }
+  },
+  {
+   "id": "abcc82bc3c",
+   "title": "'The Odyssey' tops 2027 Golden Globes nominations list with 9 nods",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zcks4aEIzNjA5eDFvMVBvazVyRjBDMUl0eXRmMUNJZVI5cDF5QlFTOFJFQXB2bXFwSDVDcEpUUEx0MVZ4cmZv?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ada Derana",
+   "region": "sri_lanka",
+   "date": "2026-12-07T16:15:06+00:00",
+   "coverage": 2,
+   "topic": "Society",
+   "location": {},
+   "more": [
+    {
+     "source": "AP News",
+     "title": "‘The Odyssey’ dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "b947c3244a",
+   "title": "Stonehenge to hold weddings from 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjNNYXN3dTctZy03SHpIc2tzWFRNbGdzc3Q2ZTBmNVZrMU9LdEtiTjIyQkRVM3NId1pNYkItX2RneDJiMWx2YUpCUHRCb3Zpc3dpX3J1TWdROGJDLWIxdWRxOEZDazVTWU4yekkyYWZEM2F0WkcwY2tvWmJ0cV9ndTNCMlBVYTZWbGpsaXU5eHhCUVk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily Mirror",
+   "region": "sri_lanka",
+   "date": "2026-12-07T14:23:00+00:00",
+   "coverage": 2,
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "22659c47f5",
@@ -1334,30 +1386,21 @@
    ]
   },
   {
-   "id": "2d37e79b7e",
-   "title": "African telecom leaders call for secure, resilient IP networks to support AI growth",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1JPeWNYMlRUbTZTbWV0OE5YS0k4QTVhLVhaZHdmNzlEUGhFMmJUeEJWV0hNNjRKQTRTZmFnbFpXNWVRc3BMZ3J1NHg5ZVN0dldjNmNUZmRhbzh4aEo0NFRpQVljem9wNmpvVlE3WmRMNTNFTTVJamJ5NXJKaVgwRGJxWjJGa2JJOTZHeUZpajJzSFBjSGRRWVRLWGlFa0pnNExWTFBlbHUtX1ZKejZKZHc4dGs5b1VKdjlPYQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Hiru News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T12:48:32+00:00",
-   "coverage": 1,
-   "topic": "Tech",
-   "location": {}
-  },
-  {
-   "id": "3cf1e37cfd",
-   "title": "Uditha, Akinu post 137-run opening stand for Richmond",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmZPd0xBR2V5R19CeWxoZWxSN1FSSmdvMGMwUWlFQWVhZk5jalRRVTgwcnpadE9hcmltZHc1UW1JWkNXZjQwMzY1Q3RpY1ZwdjJkMjc3d1B3MFgyTkZEbTVjWkp0SXVpQ3M5Q2xVLXJWQnV5V1JMRS1NVUJaOE5PZkJuTjZvYmxBVHBwNVhyM1EzalUzQ1dMNUFzemFzQjQ3YXc?oc=5",
+   "id": "62b50867b7",
+   "title": "Colts CC stars Title defence with innings win over Nugegoda SC",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS21KcFc1OXZ3cDVVeHpKb0tFZlpMYktkak5VajFlYmZCZVdwd2tocmRmR3lkWmFZbmw1ZTh2NnJvTUd3TlktV280TlRxdVh3dkJJdWU4SnlWSXhjOTZwSFBVcm5yTWJOOHd4Wm50dHlCcVVlUFQ2RUN3ZHUwSW9YbUkyODZiU1ZCeE0yU0Iwb2tGcExwRlQxWlA4VXlEeDJYd0JGdHJ4MnY0WTRXcmZV?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:45:23+00:00",
+   "date": "2026-12-07T19:48:18+00:00",
    "coverage": 1,
    "topic": "Society",
-   "location": {}
+   "location": {
+    "country": "Sri Lanka",
+    "place": "Nugegoda",
+    "flag": "🇱🇰"
+   }
   },
   {
    "id": "244aac0c52",
@@ -1433,34 +1476,21 @@
    }
   },
   {
-   "id": "0e2680a5b8",
-   "title": "Search for MH370 plane resumes as families cling to hope",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVFMdGlEOUQyMER6YXd0YWgxX3ZwcmdGRFlkY0owVS1wTE51bF9zZVg5V3RIc3ZmMkFuZE5jWEtHUnBHYmR3d1lQbjdzdEhOVFVMZzJWb1NUS3BzQVppdE0zM1dYLVpZTThCMld0d1dwaVZVcVpYRS1Qc01lWnRMZXp0ZktNRGhZWlpMVXR4U2xTSkhmRGJwMjFKVWhaSEpERmlyWURn?oc=5",
+   "id": "4cc181a66b",
+   "title": "Opposition MP calls for recovering two years’ pay from Archchuna Ramanathan",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLW0xNVIzRVFCVUk5bFlDcGRQQmVOdFBYcU9Ib2FJUU5JS2tYVDBPYmxsT21CREZFWlJjOWxKd0d1blNvTnBLd0t3TmdSZTFEVHlJN215VE16QVZiSXlsXzE3MDhkX2JNLUt4UDFDRlc0MGpib2tIMzhNRU1OYkplcm1rSzZHUXR0MmFDNlBPeFNUajlJa2E5VFFlODBPYWVrX0hRTW9mOFJVLW1WaXNKYmhVNVVLTzU3T3l0cXpyWU1xcDZpNE9MaA?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:44:50+00:00",
-   "coverage": 4,
-   "topic": "Society",
-   "location": {},
-   "more": [
-    {
-     "source": "BBC World",
-     "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-     "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "AP News",
-     "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2Rma1FOZHJSVm5iejFoaGZPc2Y0Y3FrXzFPWmtMak1tdkF6ek1TZDdxNm5leHZ6VDk1c1RVa0tNS2QxV2tZSms2Tmk5SXlKXzlic0phcjFENXR1V29YWHRNTG9nQVNBYkJEU1kzSFpXd3BVNl9QbU5vU3VKa3BWMzIzaTVvNDRwN0MzNlUtV2RtRG1xWFlqcXc2QQ?oc=5"
-    },
-    {
-     "source": "Daily Mirror",
-     "title": "Search for missing MH370 plane resumes, families say, as they ’remain hopeful’",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1hoX0l2d0FHMFJuaHdpdUpRWXdsYTNTUkhkRF9Nejd6WVVUMEo1VUN6VFpxcFVyZmJsMElhQTQzY29BQVNNdDdNbDI1UDVpT3VuQTh1SVBpMVF6X2g4YkVPNmNrMmwtNUllZHhORjZCSzVzWEJWR3F3SDl3eV9sWHJhTldabDJMTzZDYnEzYUd3X2FFdmVUNWp0ejZoYzR3eVZBM2R6WUlXTGw0QnpCTFJ3dl9UVlVhWHNqQTUtNlVyN2dP?oc=5"
-    }
-   ]
+   "date": "2026-12-07T19:48:10+00:00",
+   "coverage": 1,
+   "topic": "Politics",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
   },
   {
    "id": "edede411b1",
@@ -1500,34 +1530,24 @@
    }
   },
   {
-   "id": "10ac1e106e",
-   "title": "12 million new curriculum modules distributed ahead of 2027 school year – Education Ministry",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KcTAyQm5LbEVrVWFUbnlnaXdvWU1EZk9YeDNlSTJ6Q3NaeDhqYndfZWY3elJ1NmlzdzJESThzNU5hZlJCOTBN?oc=5",
+   "id": "3574b1218b",
+   "title": "Red landslide warnings issued for three districts amid heavy rainfall",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45TEFzRE5RcTE0ODBMT1pyamROTlEzWXpTQ3o1SDVaV25lbm5wcHk5SGN4TzFvck1NZkYycml1OWpMQmpnNmI0?oc=5",
    "summary": "",
    "image": "",
    "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T15:14:15+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "6911ec6dda",
-   "title": "Ambuluwawa Green Mountain Climb on December 12",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFFybG82MWl0WENlTTB2TlpabUxCVjI5cUpoeW1scWhEaW9raXJMZm42UzhwT3FHckFLd3FSUW1QejJQNWJuYUNwM2pMVzVqOUJ5VHZneW05OUtqcS1PMHo1cVhzS3dGbndOZnhONFpvdFNBZW5PNWs2eGxVaVF4Z2RTX3NrblRPcVNyb1FyNGwzbzRWNEM4R1NjS09HZVo0SGFJb0JaQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Mirror",
-   "region": "sri_lanka",
-   "date": "2026-12-07T14:01:33+00:00",
+   "date": "2026-12-07T15:15:02+00:00",
    "coverage": 2,
-   "topic": "Society",
-   "location": {}
+   "topic": "Weather",
+   "location": {},
+   "more": [
+    {
+     "source": "Hiru News",
+     "title": "Landslide warnings issued for 43 areas across six districts",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWm5iYkNPbDI4M0N5dy0wRHFVdG9pS2t0VFVTd2JTYkpPS0wzRlpUbncyNEFnZEROQ1FLMnZpczZGQm5OVlNuc2VqLWVFWmdoNWNGZWtNcDhUR2ZNbWY3SlF2bDJ5MFRKN2NNSWR6bmZqQU8wVzFuSXNrZVAyWmxMRm4zRWJiSHBPOTdDZHcxYXAydXR3Q0FxYV9vdm5hUQ?oc=5"
+    }
+   ]
   },
   {
    "id": "6a7e6a9b9d",
@@ -1571,27 +1591,27 @@
    }
   },
   {
-   "id": "c32583b2e8",
-   "title": "Two Kelani Valley train services withdrawn until further notice",
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMFBoS2J4aFI4ZDVFOWVKdWFoMzlSR0R1X2lpaTUwRmdaVWo5U2xoSlR5ZXl3R3ZsWEQ4TWpXQkFBTnhFQzFmNnBXMURtalo0dHFIRnFkLWpGOExTRXZMMlNKOEN3WGhhNnBxcUhISHF1c0hiQzJUUFQ0Z2JUV3E2ekpmXzlHWExTX2tOSV9DWDhGSXBVVm1CLXJGUThQR3ZockI5RkVha21lVDUzN056SWtadnh6akFpRU9rYnd2dXJQUEc1d0hudncyTGxZd29rYS0xeEF6cTE2QVhDRXhJblotRUk5c2VZay1pTEFQa2tIUXFwWEdsaENNQldzYmNmMnU2WjlWMElUTkRYb20teXRvZ2dRX1FxWjJJS1dWTHoxY1l1bUhaamt4R191b0ZDQ2lUTGxkdlAyMm55a1FQOEdkdTR0VC11Ni1BYlAtWjVOZWc?oc=5",
+   "id": "2d37e79b7e",
+   "title": "African telecom leaders call for secure, resilient IP networks to support AI growth",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1JPeWNYMlRUbTZTbWV0OE5YS0k4QTVhLVhaZHdmNzlEUGhFMmJUeEJWV0hNNjRKQTRTZmFnbFpXNWVRc3BMZ3J1NHg5ZVN0dldjNmNUZmRhbzh4aEo0NFRpQVljem9wNmpvVlE3WmRMNTNFTTVJamJ5NXJKaVgwRGJxWjJGa2JJOTZHeUZpajJzSFBjSGRRWVRLWGlFa0pnNExWTFBlbHUtX1ZKejZKZHc4dGs5b1VKdjlPYQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Hiru News",
    "region": "sri_lanka",
-   "date": "2026-12-07T12:44:03+00:00",
-   "coverage": 2,
-   "topic": "Society",
+   "date": "2026-12-07T12:48:32+00:00",
+   "coverage": 1,
+   "topic": "Tech",
    "location": {}
   },
   {
-   "id": "eb4eda764a",
-   "title": "From wilderness to votes – the rise and rise of the Janatha Vimukthi Peramuna",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVIzblZDbmZPcHJHRDlEc21Ma0NsT3ExQ0I2U3JodlFocHA4MHdmdTVwSzNIWnhBUS1rYi1aS3RVMjk0d0FGNWlfTGV2TUFlTU5TUWFsUDl3cGhXT0ZSdDdBTW5RZVAxOXRBUzdVZm9WVW9ndXdnSW5xX08xRXNHVklyYjhpOGtsMTQycjZ6UTBtSGJZa0ltOFVYTld5b3FWVlkxUGtSQnJIdFdQMEZXT2QxcW1MRWJlQ3ptWlZ0Ui1mUUE?oc=5",
+   "id": "202e694edb",
+   "title": "HNB Life’s Fitch rating upgraded to A+(lka)",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmF4UFh4bEJtcWpYbUhDTDE5RzkySkc5NnljTnhKTF9jb1dtbG4xR0ZodlhJOXV0cTNqRV9Vb2FKWUpKUlJDaEMtSlp6anl5NnlCREYwajVLVzF3cUVhWDNDcEJfaklQb1FIcnFNUHpNUTNDSG9ZMTlHSjVreFpGemZPNWRyV1hBakdySW1yay1LeW8?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:40:51+00:00",
+   "date": "2026-12-07T19:47:44+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -1628,14 +1648,14 @@
    }
   },
   {
-   "id": "0dff07ed67",
-   "title": "O/L Examination paper structure remains unchanged",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1NoajBaSTctNTQzaG43VWtvR2E1UXhpb2g4QzNVY0VSaGV4d0pqQ3RGdU56WGVFZzFzTWFsWHNZRXVvVDZfSVdqY3o3eTZtT0tsV0pxRjdJZGxZX3RlWjkycWZfbUFTS0dTeFpEMzZSaHY5RmVIaHV2UTMtOXY4eEJ0RW11S0RFaC05QldQMW4zcWlGWEhQYUdGMG8?oc=5",
+   "id": "10ac1e106e",
+   "title": "12 million new curriculum modules distributed ahead of 2027 school year – Education Ministry",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KcTAyQm5LbEVrVWFUbnlnaXdvWU1EZk9YeDNlSTJ6Q3NaeDhqYndfZWY3elJ1NmlzdzJESThzNU5hZlJCOTBN?oc=5",
    "summary": "",
    "image": "",
-   "source": "Daily Mirror",
+   "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T13:30:00+00:00",
+   "date": "2026-12-07T15:14:15+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
@@ -1658,19 +1678,6 @@
    "location": {}
   },
   {
-   "id": "4b3f642e6c",
-   "title": "Air Quality Drops Again Across Several Regions",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVNzVGlmTWs2YzZXWFJCVnFySUpZZzk2eW5SU2prZHBUNENZWldXY0Zsa3doWnJZS0hfZ3VxSGhFWmpFZFBmYzd4Y2VvamFCZFdxOUN6ZEwwUm9ZaU1YblZ6aHY1R2NrY0RwNlFNd0JoTWxEQ1BEbF9KSkkza2Q1dG5VUmFZbE5GWFlfa2FnQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Newsfirst",
-   "region": "sri_lanka",
-   "date": "2026-12-07T06:17:57+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
    "id": "a7721fad9a",
    "title": "Court to consider Varuna Deeptha Rajapaksas's pre-arrest bail plea on December 16",
    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNTF9YQ0E2QzhkcWJTejhVR0xhT0t0YldVSGNTdXdaRnZ1cnJDQXp4WkZ2eXJzUk04Ul80Wnc0c0Y2Z1BkT1ZBa3ltQkhPSzhvbndNTmZOZUpqWEEyTEtUS3NZMW9xV1N6TGs3LVMyUjN0V2hqdEZfeUh4T0F6cFlsNTRaalRacGVUQXh1OXh1TVRpNmhzOWJjT1NmNTdpam81TUdhSC14WjVnY09tUTFuWUZJdDFKN0RJSVVrc1pKSnVya2lOLWF6RTh0b3FCTTh0NEZVR1k3TF94QmY1UGJ4UTloaHp6WE5YaTVJSWlyZlFNUU84cjVRaWRPQmMwNDBmNEpFN1NyR19RZHBaUzgxZlhZX3lfUFlrSEJqRVc2MkVONmxPeDVkRzQyLXJlQWR1X1REOENwVHMtODA3VnRyZ0dCbHp1akxaTWotRXVyRmJIV2M?oc=5",
@@ -1688,14 +1695,14 @@
    }
   },
   {
-   "id": "5e24f54d9e",
-   "title": "HOW MUCH ADVICE IS EVER ENOUGH?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEFyM2oyd3pJa1lmcnZyWGJXdDhUQVQzYl9GMXRLTWZrSm41N0tWOVR2NXNKbFZsdERCNk10SVNuYVFwN09tMmJoRUVGLW0yMmxleWFYZ2lyY2Jmcmw3WHFTaE1wRnI5X2xFNFlyQ3NfRjZSb2hOR0picnd4bkw5SkFiVEtUX1BuM0YzZ25ORTg?oc=5",
+   "id": "6043315a73",
+   "title": "Chamodi to lead SL at Women’s U-19 Asia Cup",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFJIY3ZzSEpBZGc0NUdubkF1V21CN2FURHBiYlp3NWxuOG9KRnNlZmxxN09xMnNucFQyVzBqR2VxV3Utc1dMYW9iUmxhWjk3djV1YkVoSUtnVnp2N3hYb0V2bzZsdlN0RzBwNEVvM1h2MHJ1NnZZZG5UZUVQUW5TVy1tREl2emJvd1lrWW9ITDFXSHNk?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:39:08+00:00",
+   "date": "2026-12-07T19:47:31+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -1718,21 +1725,17 @@
    }
   },
   {
-   "id": "34c78c207b",
-   "title": "New O/L Exam centre established in Manampitiya for students unable to reach Polonnaruwa",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12aXN2a3pFRFUwSVhoZTBaaFotSTVNNXZJakpnOVowSjRnWW9jdTFyTVQ0aHZjS1otck5BOEFUVVFfQzJ4ZmNF?oc=5",
+   "id": "6911ec6dda",
+   "title": "Ambuluwawa Green Mountain Climb on December 12",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFFybG82MWl0WENlTTB2TlpabUxCVjI5cUpoeW1scWhEaW9raXJMZm42UzhwT3FHckFLd3FSUW1QejJQNWJuYUNwM2pMVzVqOUJ5VHZneW05OUtqcS1PMHo1cVhzS3dGbndOZnhONFpvdFNBZW5PNWs2eGxVaVF4Z2RTX3NrblRPcVNyb1FyNGwzbzRWNEM4R1NjS09HZVo0SGFJb0JaQQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Ada Derana",
+   "source": "Daily Mirror",
    "region": "sri_lanka",
-   "date": "2026-12-07T14:18:29+00:00",
-   "coverage": 1,
+   "date": "2026-12-07T14:01:33+00:00",
+   "coverage": 2,
    "topic": "Society",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "Polonnaruwa",
-    "flag": "🇱🇰"
-   }
+   "location": {}
   },
   {
    "id": "2f11102f42",
@@ -1765,16 +1768,29 @@
    }
   },
   {
-   "id": "bd220db462",
-   "title": "Can Sri Lanka’s Education Reforms Close the Digital Skills Gap?",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDZpYmhLUjBKajBLaFQ1WHRQQy1nVkRSMWVmbkZkbmhZYWpHcjhiUnpkRzBhZ0l1bzVYSVYzUmg4WUhIWFp3Q01leVNsRUlJc3JlMFFCQmNGR3lhX284blV1c053cWx5TWFTNzNGdFlRc0Jwdm9Vbjdsb1FMS19lbUx0bW5KNzAyUkphcVR2Nnk3cXE4cklCdnh5T21CUklKV0pYZGNIbXpBbFVEYWxtVnAxRFl1Z0VmRnc?oc=5",
+   "id": "c32583b2e8",
+   "title": "Two Kelani Valley train services withdrawn until further notice",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMFBoS2J4aFI4ZDVFOWVKdWFoMzlSR0R1X2lpaTUwRmdaVWo5U2xoSlR5ZXl3R3ZsWEQ4TWpXQkFBTnhFQzFmNnBXMURtalo0dHFIRnFkLWpGOExTRXZMMlNKOEN3WGhhNnBxcUhISHF1c0hiQzJUUFQ0Z2JUV3E2ekpmXzlHWExTX2tOSV9DWDhGSXBVVm1CLXJGUThQR3ZockI5RkVha21lVDUzN056SWtadnh6akFpRU9rYnd2dXJQUEc1d0hudncyTGxZd29rYS0xeEF6cTE2QVhDRXhJblotRUk5c2VZay1pTEFQa2tIUXFwWEdsaENNQldzYmNmMnU2WjlWMElUTkRYb20teXRvZ2dRX1FxWjJJS1dWTHoxY1l1bUhaamt4R191b0ZDQ2lUTGxkdlAyMm55a1FQOEdkdTR0VC11Ni1BYlAtWjVOZWc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Hiru News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T12:44:03+00:00",
+   "coverage": 2,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "bb755d95d8",
+   "title": "Faiszer calls for greater women’s representation in Parliament",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXF4b1dUN1JsMEN3RU52TWNiZUt3czczanRjMEc0ck1XRkFhbVEyenVRUlcyZUFNVnNNZGdhQlhoZnJSUnJrUEFaU0ZoVzBPN0tERjNmQlVUTmJUMzBOVEpDWjNEakx5QTJUMWVkM0pGMENPdnRPdjlaUlp1SFVwR1JMeHVOeDZuZzN0N3BFbnhYdENUUDIwalhsQURlTU55aV9MZmpQMlRRSURvVVFONWVlMGIxTWc?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:38:33+00:00",
+   "date": "2026-12-07T19:47:13+00:00",
    "coverage": 1,
-   "topic": "Tech",
+   "topic": "Politics",
    "location": {
     "country": "Sri Lanka",
     "place": "",
@@ -1799,19 +1815,19 @@
    }
   },
   {
-   "id": "f741864c99",
-   "title": "Tree falls on Walapane home, injuring three members of family as O/L candidate escapes unharmed",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBX0Z2cXhBWHh1eHh2Z1NYN0hITXB5WkhmYVhyRzAtSEZPbVVndS1WWjgtSFdoRUlvQWFSd0ZIaDJLM2hIRUJ3?oc=5",
+   "id": "34c78c207b",
+   "title": "New O/L Exam centre established in Manampitiya for students unable to reach Polonnaruwa",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12aXN2a3pFRFUwSVhoZTBaaFotSTVNNXZJakpnOVowSjRnWW9jdTFyTVQ0aHZjS1otck5BOEFUVVFfQzJ4ZmNF?oc=5",
    "summary": "",
    "image": "",
    "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T14:11:52+00:00",
+   "date": "2026-12-07T14:18:29+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
     "country": "Sri Lanka",
-    "place": "",
+    "place": "Polonnaruwa",
     "flag": "🇱🇰"
    }
   },
@@ -1829,17 +1845,25 @@
    "location": {}
   },
   {
-   "id": "b0c188f542",
-   "title": "Crouching Modernist, Hidden Chapel",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3ZrMzh5RXR3bnk2TGtoVHdocWt1Umd3dF9NVWdub0ZxNmdrOE9wdzE2VE4tZ0RmS2I4c3VuekJNQTd2MjlqVGUzNzd0SU9LVDgwWmNzT3BkYWN1UGZXb3RCaU5qQTlfMjhXUV9ELVpEMlVWQnR0d3luMjh3ZEtXS1FIMUhrVW5QN2xz?oc=5",
+   "id": "f600b5a33e",
+   "title": "28th Presidential Export Awards today",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3FkV0JrS0M4ekQ2b3VmdF8zam9mMmZGU0dfVzNEWVNNbmdPaFViMDJVRUZ6ZGhTMVFnY3I4Q2xqWlMzYndwRk43MzhlY0RVb1ZuTkFDX283amNzMkFacVg2T0lGclV4OU1IWC0zdUJSa3EzSFBYalBSWjBtNVp2ekw3NU53T3RHaDNlT1NxQ1A?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:38:21+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
+   "date": "2026-12-07T19:46:58+00:00",
+   "coverage": 2,
+   "promo": true,
+   "topic": "Politics",
+   "location": {},
+   "more": [
+    {
+     "source": "Hiru News",
+     "title": "Presidential Export Awards tomorrow",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeldTWTg1WEU5UTlBdUEtLUtuWG1OT3Vvb0ZzV2FVaTh6QWlwVlp4LTBwSlpwRkk1cTBOM2UxRGtpS1M2UU1mbVlvVzdVNVM3VXYzdVktMjhCVndJMTJCSTJ2NnBKT2hxbEJLbnVBU2NHMnRXRl9iWHRySzl6RXA5Q3VGVmxOdw?oc=5"
+    }
+   ]
   },
   {
    "id": "d9fabd4f18",
@@ -1875,17 +1899,21 @@
    }
   },
   {
-   "id": "6455faf97f",
-   "title": "Jeff Bezos consortium wins approval to buy Liverpool stake",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBck41QWVkYVNOMzNwNjFwWV9KRUdPNERLelpQSTBHMWRLTG1vaFRJV1BNZFBzdW5qTmFRZWhzNWwyRUxMRWNZ?oc=5",
+   "id": "f741864c99",
+   "title": "Tree falls on Walapane home, injuring three members of family as O/L candidate escapes unharmed",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBX0Z2cXhBWHh1eHh2Z1NYN0hITXB5WkhmYVhyRzAtSEZPbVVndS1WWjgtSFdoRUlvQWFSd0ZIaDJLM2hIRUJ3?oc=5",
    "summary": "",
    "image": "",
    "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T14:09:56+00:00",
+   "date": "2026-12-07T14:11:52+00:00",
    "coverage": 1,
    "topic": "Society",
-   "location": {}
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
   },
   {
    "id": "865d7de47e",
@@ -1901,45 +1929,17 @@
    "location": {}
   },
   {
-   "id": "d61b6ff618",
-   "title": "Pullman Colombo Downtown marks first Christmas with tree lighting ceremony",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXNneER1QlRZMFlqY1dBMnlyTlVuSG1PQTR5UzZRcEZSV3lOVm85UHpNUGlrRnZJY2lxcmx5RUhqZEdoSl9xU19zb1MwdGZZTTVVbEtfcnVFQ3FyWENuYTFjWE82Z2g5MTFBc0dMTHZWU0FvOWp3NjRtS29XRmo0b0xFRjJjc0FUVG5GSDNsQUtBNUxXU2NpVl9ZeEw5NG1rbDNFNXFSQ1dCMHZFU1J3X0R3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Hiru News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T12:10:51+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "Colombo",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "55c9e5042c",
-   "title": "Golden Birds and Hirdaramani win President’s Gold Cup Volleyball Titles",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWVNBY2pWU1Axc1pWQ0JPRGgwQXJqMTNxOGg5Nzk5Rzd2VmtGRVphVmZwRi1QNGVuaUJla2QtdzVNNWhuaXRmWnlYWWNjQWdLTXVCQUJtU2kzNUp2WlE0S0FjM2l2TEE2OEFrbmRqSmN5YUNpTkIwbzlmRzdsaUlOVTVheXRzdlpjbGhKUG5FU0JFVlctTVFLRUdFX2ttWTQ3N200V2YxbHpBNVVFTkZDb2toNkhxTDhUclE?oc=5",
+   "id": "9ac7ac05e2",
+   "title": "Royal creates Chess history as two teens enter Elite 2250+ Club",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFpiUV83YkowRFh0U0pRYlJJUmFhQkM3VmgtRURab18xZ2lzemRWaFhZMHJIU1VHWEtlX1NHR0p4MTBmZFA4RVB2c0NrUjFvU3lXTkZlYllQUWlRNENSZmJRTVdpREE1LVkxZGtqV3hPR2tzd3JQR3haaHpmVnFFbnpSRzd5Tjg1UGt6Q3dnVmVKd19GNnlJek0xN0U1RHhETGo0em9TWE5CczBvSTY0?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:36:49+00:00",
-   "coverage": 2,
-   "topic": "Politics",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   },
-   "more": [
-    {
-     "source": "Daily Mirror",
-     "title": "19th Dialog President’s Gold Cup Volleyball Championship: Golden Birds and Hirdaramani Crowned Champions",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb0stYURkOGwxNW9pTTZRY0dIZ0xRQzRhb1VnT0ZQczVCMXlEbW1uQzE0YWEycEJVeTB5Q25FdnB4aVZVeEVjTTdTZVZHTkdNRHhuSEp5X2JWRlV1UFZ2QlVwbkxFNVZwWXRKUmY1ZjlIb1Q3aEZJNzhtb0FnYXMtdTFLM2NXaE0xdDFRUGpsSVh2Z3AzMndpcXFkTGUxWFlNZGhwa3FKUkhKcHU3c0xkT0Z0SGtzWnctelU4ZHhIVGVCYW1fdEIxQ0V5SkRERGsxRlluQVdsT1JfYXB1ZGRiWg?oc=5"
-    }
-   ]
+   "date": "2026-12-07T19:46:42+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "095871377a",
@@ -1979,14 +1979,14 @@
    }
   },
   {
-   "id": "b28c81f020",
-   "title": "New labour laws to be introduced next year",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOXNlS21Ia3c3R1BOeTFYMHREaVIwWU5JaGhWeTY2NFNlUXVoWHdnQjRrVDVfRW53ZzBaWEJPVnhQSTdRQzNIV0VQTkE4UWt5QjNfSkdGLVhtYVFFY0FnLVUwekVtbUtwUG5vYkJpRHM5QVZwZ21GXy1yelJfaUhJNUlIZnZmUlJDZHU4Uy1BZWk3ai1MYzBiY0xINERMQ2wwOFE?oc=5",
+   "id": "6455faf97f",
+   "title": "Jeff Bezos consortium wins approval to buy Liverpool stake",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBck41QWVkYVNOMzNwNjFwWV9KRUdPNERLelpQSTBHMWRLTG1vaFRJV1BNZFBzdW5qTmFRZWhzNWwyRUxMRWNZ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Daily Mirror",
+   "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T13:03:23+00:00",
+   "date": "2026-12-07T14:09:56+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
@@ -2005,37 +2005,42 @@
    "location": {}
   },
   {
-   "id": "77f13d126b",
-   "title": "A monumental day: couples to get the chance to marry at Stonehenge",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmw2aWlfQlRFckpUQTNCVnRVNTZ1T0VKOXI2MVRrcjBrbzU0MWdxM1g3WWJQRlJ2VDItd3lwUFFDdDJfTVZlZWJreTZMVEFlMkNGMzlTTHBUVmNKNFhqOVFSOGhnaHRWNTNXZTJtdzN4TGVrYVJNMF9uV0ZiQW9hb0NSR3UtVXNjSkthVHNveTJUQ25LMU1ONUROTE1WS1NrOEVvakxn?oc=5",
+   "id": "d61b6ff618",
+   "title": "Pullman Colombo Downtown marks first Christmas with tree lighting ceremony",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXNneER1QlRZMFlqY1dBMnlyTlVuSG1PQTR5UzZRcEZSV3lOVm85UHpNUGlrRnZJY2lxcmx5RUhqZEdoSl9xU19zb1MwdGZZTTVVbEtfcnVFQ3FyWENuYTFjWE82Z2g5MTFBc0dMTHZWU0FvOWp3NjRtS29XRmo0b0xFRjJjc0FUVG5GSDNsQUtBNUxXU2NpVl9ZeEw5NG1rbDNFNXFSQ1dCMHZFU1J3X0R3?oc=5",
    "summary": "",
    "image": "",
    "source": "Hiru News",
    "region": "sri_lanka",
-   "date": "2026-12-07T11:36:45+00:00",
+   "date": "2026-12-07T12:10:51+00:00",
    "coverage": 1,
    "topic": "Society",
-   "location": {}
+   "location": {
+    "country": "Sri Lanka",
+    "place": "Colombo",
+    "flag": "🇱🇰"
+   }
   },
   {
-   "id": "9a00bb9e63",
-   "title": "Inaugural India–Sri Lanka Confluence on December 8–9",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTNMME5zV21PcGdjcmNsMVdMOW5qeUdSYjJ4aDltT1ZlUFVaNGNZVFRTbnlHRXdNRHlnRDhfdXJQVXJRQ245aTh4MExDY2xKREJqT3kyRFU5TGc3dm52a29tY2Rsb1h0R0ZrbUI2eWdvd0tNS0JNWjhQVHBkMFJMY01qelJEbWViTlZ3LTdzWWxlTDNPSTFCbmw2V2RqMHhfTHhqdA?oc=5",
+   "id": "087ae39824",
+   "title": "GMOA on 24-hour token strike today",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjczYkRLRVFQRmRhSlItdl9HcHVMWExtd085OFlXWVAtc0F5WTFGSU80aFdXM1U3cjh2TWpyYm9uNzJWZ3VvNjU4SERWb2FPekVreVM4QUpCZWZYOTlrWjBzQ0JhM2xFOGZWNk9vR21rTTVPVEZKOGZkd1FhSTJtY0EtdlRuVGN3MUxQQU5raTkwMEE?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:36:46+00:00",
-   "coverage": 1,
+   "date": "2026-12-07T19:46:13+00:00",
+   "coverage": 3,
+   "breaking": true,
    "topic": "Society",
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳 🇱🇰",
-    "also": [
-     "Sri Lanka"
-    ]
-   }
+   "location": {},
+   "more": [
+    {
+     "source": "Ada Derana",
+     "title": "GMOA to launch 24-hour strike tomorrow in three provinces",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04UUlieDJUMnFNNGlwQ3c5c0dZMGFWLXY1elVMMnBsektfbFB5WmN5c2xFN0NIQXdyOTFZVUJLWjBsUEQ0ZnA4?oc=5"
+    }
+   ]
   },
   {
    "id": "702a55377e",
@@ -2059,18 +2064,25 @@
    "source": "EconomyNext",
    "region": "sri_lanka",
    "date": "2026-12-07T12:34:53+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "topic": "Economy",
    "location": {
     "country": "Sri Lanka",
     "place": "",
     "flag": "🇱🇰"
-   }
+   },
+   "more": [
+    {
+     "source": "Hiru News",
+     "title": "Sri Lanka considers non-borrowing IMF monitoring arrangement after current programme ends in March",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXVGcHo5S3JndUJNRDluOUpkeXRsM2xic1pjQm9ma1B1NGFXN2N5Tlh4NlZiZXVOUE1qZW5ELS1Yc1JTTFh0blZ6ZktVRjBSWXN2bDJKckFzTjFnRDhJaGNHc3ZCZndIdGhtQlQwdWFWNmptdWQtejVKUFNfQUJrYUxhbG5IWlhFZWZXeVdjQ2xPR054Rlp2OENDdHJpTVJ5TmJnQTdyWlNJWjFjdWRnQzVEcmY2OS1OZDdRSlVyXzQ3Z0NpSU4wZ3NpM09ma1FVN0E?oc=5"
+    }
+   ]
   },
   {
-   "id": "606728ef4a",
-   "title": "Shangri-La lights up Christmas tree",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZG8wM3pXb1NLSFk2UlI2UWFCVDE4Si1jUnpPRllyT2tScmxmemZZY25DM1VCNEZrV1BjdUtsYkd2WjRZU2pMd1ZYQk9hTEZiQjNqVU5aMUVkTVl5aEJqSkgxNTc0V1ZYSEdJUk52SHVGVWRLbmc3VW5EU0Zabkp0VHgxZWFENnBPdnh5Wm04NkpmTUZPTFVDcw?oc=5",
+   "id": "b28c81f020",
+   "title": "New labour laws to be introduced next year",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOXNlS21Ia3c3R1BOeTFYMHREaVIwWU5JaGhWeTY2NFNlUXVoWHdnQjRrVDVfRW53ZzBaWEJPVnhQSTdRQzNIV0VQTkE4UWt5QjNfSkdGLVhtYVFFY0FnLVUwekVtbUtwUG5vYkJpRHM5QVZwZ21GXy1yelJfaUhJNUlIZnZmUlJDZHU4Uy1BZWk3ai1MYzBiY0xINERMQ2wwOFE?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily Mirror",
@@ -2094,38 +2106,17 @@
    "location": {}
   },
   {
-   "id": "716cdd422f",
-   "title": "Disaster Relief Services Centre allocates Rs. 1.89 billion for adverse weather relief",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUhuSXNOeXhNbmM1UUtpc1lLcFJhZmltb2NJdndfVm9oaFhSOGlSSmZVTlp1d1FGeTRxVUc3eEFMT2lsUFdRUGRPM3lhYzUxejBFc0dseHRWeTJkd1JIcnRiYlAwbTlOa3Vwb3ZtWF9PTmdiRTdWV2t3SnZ4ZEF4Ukt5M2stVmlRU0JQUmdoYTFSVWU0M2ZpSlhNaG5kel9obXdTMkRUMFlLcVJxMXJsRkFDMzhfbHh5cVhSN05nRQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Hiru News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T11:22:33+00:00",
-   "coverage": 1,
-   "topic": "Weather",
-   "location": {}
-  },
-  {
-   "id": "637290cb5b",
-   "title": "Sri Lanka–China Business Council launches ‘Silk Road Dialogues’",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPamdEaFNuc1hjdzVZLWNOTWJ0akxkOThRb1kwdUVIek4wcVBBZmJiRW5yQzFrbFhwU1ZXTWhoank2RDZCSTBsOHhwdk1EdGh6WDhSNXVkYjJPUU5LbWUwanNib0FDVmNtUi1Vc1gwNG1IRlVuNDlTcjA4bk02R002NGRyLWVINTdpN2NUZEJYM0dkQWowTmVqbDNuenRYT2VHTjRyR08wNnFYY0xiZE9sQw?oc=5",
+   "id": "3cf1e37cfd",
+   "title": "Uditha, Akinu post 137-run opening stand for Richmond",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmZPd0xBR2V5R19CeWxoZWxSN1FSSmdvMGMwUWlFQWVhZk5jalRRVTgwcnpadE9hcmltZHc1UW1JWkNXZjQwMzY1Q3RpY1ZwdjJkMjc3d1B3MFgyTkZEbTVjWkp0SXVpQ3M5Q2xVLXJWQnV5V1JMRS1NVUJaOE5PZkJuTjZvYmxBVHBwNVhyM1EzalUzQ1dMNUFzemFzQjQ3YXc?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:36:41+00:00",
-   "coverage": 2,
-   "promo": true,
-   "topic": "Business",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰 🇨🇳",
-    "also": [
-     "China"
-    ]
-   }
+   "date": "2026-12-07T19:45:23+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
   },
   {
    "id": "208d36815d",
@@ -2165,22 +2156,9 @@
    }
   },
   {
-   "id": "9734d59e02",
-   "title": "Three major reservoirs open spill gates due to heavy rains",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KNzhkVjBjS3VyMnJHN1pCQzJYTzFKcUZyLVNibzBiTEhoTU5UZFBrZldkaTRtbThuek5uVFlwbnI0RGc3LUlj?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ada Derana",
-   "region": "sri_lanka",
-   "date": "2026-12-07T13:23:16+00:00",
-   "coverage": 1,
-   "topic": "Weather",
-   "location": {}
-  },
-  {
-   "id": "d11d2e2a5f",
-   "title": "Lanka Metro Transit Park & Ride facility to open in Ekala tomorrow",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeE92WXJiRzVrcUVCWE1zcmFrZlBBN1U5QTlMRmlmejJCd2k0OWhGbGl5eVlNRVZOdDFaeW80eHBWQ0QzbExGUm8wOXBZdGsxcW9sMXhhd1hhV2lYcmVFUkoxY2tMZjBqcmVhM1NNVklRQ0hWNkNqM1hCckJhVnc5SndXelRXdWFSTkhUYm5TVDhYU2I2ZkJkY0VMQmF0ZG5NajU1U1hiekhHV015TEVmejY5NXhOYWxQMWhxalByNA?oc=5",
+   "id": "606728ef4a",
+   "title": "Shangri-La lights up Christmas tree",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZG8wM3pXb1NLSFk2UlI2UWFCVDE4Si1jUnpPRllyT2tScmxmemZZY25DM1VCNEZrV1BjdUtsYkd2WjRZU2pMd1ZYQk9hTEZiQjNqVU5aMUVkTVl5aEJqSkgxNTc0V1ZYSEdJUk52SHVGVWRLbmc3VW5EU0Zabkp0VHgxZWFENnBPdnh5Wm04NkpmTUZPTFVDcw?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily Mirror",
@@ -2188,11 +2166,7 @@
    "date": "2026-12-07T13:03:23+00:00",
    "coverage": 1,
    "topic": "Society",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
+   "location": {}
   },
   {
    "id": "9cdd5b92fd",
@@ -2212,21 +2186,52 @@
    }
   },
   {
-   "id": "0bebc4bc27",
-   "title": "Sampath Bank Private Banking partners Mercedes-Benz Fashion Week Sri Lanka",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXZPSTJLdWNHNUpJX1dZT0NCTENIb2pGR21tZ1ZNQTFXeG5OOTgtdzBWU21HVGQwTkdlUzNzNkNCNFM5Ry1yUWF5dFVTN3RtelNkeHVJUkdsdGdxWFpmQUZkdUlXeWdLVWpUM2VvenJJcG1sVkRTTk13ellpVnVqNDRQc2ZNY1BodWp1RTJlYWpxcGs4Rk5zRzZkRU9Yd183bkh6TFpqZExCWXViMjFkay1xbUhJX0tudk9TRi1WVUZJQQ?oc=5",
+   "id": "77f13d126b",
+   "title": "A monumental day: couples to get the chance to marry at Stonehenge",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmw2aWlfQlRFckpUQTNCVnRVNTZ1T0VKOXI2MVRrcjBrbzU0MWdxM1g3WWJQRlJ2VDItd3lwUFFDdDJfTVZlZWJreTZMVEFlMkNGMzlTTHBUVmNKNFhqOVFSOGhnaHRWNTNXZTJtdzN4TGVrYVJNMF9uV0ZiQW9hb0NSR3UtVXNjSkthVHNveTJUQ25LMU1ONUROTE1WS1NrOEVvakxn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Hiru News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T11:36:45+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "0e2680a5b8",
+   "title": "Search for MH370 plane resumes as families cling to hope",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVFMdGlEOUQyMER6YXd0YWgxX3ZwcmdGRFlkY0owVS1wTE51bF9zZVg5V3RIc3ZmMkFuZE5jWEtHUnBHYmR3d1lQbjdzdEhOVFVMZzJWb1NUS3BzQVppdE0zM1dYLVpZTThCMld0d1dwaVZVcVpYRS1Qc01lWnRMZXp0ZktNRGhZWlpMVXR4U2xTSkhmRGJwMjFKVWhaSEpERmlyWURn?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:36:18+00:00",
-   "coverage": 1,
-   "topic": "Business",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
+   "date": "2026-12-07T19:44:50+00:00",
+   "coverage": 5,
+   "topic": "Society",
+   "location": {},
+   "more": [
+    {
+     "source": "BBC World",
+     "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+     "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "AP News",
+     "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2Rma1FOZHJSVm5iejFoaGZPc2Y0Y3FrXzFPWmtMak1tdkF6ek1TZDdxNm5leHZ6VDk1c1RVa0tNS2QxV2tZSms2Tmk5SXlKXzlic0phcjFENXR1V29YWHRNTG9nQVNBYkJEU1kzSFpXd3BVNl9QbU5vU3VKa3BWMzIzaTVvNDRwN0MzNlUtV2RtRG1xWFlqcXc2QQ?oc=5"
+    },
+    {
+     "source": "CBS News",
+     "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5"
+    },
+    {
+     "source": "Daily Mirror",
+     "title": "Search for missing MH370 plane resumes, families say, as they ’remain hopeful’",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1hoX0l2d0FHMFJuaHdpdUpRWXdsYTNTUkhkRF9Nejd6WVVUMEo1VUN6VFpxcFVyZmJsMElhQTQzY29BQVNNdDdNbDI1UDVpT3VuQTh1SVBpMVF6X2g4YkVPNmNrMmwtNUllZHhORjZCSzVzWEJWR3F3SDl3eV9sWHJhTldabDJMTzZDYnEzYUd3X2FFdmVUNWp0ejZoYzR3eVZBM2R6WUlXTGw0QnpCTFJ3dl9UVlVhWHNqQTUtNlVyN2dP?oc=5"
+    }
+   ]
   },
   {
    "id": "eba3714463",
@@ -2246,22 +2251,17 @@
    }
   },
   {
-   "id": "1ff3dc1731",
-   "title": "President calls for mineral sector reforms to boost Sri Lanka's foreign exchange earnings",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0cXEyZ09QVjZTaG5sN2lJQTR0YjlOU0NIeDNwalY1WDdKbk5UUFlEcTFEeVpYNlBrS0JZM1phNjlWUVVGQ3RV?oc=5",
+   "id": "9734d59e02",
+   "title": "Three major reservoirs open spill gates due to heavy rains",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KNzhkVjBjS3VyMnJHN1pCQzJYTzFKcUZyLVNibzBiTEhoTU5UZFBrZldkaTRtbThuek5uVFlwbnI0RGc3LUlj?oc=5",
    "summary": "",
    "image": "",
    "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T13:19:51+00:00",
+   "date": "2026-12-07T13:23:16+00:00",
    "coverage": 1,
-   "promo": true,
-   "topic": "Politics",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
+   "topic": "Weather",
+   "location": {}
   },
   {
    "id": "dd20f74c87",
@@ -2298,6 +2298,146 @@
    }
   },
   {
+   "id": "716cdd422f",
+   "title": "Disaster Relief Services Centre allocates Rs. 1.89 billion for adverse weather relief",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUhuSXNOeXhNbmM1UUtpc1lLcFJhZmltb2NJdndfVm9oaFhSOGlSSmZVTlp1d1FGeTRxVUc3eEFMT2lsUFdRUGRPM3lhYzUxejBFc0dseHRWeTJkd1JIcnRiYlAwbTlOa3Vwb3ZtWF9PTmdiRTdWV2t3SnZ4ZEF4Ukt5M2stVmlRU0JQUmdoYTFSVWU0M2ZpSlhNaG5kel9obXdTMkRUMFlLcVJxMXJsRkFDMzhfbHh5cVhSN05nRQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Hiru News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T11:22:33+00:00",
+   "coverage": 1,
+   "topic": "Weather",
+   "location": {}
+  },
+  {
+   "id": "eb4eda764a",
+   "title": "From wilderness to votes – the rise and rise of the Janatha Vimukthi Peramuna",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVIzblZDbmZPcHJHRDlEc21Ma0NsT3ExQ0I2U3JodlFocHA4MHdmdTVwSzNIWnhBUS1rYi1aS3RVMjk0d0FGNWlfTGV2TUFlTU5TUWFsUDl3cGhXT0ZSdDdBTW5RZVAxOXRBUzdVZm9WVW9ndXdnSW5xX08xRXNHVklyYjhpOGtsMTQycjZ6UTBtSGJZa0ltOFVYTld5b3FWVlkxUGtSQnJIdFdQMEZXT2QxcW1MRWJlQ3ptWlZ0Ui1mUUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:40:51+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "ed40f557a3",
+   "title": "Sri Lanka’s Sampath Bank partners with Sterling Automobiles on vehicle loans",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXpFLWRIeFlkVk1hbmU3WGllLUV4NXI5T20zZmpmaU9wMWJnU09yS0dFQzVXYlgwVTJvU0pfZExSWTItbVpPY1M0WlZRcGlqQUNIVjFUYUdDWHpNMlo1ZXpRbTBubTZGbHl6QmRMMEQxcEliM01XMXcyR2pLUWdkc3N2QXF5ZjEwM1pLQk1mcGVEZUtWckg5RkJnX2VaVDFNTlVzbWdUcEREbU0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "EconomyNext",
+   "region": "sri_lanka",
+   "date": "2026-12-07T03:58:07+00:00",
+   "coverage": 1,
+   "promo": true,
+   "topic": "Business",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
+  },
+  {
+   "id": "1ff3dc1731",
+   "title": "President calls for mineral sector reforms to boost Sri Lanka's foreign exchange earnings",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0cXEyZ09QVjZTaG5sN2lJQTR0YjlOU0NIeDNwalY1WDdKbk5UUFlEcTFEeVpYNlBrS0JZM1phNjlWUVVGQ3RV?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ada Derana",
+   "region": "sri_lanka",
+   "date": "2026-12-07T13:19:51+00:00",
+   "coverage": 1,
+   "promo": true,
+   "topic": "Politics",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
+  },
+  {
+   "id": "c2e8c926dc",
+   "title": "Lanka Metro Transit Park & Ride facility to open in Ekala tomorrow",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnNnSTh3NmIxeElOOHlHd1AtaU96bl95eUN6ZmYxdWVHczRtX2tfSk1uNktGOGZMSHRRc3dBVUgtSWhUa1VrVDVuNEhsYjFXZnhTbm5qdnllWW5FNGF2MFVFN1Brd1NFZG95TXh5eU1ReGdZekVRSzVvZjd3UTdLSVhHTkp6bWJkeDlERXF3NmRHNFhwSFZQa2VIaHFMajhndUt1ekdYTXdEVXFhNlFYYkZMWEVsSEU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily Mirror",
+   "region": "sri_lanka",
+   "date": "2026-12-07T12:22:00+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
+  },
+  {
+   "id": "b65c2b4582",
+   "title": "Special Dengue Control Programs Launched Islandwide Amid Rising Larval Density",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlhiRHJfQUdQa0dqUW5YVExZYTJjTkNKWnJXNHVZbXFQd0N4UHlVWWpCcG11TkZOWUVGSFoyN0M0YlR1T2hlTTNlV29WR3AyOGtpbFI0NnpRSm1mRWpxLUw2QXF1czU5b3U4Wl9RcFVLX2tJRFJXbDFQek9RUndwbklSam9xa0xVNXExbnJJSzNuSXZtYUhzUGVUTnRVVG1hT3ZiZDN4WnRuUmlzMk5Pc1VTZFQ2MmFRZHc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Newsfirst",
+   "region": "sri_lanka",
+   "date": "2026-12-07T01:11:44+00:00",
+   "coverage": 1,
+   "promo": true,
+   "topic": "Health",
+   "location": {}
+  },
+  {
+   "id": "5e24f54d9e",
+   "title": "HOW MUCH ADVICE IS EVER ENOUGH?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEFyM2oyd3pJa1lmcnZyWGJXdDhUQVQzYl9GMXRLTWZrSm41N0tWOVR2NXNKbFZsdERCNk10SVNuYVFwN09tMmJoRUVGLW0yMmxleWFYZ2lyY2Jmcmw3WHFTaE1wRnI5X2xFNFlyQ3NfRjZSb2hOR0picnd4bkw5SkFiVEtUX1BuM0YzZ25ORTg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:39:08+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "213096e6c0",
+   "title": "Sri Lanka Marks 82nd International Civil Aviation Day in Katunayake",
+   "link": "https://www.newswire.lk/2026/12/07/sri-lanka-marks-82nd-international-civil-aviation-day-in-katunayake/",
+   "summary": "",
+   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000023427.jpg",
+   "source": "Newswire",
+   "region": "sri_lanka",
+   "date": "2026-12-07T13:10:13+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "Katunayake",
+    "flag": "🇱🇰"
+   }
+  },
+  {
+   "id": "73976cd5b0",
+   "title": "Govt silent over insults directed at two former Presidents overseas",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUdSR2dId09pNFRWVkhvTklmZXZwWTA1aXR5Nm9FM0lfTkZxeDVteDZxbHNzaDBBN1BFNkROZVF2dS1QVVJXX2tCRVdMNm5Dd0RIREhfbzdwbFFULTJ3YUQ3eUpXSDBtdEYxY1NJUXJybXZKTEJicUZyUE1fTmFNb3p2S0JIaHNLSXl2S1pJakNtbmNiZDR1VjRuUHZmYkhkMGNFcVVIOWdOOFJPZUJVa1V5eHY2aUFNZnI0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily Mirror",
+   "region": "sri_lanka",
+   "date": "2026-12-07T12:15:00+00:00",
+   "coverage": 1,
+   "topic": "Politics",
+   "location": {
+    "country": "Sri Lanka",
+    "place": "",
+    "flag": "🇱🇰"
+   }
+  },
+  {
    "id": "1ad4067dbc",
    "title": "President to call for collect islandwide Economic Census in 2026 and 2027",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjdFR2ltNXZxbXc0WGxjWjdNODJ5ZFhQa1JVdEJxOW1UTVhJcXM0a2x5MEY3azROeThxZXo3WmNjRExSOGlPZjRBVm16WWgxTDk1bzB4Y1pwQ0F1NTVkN3lla1dDaGFvcHhUd2NISkgwUzgwWElvSmdwT1hPVEwwZE51WWUtNVlOMURVZ3NlMi1BOEdWbWtqd3BDSmRDRVVhX1hpei1hVzQtZVB2MFZkWQ?oc=5",
@@ -2322,64 +2462,14 @@
    ]
   },
   {
-   "id": "e8d2aaff05",
-   "title": "Regen Renewables to power next ‘RE Wave in Sri Lanka’ in partnership with Suntech-Power",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEJFdFZnQ2hYTHFiWG9GcTFDWldTaVZFVUdVUW92X1k3bGVfbjFjM1lVS0hxRUI2QWZ2anlfWkZicU93T0FnZzk0bTVreGJtSlkwUnRKWkZVSmxWUU9JT3FYOTBQaHdmNFBWWVRXbHoybnRWVVk3RHkyN0xMUUlOc0owa05paERDeDJtbWZlcVp5SlJWS29oZHVjSm5uUHpxUDVneURZZ3gyVkxtdVA0alloWUxURWQxN21ZRTJtd1VPTmVNS2NLelVJOFpfSTZf?oc=5",
+   "id": "bd220db462",
+   "title": "Can Sri Lanka’s Education Reforms Close the Digital Skills Gap?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDZpYmhLUjBKajBLaFQ1WHRQQy1nVkRSMWVmbkZkbmhZYWpHcjhiUnpkRzBhZ0l1bzVYSVYzUmg4WUhIWFp3Q01leVNsRUlJc3JlMFFCQmNGR3lhX284blV1c053cWx5TWFTNzNGdFlRc0Jwdm9Vbjdsb1FMS19lbUx0bW5KNzAyUkphcVR2Nnk3cXE4cklCdnh5T21CUklKV0pYZGNIbXpBbFVEYWxtVnAxRFl1Z0VmRnc?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:36:07+00:00",
-   "coverage": 1,
-   "promo": true,
-   "topic": "Society",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "ed40f557a3",
-   "title": "Sri Lanka’s Sampath Bank partners with Sterling Automobiles on vehicle loans",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXpFLWRIeFlkVk1hbmU3WGllLUV4NXI5T20zZmpmaU9wMWJnU09yS0dFQzVXYlgwVTJvU0pfZExSWTItbVpPY1M0WlZRcGlqQUNIVjFUYUdDWHpNMlo1ZXpRbTBubTZGbHl6QmRMMEQxcEliM01XMXcyR2pLUWdkc3N2QXF5ZjEwM1pLQk1mcGVEZUtWckg5RkJnX2VaVDFNTlVzbWdUcEREbU0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "EconomyNext",
-   "region": "sri_lanka",
-   "date": "2026-12-07T03:58:07+00:00",
-   "coverage": 1,
-   "promo": true,
-   "topic": "Business",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "b65c2b4582",
-   "title": "Special Dengue Control Programs Launched Islandwide Amid Rising Larval Density",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlhiRHJfQUdQa0dqUW5YVExZYTJjTkNKWnJXNHVZbXFQd0N4UHlVWWpCcG11TkZOWUVGSFoyN0M0YlR1T2hlTTNlV29WR3AyOGtpbFI0NnpRSm1mRWpxLUw2QXF1czU5b3U4Wl9RcFVLX2tJRFJXbDFQek9RUndwbklSam9xa0xVNXExbnJJSzNuSXZtYUhzUGVUTnRVVG1hT3ZiZDN4WnRuUmlzMk5Pc1VTZFQ2MmFRZHc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Newsfirst",
-   "region": "sri_lanka",
-   "date": "2026-12-07T01:11:44+00:00",
-   "coverage": 1,
-   "promo": true,
-   "topic": "Health",
-   "location": {}
-  },
-  {
-   "id": "10ffc88fba",
-   "title": "Sri Lanka to introduce aviation education in schools and promote eVTOL technology",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWYtS2NwRjdvYVBLUWZFaUhZbks3MGw1Q01GVXhKNUw3dEJEektTaHRzbFg5QVE3c3cyMVBWTDNOWlFUYjRSX0FhT0NBYnpEMl9nVFRxQW9mRUozaDNUbU11bDQtMEY4RDZjVkdfWTJqdVQxLUpBUlYySExNQXpYZllYSlVaRnRSaU5JdmNEYS05YkVNVnlUTEd0LWVuenVucGstaWw1azBCV1VJUnN3WkFHZG1lT00?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Hiru News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T10:21:45+00:00",
+   "date": "2026-12-07T19:38:33+00:00",
    "coverage": 1,
    "topic": "Tech",
    "location": {
@@ -2387,142 +2477,71 @@
     "place": "",
     "flag": "🇱🇰"
    }
-  },
-  {
-   "id": "5e2d039beb",
-   "title": "Hardy College of Technology Ampara secures first place at ‘FinLit Quiz Contest – 2026’ organised by CBSL",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ0h0cVpGUmprbnU4ajlaTHE5SVJ0ZVJBM1pFV0RXRW4zR1BaWG52dTJFRm84d2pjSWNnSUdUbGNGdTMxU3ZlM29LLUtSVGVSSmRoSjl2MkR3Y0xsdlBvRlh1Yk5yTl9kVnFZS3ZtRFBCV0l2RXhJaWpCVGpxZDZyRVZKeU0zRXlRcERuTFJqX0M3Nk1YaW41RlVIZHVLd3pMN1ZlWmIxSWpoR0hqenVnU0lOTFkwX1VXeFE1LUhXQUMwYUswQ2hZcXo2Nnd2Q0Nqcm1YNGFMY2o3LTNnYUFvLV91b2Y?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T19:35:55+00:00",
-   "coverage": 1,
-   "topic": "Tech",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "Ampara",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "213096e6c0",
-   "title": "Sri Lanka Marks 82nd International Civil Aviation Day in Katunayake",
-   "link": "https://www.newswire.lk/2026/12/07/sri-lanka-marks-82nd-international-civil-aviation-day-in-katunayake/",
-   "summary": "",
-   "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000023427.jpg",
-   "source": "Newswire",
-   "region": "sri_lanka",
-   "date": "2026-12-07T13:10:13+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "Katunayake",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "3c5e900bcb",
-   "title": "Budget 2027: Expenditure heads of Public Administration and Labour ministries passed in parliament",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzdEE3TnNjYWFtVGdqbzNmZDhhdXlQdm1tQmEyTUJJZjRGTGZMbE1HcGQ0Vzk0RGhBWGhHaVhpYlAwQktnUG8w?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ada Derana",
-   "region": "sri_lanka",
-   "date": "2026-12-07T12:54:49+00:00",
-   "coverage": 2,
-   "topic": "Economy",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   },
-   "more": [
-    {
-     "source": "Daily News",
-     "title": "Parliament Approves Budgets for Public Administration and Labour Ministries",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVEpuVC1Bd3gxaFdTNENrRmUxd3dHYlZTY0JkNUdTV1JzdDFadlEtdE1sSnlfb0RUcV8xdjdSYmJYN0F4VTd3elQzcXBKbTR5cXUxUWpwRDFXTXlKdWFPNW1tU0NFdWZGS1d4bTRqY2NDVDB2LVcwMEZfSlZFOEQ2YXN2cDZoclFhQmZ3YWVSRTJjQnZseXBzUWRuVVc4VXdRN1lKMG9pTFFaNTNIRkg0RU5nbFRmbFVHVktTeXNMZDYtbHQzOEZRODRR?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "73976cd5b0",
-   "title": "Govt silent over insults directed at two former Presidents overseas",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUdSR2dId09pNFRWVkhvTklmZXZwWTA1aXR5Nm9FM0lfTkZxeDVteDZxbHNzaDBBN1BFNkROZVF2dS1QVVJXX2tCRVdMNm5Dd0RIREhfbzdwbFFULTJ3YUQ3eUpXSDBtdEYxY1NJUXJybXZKTEJicUZyUE1fTmFNb3p2S0JIaHNLSXl2S1pJakNtbmNiZDR1VjRuUHZmYkhkMGNFcVVIOWdOOFJPZUJVa1V5eHY2aUFNZnI0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Mirror",
-   "region": "sri_lanka",
-   "date": "2026-12-07T12:15:00+00:00",
-   "coverage": 1,
-   "topic": "Politics",
-   "location": {
-    "country": "Sri Lanka",
-    "place": "",
-    "flag": "🇱🇰"
-   }
-  },
-  {
-   "id": "a46919ed02",
-   "title": "Three seriously injured as three-wheeler plunges into Dik Oya canal",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkxtMWg2VHBWU3VUSnBhbVFKN1piRWhDY01aZUNkQnoyQjgzdExIVjhSZTU3QVpXTUNKRi1QLUkzVGJONDNFS21LaFNQYmRTT21HRnRmSWhwLVQ5YjM3Qk9FNXJ4aVdYZEdXTVk2MXpQeU1mUXl2Z3AzS2E4Tm8tS0RJM2pkWnRpU2VSN0p0aFV4eVh4NnlCa0hDTmJGY3E4bS10Qg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Hiru News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T10:21:44+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
   }
  ],
  "world": [
   {
-   "id": "040c61be5b",
-   "title": "Eisenkot says he has formed government to replace Netanyahu as Israeli PM",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFl6RXBxQVJIVGhWVjJMUTU1cC02TGdFMVBySjdJeVZod3JFRmhZRnhqVXpjQ3VKcU5zRVplM2tMaU1SSXRWN1ZJYTRLWmdkZzVhTzcwNlFsa3JiVC1GNzNqOVNnNWtjVUxoRC04SElUZHlDTHJmZ1RweHJJWndvc2VHU2g4akVteWwyenVTX2FnY0xRMXFMNWtPRXdvQU9Qbk5WbTZPblBTRWpPNnJWX0FTYk95Z3RESUFjaA?oc=5",
+   "id": "57c5ef7ef6",
+   "title": "Trump administration diverts $300m TikTok settlement to DC projects",
+   "link": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
    "summary": "",
-   "image": "",
-   "source": "Daily News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T19:45:16+00:00",
-   "coverage": 5,
-   "topic": "Politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16f74d-1796667213.jpg?resize=1920%2C1440",
+   "source": "Al Jazeera",
+   "region": "world",
+   "date": "2026-12-07T20:37:28+00:00",
+   "coverage": 4,
+   "topic": "Society",
    "location": {
-    "country": "Israel",
+    "country": "United States",
     "place": "",
-    "flag": "🇮🇱"
+    "flag": "🇺🇸"
    },
    "more": [
     {
-     "source": "Al Jazeera",
-     "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss"
+     "source": "BBC World",
+     "title": "White House uses $300m in settlement funds for Trump's DC projects",
+     "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Daily Mirror",
-     "title": "Eisenkot says he’s ready to form Israeli government",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWloRkRTSU0zM2NsZzQ0Z1dBYTd3TWlkYmxBRkZPRENOTlNnVGN4VXNjZmJuRTcwWEdmZ3dVNGRCTUxDZUp6TXpMUl9rMG9wRWJjcTZoVnBqWkx4SzhuLXJIQ2s0eUJWVzNBU0ktWUhiZ3hkMkNsMTN2cVdVT193NzA4XzhQelZZQUhVRkxtS0tRMDhMWE50TDhOM0lIY0VTbTNNMA?oc=5"
+     "source": "Reuters",
+     "title": "Trump administration to use millions from TikTok settlement for triumphal arch",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm9FalFnNUhOVjc0RnZuWW81WTN2WlN6TWRZV3FfSUlmNmZtMlVkbWVmVG9IbDRhYzZGUE4zSkRPVlRRX2FEcXUweDVqOFhPQmNVT3ptd2Zzc1dvcnUtWFMwalhFMnVhWFNxbHdXZzlJU1l2M210ZFdTbmlWNS0yTXV2Q0k0bDZlbU1KSDRJNHdCYjV0NklNN3hObEREUXlOSnJKMko2ZHRQazBPbHZCdWo4OHkxdm50eURfZzdnQUdvUQ?oc=5"
     },
     {
-     "source": "Ada Derana",
-     "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGb2tUeGRPTlBocE9GNV8yclVMUHVORFVkZHR4RHRXUkFhZUJHeXVqWnVTRWJtalczc0NCZUxwS3RkVGJ6bTBJ?oc=5"
+     "source": "NBC News",
+     "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5"
     }
    ]
   },
   {
-   "id": "6661153acc",
-   "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+   "id": "dd5a3bf45f",
+   "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AP News",
+   "region": "world",
+   "date": "2026-12-07T20:30:00+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   }
+  },
+  {
+   "id": "39062a1302",
+   "title": "New York sues to block ICE from opening upstate detention center",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
    "summary": "",
    "image": "",
    "source": "The Guardian",
    "region": "world",
-   "date": "2026-12-07T19:39:59+00:00",
+   "date": "2026-12-07T20:27:51+00:00",
    "coverage": 1,
-   "topic": "Politics",
+   "topic": "Society",
    "location": {
     "country": "United States",
     "place": "",
@@ -2537,7 +2556,7 @@
    "image": "",
    "source": "Reuters",
    "region": "world",
-   "date": "2026-12-07T19:38:48+00:00",
+   "date": "2026-12-07T20:25:30+00:00",
    "coverage": 4,
    "topic": "Society",
    "location": {},
@@ -2560,64 +2579,14 @@
    ]
   },
   {
-   "id": "1b2876b318",
-   "title": "A deep-sea vessel is searching for the missing MH370 plane again",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFh4THlRNWtUeFN1UXh6M1NscmhRUVVvRTQwN3FIYzFNb2V6RHlDUTVaM3ZOcWh2RzNZLWotTXZrR2hlamNwOGxZYzVQQUN2c2dJNXlJSVVFQ00zZzF1ejlTWEF0R3FoOHdnSUlzTEM3cTU4Sy1oMTZaaXJxX2Y2Q0ZlV1BEcWpqWmZoM2ZQeGRfNHFyc3JMNnFVQkk3OWJ0blpKdm5KR21yMjgz?oc=5",
+   "id": "02a133c75c",
+   "title": "Trump admin signs off on NDA for federal employees",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTVWY1kzMXlUYjZSQWlNOHVVQUZSeHFTRFVreHVGcTNrekpRR1BGVGxPamdrUVM0ZXpiQlJtTy1jS0FCRE5Gai05bEo5MGtJM3BhRTYyeS1HUjlRSXhzYkpZVTJUOVhuTlRkbDRQYUk2Wnpwd1doQklXTDFuS1JxbWpjMnpNU2gtbVdpc0FsdmVNei1YODd6NGR6LXA3bGhjaXc?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Washington Post",
+   "source": "Politico",
    "region": "world",
-   "date": "2026-12-07T19:32:52+00:00",
-   "coverage": 2,
-   "topic": "Society",
-   "location": {},
-   "more": [
-    {
-     "source": "Daily Mirror",
-     "title": "Search for missing MH370 plane resumes, families say, as they ’remain hopeful’",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1hoX0l2d0FHMFJuaHdpdUpRWXdsYTNTUkhkRF9Nejd6WVVUMEo1VUN6VFpxcFVyZmJsMElhQTQzY29BQVNNdDdNbDI1UDVpT3VuQTh1SVBpMVF6X2g4YkVPNmNrMmwtNUllZHhORjZCSzVzWEJWR3F3SDl3eV9sWHJhTldabDJMTzZDYnEzYUd3X2FFdmVUNWp0ejZoYzR3eVZBM2R6WUlXTGw0QnpCTFJ3dl9UVlVhWHNqQTUtNlVyN2dP?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "2dd0e0bca3",
-   "title": "Illinois jumps to No. 2 behind Houston, 3 new teams in top 10 as AP Top 25 gets a wild shakeup",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkNXTHBZT2drVktZd09GR19iTFlmaVd2Tm12Vzl3OEFBRmkzeGJoN3BUeF9WanFid3B0VzZnUXRmYm40cmVubzhwWHVJTlRCcU1XZ3hJR1Y1cmtKUjFySzF0N19uZENoWFB5ZFczcGpBQXZwMGVtMjUtR2VoVjBueGNfeHRBTWNhSi1FOW9wUk4?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AP News",
-   "region": "world",
-   "date": "2026-12-07T19:27:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "4db5bf013c",
-   "title": "Dozens reported killed in second day of clashes in Somalia",
-   "link": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "world",
-   "date": "2026-12-07T19:13:29+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Somalia",
-    "place": "",
-    "flag": "🇸🇴"
-   }
-  },
-  {
-   "id": "1be51a28c7",
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "summary": "",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
-   "source": "BBC World",
-   "region": "world",
-   "date": "2026-12-07T19:03:43+00:00",
+   "date": "2026-12-07T20:17:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
@@ -2627,33 +2596,39 @@
    }
   },
   {
-   "id": "d702dd29a9",
-   "title": "Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXhsbVF0NHZiVFAzTzhwNXZOMDRtSWY1YmRuYklweGxWVzlRYm9mSHhORWhkenYzNU9ZX0hEQjg0Y0JESW1MdExjZlZoUDBZTGhTbWlrdGVBaXk0VXB5MWdPbGVjSVNxQ1M3QUpjUEh6bWxRTlpGZGhITmNGZ2Y5SVpNcmE3dl94S05qQnBwNmFkam8?oc=5",
+   "id": "1e68d25324",
+   "title": "BOI investment promotion mission to Japan",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHVac2lyalhrdlQ4NHZaNlViQmlsaFRwN3hTUXViQ1VJb1drdjJPaS02WUVmOWM1U0gtZW5NZXJiMkdTUHBHTl9JUHk0dVZzUHU1dVJFdlpPWjJSX0FFVXZFaVRaQkVkclBPZDRzbkdLX3Nwa0Rld2Y4dmI4RjVzUURtRWJWek1CbDE3ZzBlZlpDdFZraVE?oc=5",
    "summary": "",
    "image": "",
-   "source": "CBS News",
-   "region": "world",
-   "date": "2026-12-07T18:58:17+00:00",
-   "coverage": 4,
+   "source": "Daily News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:50:35+00:00",
+   "coverage": 1,
+   "promo": true,
+   "topic": "Business",
+   "location": {
+    "country": "Japan",
+    "place": "",
+    "flag": "🇯🇵"
+   }
+  },
+  {
+   "id": "1d96b0df23",
+   "title": "What we know about New York subway killing of chef Jacky Liang",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiUkZiU3BYZjRoRVM4TFlQTVVHN3J6Z1p2ZWxVRDlNakRhUkVabzBOVzdIMktBNTBmVEVvSTdDWUJ5S0hfMmR2dzVjNWtPZXBKUENxMkYxUDE1VGc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:03:43+00:00",
+   "coverage": 2,
    "topic": "Society",
    "location": {
-    "country": "Belgium",
+    "country": "United States",
     "place": "",
-    "flag": "🇧🇪"
-   },
-   "more": [
-    {
-     "source": "AP News",
-     "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-     "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-    }
-   ]
+    "flag": "🇺🇸"
+   }
   },
   {
    "id": "f24488491b",
@@ -2677,20 +2652,33 @@
    }
   },
   {
-   "id": "6c5d4b6718",
-   "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqUVZuMU9MeW5fY21Jdl96QUVZR1VuV0FsZWVoTjFTUzc3cnNiT01Dc2EzckctV1EwNmYwUGdTU3YzRkY1S1puT1dpOEdFQmlZRjdnVDRPMlhjLUE?oc=5",
+   "id": "b36cfa61a5",
+   "title": "Legal weddings will be held at Stonehenge for the first time next year",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ1hkRHlsQkpLSVllVmwtM0Q0OUZFWnNaZDZHcjB4VzRGMTNSX0pHaHVCXzJYUkJKajF4N05fVmlqeDFNMFBQZ29CMUJYZmJwN29QM3p5Z01BeGhFb3lkV2h1Q3JEdFQtd0hvVUFqMkM0YXF2MWxSMmwwcGhyLXhwSjQyelFIWlFHa2dLRndsRGZCYWxNOXZRUWZ5Q2hQV2R2NzBPYUlpMWVCdw?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
-   "region": "sri_lanka",
-   "date": "2026-12-07T17:20:25+00:00",
-   "coverage": 2,
+   "source": "The Washington Post",
+   "region": "world",
+   "date": "2026-12-07T17:05:56+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "bfc1bf339c",
+   "title": "Putin’s Crimea Puppet Makes Humiliating Admission",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcS1iUWNLWk9DYUVJelFSRzJ2R0U2WVVtamctY0EzTWRsN0QyRUFtRUpTNWpNMTNvZU1pb1lLSWUyVzJLYkpOVTBJN1NEclVBYVl6ZElMY3pNd1V0M0NqRzZ4b1RkMVVjdDA0bFQydHY4eV9ZLWtYZkFUZnF3MjAxYlo1VEs?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Daily Beast",
+   "region": "world",
+   "date": "2026-12-07T16:56:38+00:00",
+   "coverage": 1,
    "topic": "Society",
    "location": {
-    "country": "United States",
+    "country": "Russia",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇷🇺"
    }
   },
   {
@@ -2711,6 +2699,23 @@
    }
   },
   {
+   "id": "09e839fe89",
+   "title": "Trump still putting his name to Kennedy Center despite court order",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnNKRGp2a2ljRlg5dno1cVNObVNaRUZQcGNrYm5BT1kxMS1hR3Zqam50Mm9Qc3VWZmhhVkF3VXB6eFAxN3F1WmdXcXN5NEpFR1JDbDE3bFpobjFqRmJxaTRBaHoxaHk3RlZrb3k4TU9xN09xYXpBQlhTUFlyUUlXalVZbHo0emFTYlBERkVjblFKUHlBYndGYXdGRFJIWHlSbEpSQ082UHowcFRKcFZVYndIdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Independent",
+   "region": "sri_lanka",
+   "date": "2026-12-07T16:32:00+00:00",
+   "coverage": 1,
+   "topic": "Politics",
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   }
+  },
+  {
    "id": "fe7fc82c38",
    "title": "Why Boeing Won F/A-XX According To The Chief Of Naval Operations",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXp5cnM5ajlhWF9fTWgwSkNiOXJXeXpKR2NMbEpEMkhvUU50LXM1cnhCNFN4aFVwZ1hfTHl1Rm9IQV9XVXl4dHFjdEdQNS1XLVNyT0hlRGtFajhmVFYzUmZJVjk1VW9RT0VTc1JoTDV2bG4zRDFqZUNhTEp3LWFXUlktZVBrV1pUYVdEa1pIT01MZw?oc=5",
@@ -2722,60 +2727,6 @@
    "coverage": 1,
    "topic": "Society",
    "location": {}
-  },
-  {
-   "id": "2bbe12ad94",
-   "title": "AI could break Nato’s encryption sooner than feared, chief warns",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHBPUUZCU3M4Y0RIaGV3OFkxZldmNGIzS3dHNzdaS2FPR1NIT2V5U2FxSUVzOFRjbFdGT3lNUk91T3ktYVEwaEFYRkQ4Zzk1MVZqRWRnc2VBUXY1STN0cEdQVmt3NHFSaW40OW15Wm5taFI1VkkxemY0Z2Z2SG5UcFI1Mko?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Financial Times",
-   "region": "world",
-   "date": "2026-12-07T16:00:14+00:00",
-   "coverage": 1,
-   "topic": "Tech",
-   "location": {}
-  },
-  {
-   "id": "eab1a01588",
-   "title": "Pentagon retiring use of term ‘friendly fire’ after F-16 downed",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0gxbmtmTkVvckIwRDhFVGhJNDJWLVNtUXI2WHpkVkZlQk43b3d4RzQwV0JvcU9RSldXNXRsY09nLXY4MHdBUzFuYTZxTzVnUEw1cmwzTU9jZ0ZrenBrenhMbi12WV9hU00td1RSSHllT3E1SkllUlJSYTFJaUNoWGdhVkVyZ9IBiwFBVV95cUxPWVJrSnJDZ212T0haMFQwUGIxejd3eFAtVjZsTGVQMEtLbnI3VUQyNDdyNlQtbEJkcS1VY1ZfendNVWxtVEU2TVBDZWxIVzNNNFJsZHM4NHZHT2ZPZDRWODNKRFdmQWphaEM3ZnNnTFRXUzJGU3BJQlEwN1NlSmVEMmpteW04UGZ1NWVF?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Hill",
-   "region": "sri_lanka",
-   "date": "2026-12-07T15:42:00+00:00",
-   "coverage": 4,
-   "topic": "Society",
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "more": [
-    {
-     "source": "Ada Derana",
-     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByN09kQUZ0aUpTM0VPb2ZjVHliQU5vYU5ZQ21ON3Q3cWZ0QV9udVdRT3VpOE01d1YzdmJRVGJNUzUtektTRUhR?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "3b4c0bcad0",
-   "title": "Counterterrorism police investigate suspicious package sent to UK military barracks - ABC News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN0gHAAUFVX3lxTE9lU3NoQ0szWklpTWVNSGlkTTBxSm42c1AxenM2T0xjTG9RN0p5MFRBUThxZGEzOXRkcURYZ0VFNDVULUtGV1ROTGdEWXBhWFh5bTRLMUp2RnFEOGE2SXllelAwMFNGMXFWNkVnRTFDZVo5UlRVQmNneHNTVVJ2aTJfUmYyR3hVX1RfdnotNkU4YTAtMDZXeHZydXVRelk4bDZGQzlnb3pZWUFUelRLdXZfZUpJQjVkWkt0RllNZWduYg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Breaking News, Latest News and Videos",
-   "region": "world",
-   "date": "2026-12-07T15:40:29+00:00",
-   "coverage": 1,
-   "topic": "Politics",
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   }
   },
   {
    "id": "0ca15caffc",
@@ -2793,6 +2744,52 @@
     "place": "",
     "flag": "🇩🇪"
    }
+  },
+  {
+   "id": "0e70eb1c10",
+   "title": "Man who was attacked by crocodile in Mexico recalls reptile's 'lightning speed' - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3A1MDFIb0thMm1QdjVad0MydG9objBSWHI3eEtDYUEtYkRvaVdlOGtDR0tPZjkxcWExRnJrVFpHWDlxZldybzk0ZnF6X18zVVdGai0wLWJVeVZGZXhQcF82QnRISnZEWWZ0R1lYQXA0LW9CLVNFV3lIV3FJMjBybEN5WlJNUlBmaC1KN21FTFo4cXVRZkFobWJWWWU3WGUzbm9sSjYwTWM2YUhObU5j0gG0AUFVX3lxTE5GU1VxbU5mRHp6VTY0bFI1V1FKX3Fvd3p1dzBzNk9pSWE3RjRHUGdpNTlYdDZEeFZYWkJoX2ZDNXdGb25IRERaWjNkRDhsRVB0b1NmNmFKUTMtZWJocVFPc202WmxGdUQ1b2Jqb000VTExQkdsSzVOZ1JCSGIxMlp0T25tRWRIdW5YcVNlTGxpVUd6V1ZmWWo5Y0RhbUdXeUtFcHE0bHdIRUN3N2RNV0dyT0xPOA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Breaking News, Latest News and Videos",
+   "region": "world",
+   "date": "2026-12-07T14:45:57+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Mexico",
+    "place": "",
+    "flag": "🇲🇽"
+   }
+  },
+  {
+   "id": "d702dd29a9",
+   "title": "Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXhsbVF0NHZiVFAzTzhwNXZOMDRtSWY1YmRuYklweGxWVzlRYm9mSHhORWhkenYzNU9ZX0hEQjg0Y0JESW1MdExjZlZoUDBZTGhTbWlrdGVBaXk0VXB5MWdPbGVjSVNxQ1M3QUpjUEh6bWxRTlpGZGhITmNGZ2Y5SVpNcmE3dl94S05qQnBwNmFkam8?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS News",
+   "region": "world",
+   "date": "2026-12-07T14:38:00+00:00",
+   "coverage": 4,
+   "topic": "Society",
+   "location": {
+    "country": "Belgium",
+    "place": "",
+    "flag": "🇧🇪"
+   },
+   "more": [
+    {
+     "source": "AP News",
+     "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+     "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+    }
+   ]
   },
   {
    "id": "7f22e3935a",
@@ -2826,7 +2823,7 @@
    "image": "",
    "source": "The New York Times",
    "region": "sri_lanka",
-   "date": "2026-12-07T14:26:44+00:00",
+   "date": "2026-12-07T14:26:45+00:00",
    "coverage": 3,
    "topic": "Society",
    "location": {
@@ -2895,6 +2892,23 @@
    }
   },
   {
+   "id": "60cca24308",
+   "title": "Exclusive • How Gaza became the world's largest tent city",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNWJWVHppdFZjaXZCNDQ5a00wd1E0NTBjcHVJTlpTTE1PVFRhOUVYcFNER1JBQXNrM2V6QnhjNm1XNUo5SGoza3IyTElXSUd0UnF0a3hyelJHdUdtVjhickxRdS1RVGc2Mm93bkRLdHRoVzVmQndvOG1KbTRYeEVETXI5YllVZ3lUejlKUHV6QldraFItNE83TkNiNTFiWkpEekR2Uk9oVldWVWhJTnpRLXhxZmRKdVd2TTYtbGt1d2pVcmdZMndoY2lkR3JOSERrTUhkMngtVTlyN254cVN3cUpTMnhEaFRLV3BBTEo5alJuNlJGUURWVzBkNS1OVEphSU9jdUV3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Haaretz",
+   "region": "world",
+   "date": "2026-12-07T13:49:00+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Palestine",
+    "place": "",
+    "flag": "🇵🇸"
+   }
+  },
+  {
    "id": "126f3dfd24",
    "title": "Cyclone Alert Over Bay Of Bengal As ISRO Satellite Captures Cloud Formations Near Southern India",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTE9nb2hTZXBZVTBIM2t0VWRwMTBFcnRkMlRfQkdxSlBiS0l5em1IRWgwa01nWkduOTFOVmQxNEdwaThObXhNWkFpU25yOTJxM3ZLQXNncS1fbWJaVktWZUxJVHhrdjJtc3BNNjhucEpsNXBBcmtNOE1kbzkyRGhmMFFxQXRJSEYwNVg4YjlhcVB1UEZrYTFobWdtVFZZWVdTZ0VlbDA5QzJyaE1TaGdPTUtVdGQxdURncC1UUWt1QVFVdHZNWE4xWkN6UTlGUUdDWENydFNSSmZ0aTdQRTZScUFPMNIB6AFBVV95cUxQdDZKRVgxQU5zVFV0QWlRQU4yZWNIT3JaRVVjNFd3U1RqR01pdnhFd0xpWFRlWXl5SjMxMHVycnNfOEdkcWVfNlgwSFVHNVJSWjJTaUU2eWtzcGQ3clRkR0VkQVFVaTJ4SzBITG1XU216a01iRzRBcHJxMWNkSnRUQklwQ0tSU1JsNkRoSDZ3YTdvWlg4cmtPWWZpQXBjT2VQWDVrUWppeEllS2tHUEtiaTZZMzdSVkZBakJZZ3dCdWRHeVRTSWMxcW1hZkR5MklqNXN6ekI0UWgzV1ZQV2VuMXRoUC1uc2F4?oc=5",
@@ -2930,23 +2944,6 @@
    }
   },
   {
-   "id": "d2a0027530",
-   "title": "Europe leads global arms sales growth as two US AI firms enter the top 100",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl6dGFsWW1oa2lZYnVhazBDUERKTGhmY09FUWF6VGg2MkpyNUhYTGR6ZFk5WXRObkRpRGJlUWxnZzRiakplMHo5T1AzOHJQMi1NbkFiSjJRbWMtX1EtajFiLW9XWlctZ1ZJV3FKbnpVYkRobWFzZ2ZnLUQwaHFyMERSajJLelRM0gGIAUFVX3lxTFBmU3NBZ2FxRS0wSU93ZUVfbjZPRXl1RHBDeUhDZEctUmJfOVRyV2RwN3ItLXJPOGFUcVhHcW9xRWpNeXBrcW9qOG9lQnplQ1Q4RXIwWFN6YnFoTHF4TzZTU0NQS2ZMSDlTeUlfd3FEb0JvUy1xbnNpYldRTW1HYmxCNldnSDdfUWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "DW.com",
-   "region": "world",
-   "date": "2026-12-07T13:07:28+00:00",
-   "coverage": 1,
-   "topic": "Tech",
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   }
-  },
-  {
    "id": "5e00f44837",
    "title": "Zoo's New 'Sensation': Polar Bear Triplets",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGxYWnYwM0gxWFJ6UFNaWkxTdHJSclhpcW5sc3JZTi1UbWdiRmF0NDg2S2dkRTRkLXN1UkVRVlhyZ1paaldfaEx2ZFdjdkFCU3ktNzhnOXVqdGFrR09reGYxNlZMOUVXdW1iR3hjeTBfVGJNMXFWT2U2NGRJRmZ2allZaklrZw?oc=5",
@@ -2960,34 +2957,49 @@
    "location": {}
   },
   {
-   "id": "fa0faab7db",
-   "title": "Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFlabkV3NmM1WE5IY0NPY09nZWRjbDZqQml5VVRLVEg3ajlDRjlqak1uNVhrMndDa2JuaVZXRmZsNElvNGZrOERzaHFFdXVtb09JWXhuWVJJZWJ5cEtDcnRYYk9TakI5ODVvMTJ1SFg4UWswOEpOQmdIRkdrWTJ1alR6RGwxbG1UcndEVDVJd1N6SG1UVzBBb012QmEzdHF2LVFLV0xJa3RFd0RDRGt2LUJFX0VkQUFPQ2c?oc=5",
+   "id": "bf436fa38f",
+   "title": "Zelenskyy: US 'can stop' war by putting pressure on Russia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGJxd2FuelJOVC1tRG5ZZ0UteC1FbWRGRWhjb0hobVlOMmROQk1Zc3RNdVY3c0xlZ2JDbXJQOXBxbzg5WlFoTTR1em9ROWR5ek93NHpMTVI0ZGEyMnIxVzhtbV9xQ3FWN2w2ZHQzVXZRTEZOalducGEtY3RFOGV4cDhiZ01EVnRTY3QwOUhFb2ZmbTBiV0RZTkY2UnZFQkg3VzhEVw?oc=5",
    "summary": "",
    "image": "",
-   "source": "NBC News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T12:01:54+00:00",
+   "source": "Euronews.com",
+   "region": "world",
+   "date": "2026-12-07T12:26:03+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
-    "country": "Israel",
+    "country": "Ukraine",
     "place": "",
-    "flag": "🇮🇱"
+    "flag": "🇺🇦 🇺🇸 🇷🇺",
+    "also": [
+     "United States",
+     "Russia"
+    ]
    }
   },
   {
-   "id": "b1ccd99f0f",
-   "title": "Couples to get married at Stonehenge for first time in 2027",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHdQMHl6TVhLNjRwdmx6eEFuWGxmSW03QnhISlBvZG5ING1fY2xYemhjbnFXcEVnQXlVOGtfVVJBTGFPR3RQRUdubHBlMVZKdzZfanFGRk5fQnFWRXBoZ3lFMnoxeHh5b1hWNW92MHBDMTFSS0tSbnA5R1B3cm9ZbkZCd1Rpb1E?oc=5",
+   "id": "ba786a2d23",
+   "title": "German man sentenced to over 9 years in jail over 'White Tiger' online abuse and murder case",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXZVY1lZaTEzaEprVWs0QlJISWFRbm8zODYwb244S2VfUDk0YndTc3E2bFpSVUtxTzJqNkVkU2lIY2xQVjBnanBFbFFleG5sb0lKQkpDRHVSRjFwRlVQc3dnUmpZTmZHcHhKc0lPb0RrX0tVM2ttQW5IVWFscGtUY3BQaXMwM3V3TGQ3TUducmFFd3U5a3o40gGXAUFVX3lxTFBvRExOaGJSandCVmtaUFdtU0VmSjMwUWYzX2ZBQk9zSGRTRk1DeFF6blJ4SnVsMU9YZGV2em43cFVfUlVWdHBnRS0xcmdFZFd2UzBOcl9FVXZ5cmRnN0RLUll1ampMSG5PT1hITkdYR0cyM2UyRGdFX0NwV0ppWGhUM1NEdFN1ZXd4bGpUZjdPVm5HSGloTlU?oc=5",
    "summary": "",
    "image": "",
-   "source": "CNN",
+   "source": "DW.com",
    "region": "world",
-   "date": "2026-12-07T11:57:49+00:00",
-   "coverage": 1,
+   "date": "2026-12-07T12:07:14+00:00",
+   "coverage": 3,
    "topic": "Society",
-   "location": {}
+   "location": {
+    "country": "Germany",
+    "place": "",
+    "flag": "🇩🇪"
+   },
+   "more": [
+    {
+     "source": "BBC World",
+     "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+     "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
   },
   {
    "id": "12f3512e96",
@@ -3010,36 +3022,12 @@
    }
   },
   {
-   "id": "f2fa2d969f",
-   "title": "India Braces For Another Cyclone, Weather System Likely To Intensify Into Deep Depression Over Next 24 Hrs",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWDcwM2dzN3kwaXRsQXp5RC0weGNEWGlncWlqMEtQb0RURm1QX2VvS2Q0c0xRbHdaTm5lVTVUMEo4cm1wOHl5UVBEZG9MYWRfWmhLVjZhUDEwREdaQ0JqWXpiU1BncGp1N2Npa3l1b05obkJWaEYtWWRmeXJhaTZXVWNNNC1zU2FrQTFWTEJva3ZCZ1FsZnd5QWVFeGhBTFRGSmFiWGZ2ZFBxOHNzNUlwV01uQ240UWdYMExZQ2RKdTBrMGFWYVhrbVl6MktUVW5CZVBTLUE4LV9fNkZEVm9HRTBzSUxhdTJNOVg2TGl30gHuAUFVX3lxTFBYNzAzZ3M3eTBpdGxBenlELTB4Y0RYaWdxaWowS1BvRFRGbVBfZW9LZDRzTFFsd1pObmVVNVQwSjhybXA4eXlRUERkb0xhZF9aaEtWNmFQMTBER1pDQmpZemJTUGdwanU3Y2lreXVvTmhuQlZoRi1ZZGZ5cmFpNldVY000LXNTYWtBMVZMQm9rdkJnUWxmd3lBZUV4aEFMVEZKYWJYZnZkUHE4c3M1SXBXTW5DbjRRZ1gwTFlDZEp1MGswYVZhWGttWXoyS1RVbkJlUFMtQTgtX182RkRWb0dFMHNJTGF1Mk05WDZMaXc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "News18",
-   "region": "sri_lanka",
-   "date": "2026-12-07T11:25:50+00:00",
-   "coverage": 2,
-   "topic": "Weather",
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "more": [
-    {
-     "source": "urbanacres.in",
-     "title": "Bay of Bengal system may intensify into cyclone by December 9",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xN1prenBwdXBsZDhJRTM5S2k2VWVPa2VyakR4V08wejhHcDZIZW54T0htVDYwN09jb2FNMGlxOTZzZE02YnNYNll5WUV5dHVCeExMT2w5OUlmRFBGTFo3aU1EVWVBTnMtbGM3NEFIX1BuWXZBTUdvWWhB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8aec93056e",
+   "id": "a5cfe123f5",
    "title": "Chinese AI Is Mapping Out An Assault On Taiwan. But The Prospect Of Fighting The US And Japan Is 'Completely Discounted.'",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2gxUzNmM0tSVkVFXzhpdlVZS2xnZXdYM0ZUUWZjc1Q0VUJzZzNpaUQtMFhZMVdqaHdHWWNQSHEtUjhicGpidWJuemZOSTRCY3N1MTE4OWt5elVCN1FLVHB0Uy0zYnQxUWJBMUVENG5NWlN3a1pqc2UzbVYtRjFWZU04MDBZTHBNMDhjQTBwQ0ZnXzRU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkJJWUNTdHhEZTFXVXJNZzk1T3VtQVFwbHN1NHdibmIxUFRnejVhc2dpaUx3Wmdpbms5a0FyNWliaDdlcm4wZzlOOEgwMGpFYnZnM1J3SF9uRmZ3RXZ1al95d2pnbTdVOE1sY21YUlNDV2l6YlpWSVNJZDEzelBNZXdCVQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Yahoo",
+   "source": "International Business Times",
    "region": "world",
    "date": "2026-12-07T11:17:01+00:00",
    "coverage": 1,
@@ -3052,23 +3040,6 @@
      "Taiwan",
      "United States"
     ]
-   }
-  },
-  {
-   "id": "8aacc1bef3",
-   "title": "MET says developing depression near Maldives could intensify into cyclonic storm",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0zQVpFMExuTjBFV3pla1pUcXBnc0xsRHhxLWNNUXhiZ3pEWVItbEpLSE52dWRnVFphVG5GaTk3U0xXXzQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "SunOnline International",
-   "region": "sri_lanka",
-   "date": "2026-12-07T11:16:40+00:00",
-   "coverage": 1,
-   "topic": "Weather",
-   "location": {
-    "country": "Maldives",
-    "place": "",
-    "flag": "🇲🇻"
    }
   },
   {
@@ -3100,19 +3071,6 @@
     "place": "",
     "flag": "🇷🇺"
    }
-  },
-  {
-   "id": "c8d63af0d0",
-   "title": "Young surfer shared emotional final video before fatal shark attack",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3pGc1dkbTNLbGxEcmZVZjEwMGlROVRtb2cyODUwUDVadEYzQmUtREI0MTVsVVZra1k1S2ZIdFdCRlpUcE1oWnBPWXgtSlRUNmJVeEQ2emh3MGdhdF80RDhsX2pGSWZVUFpFejBOWFpqY3BPWE4wZlVnalMwS2dtd19tZjdOWXFLRXJkVnZ4U2hiY2t0Zzk1SlJtd0Q0QlNHbE9JQw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Independent",
-   "region": "world",
-   "date": "2026-12-07T10:57:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
   },
   {
    "id": "f7b9d3ebff",
@@ -3156,27 +3114,6 @@
    }
   },
   {
-   "id": "7fd62eded1",
-   "title": "Germany to Help Ukraine Identify Targets Inside Russia—and Send Intelligence Specialists to Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOejhvOEVCakpsNjR6YW1CaFA0WWlYTDM4UVBZT2RXWEpLM1BQQm9zaDBvblp3Q01LT1JmZllHeExfOV9EVzFqMEpfY1NWTnFxUVdKRHlScHZwWUdSb2JIc3pqLUM3YkVSLTR1MlhJajQ3RUFmbXdZOWRWeWZ4V3hnbWVzckJELThyVVdDWENHQXNDZFlRWXRmVV9pektHTE4zYnAzbC04emNGVnRpYlctclRzYjg4d0ZoT3JndnpQX25pNjJxenpWUkN5TGdVVktDd1hz?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "UNITED24 Media",
-   "region": "world",
-   "date": "2026-12-07T10:07:52+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Germany",
-    "place": "",
-    "flag": "🇩🇪 🇺🇦 🇷🇺",
-    "also": [
-     "Ukraine",
-     "Russia"
-    ]
-   }
-  },
-  {
    "id": "b093724476",
    "title": "Haredi party pulls back from supporting Eisenkot",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4NDZrZ3BrMC1aQ1diN2p0Sk02WDJWVFc1cFlLTFhmWDlfcTJQUHRjV1dmZUVNbFd3anNmMlFTb0xUMVhPalZqcDNkOVhoUnRoZS1sUUFybmR5dw?oc=5",
@@ -3208,6 +3145,35 @@
      "Russia"
     ]
    }
+  },
+  {
+   "id": "8a70b27236",
+   "title": "Heavy rain, strong winds forecast as depression heads towards Maldives",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDQ2QxdWhVZ3hoWHFZdHJ1V2xvVm1RUmN0UnZMd1VKQkRzd0ZSLVBsbUJRckI3Tkc5WGx6bHptM09Jekk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "SunOnline International",
+   "region": "sri_lanka",
+   "date": "2026-12-07T07:31:25+00:00",
+   "coverage": 3,
+   "topic": "Weather",
+   "location": {
+    "country": "Maldives",
+    "place": "",
+    "flag": "🇲🇻"
+   },
+   "more": [
+    {
+     "source": "Daily News",
+     "title": "Depression Near Sri Lanka to Bring Heavy Rain and Strong Winds",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkxzc2JFb0t4RngxMVR5anM3X2V0QjFkT2RBNkR0cndJeXpfQnJKdEs4X1g5QjNkTDFURkdMdExTRTNBX0VXemthUEZmUUpwMzNhWDg5VGJhdC0tNHZBaG9GaXlKWC1odWl1emNEX1dvNklCS3J5ektEQzJVem01RmJJdGczUmlYajNnX3VRQ0JQNE5ESXVRY0EyRXR3dlJFdlR6aTdtclpMZ3FpTWdsYTZ1X0dySDRH?oc=5"
+    },
+    {
+     "source": "Hiru News",
+     "title": "Heavy rainfall and strong winds forecast across several provinces",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlAxRWxTYlFGVDBmdjVWME1fejNscUpaV29xOE9lblczN0Zpa0lkbUdaSklDVVZlMjN2X0Zfa0g3ZGdEZkE1MjJrVzlCaktlQ0V1TkpQZk1iRTJ6RE8za2RJRTZaMFlfeURkcDFfVVZzWTBibGZUcXVPQ3FjWHB3MXdHRFp6M29ZN01VY3FmT2Y4ZWRNZHRHNVBDNnRESjUwcGJSUWVn?oc=5"
+    }
+   ]
   },
   {
    "id": "db310f32bc",
@@ -3252,7 +3218,7 @@
    "source": "CNBC",
    "region": "world",
    "date": "2026-12-07T02:47:00+00:00",
-   "coverage": 2,
+   "coverage": 1,
    "topic": "Society",
    "location": {
     "country": "United States",
@@ -3271,10 +3237,27 @@
    "image": "",
    "source": "The Free Press",
    "region": "world",
-   "date": "2026-12-07T00:52:26+00:00",
+   "date": "2026-12-07T00:55:49+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
+  },
+  {
+   "id": "9b9b43a082",
+   "title": "Europe is sleepwalking into war with Russia Its self-belief is suicidal",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GSGMwbzQ2czlDU19QS1BsSmZMaHdIc256XzhQbU9tY2huNHA5cjBUblFJUzNrTkM3RkhyUlBON2tNaENvR3JwREJCcHdBOGdvVjl2cnhQa3M4c1pQWGtqRktjSF9Ja2hjNndTUDByYjV0VDdtT2EwemlGZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "UnHerd",
+   "region": "world",
+   "date": "2026-12-07T00:35:42+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺"
+   }
   },
   {
    "id": "8497ef0891",
@@ -3311,17 +3294,34 @@
    }
   },
   {
-   "id": "3c3b543f62",
-   "title": "Photos: Ancient Maya tombs unearthed in Guatemala reveal more than 90 skeletons, preserved artifacts",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblJZbUszamRiVnZ4bXdlQVlrZ042MlFfLXN2ZjdQcEZ1MXRlT3ZqLXZiVTg0X1lHX0JINy1MWUJMbG51SzdRY0wwTnZtNUgyRm9WMXdGZks3R3pheGJzLUhPOVh4eVNzVW5VaGtPU2dSY2lGRmxRa1ZnY3ZGc19FZHZSam53dFJrTHYzOVF30gGTAUFVX3lxTE42cjVOakRIZ05qTnZKRjhzSFVBdGFRczRUVGxyNUpINkFCd2tNUVgwaTAyOGoxNHhLbC1jNVg0V1pJUzlnTG1GcVpWOGFQZ3kwS2VvcGJtUnBOb2dublFfeW5Xb1gzMjUtRnpYa09aZlI5ZHB2S1hJcjNMNFdWZEpzbDg2VTE3dGNTMHNvSzEwZVFBbw?oc=5",
+   "id": "fc11a46997",
+   "title": "MAGA Melts Down Over Fox Star’s Bare Neck",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGYwYW9QczNFTlNZZ0gzSWZrenVaMHZ1ZExCVzZfeTFRTUt1UWpUT3VxaVE4ZmV0cTB5dDFlcWVzb3JPcU9OQzI1a0J0Y21wYXRuYmpSSDNiQWdXcmdIelNtMUZOVTYxUEY3d0JUSkNLQ2FaWHp2UHNzZnUybl8wZ3NOUjNBZFlCUVNmWTVucFpqRGJDSXhVQUln?oc=5",
    "summary": "",
    "image": "",
-   "source": "FOX Weather",
+   "source": "Yahoo",
    "region": "world",
-   "date": "2026-12-06T19:16:00+00:00",
+   "date": "2026-12-06T20:38:54+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {}
+  },
+  {
+   "id": "74d0ae8038",
+   "title": "Ukraine’s 5th Brigade still believes tanks should be tanks. Its old Leopards started a small return to armored assaults",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hUHA2VGpfeDR6RXY0bkZDWXRJRHdjajBSNUE4d3hwTDh5S09jeFNYRmZWeXJ0RWZfSXpIVzROSEY5b0c2T05xOXVNcHU1dEk1a252T2FYeDdtcGhoZExZRHhlbEcwRmVFb0U4YVk5aUkwRnAtRXFZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Euromaidan Press",
+   "region": "world",
+   "date": "2026-12-06T18:19:43+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Ukraine",
+    "place": "",
+    "flag": "🇺🇦"
+   }
   },
   {
    "id": "81634a921f",
@@ -3341,26 +3341,6 @@
     "also": [
      "United States",
      "China"
-    ]
-   }
-  },
-  {
-   "id": "b1571aac44",
-   "title": "Le Pen says she would reform 'technocratic' EU with Spain and Italy",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTF9zZGVtaEdvc0VBNFFfT25oWVRnOHJSTTFFcV9iTGZlbHl3OXU4Tlp3RnJaYWtnTllPQ1JQczlMalVROFhxclJDYi11TFljQnlXaW04Wi02OERUYjV5RDBoa0RWNlRPTjRkWGNseWVtSUpUMHpSX3RzYjNoaGg0TXM4Z2lvZ09zTllwQVM2c21DalVKTE5kMXp6NzlXWG5WUHI4NWk2cmtKMFhtdkpqbA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Euronews.com",
-   "region": "world",
-   "date": "2026-12-06T17:02:39+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Spain",
-    "place": "",
-    "flag": "🇪🇸 🇮🇹",
-    "also": [
-     "Italy"
     ]
    }
   },
@@ -3428,144 +3408,148 @@
    "location": {}
   },
   {
-   "id": "067ebf1d67",
-   "title": "The Middle East’s Century of Slaughter",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0NE5YS1QzY1ozMDE4azh4Znk4TlJ2Y3dzQkhQV0xOZm1PbFBjaWRydHdnLXd2RjR2U0w4Q1lmSmJjNU81Wkhrb0Zfb3dpd095TVY4ZFhJODNZWXlLU05ZdVVwQ3hJcV9uR3ZSazg3d0FURWU4YVZnTg?oc=5",
+   "id": "358dd8a688",
+   "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz, as Araghchi meets Saudi FM",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1lNNU83NEJpc2xVWVZWYkVLbmVYTzZXRl9kbDQteHFyaWlUQzNPRU9CM0NtY3ZkVmpadTl6Y2RuYXNFWDhORGUzSEx0OTRJbmxmUkNfLTBwVjJHZWFOOXJ0UGtsRHBMOE1Bam16QWxjOHNOQTd6ekttSkgtMzluTmY4dGg2MHgtX0ZMSTRSSVN4V3VHdDNYSXZaQ0lVUEg4U2tCOTRYWlBzUGNzSUloV1FXeGxOd9IBuwFBVV95cUxNcmpNVGpkY2gzUWdRYnVUR3lGeDBtTVA0eVZFcV9BNHV1VXlUM3dTRlNlc2NkTkRwWHZSZGxHRmhmREtlY2dGalh4RTBSVzhaV0xCc1Rmc1l4dEU0c1dRUDdYaEdjQmsyZVhQa3hUSDV1NjJhVlh1LWcxTWQ5UE1hdUxzdzl5dVlUbVc5WldZOHRXVnE3M1gwUmczak5BNjRrZjlEY2YxQmRWN2JNQlVOWnI2MnBfVlFDUW5n?oc=5",
    "summary": "",
    "image": "",
-   "source": "freebeacon.com",
+   "source": "The Times of Israel",
    "region": "world",
-   "date": "2026-12-06T10:07:44+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "728a057a19",
-   "title": "Bangladesh says ‘no misunderstanding’ with Malaysia over Anwar’s postponed visit",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2hWLU5sYmhqOTNSX0VOZGVrZFZvUlItTXlJWWpQTlpCNWZpdnZ1ZGdsWWoxMENTM3dkVVNOQ28tVlhHaEVyNWppYnpBRWVhVXU1MDhMcjRQcEVhQ1NiUUxxcnFxZDJBcENMUTkyRHV2V1VSQVhhUzlEQk5fZzBtUmZWcW9fRUF1amI2azZOSG1zU205MHgtQkJfQ0wtM2RwX1p0OXRxbmdhWFlhVTdWbmx6eTZNbW5vazdMMXlueEtNZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily News",
-   "region": "sri_lanka",
-   "date": "2026-12-07T19:43:51+00:00",
+   "date": "2026-12-06T01:59:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
-    "country": "Bangladesh",
+    "country": "Iran",
     "place": "",
-    "flag": "🇧🇩 🇲🇾",
+    "flag": "🇮🇷 🇸🇦",
     "also": [
-     "Malaysia"
+     "Saudi Arabia"
     ]
    }
   },
   {
-   "id": "5e63ef488f",
-   "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
-   "link": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "world",
-   "date": "2026-12-07T19:22:27+00:00",
-   "coverage": 1,
-   "topic": "Politics",
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   }
-  },
-  {
-   "id": "6df1e5907f",
-   "title": "Brazil scientists map world’s largest tropical marine forest off its coast",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWwxNWhKMGNJUFBCemc4TXpObFROeXkyQVVUSVJrenZ4dnAxM01vMVRabEE4WUs5dm1KYUl0Sk0taU0wMTVLc094WDRxMTJUalNObkI4ZDBDOFA4SW1PNHBqUy1yeVdzQ3R6WXB4Qi1RTF9Zd0g3STdJUWJtaUZNU2Y3TnBqbFlPMTRmdEtoMTZUOUo0bEJBdFNjcEJTa2Jmb01Ramw5Ym9ua0hhNFJpU184RGtvWE9YNnpKaldtdWlMd1d5?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "world",
-   "date": "2026-12-07T19:32:15+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   }
-  },
-  {
-   "id": "15e13fb8a2",
-   "title": "Obamacare fraud scheme helped some foreign nationals buy Ferraris and racehorses, Vance says",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS3JkRm9DaXM5R1VXdldTSGc5QThfT2xlWGNsZG01TThVcmxvcDhuSmphYmN2SGM2NFBvT3BBWm1fdlR3cm9WQlMtTUh2c2VGbVpfR1dFUW1INm9KTk1hTjB0Q2pUMkdEaFZuOFhBa3BqZ3YtSUNVM2hxcHBabHpQVHN0aHpuYUEzVG9Ncks1TGt3VFh4UHE2YTJ4MDcwS3g2eVZCaA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AP News",
-   "region": "world",
-   "date": "2026-12-07T19:26:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "5ef227d4ae",
-   "title": "Sudan’s army chief demands RSF disarm and UAE end its support",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss",
+   "id": "2aa0abbba5",
+   "title": "Mexico raises minimum wage by 10.5 percent for 2027",
+   "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
    "summary": "",
    "image": "",
    "source": "Al Jazeera",
    "region": "world",
-   "date": "2026-12-07T19:08:29+00:00",
-   "coverage": 1,
+   "date": "2026-12-07T20:28:30+00:00",
+   "coverage": 2,
    "topic": "Society",
    "location": {
-    "country": "Sudan",
+    "country": "Mexico",
     "place": "",
-    "flag": "🇸🇩 🇦🇪",
-    "also": [
-     "UAE"
-    ]
-   }
+    "flag": "🇲🇽"
+   },
+   "more": [
+    {
+     "source": "Reuters",
+     "title": "Mexico hikes minimum wage for 2027 despite inflation concerns",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjZMdi1adjRkYzJjYkJMYlI5MDRwSUVwQ3JVc0JYcGFUQ2tyUnVRZXNYeEFqdUM5VXNCSTYxVklBb29ia1E3em9QNGxPcm5BajBMZ2U1WWZvcktkSS1FSmIzTl9BRkphbnVqQnM2Qm93VlV4VnZoS28wM2hPVHpnSTB6d0o4QmRJYUotSFI0eHRrV1c2cjBNeS00ZnJKaHBUeWt6Mjc0TXhQZw?oc=5"
+    }
+   ]
   },
   {
-   "id": "9b6061cc78",
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "summary": "",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
-   "source": "BBC World",
-   "region": "world",
-   "date": "2026-12-07T17:49:22+00:00",
-   "coverage": 1,
-   "topic": "Tech",
-   "location": {}
-  },
-  {
-   "id": "97d602f819",
-   "title": "Online predator dubbed \"White Tiger\" convicted of murder over U.S. teen's livestreamed suicide",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUF1UU8zdHhFLXdkTHNPV1VYclFvYlRDTThUWkVQRno1eUdXRXNoeV9OWFZhS0VLSjlfTHRvVXdWVU9ya3NMamVNRXdPb1FaUk1kbUtWdXFNUFI1N0FnenR4N05QQkh2MTVCOUFEVi1fSmFsWjJUM2QzYzRFRVFpdHU4dnlFSFJYQTVtZ1VPUXM0NGI0Q1ZCcUlpeEpvOUF0UjFzLWJIdDhZeU0?oc=5",
+   "id": "dabae8c2b3",
+   "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free child care",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYTkwdGJpbmpCUjRpeUpPUjNOM2hVN0V4ZS1ReDJSS2NxQTNvTHJiWENRcTBpekFJWEtabnp2YXplMjhqZ3pDZktycXEyOTFFQ3pTRUZyZ1dzazZ5UmJrekpSVVh2c2xWV3BiZi15U0JURUdEUTRsTEtSM1FIZGdISnl0QlI3QlZzZHZzSHBmRnh2M3hmZlE?oc=5",
    "summary": "",
    "image": "",
-   "source": "CBS News",
+   "source": "AP News",
    "region": "world",
-   "date": "2026-12-07T16:09:18+00:00",
-   "coverage": 3,
-   "topic": "Society",
+   "date": "2026-12-07T20:11:00+00:00",
+   "coverage": 1,
+   "topic": "Economy",
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
+   }
+  },
+  {
+   "id": "18094f392e",
+   "title": "Founders of Tennessee whiskey brand charged in $250m fraud scheme",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/uncle-nearest-whisky-founders-fraud-charges",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "world",
+   "date": "2026-12-07T20:20:11+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "fd979b1294",
+   "title": "Oil settles down almost 2% on mixed supply outlook",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "world",
+   "date": "2026-12-07T20:19:31+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "040c61be5b",
+   "title": "Eisenkot says he has formed government to replace Netanyahu as Israeli PM",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFl6RXBxQVJIVGhWVjJMUTU1cC02TGdFMVBySjdJeVZod3JFRmhZRnhqVXpjQ3VKcU5zRVplM2tMaU1SSXRWN1ZJYTRLWmdkZzVhTzcwNlFsa3JiVC1GNzNqOVNnNWtjVUxoRC04SElUZHlDTHJmZ1RweHJJWndvc2VHU2g4akVteWwyenVTX2FnY0xRMXFMNWtPRXdvQU9Qbk5WbTZPblBTRWpPNnJWX0FTYk95Z3RESUFjaA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T19:45:16+00:00",
+   "coverage": 6,
+   "topic": "Politics",
+   "location": {
+    "country": "Israel",
+    "place": "",
+    "flag": "🇮🇱"
    },
    "more": [
     {
-     "source": "AP News",
-     "title": "Man sentenced in Germany to 9½ years for murder and online abuse in US teen suicide case",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMi1LTkJISnduWG9Ea2htbnVWaDNrcWViX1ZtRG9jTU43aDRoeDF0LUVnS1BnRml3SjZSMFU2eVJIbUxSU29qd1lIaHpBMEk4WmpWU0RQNU4zaWtHTXlOYU84dWF2em5tMnZXQWVQSWtuZU16MjJHLURaa0ZFV0UwOVV3bXFqLVZmcTBwamZ3LVJuNjhVazBGUVRDbTJjYVQ4?oc=5"
+     "source": "Al Jazeera",
+     "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss"
     },
     {
-     "source": "BBC World",
-     "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-     "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
+     "source": "Daily Mirror",
+     "title": "Eisenkot says he’s ready to form Israeli government",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWloRkRTSU0zM2NsZzQ0Z1dBYTd3TWlkYmxBRkZPRENOTlNnVGN4VXNjZmJuRTcwWEdmZ3dVNGRCTUxDZUp6TXpMUl9rMG9wRWJjcTZoVnBqWkx4SzhuLXJIQ2s0eUJWVzNBU0ktWUhiZ3hkMkNsMTN2cVdVT193NzA4XzhQelZZQUhVRkxtS0tRMDhMWE50TDhOM0lIY0VTbTNNMA?oc=5"
+    },
+    {
+     "source": "Hiru News",
+     "title": "Eisenkot tells Herzog he has formed a government, paving way for Netanyahu’s ouster",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRTZTcUZKRGpWZmc5NzRVc3N4Y2tGeE4zQ3NVcnFaZTVMZkFhMHJBNjJjS1E0YUtfTDNQNmF5aDlNcmdtVVJzYWV2SkVlQ0FXc24ySTBPa2hWaHVnaThPZWxuZHdCakVoRFJBM201Y3B2YzUwOXUxbzVVcFJVbUVLLXplTWx4aW5OQWNkRGNIV1hVQUM3Y3IzRllmV05nLU9CYUpXc3FNQXpSb0FrYktJSlM5OUhKYVlwaHNr?oc=5"
+    },
+    {
+     "source": "Ada Derana",
+     "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGb2tUeGRPTlBocE9GNV8yclVMUHVORFVkZHR4RHRXUkFhZUJHeXVqWnVTRWJtalczc0NCZUxwS3RkVGJ6bTBJ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "1ac15641ca",
+   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbU1kUWZ3dVlfV2dqck96dEp6Sm83eVhQRXJUcUxwamdFWDFFUDZwWGdQQ095MWd6VmNXMDUxTV9TdTZsN0d1VXlmaHh1N1RVN0FuMzFpUUd6M2M?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "world",
+   "date": "2026-12-07T13:43:25+00:00",
+   "coverage": 4,
+   "topic": "Society",
+   "location": {},
+   "more": [
+    {
+     "source": "AP News",
+     "title": "Notre Dame unveils vivid, modern stained-glass windows after a heritage fight",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmU2MDFyWl9wUnh5TGF4WEl5Sm1qV3R1eHJoRHdLdHI0bURwVXA3eGlqNU52NmIzMlVKbmhyZUc1SDdNY3RlX2laUl9xR2trTFF1Y2xCcnNoZWI4UEJPOU5sNEFwaUhtOWFQRjhrRzMtZ0dKdVdwNzNmaUZUNDFuWkdaY3kyQnJuY3RnQjBKQ05aeTR1Mk5EN29FUE5GbG9LbHZZY3R5Yw?oc=5"
     }
    ]
   },
@@ -3591,35 +3575,6 @@
    }
   },
   {
-   "id": "f8e77611b8",
-   "title": "Nigeria Ebola: WHO confirms country is free of Bundibugyo virus",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNFF4OVl1SGtiNWNlUDRJLURYX3lBWUpla2Rrb1c5RUpWZEZaM2t2S2Q2NE9rR3UwUmd1NERidGdwaGdqNnhFd0ZIdzFkN2hqbUJqUDFtMlF5Wlk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "world",
-   "date": "2026-12-07T11:52:50+00:00",
-   "coverage": 3,
-   "topic": "Society",
-   "location": {
-    "country": "Nigeria",
-    "place": "",
-    "flag": "🇳🇬"
-   },
-   "more": [
-    {
-     "source": "Reuters",
-     "title": "Nigeria declared Ebola-free after no new cases found",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5"
-    },
-    {
-     "source": "BBC World",
-     "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-     "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
    "id": "4ce1749114",
    "title": "Pakistan's 5 lies exposed as it wrongly accuses India of gold mine attack",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSHpCT2hHb2NlamJPY3pmbDRYY2I4SmdDdXgzX280UVF1eEItOHgtOWw0Tlg2dEc3SVU3TTNPeGlIQ2lGcmZfSGJIREJzTEJjcHF1bGMyaDRzd1loMFppU09Gck9ZX3h3QW5LWDlFM2FBaTJpbnNfN3BtdjRaWWZQQ1dKQ0x4X29xUkhLVnJMUUxJSmlhSkxDdkRFY2JXZlU2SVNTQzZ3R3VIU2FTYVU5NGlSS3RiYlE?oc=5",
@@ -3628,7 +3583,7 @@
    "source": "Inshorts",
    "region": "sri_lanka",
    "date": "2026-12-07T07:05:54+00:00",
-   "coverage": 4,
+   "coverage": 3,
    "topic": "Society",
    "location": {
     "country": "Pakistan",
@@ -3647,37 +3602,33 @@
    ]
   },
   {
-   "id": "8dd5151ce3",
-   "title": "ICC’s trial of Trump ally reverberates in US war on suspected narco-boats",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaG81b2s2SWg1dThlWlRLRmZSRnJKalc1aUZIRVlkSWgyYkdCanBNOE9vTld6alNTNWp3VDE1aDA0NHZxVWFrS0l6MFlqaE5YTjFkVHRhYUVKeGFHUG1TU1pIZHR3VlU0Vm9QbmVOTk12VGZrSm1ic1g3ZklXNjRKZmxwVXROdVnSAYwBQVVfeXFMTnc0cnhMTHFYdlBiaVp0MnFzTzd0TnhHdHRDNDVCc0hNWFFqRFJYUm43eUNBTzdHdVNhc3AtTGxBSFhWZDZHWEw3UEdmSXlfWlZMaW9FZ2luRENBN05KdHNkQlZNdGdiSGFOQks3TFlxNjJGbkt2NlBnaUtnY2tHQlJfZEhXOHJjS1pZeFU?oc=5",
+   "id": "c8d63af0d0",
+   "title": "Young surfer shared emotional final video before fatal shark attack",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3pGc1dkbTNLbGxEcmZVZjEwMGlROVRtb2cyODUwUDVadEYzQmUtREI0MTVsVVZra1k1S2ZIdFdCRlpUcE1oWnBPWXgtSlRUNmJVeEQ2emh3MGdhdF80RDhsX2pGSWZVUFpFejBOWFpqY3BPWE4wZlVnalMwS2dtd19tZjdOWXFLRXJkVnZ4U2hiY2t0Zzk1SlJtd0Q0QlNHbE9JQw?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Hill",
+   "source": "The Independent",
    "region": "world",
-   "date": "2026-12-06T17:00:00+00:00",
+   "date": "2026-12-07T10:57:00+00:00",
    "coverage": 1,
    "topic": "Society",
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   }
+   "location": {}
   },
   {
-   "id": "0e70eb1c10",
-   "title": "Man who was attacked by crocodile in Mexico recalls reptile's 'lightning speed' - ABC News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3A1MDFIb0thMm1QdjVad0MydG9objBSWHI3eEtDYUEtYkRvaVdlOGtDR0tPZjkxcWExRnJrVFpHWDlxZldybzk0ZnF6X18zVVdGai0wLWJVeVZGZXhQcF82QnRISnZEWWZ0R1lYQXA0LW9CLVNFV3lIV3FJMjBybEN5WlJNUlBmaC1KN21FTFo4cXVRZkFobWJWWWU3WGUzbm9sSjYwTWM2YUhObU5j0gG0AUFVX3lxTE5GU1VxbU5mRHp6VTY0bFI1V1FKX3Fvd3p1dzBzNk9pSWE3RjRHUGdpNTlYdDZEeFZYWkJoX2ZDNXdGb25IRERaWjNkRDhsRVB0b1NmNmFKUTMtZWJocVFPc202WmxGdUQ1b2Jqb000VTExQkdsSzVOZ1JCSGIxMlp0T25tRWRIdW5YcVNlTGxpVUd6V1ZmWWo5Y0RhbUdXeUtFcHE0bHdIRUN3N2RNV0dyT0xPOA?oc=5",
+   "id": "fa0faab7db",
+   "title": "Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFlabkV3NmM1WE5IY0NPY09nZWRjbDZqQml5VVRLVEg3ajlDRjlqak1uNVhrMndDa2JuaVZXRmZsNElvNGZrOERzaHFFdXVtb09JWXhuWVJJZWJ5cEtDcnRYYk9TakI5ODVvMTJ1SFg4UWswOEpOQmdIRkdrWTJ1alR6RGwxbG1UcndEVDVJd1N6SG1UVzBBb012QmEzdHF2LVFLV0xJa3RFd0RDRGt2LUJFX0VkQUFPQ2c?oc=5",
    "summary": "",
    "image": "",
-   "source": "Breaking News, Latest News and Videos",
-   "region": "world",
-   "date": "2026-12-07T14:45:57+00:00",
+   "source": "NBC News",
+   "region": "sri_lanka",
+   "date": "2026-12-07T12:01:54+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
-    "country": "Mexico",
+    "country": "Israel",
     "place": "",
-    "flag": "🇲🇽"
+    "flag": "🇮🇱"
    }
   },
   {
@@ -3701,6 +3652,50 @@
    }
   },
   {
+   "id": "4fc7c6cba1",
+   "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBS News",
+   "region": "world",
+   "date": "2026-12-07T08:05:00+00:00",
+   "coverage": 6,
+   "topic": "Society",
+   "location": {
+    "country": "Malaysia",
+    "place": "",
+    "flag": "🇲🇾"
+   },
+   "more": [
+    {
+     "source": "Daily News",
+     "title": "Search for MH370 plane resumes as families cling to hope",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVFMdGlEOUQyMER6YXd0YWgxX3ZwcmdGRFlkY0owVS1wTE51bF9zZVg5V3RIc3ZmMkFuZE5jWEtHUnBHYmR3d1lQbjdzdEhOVFVMZzJWb1NUS3BzQVppdE0zM1dYLVpZTThCMld0d1dwaVZVcVpYRS1Qc01lWnRMZXp0ZktNRGhZWlpMVXR4U2xTSkhmRGJwMjFKVWhaSEpERmlyWURn?oc=5"
+    },
+    {
+     "source": "Newswire",
+     "title": "Why is the search for MH370 flight resuming after 12 years?",
+     "link": "https://www.newswire.lk/2026/12/08/why-is-the-search-for-mh370-flight-resuming-after-12-years/"
+    },
+    {
+     "source": "BBC World",
+     "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+     "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "AP News",
+     "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2Rma1FOZHJSVm5iejFoaGZPc2Y0Y3FrXzFPWmtMak1tdkF6ek1TZDdxNm5leHZ6VDk1c1RVa0tNS2QxV2tZSms2Tmk5SXlKXzlic0phcjFENXR1V29YWHRNTG9nQVNBYkJEU1kzSFpXd3BVNl9QbU5vU3VKa3BWMzIzaTVvNDRwN0MzNlUtV2RtRG1xWFlqcXc2QQ?oc=5"
+    },
+    {
+     "source": "Daily Mirror",
+     "title": "Search for missing MH370 plane resumes, families say, as they ’remain hopeful’",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1hoX0l2d0FHMFJuaHdpdUpRWXdsYTNTUkhkRF9Nejd6WVVUMEo1VUN6VFpxcFVyZmJsMElhQTQzY29BQVNNdDdNbDI1UDVpT3VuQTh1SVBpMVF6X2g4YkVPNmNrMmwtNUllZHhORjZCSzVzWEJWR3F3SDl3eV9sWHJhTldabDJMTzZDYnEzYUd3X2FFdmVUNWp0ejZoYzR3eVZBM2R6WUlXTGw0QnpCTFJ3dl9UVlVhWHNqQTUtNlVyN2dP?oc=5"
+    }
+   ]
+  },
+  {
    "id": "d9abcf65a5",
    "title": "India finds expired flavouring at Reliance bottler of ex-cricketer Muralitharan",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3JFb0tFR1JRNXFSUkxIbzBKX1F2N2t6dkM1QWZUOWtsVGU4QkpuSEFhYk5MbFMwaEdRX0toNmQzZ3BoOWRwR2FTb0JtN1RPS0lBOEVhaHhDMzl1VUpLSGE4RlFsVGNsQlFHOEo4TENyZEMtMGFlS204VzlvR2RVREdpRlFLbjNqTVdEMFlYaHhiZjNySXNGOFMtY056LTNOeTVrWjlTNEdqRzM2SlFXaFRBU3FpXzY5TXdVZ2tqU1g4aEs5WlpFMmFBSQ?oc=5",
@@ -3718,61 +3713,140 @@
    }
   },
   {
-   "id": "eb529c0e40",
-   "title": "Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1Y1U25ZRld1RHl0MFBEVWVtVS1tTFllYlAzcWhVS083QUktLVhLWUh6OUgxQ1dZVmVTRV9KcGNOdzl4SmhsclRUNV8xbXQ5TGRXNTVRc0N3M3ZyeEQzci1lNU05WEREak5DazBtYS1va1FGZWp0czc2RHc3WmY1ZGt5TnJzRW1nRjAw?oc=5",
+   "id": "0b3069a398",
+   "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
    "summary": "",
    "image": "",
    "source": "The New York Times",
    "region": "world",
-   "date": "2026-12-07T11:32:36+00:00",
+   "date": "2026-12-06T23:01:33+00:00",
    "coverage": 3,
    "topic": "Society",
-   "location": {}
+   "location": {
+    "country": "Yemen",
+    "place": "",
+    "flag": "🇾🇪 🇸🇦",
+    "also": [
+     "Saudi Arabia"
+    ]
+   },
+   "more": [
+    {
+     "source": "Daily Mirror",
+     "title": "Houthis hit Saudi Arabia’s first skyscraper as Middle East tensions mount",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYUc1NWVwYmFRSU8wNEZPUkRxTGdic2ZtMkgwSzRJRWdPdlB3ZVJyRUd6bXVZTklib1Y2TV9DZzZEU2FBMFlwMVEzWXNPUkJNbUdWVW9qY0hDTzFVMHMtdjY4aV93N1BRV3B2OUE5OE1salFYMUhyTlAtbXY0UnVpdHNpRjBRenZzV0JkTHZHSmM5YlZoVm5SeHZxRlZIZ1o2VFJvWFRDR1hydTNPSTRwV3hOcDNvZXNnWDUwYnZieTVudw?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+     "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+    }
+   ]
   },
   {
-   "id": "b1df5a96ce",
-   "title": "SriLankan extends hospitality to Indian travel trade journalists",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjV2RngzX2VjSFJycHdVUUE2eDZQN1dZTlBneURiWUpXQk1rczNqLWs1YUdoc0hqSHZqNHlzaDRaRDlqQlZIVnpybzcyVHgxUFVDQklTblJJalNlMVRkN2ZHVXROamRVbVZuODhEdzJKbFZ1WlVkWW1DRVlNakY3bXNyRVlNUDlmR0dYc2huekpxUVk5elYwcGM3U3F3VW5EWnhFTA?oc=5",
+   "id": "6291540c28",
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByN09kQUZ0aUpTM0VPb2ZjVHliQU5vYU5ZQ21ON3Q3cWZ0QV9udVdRT3VpOE01d1YzdmJRVGJNUzUtektTRUhR?oc=5",
    "summary": "",
    "image": "",
-   "source": "Hiru News",
+   "source": "Ada Derana",
    "region": "sri_lanka",
-   "date": "2026-12-07T12:10:50+00:00",
-   "coverage": 1,
-   "topic": "Health",
+   "date": "2026-12-07T13:39:53+00:00",
+   "coverage": 3,
+   "topic": "Society",
    "location": {
-    "country": "India",
+    "country": "United States",
     "place": "",
-    "flag": "🇮🇳"
+    "flag": "🇺🇸"
    }
   },
   {
-   "id": "b807d2350f",
-   "title": "Iran allows women to ride motorcycles, but requires them to wear hijabs",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0VSbWtGbG84LVRBVi10clhUWTJySnRXcFo2UGdBVUNnRUtYZmFTSFlXSHdIa29odzFxbWVvUlE3WTNjRTh5WWtOb1owN2NLWHhXQUxKenFTQTZJdllQdy1vWU9pTG1DZm82MjdGaGNIVmRmbjl3bmIyRWl0UkJtR3liTU4wZTNoN3FSOTZaWllDZW9mcmZfbzBuQnZfQk3SAZ8BQVVfeXFMUHNLaGdZNWwxS25Ya19YUWViR2psNkphV1A0d1VkSzdpelZESjdYUG02MHAxbkZjcXo5akRnYVV6Zkw4UTN2c29VZkUwRG5EUmNPcUp3Qm83NTFkcGdTTGdIdGJnN0FaY3FhYzRaV05QOTNIelFncWhyWGRCZElUZDNfcU81YVdLRkFXU1phMDdKRVR0a0ZhblFDWm9Haklv?oc=5",
+   "id": "b8d1203e71",
+   "title": "Iran Relents on Women Getting Motorcycle Licenses",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUV1MmNabzRWSnJZV1RHVzFRQTUwcUtIODN4dFVjY1YtdkJoT3FsTi1GV1ZZMGNHbjBWbHd3TmNPZVE1VG9RQWpFaC05eXJRTFhySGViMkN3cG9iVHVkZi16SGNlNVh4TkszdGd6QXhVOWV3amNiMkpsOWYxbW1lSExzX1NnS0g5dUIxZ2MxeFRNYzVP?oc=5",
    "summary": "",
    "image": "",
-   "source": "DW.com",
+   "source": "Newser",
    "region": "world",
-   "date": "2026-12-07T10:22:56+00:00",
-   "coverage": 3,
+   "date": "2026-12-07T07:59:00+00:00",
+   "coverage": 2,
    "topic": "Society",
    "location": {
     "country": "Iran",
     "place": "",
     "flag": "🇮🇷"
+   },
+   "more": [
+    {
+     "source": "Hiru News",
+     "title": "Iran launches long-delayed motorcycle licensing scheme for women",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmZpU200N2w5eER6VlpadUI3X1FuZ0U5UXh5STJCZXgzc1luZkJFWXRiNHc4LW5CS3NQWV84YTFKdGtGZjNDRkpyVTFZdlZMVi0xNEV1M182MS1UMHdnSnVaeUo4V3JNM3lYcV9sei1wQVo5VzYtUlBKM05kUDVHOHBIclpiRmRHY3E2bmtXSnJBQWQ5SUpBRUhkY1RTVm1G?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "b1571aac44",
+   "title": "Le Pen says she would reform 'technocratic' EU with Spain and Italy",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTF9zZGVtaEdvc0VBNFFfT25oWVRnOHJSTTFFcV9iTGZlbHl3OXU4Tlp3RnJaYWtnTllPQ1JQczlMalVROFhxclJDYi11TFljQnlXaW04Wi02OERUYjV5RDBoa0RWNlRPTjRkWGNseWVtSUpUMHpSX3RzYjNoaGg0TXM4Z2lvZ09zTllwQVM2c21DalVKTE5kMXp6NzlXWG5WUHI4NWk2cmtKMFhtdkpqbA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Euronews.com",
+   "region": "world",
+   "date": "2026-12-06T17:02:39+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "Spain",
+    "place": "",
+    "flag": "🇪🇸 🇮🇹",
+    "also": [
+     "Italy"
+    ]
    }
   },
   {
-   "id": "bcba8be888",
-   "title": "Chinese Cuisine Gets a New Honor",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdHB0Wk45TDhXUWhhTlRGcmZQcm1PcF91bk1LZDJXTnRtNzNCQzBQMkxmRC1JeXNZZzdzN2lHQ04zMU5QNFZ1MXYtZGg4ZElydFBtZnRwanNZRHo5cDJMOVpwVzhUUU5FcFNlYWJUNGRoMXRJRFJfZDkxeEJySTM0Ui1FN1FJYjN3SEpTajZIQTQwcmsxU1NaaU02Zw?oc=5",
+   "id": "766b2bc712",
+   "title": "UK wants to allow private companies to attack Russian vessels – The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1FfWE9IRjgzdzB2aERReU5KWnpCckJZY09RMTBXX016T3dCd0I3bWtCRkxYc1paNEdEbWFsQmxkNG9ndmpRQW5SaVZGRjRnN25scGFwNE9fazJNSkU1NHUzTXlKZXhBODZpZ1picjhvWTdWanVHeVhOWlNVdV9JYlJuNGNKTzlRVEtGWVJyMmo5dGc?oc=5",
    "summary": "",
    "image": "",
-   "source": "Newser",
+   "source": "Yahoo",
    "region": "world",
-   "date": "2026-12-06T22:30:00+00:00",
+   "date": "2026-12-06T12:58:00+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧 🇷🇺",
+    "also": [
+     "Russia"
+    ]
+   }
+  },
+  {
+   "id": "a9808e3193",
+   "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+   "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
+   "summary": "",
+   "image": "",
+   "source": "Al Jazeera",
+   "region": "world",
+   "date": "2026-12-07T20:17:46+00:00",
+   "coverage": 1,
+   "topic": "Society",
+   "location": {}
+  },
+  {
+   "id": "2384317ee3",
+   "title": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AP News",
+   "region": "world",
+   "date": "2026-12-07T19:56:00+00:00",
    "coverage": 1,
    "topic": "Society",
    "location": {
@@ -3782,58 +3856,16 @@
    }
   },
   {
-   "id": "fc11a46997",
-   "title": "MAGA Melts Down Over Fox Star’s Bare Neck",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGYwYW9QczNFTlNZZ0gzSWZrenVaMHZ1ZExCVzZfeTFRTUt1UWpUT3VxaVE4ZmV0cTB5dDFlcWVzb3JPcU9OQzI1a0J0Y21wYXRuYmpSSDNiQWdXcmdIelNtMUZOVTYxUEY3d0JUSkNLQ2FaWHp2UHNzZnUybl8wZ3NOUjNBZFlCUVNmWTVucFpqRGJDSXhVQUln?oc=5",
+   "id": "6661153acc",
+   "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
    "summary": "",
    "image": "",
-   "source": "Yahoo",
+   "source": "The Guardian",
    "region": "world",
-   "date": "2026-12-06T20:38:54+00:00",
+   "date": "2026-12-07T20:18:43+00:00",
    "coverage": 1,
-   "topic": "Society",
-   "location": {}
-  },
-  {
-   "id": "8a70b27236",
-   "title": "Heavy rain, strong winds forecast as depression heads towards Maldives",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDQ2QxdWhVZ3hoWHFZdHJ1V2xvVm1RUmN0UnZMd1VKQkRzd0ZSLVBsbUJRckI3Tkc5WGx6bHptM09Jekk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "SunOnline International",
-   "region": "sri_lanka",
-   "date": "2026-12-07T07:31:25+00:00",
-   "coverage": 3,
-   "topic": "Weather",
-   "location": {
-    "country": "Maldives",
-    "place": "",
-    "flag": "🇲🇻"
-   },
-   "more": [
-    {
-     "source": "Daily News",
-     "title": "Depression Near Sri Lanka to Bring Heavy Rain and Strong Winds",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkxzc2JFb0t4RngxMVR5anM3X2V0QjFkT2RBNkR0cndJeXpfQnJKdEs4X1g5QjNkTDFURkdMdExTRTNBX0VXemthUEZmUUpwMzNhWDg5VGJhdC0tNHZBaG9GaXlKWC1odWl1emNEX1dvNklCS3J5ektEQzJVem01RmJJdGczUmlYajNnX3VRQ0JQNE5ESXVRY0EyRXR3dlJFdlR6aTdtclpMZ3FpTWdsYTZ1X0dySDRH?oc=5"
-    },
-    {
-     "source": "Hiru News",
-     "title": "Heavy rainfall and strong winds forecast across several provinces",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlAxRWxTYlFGVDBmdjVWME1fejNscUpaV29xOE9lblczN0Zpa0lkbUdaSklDVVZlMjN2X0Zfa0g3ZGdEZkE1MjJrVzlCaktlQ0V1TkpQZk1iRTJ6RE8za2RJRTZaMFlfeURkcDFfVVZzWTBibGZUcXVPQ3FjWHB3MXdHRFp6M29ZN01VY3FmT2Y4ZWRNZHRHNVBDNnRESjUwcGJSUWVn?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e0a09944ed",
-   "title": "US Virgin Islands have been plagued for months with rolling blackouts — now residents want feds to step in",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVNCVng3cnQxR1hWcFczazlqejhYcVo1dVFoQmtGSVpBckpKcDd0TExEX2xkM3YxYW5hT1BWQUFzRjh2VlVXSkkyMk5ubFQ5Y3V0cmtKblNxQXEzTW9oWVZfMEd5cmhodzJ1bzg4aXpncm51ZHc1WDI3MVVVOTJDLWZBZzhSdy1adXFmaXA5Y3A1YnFwb2kwLVJXWFozTkY2QmdBUDhhTQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Independent",
-   "region": "world",
-   "date": "2026-12-06T19:53:00+00:00",
-   "coverage": 1,
-   "topic": "Society",
+   "topic": "Politics",
    "location": {
     "country": "United States",
     "place": "",
@@ -3841,22 +3873,52 @@
    }
   },
   {
-   "id": "968e2409ff",
-   "title": "Canadian mining company suspends ops at Pakistan project after deadly attack",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkR4M3JLRDhvQk4yZzdfZlpVdXdNWTlSX2J1bVBJNzRoU2daVG1WTEh6N1lsMEJsOVRIRThBWnF0VTdBbkxfZ0ludVZjYjJwM3g2VG12SWZURDZwcWhjT01SZXp1SnFwX281X1lxMDVrNUZ6Z0JvbWp1NW93X1E1c2VZTlpiaVY0VUhIZDBwN3htejZLRnlGa3VCdVQwcjRIMzVUNC1aOF9oSU42bHdWQi1DUDBfSmw5WTBBTDQ5dkc?oc=5",
+   "id": "9b6061cc78",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "summary": "",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+   "source": "BBC World",
+   "region": "world",
+   "date": "2026-12-07T17:49:22+00:00",
+   "coverage": 1,
+   "topic": "Tech",
+   "location": {}
+  },
+  {
+   "id": "63d344a4d9",
+   "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "world",
+   "date": "2026-12-07T20:01:39+00:00",
+   "coverage": 1,
+   "topic": "Politics",
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   }
+  },
+  {
+   "id": "728a057a19",
+   "title": "Bangladesh says ‘no misunderstanding’ with Malaysia over Anwar’s postponed visit",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2hWLU5sYmhqOTNSX0VOZGVrZFZvUlItTXlJWWpQTlpCNWZpdnZ1ZGdsWWoxMENTM3dkVVNOQ28tVlhHaEVyNWppYnpBRWVhVXU1MDhMcjRQcEVhQ1NiUUxxcnFxZDJBcENMUTkyRHV2V1VSQVhhUzlEQk5fZzBtUmZWcW9fRUF1amI2azZOSG1zU205MHgtQkJfQ0wtM2RwX1p0OXRxbmdhWFlhVTdWbmx6eTZNbW5vazdMMXlueEtNZw?oc=5",
    "summary": "",
    "image": "",
    "source": "Daily News",
    "region": "sri_lanka",
-   "date": "2026-12-07T19:42:39+00:00",
+   "date": "2026-12-07T19:43:51+00:00",
    "coverage": 1,
-   "topic": "Business",
+   "topic": "Society",
    "location": {
-    "country": "Canada",
+    "country": "Bangladesh",
     "place": "",
-    "flag": "🇨🇦 🇵🇰",
+    "flag": "🇧🇩 🇲🇾",
     "also": [
-     "Pakistan"
+     "Malaysia"
     ]
    }
   }
@@ -3866,7 +3928,7 @@
   "usd_lkr_note": "market rate, not a bank's buying/selling rate",
   "weather": {
    "now_c": 25,
-   "text": "☁️ Cloudy",
+   "text": "🌦️ Drizzle",
    "max_c": 30,
    "min_c": 25,
    "rain_pct": 85
@@ -4467,22 +4529,134 @@
  "top": [
   "040c61be5b",
   "3fd7301609",
-  "027305a78b",
   "0e2680a5b8",
+  "027305a78b",
   "c67fbba4ae",
-  "eab1a01588",
+  "fa2768d8d9",
+  "57c5ef7ef6",
   "11e5e351eb",
   "d702dd29a9",
-  "97d602f819",
-  "f8e77611b8"
+  "1ac15641ca"
  ],
  "fact_checks": [
+  {
+   "id": "0d25fab41d",
+   "title": "O/L Exam 2026 Postponed Due to Heavy Rain? Fact Check",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnQ5Wl9pY3lZNUpQblU4Qzhwckd3YktteXp3NmhYXzF2UjVySDFmbENfX2hiQlhXcm9CSW9tZURLODN0OXNGamlhbGhJc0pkbkNQU2c3Z1BrV0pFM3F6S3VaWnJoNGJRTlphRjZRcTl5NDhUemlyRXNfeExNS1ktQVl6T3djQTY3MEdrck0tVXduRUk?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T17:58:22+00:00"
+  },
+  {
+   "id": "f0fbf9cf8d",
+   "title": "Jaffna Police Water-Throwing Video Is Not Recent; It’s a 2023 Nallur Protest",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaF9seHVNU0lMR093cFpmcDJoX01YTjJjeElqY3N6NHU0Wm5vMkdwTUs0OW9MZno0dHl3SjE0SWJUaDZfQUFEY25OOWZJUlotU0tGNmh3VGhhMjM3Y1dwLUFkYzAwR0RqNXk5aHZTYjI0V04zTEI0SUdpRGMybmoxNDA1WVFLYnl1M3hBSjREaHM2cTM2MlI5TVJFWVFQTFZJNDQwM3haUXg?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T11:23:47+00:00"
+  },
+  {
+   "id": "2a35f54429",
+   "title": "Does a Comma in Your Password Break Hackers’ CSV Files? No, It’s Misleading",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWhIU1FldC1vbjdHTmt1QlhPWmUtdGJScGZ0SERFN1pvbU5OSnZrNi1lU2VuanpObkg2MWZ6bXB2cHp6U2J3ZDk0SzVYZDEweFZEVHdMYVhyd1hjdmtVaVBBMzFBLTNXMjMyRFo0R2RDa3IybWVXemg2MVpkRS1pN3B1T2FEM3RYcmNNbnZMVQ?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T11:21:10+00:00"
+  },
+  {
+   "id": "cb8227d163",
+   "title": "Sunil Handunnetti Did Not Ask Expats to Send $1,000 Each; Post Is Fake",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUF0SkpLcnJrbk00dTY2ckxGaWg0RzB0SHNYclo5NGx4OTRUeDQwdHQyUDlSbV8xd1VqWnNzZHhOWS1rR01oMjFsbnRBU2VSeEtVTlgzQVUxc05CU1JZbUdRcl9NYnJ4b3pqYUI2dDNsblJTUC1IdG5tT3hTS3FYWFpiMEVVTTRWRGRWWThzS3lPZGc5LVZQRk5UQ1hXSkdDTkpKcjdB?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T11:18:57+00:00"
+  },
   {
    "id": "695508af48",
    "title": "Old video falsely shared as proof of Sri Lankan president's preferential treatment for Tamil protesters",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5STRqdTNXZ2tPX2NMTzVyMkVIZHREODIyU2tacklXWU9BamtKRjlDMWdDZldPVURsX2t4VVR4NmRxb0NiaEtzVEswc1ZzLXJjSFl6X3QzVms?oc=5",
    "source": "AFP Fact Check",
    "date": "2026-12-07T11:13:33+00:00"
+  },
+  {
+   "id": "50a5c91862",
+   "title": "Free Caboz Cancer Drug Worth Rs. 200,000? Viral Post Leaves Out Key Facts",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXVtYU5QVFBCMEx1VHpXb1lFaXBNUE5heUtxaXhtNGN3Snpwb3hFdUpfQmxLYTNkQmwxMUZubGd2cUlwNEZhTUlBU0VoaGk0LWlVcC1GWGxHU1hXMVljbERqMjZic0doTV9yMXhPak5JZnNkSDlpTkJqeGtCaUl1NS1pbHZ3RG9hWHMwSHBNdENUbXdnVGEtUmU3UEFYQQ?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:53:10+00:00"
+  },
+  {
+   "id": "115368eb29",
+   "title": "Siyatha Card Claiming Nalinda Jayatissa Will Bring Doctors from India Is Fake",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcF8tVDNEZ2VuR0ZUdElOZFhsV2xNM2g4Unk4eFdGLXllTk1hd3J0SEZEVXUyRzMxZkVTMjVLWUdyV1VaWDhYM0NQYVpKcUZjZmRwcU8xU2VwbXlzYU8wSklVT3loOGhHRlh6T2syWU1PZmgxSFc4RzR4dUtuZHRYemRtbFhVczl3U1U0UThWbzhMSzZIa0RCMENTdjZESHpuNWxjUWZDM0tuVXM?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:51:52+00:00"
+  },
+  {
+   "id": "da12ab5c03",
+   "title": "COVID Vaccine \"Live TV Collapse\" Video Is a Montage of Unrelated Faints",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3A1bkR1YkYyYWU0TnR1cDJfVEozd2VGVFNkOW91UmZ0SUhwZjRGZmdNN05DdEZJaWI3blRvS1lRMkdzdlgtQ09nelJsdGJZQVM5MlpCS0xlb1dPcFpLR2FVcENPVzB0SUU2Qkw1ZjZhYnZhWUJoUEZVclpZRVlpU3FHNlNFRlZhNWQ3c2ZFeFRIZw?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:48:41+00:00"
+  },
+  {
+   "id": "14a6c999cd",
+   "title": "Armed Forces Gazette Was a Routine Monthly Order, Not a Response to the Strike",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3U1ZmNmUEZIbWlkRGJtLW01RkFyckZVUlI2V1NjVnVoc2pRM0JFcVNoYTRwV013RUZ3bldzb2FfLWtOb2VFUktKeHVueE8tR2FkelMzN180UGVFcFBEMmVmRm03cE5wdFpVT1JPTnNraUNwQ3pLV0Z6ekJUMDBYRDQtNm9KRTZpWFVIOHZmaXExR05rQk5OY0ZaRGdLVUdzcGljaFhLNHpENDQ?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:46:49+00:00"
+  },
+  {
+   "id": "3a27b7a25c",
+   "title": "Girl’s Emotional “Maaveerar” Speech Video Is from Tamil Nadu, Not Sri Lanka",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2RfT2dXQ1BOSHk2aFhGNTBNTzRIYm5NODNJRFh6UWJiRmNzcWoyRUJwTlpBRHE1Q1FjYUJpQ3ZmTllnazItX0VQUk1NaFA3VlNjcWJWbVd3OVdBSlE1UDZGQTdEMzJjTlg3TjRGWVljRjhlZDlCeXdlcEw3TGFQT3lWb21hVzEzX3NrZHRoVQ?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:45:12+00:00"
+  },
+  {
+   "id": "aa4016d0fe",
+   "title": "Hormuz Red Beach Video Is Real, Not AI: Rain Turned the Sea Red",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFRkYXNBWTkweFhfRTJxZ0ZIOWxudkpnZ284YlF2T05UdTNTd0RQWXlVMXlPZU51NUZMLVFaOUFsOHFYUHRCbmdVVDMzYTN4aGdXc1Y2Y3BaN040NDE2Y1dZSHRPckR5QTUxU3R6UHJmUERuMGNGQUVSNlRHb0IzU2FyNVpIQnZXOEF2bF95VVFyeFV5?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:43:00+00:00"
+  },
+  {
+   "id": "9ff486777d",
+   "title": "Metro Bus App Is Not Coming to Trains; It Was Only a Proposal in Parliament",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUdzX1lPWnU2Z0tDbUhWbE9hTlZnd3hkN3E4S0s2LV9NaExqWVp0VDdVRllZN2hEakJKcnd1Yk1Mc18tTndFMDhQMDZkcTJWQ2dLVl9HNy1HSTEyU1c5dGNyNFotZHh0Y2V5ZXk1YlFKZk1COWc1a0VaMlluYlRMZG5vMWpNZkNVMGEzZGx2M2p0OWVxdFpROQ?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-07T10:39:57+00:00"
+  },
+  {
+   "id": "68e931415c",
+   "title": "Mahinda Rajapaksa Mocked at a Maaveerar Event in Jaffna? No, the Skit Was Staged in France",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGFFVl9UdjBMbFFrWFRMMTFEamtmQWdqbE5QdkctbGtUR29XWDVTQXAwc1FrWlVVVm5LRlRCR3FUbzFoTVl4cDYtbFNaM2l1eFlJVzBUZlZEOUJNOGl1WFBhVHlKSy1xRmpyWVprN2F6NWxyVk1oTWZpM2N0aTdrN25nQWkxZzdKcGhnV1FreHh0ZmxwZjJzcTBPSGh4VTdXbkdUWUltRzh0clFyaWQ3Y0RsWl84UQ?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-05T05:45:29+00:00"
+  },
+  {
+   "id": "7b6bada69a",
+   "title": "No Maaveerar Commemorations Under the Rajapaksas? Misleading, They Were Held in 2019 Too",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNekFWZFhmbWVsUThjZmFLVU44eHZQZDhIN25xWFN2bUhJSWU1TzNlUXlUN0luUmJqWkFKRTdKV2JibkFmZUNidHl1SU9QQm5PaFFzNXdCdGs4b3dISzhEelRZR20wdXRaYk8yeC1OZV9lVHlfOHgwc3NzMlMxSlNXcmtPbzMxbDhmZ2tQRkk3VXFBanJzdHlQOVo5X3Vaa01nMnhKSmszZzJ5VXBf?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-05T05:42:56+00:00"
+  },
+  {
+   "id": "1209b7acfb",
+   "title": "Inland Revenue Offices Open Last Weekend for PIN and TIN? False, but You Have Until December 14",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTNlR2pDWnhzY1FsMmk0eVl5bWp6MDQ0TGkxZlBZU3pQVk9EckJuZUc0cnZMck9KMlZacGxMNHlMeUVTT3NfVEUtbDY5eXU4S1k5dzZTaUFXVE44VHdyZEU5b0xUblZ6ZHNRR2NZeGxTTHFnWFk1azZuRFRKTnVLbGdTWlRhWXFGUzNOalk2ZGdUakx3Ty0yWTF3?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-05T05:41:06+00:00"
+  },
+  {
+   "id": "cba13a45f9",
+   "title": "Does the Newborn Vitamin K Shot Cause Childhood Cancer? No, the Old Link Was Not Confirmed",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-05T05:28:12+00:00"
+  },
+  {
+   "id": "40f10fd439",
+   "title": "Maaveerar Events in Sri Lanka? No, These Four Videos Were Filmed in Tamil Nadu, India",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1ppbzVjbkFVVTVPeS1UQ0lMeXU2akNNbTh4U0c5ZEhhNjhaRG5ROHdBM001YTBESlJkcU5SQko3Vk1ucldPV0VwRVF4TG1nYjUzamhlazhHZnY0eGY5V3Z5Mlh2LVBBRjg2SFY0U3VsVmhzS1QzaVlOYnJkOGVrUkp6Sk9BN2M?oc=5",
+   "source": "Fact Crescendo Sri Lanka",
+   "date": "2026-12-05T05:20:44+00:00"
   },
   {
    "id": "e48c135113",
@@ -4504,118 +4678,6 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxblh0dE93ZG8tVEtKOFkwSm81V0FKd28wdWNMcG8xWFBUS2Q2Uks3bVlNZ21tVEJNVGFOZzZwS2hGLWl1REkzOTB4Yw?oc=5",
    "source": "AFP Fact Check",
    "date": "2026-12-04T11:21:11+00:00"
-  },
-  {
-   "id": "4f69b9d49f",
-   "title": "Sri Lanka bundled out for 98 as fast bowlers put Pakistan in charge",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlWTMyN2JlREVnb1Z6Rl9LWlIyYVZlMGhYbWdPME81YUFDQ0ZjT3hGTHpqS3lVSzdZek9MTXd6Ml8xSUdtbUZCNE1UYw?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-12-04T05:58:47+00:00"
-  },
-  {
-   "id": "b19226f7ee",
-   "title": "Sonia Gandhi tells of love and loss as India's Congress fights back",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jT254bk9hRHczRWVEZkowRDZSWnMwTDZXQ3gteGhhcXgzNUVqcm9vQ0paczQ1WEdLX2tzSFN5RlJROFcxU2taZDBRbw?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-12-04T00:47:25+00:00"
-  },
-  {
-   "id": "39417ef89d",
-   "title": "Sri Lanka names squads for India white-ball tour",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNXJBT0VPOHVLUXh3TFVqenhSbG51U2IydEdrRkJ3cXl0RUVBS2RtYWFlcVRYQ3VlS3BkY19JeFh6bWtXSVhYWmV1bzVmeW5HVGhac1Y4LXhub1htdzhZMVFmSXBfRUZURG1WMTY4bGlKNnhlN1E?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-12-03T11:04:02+00:00"
-  },
-  {
-   "id": "4d4c9d3686",
-   "title": "Botswana looks to eliminate visa requirements for all African travelers",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcllGUXBDTV9pdzhlTkJoWjJKZWlQdENzRF9LYThraUNyR3FYejZQX1VHaFk3NEpyaWloaUY4b0sxVlhHWHM5bTVTVTJCMlpwZHFVSEJIaHhqakQ1aDJBbjV3NHRZeVJja0dTeVVhbnhpb0pkUURMcmNLTjBsNnRqS2w3aGFNcnk2WVpwRktRQnVETjIza2FYZUF4VDZwdw?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-12-02T14:28:36+00:00"
-  },
-  {
-   "id": "c46a9c195b",
-   "title": "AI image of damaged Buddha statues spreads after brawl involving Sri Lanka monks",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QeHNhYllMUi1WWWNjendXMFl4cm9Od2Z3S3hCSE5uOUpIb1JFYnVXM1FIRUVkblNSZ0M3bmJMNTVqYWpZT19BYnZFRVBfYkxBa1ZsaUdJM3I?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-12-02T10:24:59+00:00"
-  },
-  {
-   "id": "5a4e1ed7cc",
-   "title": "Senior official from Sri Lankan ex-president's party targeted by fabricated comment on alleged kickback case",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfY3BtUUtxX2dYejlQVHZyZTRiaXR0V0RIV25Pbl9IT3c2S2F0M3VMNkJ6UENzUUJHbVp6bmcxRFF2eW1aZng3WGNhbU5hYjQ3bC1vTmFaOGE?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-12-01T08:59:47+00:00"
-  },
-  {
-   "id": "30857d31aa",
-   "title": "Fleeing murder suspect crashes into elephant in Sri Lanka",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUdiT2R0Rk5wU3BHd3VvV1E5Z1NQUmNvZ1c5YVlSUmg5QmlxS1pjR0NtLWJFcWtoZF8xZExpcW9pbW5EaWVCdGRzZnY0d0N0MWJzRi1sR2R0eUNlZmU5d2tEUXd6OWQyVVVEak90dGhTaEhqUjdCcUpmRC1NQXMybEVHNTY0Tk56N3dMaVBoNmlicElYelM1Qnp0MA?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-27T12:43:53+00:00"
-  },
-  {
-   "id": "878e8e0d53",
-   "title": "Pakistan crush Sri Lanka in second Test to win series",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OQnZxMjZ6dFVMU1NWdERRN1M2TVdtbHVHb2dMb2JFRU9tcmQ0dFFMN3NjSUZ5UjVyYnR6ZGt3WmJINTRVeDhONjBnQ3BldVl2V1pEYnptTlFOaS1ZWEEtdnpkRUxpU213NnB4eTBQbjdRUUxid1h1M0dn?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-20T08:00:00+00:00"
-  },
-  {
-   "id": "a60e042c19",
-   "title": "Fifth day: Harmer spins South Africa to Test win over Bangladesh",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGU2dmdMbFlGLUY2V0pLR21fTDY2NTROOEREUm5BbnlaSVBZdUgyZDFFaWFQR0tZNEV0a1NXTGlRVkgzaHQwTklmWnA3TERpM2lnZDdSSmdJME5VTEJHQ0Y5MDhYdXI5MUNRSWV6MG5aNnBxWVNEUDZTVmFmWldoMVVSclJ5cjNfVS1SbnFIbkJMcGZFU1lkZ3pKQXNkd1NRRmt0azVB?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-19T10:59:36+00:00"
-  },
-  {
-   "id": "6cd3eca892",
-   "title": "Rawalpindi: Sri Lanka fightback delays Pakistan victory in second Test",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTE9yZ085c2p4SDBldXQ3d3FVTzV3MGpLbEN2M1RIR2ZacTJvbEtFbzhSYVExOU96R1pENURZRkh5dUJNTUVnanhrNTR6ZmRnNzZrN1RRamtOdVcxNGx0emVTdVVKNFVwTFhlT1UtVl9uWFFtcVJkbkZMRU1oSjdBNHJOSVdoX1FJRVhSc0VpSkRlTWxOTkVDQ21iaUc2VzFRelVPa192dGFORnJ2VTlEaQ?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-19T08:00:00+00:00"
-  },
-  {
-   "id": "e7784470ee",
-   "title": "Pakistan eye series win after Sri Lanka slump in second Test",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjlkZWsza3daWkNzSTJ6U0k0Q1ZGZFpaTDROMWNJMjBmS0xaYnd0Qm5WYzFhTEdYS014YzVDZlJ0QTRJS3hpUnRXSlg3aTNWWnpsVXlJb05fVWZ4WVRSNlh3UGhUcjV2QUhrMTlGSVdDLXNrSUxzZDF4TVJOSEV3Ul94YXFnNlE?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-18T08:00:00+00:00"
-  },
-  {
-   "id": "3414797d1d",
-   "title": "Old clip misrepresented as infighting among jailed Sri Lankan monk's supporters",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLbnZiZE9qdE9ZVFBpeFJGNHNUNDBUaUh4NkVoVzduVXU1Q29uUkl2N0hLZkpRWkh5N2t6T2xXYk9CaFpPZ0laUEx1QlEzNmJESFFkYTJKVUM?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-13T08:00:00+00:00"
-  },
-  {
-   "id": "b307a2e4d3",
-   "title": "AI image falsely depicts soldiers supporting wanted Philippine senator",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54LTJoZXRVRXhsdlZNMFdDSnlHbnVQbDZtZTNpVWhWR3psYTMteV83VVRiSHdVa0RJTTF5OEZyX0JhVXY5SDVudkdiM25qNjBWVVd2dm0tMFo?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-12T08:00:00+00:00"
-  },
-  {
-   "id": "e21b1f91fa",
-   "title": "Fabricated news graphic falsely claims Sri Lanka's first lady was hospitalised",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWeDhGYXNvWkJsbGZJLTRmLWdrSTNuUzZ3NThuMURaQ1lmcm5lb25ZeW9IbHd3TXg4RFJYem5RaTNIeHduUm00c2ZxSmlNUFpzWV9WdHZ3dkQ?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-11T08:00:00+00:00"
-  },
-  {
-   "id": "0a486565e9",
-   "title": "Sri Lanka launches pilot of Chinese flying taxi service",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVYycEFfVk9ianVOc3ZvbG1DSUJYaUUySzZ6VERmTWdKaVNUOW9JV05ZMEpPV0o0aVEyUHI0aXFrZkR1TnBqVXVLSmJ6NFlaXzBPQmN1eGRjX1YtZkMwc0xneXphMjFZNzZ5MGhZUDBvWm5Fdkl4VmdWY2E1UjVaNw?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-11T08:00:00+00:00"
-  },
-  {
-   "id": "dd9bfbc9d1",
-   "title": "Pakistan post 281-5 to punish Sri Lanka in first Test",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UcksxamhPWnFBc1gzczJ2MG9IdGRGcDVJY2RFSDk0Zzdia1d0WHROYUtXSG56OWtQdW9JbUVEVFhXUVZtYlMyLVlEVzBxek9OY0VqSkdRN3FpZXg1c0gzWFBsMlBmQ0dub1dmYjMzQUJvZnRvVTdKTHZB?oc=5",
-   "source": "AFP Fact Check",
-   "date": "2026-11-09T08:00:00+00:00"
   }
  ],
  "living": [],
