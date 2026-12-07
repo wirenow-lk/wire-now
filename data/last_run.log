@@ -1,101 +1,53 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 23/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 24/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 67 stories
+FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 70 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 17 stories
+OK   EconomyNext: 18 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-FAIL Newsfirst: HTTP Error 429: Too Many Requests
-OK   Daily News: 57 stories
+OK   Newsfirst: 18 stories
+OK   Daily News: 56 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 29 stories
+OK   Google Warnings LK: 35 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 34 stories
+OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 80 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
+FAIL AP News: HTTP Error 429: Too Many Requests
 
-Biggest stories right now: Eisenkot says he has formed a government to r (7 outlets) | Gadi Eisenkot Says He Is Ready to Form New Go (7 outlets) | US Senate Democratic leader Chuck Schumer to  (5 outlets) | US military says F-16 jet downed by ‘incorrec (5 outlets) | Red landslide warning issued to three DS area (5 outlets)
+Biggest stories right now: Flood warning issued for areas along Amban Ga (6 outlets) | Weather tomorrow, December 8: Heavy rain aler (5 outlets) | President Appoints New Acting President of Co (4 outlets) | Sri Lanka rises 11 places to 118th in global  (4 outlets) | Rumesh Tharanga donates National Sports Festi (4 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Dynamite News [1 outlets]: Cyclone Alert! Bay of Bengal Depression May Turn Into Storm by Decembe
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Daily Jagran [1 outlets]: Bay Of Bengal Depression Likely To Intensify Into Cyclonic Storm By De
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* News Today [1 outlets]: Bay depression strengthens, IMD warns fishing crews - News Today | Fir
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [4 outlets]: Sri Lanka rises 11 places to 118th in global passport ranking
-    important (also on Ada Derana, Daily Mirror, Daily News) - researching
+* Hiru News [4 outlets]: U.S. Embassy in Sri Lanka issues weather alert over tropical depressio
+    important (also on Ada Derana, The Economic Times, U.S. Embassy in Sri Lanka (.gov)) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [3 outlets]: Ten suspected ancient Buddha statues found in Medawachchiya
+* Newswire [3 outlets]: Government Dental Surgeons to stage 24-hour strike in three provinces
     important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 failed: AI did not reply with JSON: ''
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 rejected: Claim 'suspected to be ancient' in what_happened not in article; article states 'suspected to be of archaeological value'.; Card states 'arrangements are being made' but article says 'arrangements hav
-    -> no cards; posting with the site's own summary
-* Newswire [3 outlets]: Justice Mayadunne Corea appointed Acting President of Court of Appeal
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: South Korea’s LG battery plants hit by cyberattack: What we know
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Israeli air strike in Gaza kills at least two Palestinians
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 4 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (The read operation timed out)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
