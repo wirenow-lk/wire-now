@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-08T21:03:56.624218+00:00",
+ "updated": "2026-12-08T22:09:39.534482+00:00",
  "code": "IN",
  "name": "India",
  "stories": [
+  {
+   "id": "8eeb1ab989",
+   "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "IN",
+   "date": "2026-12-08T19:55:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Yemen",
+    "place": "",
+    "flag": "🇾🇪 🇸🇦",
+    "also": [
+     "Saudi Arabia"
+    ]
+   },
+   "topic": "Society"
+  },
   {
    "id": "4cd663f817",
    "title": "Mars Odyssey mission ends",
@@ -12,6 +32,23 @@
    "source": "SpaceNews",
    "region": "IN",
    "date": "2026-12-08T19:30:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "India",
+    "place": "",
+    "flag": "🇮🇳"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "cf7f4ac327",
+   "title": "BJP's New UP Strategy And PM Modi's Message On Poll-Bound States",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjBneDByZWRhclFDeklFbnlwb3pOZFlyV3oyQ0lVYXRxcWJwX1Q2Z0FRTG9FN21RbGdESVA2dFB4Y2dBZUZrZ1ZWY0hScmxOU1dJeU90dnNFcG9ETmI3RUtrTFlCMlliVTEzTVd6bnVGV0gzS3V5TlFFX0tGQ1lOX3FMeFpmWHlSZVVnZXl5dDJsNkZ3cTVDVzRoN2VicHJlYVBic1ZB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NDTV",
+   "region": "IN",
+   "date": "2026-12-08T18:21:55+00:00",
    "coverage": 1,
    "location": {
     "country": "India",
@@ -160,6 +197,23 @@
    "topic": "Society"
   },
   {
+   "id": "4d3607443a",
+   "title": "INDIA bloc exploring legal challenge to Constitution Amendment Bill: Derek O’Brien",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTlB5M25DLXlaWUVBZGhsd2ViVFNzajhCMlJoeF91dGRMaDIyYUx3a1gzVldpWmdoZGpEcmo2SUNud0JOSUZza1pjT2VzZFAybW9OcDk2MnlwSmd6LU5ibTZlNTE4WDdxbkhzWlVqTGNZZGVLeTVVS1o2Z3M0T3NyNDB1T1VQM2lLa3loTDFQdjk2SjdJbnVodlNES2tsWmhQUUVFcXRWaS00WHlSWVA2SVJ5b2tfdno1czZFdlZmZVJTWk9HVmVhd1lBQVZfRlVfbU5VMmRn0gHcAUFVX3lxTE1YdXYwV2tyaTJON2g5Yl96M2lGQjl4TVczWUV0eEV5MTZYUEZyOG1JZTFhS0VFcmZBRWRvOThpcWxzcm9WQVZ4WlJGakdrZXhPTVdaRC10d2xjVFE5ekxOVzRNVVJTdzZlNTcyVFJySWlRakhaUi1MZ1lEbFVLUGNMOXBGdGhXajdPODdXZ3dPRmpJeXdGSzZrVGNqYnc5Nnd5WVhRVTV5Wkx4cW5UdFVfNXFrT09WZktNVkpzWDNvX0ttZi1qMFJXMlZfOURRS2JtTjZfMTFuOUFWQjE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Hindu",
+   "region": "IN",
+   "date": "2026-12-08T15:43:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "India",
+    "place": "",
+    "flag": "🇮🇳"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "a82788ef4b",
    "title": "'Publish In Pak Newspapers': 26/11 Mastermind Hafiz Saeed Declared Fugitive",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjhWczZxU3htVmpZSjNOSkNRakZmZFFLbmVkVlFJV2Z0amx1WG1KTVFuT0lnaENLM21EZnV6c2RGRmV5OGlpYlF4SkVwTmhHVEoySmVfaWdJWThtYlVOc29lUnFwQURJNXpGd1dLRlp2NnVTN0EzOGRzVk9FYkVuYmJhX3MzTWRkd2JZdl9pNC13S2s3bi0xYnJBbzFPeEVtUGEzb3ZwWVFSMVpUSVhjVTNPS0dDS1dfTFZFdmcyYkV2a203ajgtdVZzVGNDcC1oVEJJ?oc=5",
@@ -190,23 +244,6 @@
     "country": "India",
     "place": "",
     "flag": "🇮🇳"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a1a8a5bea2",
-   "title": "'Khisiyani billi khamba noche': Misri's dig at ex-Pakistan envoy over G20 remarks",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTdlT3ItNDlZeTlhSmVBa1Vob1p4R1RId2JNajRIYmVvamdqMTBpWGRBVjhLS3RKMWdNeHY1VVotbjRtVXM4OXNtdkdxM3FSR3Fkdlg4bE54NFYzNjl5Ui15ZU51aWYyRFJrcUE2VVdVeWdLeGpTcFBsX2lteVNucXRaV0FSVlhNaEgxMGkxMFBWVFd1Q2NCcWd3QmVGTFlWQ29IeG5Cb08xOGI3V0g2ZXoxd3VsOGh5SXBfcWYzVzU4RF9nenN1a1c0WlFTdnBHbHB5UFlkYw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Times of India",
-   "region": "IN",
-   "date": "2026-12-08T15:02:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
    },
    "topic": "Society"
   },
@@ -302,19 +339,36 @@
    "topic": "Society"
   },
   {
-   "id": "49f1d7451d",
-   "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in New York",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclFRaXc0djZuZk9RYXIyOU9FNUZJdDlTVHp4c3FzMFFHSWJORFZXcXM3eGpZaEtaa0JIZHh4bHE2NC1xaVB1eTZoNlRlVVhSOGdBZktFeXRnNVQ5ZnphX3lXWVF0QWhoQ2doaUEwRmtqeEdZLXlIdmRzM0ZYelhsRlFEMnJaUEdKcGJsX2xUc096TDdhal96blN2RVA3LWkyRG1MWWtyNmVWTGVxdVNwRGplSDRaci1IcHFYcnRQNWE0MWloSVMwenNzck43dmdPUVhNRHpUdmU3X1cycTRLNzNZbVgwUzc3UVdXRE53VTlFVDdRdjBMQtIB_gFBVV95cUxQRHo4WE9sUGtfUU1oRmZDQ0lXN2JxV0NOMGszSUlIVXliNmwtNmlJNW1zSHpnaUJXXzNGUTh1NzhIaXU4MWJmV0t0dWJqeUtXamxCZUpCY0dKRWtzRTkxbzV4aEVMX2FGWUNNLUlHZkh5TUt2b3ZNTFc4bDhNamRkRy16Q0o3MENOdEhpY1d2Y2gtSmJDWFZMbWlzMnJqTVI5S29DaFFhbjhDSjJ3NklRMXZCdW1GRFV2aXVuUjAtTG9zU25Fa3phQTJOZnJaYWxnbFBvNDAtemZIbXBZdnRQX0JHY1FYckllb1czNmtpbndudndOa2ZBRDhCYXo0Zw?oc=5",
+   "id": "d5c40213ac",
+   "title": "Boat capsizes in Bihar’s Sone river, at least nine people dead",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzdJSVNGRmRKMzIwdFdId2EtSVVWUVJ3dVNmb2FJTmtCWXFGbm9yd3FLY1AyXzZtajVkalo3NTEwOGpwTmpZY1k1UFlkS2ZYdDBKSUZibHctZzROUVdCRTU4NW9QSUVaWDBtaG9KbDNTRmREa1JfOGJVZkN6RnNJQmpnTDBNbFlmVGtXVDAxdTNfM0x4RHBKcUEyR3VDZ9IBpAFBVV95cUxOUkpTOGdpbEx0QVpyX0dhUzNJamwyY0tkRGF2d1lyQVNXRW12TmZsc1lGV05FWUdhSjFtRzNqdVFCdjZNVkNlX3VzUmpMUk9WaFZuLW5lUjlueEV5UmNZbVRKel9fR0JZMXJ6QVUyZk9weXBfMURxWVNlYlFTbWdBeUNiemNtalJzeEJ2MUNvdkJELThrdGhncm5PRUZ0dTJtRklOaQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Times of India",
+   "source": "The Hindu",
    "region": "IN",
-   "date": "2026-12-08T13:52:00+00:00",
+   "date": "2026-12-08T12:43:48+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "India",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇮🇳"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f0fef98b4b",
+   "title": "'Khisiyani Billi...': Foreign Secretary Misri's Dig At Ex-Pak Diplomat Over G20 'Talk Shop' Remark",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQenJaVWY2X2Znc3FZVDBYZk8xS055d0JPeDB1Z0d2TmJtazRPUllyRmJjUHRPX2ZnNzhxZjVDWlNjbWpYblRENlRDUy1DTFY1VXJxYU1wcDhyREVZQTVTTnNSRmotX3VGYmxoeUJxSzNkY0RwRkhkLTNlY0NQWFFsQ25HVUJwZ1FwTHdIMVBXZXZlOUtjSk1UV0ZEVllQaWdrVHpfUTdDMk1kbUJNbncyRExQQnhhNUowdjRXQ2d1OGlXVVNzRjRj0gHMAUFVX3lxTE1DN19MTnRyNm9kVjVaeFpYYl8tTS1EcDRvbm14TndHVzNCRldKeHZZeHdNQ3VPRm9xU3dNc0FqTGF6elVHMWRHWkZFUnhIaGJEeVRVZ1VZdDFKekZJeGhjTTZGZmg5TzlTUzFoeUdCZGh6bEVNS0JFaXMtdExtQ1N6dFpKSlNnUkQ4Q1JyRXV4VW83Qk5NVy1Fa0otVGdSZjNnRUd1MWpTTnRHUFUxR3g5aTRYN1NiaUdya0FzdTBRTlVZVFBTT1c0ZmRqMw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "News18",
+   "region": "IN",
+   "date": "2026-12-08T12:37:46+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "India",
+    "place": "",
+    "flag": "🇮🇳"
    },
    "topic": "Society"
   },
@@ -334,40 +388,6 @@
     "flag": "🇩🇪"
    },
    "topic": "Society"
-  },
-  {
-   "id": "1b9141b129",
-   "title": "'I'm also waiting': Jaiswal keeps cards close on IPL future",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjVoSklyNXliYzFZVk1fVmZMdHh5RDNkb0NvcXdHMm9ldkNPckg4bkZ2WmdBcEpLQndYTXNQa29LaElsalpqalRkQnFRR3g1eE1XRVVSY1NwWklWMG9xU28yLTI1OE02THBUa1NIOUxPRlJkQmhlaEN4YkZlNDEwQlR1aDF6WmhsdFc2MTZucy0zbjg0MXFuVG5BUHk0dFR3UWJiMU55WDZQcVQxSkxXMHY4Ri0tV0x4ei1JS3Z3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Cricbuzz",
-   "region": "IN",
-   "date": "2026-12-08T12:17:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0f51b4299d",
-   "title": "No hunting of elusive tiger without tranquilisation efforts: Madras High Court to Tamil Nadu forest department",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeHlYUjBRaFdxdDFKeUVMeFp6VzJqekNvMTRYc1Z6WkJHaEFZdl9KS0EzdTUtMXJfeC1lV1Nza3JZTC1LU2NhSFRZSUpKQl9rYm5GWTMwaFV4aDBRZ0ozOC1TaFBkRW9Vc1hLVE4tc2pkdjFNOWNzYjEtMFEzbEpOS2dCbTZ1N0tyZHFsT2FGX1dBb2lFQWtOTnJIZlRDX2xLNFoyZ3UxY0g0UWM1RlpPVkxJMzdubk1YWkRkeEF6TlNla21HR1VSMElTMjY3UVc1dE5YX2UzNGt2d01LMWhXWXh4WkE4S1FPSl96cXFYbnJJLWZZeHRnWkltVdIBggJBVV95cUxPNDdrRjRNTmZ5T2ZjVXRGR1drYU5kRkwxUjB4cnlRMTRIMWhCZnh6NDJ0WUhTR1F6OHR3QmNBLUdvbmkyMHBxelBDdFp1NDhfcFkzNmZFQzVjZXZHUFNfUTZ6UEU3WnZnUXZlRl9tOGpIZzRqbmY1V2RJMmFIeTV1VVN3NllEVExicGs4WjBKWnA0emlsZDRTTVpJNW9Pd0oyU3pMb1BxZVcyLVE2MG5aN2syUHpMZkQ4UmFrX3hxWDRCYk5BZjlkWVZHN0Mzd2FZZDJXUVJYd3dyUkFoM1FMcmFfaGhyVTVJSUoycDQ3YUNHclJMMEpRTFI4c2xabTQ0SVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Hindu",
-   "region": "IN",
-   "date": "2026-12-08T11:07:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Politics"
   },
   {
    "id": "8aa5f69da4",
@@ -400,26 +420,6 @@
     "country": "India",
     "place": "",
     "flag": "🇮🇳"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3cc4c6482f",
-   "title": "AAP, Congress conspired to deny women’s quota, trapped Punjab’s youth in drugs: Modi",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeURxM0Z5Y1pWSXBZYi1lMGRXMkdlTGN5SUZfRWRWTGFuWFhvR2tzNWU4RDBkMDdOai1ZQ2piWnFOMm1mUDJHa1VYdE9KWHE2dTdvcVBhNXhvOUNZdC1sMmtaRS1VamQ3d3lNRjM4cGNubnMwZHNaTUYta1JsTGcyOHBVbG5xZzFFRVU3RU9HYnNHUlVRSWxHN29ZS2R4RG9NS1kyN3BTbGNWeVVWd3piVjlB0gG4AUFVX3lxTFBwd2ZxcllaNm9tOUNTS3RWaTliRzJNbjF3Nkp4STFOUDgtR1BtR08xUVN0NUZNUzlTa1E0SUEtWTRCbzlvYXpkUWVTMTU4NkVoV0ljTENjamRPdTJmS18zSkljNWlyekJDTlNNaU9lelV3NEhXcW13SnhNUUk0SDlwTXViWU9hQWRBbGs0djBaeWptNUhKRmdoWmhMd1ZvV3pwYVdlaEV4cGJkMTJ3bnZ1U3F4V0lVX1g?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Hindu",
-   "region": "IN",
-   "date": "2026-12-08T10:09:53+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇮🇳",
-    "also": [
-     "India"
-    ]
    },
    "topic": "Society"
   },
@@ -509,22 +509,19 @@
    "topic": "Society"
   },
   {
-   "id": "82f49433e0",
-   "title": "India-Canada trade deal talks may miss Modi visit deadline",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUl81M0xCY0ZQNEdtWnpFY3dpRF9BS3VPODc3VWhjWVAtVE00NW11Q3FrejFBZWswdDNMd05LM1E4NXVDNkR6dEVEY2pZdzZOeGlsM0JwZVIyV3Z6VGxPYm0wUk9kb0FMeG4zV1B0WnNVTERFQVRoSGxMbGp4eWd2QUM2YnZHLVdsRUQyb3kwcUo3V2thSkF3bHVtVGJwb3JmVDdTcV9vVlN4SGpZMm92OHl3ZG5MeDFuMXVIRkt5c3E1SmJDV3RqUzRlUEYtWmlZbWRQMThB0gHcAUFVX3lxTE1JXzJyN0xOUzFfOGZ4ZjBVbDlWTXdDUy1EQUZ0OTVvLWwybVpOUU1uV09aNWxRR1kzVW5lOWkyNjVPeF9tbko4TWZteWwtTEkzUG1kOFNscTJNaFh6U0dRMk9Jd3NTVE0wdVdLVXB3VzBVSzZ4cFpuU2pvVHRjLWxnS1VPOWw1TGsxeG40RlctUnloTVJkUjAwaFdWbFJMNnF5Um85aFdCX1ZDV09KbFdySENBSU5BNnk5X0pvS21pcFFPT2wxbmRDTS1lU1BIT1dSdzVhcW1ralNHd1E?oc=5",
+   "id": "3729d522ae",
+   "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZzJ0YVFqNmZZazBnVFlReU9xY19fdGxUYmFMendfTVQ2dUV5R2MtR2JKdnY1RThfeXJlWVJfMk9aaGxldlFzdEtzN2YwYzJVTVJqbFpMMWlkQ0xpaUc2Yk4tNkdZQmhua2JyUlVvR2k5QV9fTU16ODVJTjZlZm1pNGpNbWF6ZTYtTHFqTEE5MDdNLURvby16SlV5QjhObVFoZ0kwWlQtRFp1QWprWW5CQtIBtgFBVV95cUxNVVpfX25PQXVfMzhucDRmNEZvRWE4RkdERFhGRzdmZVRDM05YYjhUT3A0bTBXMmRwMzlmRGh1VlhMTFhoaDltT25GZl9XNFA1anhpcldLTVllT0tNbWJMemFFazBIXzZOUFluYjdCZmppeEMzMW94U1h2SW1IckZqVUZpbC1ET2ZGa2dtUjVWOUlUNGluWWZ5Q3ZTLUx6QzZERmlyLUpTSTV5R1JuUjlvTlNodjdKdw?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Hindu",
+   "source": "Al Jazeera",
    "region": "IN",
-   "date": "2026-12-08T05:32:50+00:00",
+   "date": "2026-12-08T07:36:43+00:00",
    "coverage": 1,
    "location": {
-    "country": "India",
+    "country": "Palestine",
     "place": "",
-    "flag": "🇮🇳 🇨🇦",
-    "also": [
-     "Canada"
-    ]
+    "flag": "🇵🇸"
    },
    "topic": "Society"
   },
@@ -547,6 +544,23 @@
     ]
    },
    "topic": "Society"
+  },
+  {
+   "id": "640540badf",
+   "title": "S Sreesanth Namedrops MS Dhoni In Huge Advice For Sanju Samson After T20I Snub",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHItZUVvdDBxSExUaGpSSXF1Vk9HZ1FnNmhZYkpfb3p6Tl83VC04dnUwa0JvWFpVTWt5NE9jU0Q2YTh3OENrNmVpbElXNU9XQkl6dDhjYzFLNkhJZUdqbXlxRHZETzhjai05TWpxQkJrWENqS3FybUJiZWhfcXZHUjI2TnBYNlZISWhEamloVE1TcElkMjZyZXBKVnFLNkN0V0FIeDNMMVc4dWJPX3RoSVdRRTJwTnZuQk9B?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NDTV Sports",
+   "region": "IN",
+   "date": "2026-12-08T04:33:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "India",
+    "place": "",
+    "flag": "🇮🇳"
+   },
+   "topic": "Sports"
   },
   {
    "id": "fc2e078c2b",
@@ -615,43 +629,6 @@
     "flag": "🇮🇳"
    },
    "topic": "Society"
-  },
-  {
-   "id": "39e0bfcbc5",
-   "title": "ISPR: Nine suspected Indian drones violate Bangladesh airspace",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekdLcTAwcmpSaWZnWDFuc3p0Ti1uVHBWRVFtMWZMa19FUmdDbWs3Z0NHWnprQWNPQzhoRWRSWE4yYjFONlc2dHlBTnV0T3FwNmpJRmZWWXNYbEJiOENQYU92YTZhSWJWT2lULVhLZ01zRjAyNkV2ODVmc2hpMjJfVHo0akU0QmxoUFRCSDJWRVJ2N05BMEMyOTVRNFNUbzhiYUJMa3FxTdIBrAFBVV95cUxNSFpNVmRfbGowVnJ0eGhMNXhxX1RJMnZ2NU9UUTdWY2tBWm9sVGQxLTJXX2dsMXNBUWtpc2xZem5zT05MaFhlY3ZwLXI5c3Z6NHU2cmFHMEhBMy1NbnFXYUU0QkdOcjAyMDNuR1h3UlhzUV9Cb20zRmQ1OVpSQm5HTlZBNk1Fd0lacFZwTFl4UEhubFdDQ0djdUhiUmRsUTNnNGk0U1NLODJwTEtQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Dhaka Tribune",
-   "region": "IN",
-   "date": "2026-12-07T15:12:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳 🇧🇩",
-    "also": [
-     "Bangladesh"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "bc7b7042db",
-   "title": "'Why Show Army In Bad Light?' : Supreme Court Rejects Salman Khan Film's Plea Against Direction To Remove ...",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLS1FVXRqVU4waVRVZTczR2tvTDhidzBkVXByS0lfMjRzZ3RKbEFJcUdLa0c4aC12ZGpYMlhBQzE1SjIzMjNWdGVtNll6SkNtZUdXTkpHcTVnaEpmY2VsR3BWbF9lN2liUlAzOTJHMmlWeEdWVDA0LUpvMG05QUVKTEFJek9fUTVKNnc5MlZGU0gtcThOVDA2YTlrVHdWVHFSR21ITWM4R2ZhNEJ5dWhrVFh2eUpvTElPM2JqTUlIQW9Qek5EdnpjRF9tWGRmWDk1ZFHSAdcBQVVfeXFMTk1GNC14VGVmM0U1V2FXUTJrY3JwTF8yOGtpUFFTNWptTm5Ua2Z2TUJLb3dFbjg0U3YtMmV0TUc5MTVhdEs5c2FYSmdYYXhlMF9ZY2RIWkRyUU9HVkk3YnpGTU5wUVRkd1d2bnJyUy1VNkUtWjk1dHFDNlJnUEVQVS1CUUM4dkFmRXJJWmQ3VVFZLWFjY1Btci1feE52Q19QQ09FTS11dzhOc1pLSEFMOTdjU29vMWlJQ3VYRjdmRFlXN1g3Um41NUtiMEowUnRqazVJUXRRYnc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Live Law",
-   "region": "IN",
-   "date": "2026-12-07T06:40:14+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Entertainment"
   },
   {
    "id": "24a0ff5da0",

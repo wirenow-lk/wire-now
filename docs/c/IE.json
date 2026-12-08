@@ -1,17 +1,102 @@
 {
- "updated": "2026-12-08T21:03:56.624218+00:00",
+ "updated": "2026-12-08T22:09:39.534482+00:00",
  "code": "IE",
  "name": "Ireland",
  "stories": [
   {
-   "id": "819b43c214",
-   "title": "GAA to comprise 60% of proposed integrated body alongside the LGFA and Camogie Association",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2FnVDE5X2lLM253S0tnckozMVdCSkZCOUF0UkxBZUMwUG1oZUxjQmpPakg3VXNmMVQxSjgtWnd2ZWk0Y1ZyY1hNTTBLNVhHT1pZdEZ3VUJCenlURXlENU5lcUF6ZjAzd3ZBZWFoWk9ReWI2eFV0NkFEcVhTZ0hmLXFzN2pDd2ExVnBfV2NrSzFWYmhSR2ZNOW9INFVMNzBR?oc=5",
+   "id": "fa35f54ad3",
+   "title": "€500,000 settlement for man burnt by acid at pool",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxZWxrZEZiMVpmdU0tSDV4d3NXaDVuSGlNVEFnaU94YUdtWEJFcFQ2QnpheUJjRUxLcV95aUtyczVkMnI1c0dncC0xOWRZS21sTVBIbTZERnQtVEdUYU1hOFh6SE5PbkhFSEFB?oc=5",
    "summary": "",
    "image": "",
    "source": "RTE.ie",
    "region": "IE",
-   "date": "2026-12-08T19:29:14+00:00",
+   "date": "2026-12-08T21:33:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f0cee6cdf3",
+   "title": "Camino documentary highlights Traveller mental health",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdzhncndWenVjV3B0c2ZpZlgzOElvY0dhXzg5Mk1nRllyTTFKaVRFbkpNb2UtSl8tQnhxeDV1TVJBSWYzUU5GNlNfbUFDejBPUmdiM1BpOXlsVHVOQzV4SV9SMnhaVGNnRG5CMXQwR0k1dE13Sk4yWWloTTBINXNxTEFELWEwZ2swazBPME9Fc0hIb0RHeU5hdF90Y0M?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-08T21:12:22+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "64e89dc369",
+   "title": "Live: Manchester United v RB Leipzig updates",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGlHYTU2SlQ0Snp6bjJjZTVMUDl4c280U1RCM3lJSmE4SG5HelBaZnk2bkk0bjJqd1dDdm5aNDE5UmtlQUplcDFDMXJXZy1UNndPZi1WbkVuLUR4T1A0RDFRUUxPSmtSZEVEc0NzOXhkN3ctVXh2WnM5Zm9EYnpjRW5rdmo2NElxWHR4SUlOSG1uTUU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-08T20:40:58+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d887a90c64",
+   "title": "Batman comic book artist Frank Miller dies aged 69",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQckhlajhqcGYtbjRCUVBxTDFSblRlb2t5VnozNWt1akJjek9LZlJ2WW1IemJhU28xS1BsaHY1TkdOMkxadkJFUmN3T3ZoQzczQmxSQ3ZsU0x5TklURnFQMXNaYXZOZ01md1pINExSOEpYcFotbVh2UktvbVVVUEtoNHA2UWc2QWtQVnIxcUxOdVN0WWNheU05NW1pOGM3NHJiSVFRNA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-08T20:23:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f5822a3d39",
+   "title": "Taoiseach ‘thought it was widely known’ that CUH was hospital behind alleged patient data breach",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQLTl5RmYwblFXMU1kMm1ROUZPVXFSWmNTUHNZMmpxbzZjUlhIWGQ1WmIzb3NOYXJXVThGZ0owQUVZMHMzZ1JCUURVSFF1eEpnekh6RlBDRDV4OTE4d3E1RThZU0ZxR0tDdFFZN0tEZ21XZk5XSm5vS3JLQk5DZlRLUmg3Q2x0UTd1UFpwVmludDRyNVJ4WjhkZV9fNEtLbV82QjZVMzhRUFdJTGl6akJ0dkV5SEpzNE5OVURLU2JPbnBZdVV4RDlpbEdEZzZqNDUwbEprRnNYTnNFZmVOT1JEM2pFaFRYUGt3MTVmM2VqYw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Independent",
+   "region": "IE",
+   "date": "2026-12-08T20:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "48602d4efc",
+   "title": "Glen Rovers, St Finbarr's and Blackrock drawn in Premier Senior HC group of death",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOOEozZThobDZHcHh2T25PajZxQmFtbjJ2NVZoYlprUG1lVWFvVk0xbGdiNEpWeklhUllhWU9aNEZMNzhBNFBGOXZoNjNVQklueGZDYmVXZldmTDRYY0xtWmtB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "echo live",
+   "region": "IE",
+   "date": "2026-12-08T19:29:30+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -38,89 +123,21 @@
    "topic": "Society"
   },
   {
-   "id": "f449620cc7",
-   "title": "Live: Minister for Health Jennifer Carroll MacNeill survives confidence vote",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkhHQlNJc0FVNUJZNkRHOXk4RTlCVnJvbzRoVEd2bUcxTTVrVjNfeW02UGZ6TjNlb1hMb2RRTzRzNHk0MUlpeU5zZVg4NFNMVjU2WER2NFJIRWlSVFNyemkyVlNQQ3VIUUV2b3FXV3lWNXNLVGJWaW5kcFA0WF9PUU00dUNPNjJqQ0ZoR2pJdjBUNFFu?oc=5",
+   "id": "8df172a804",
+   "title": "Mother takes court case seeking names of consultants involved in HSE investigation of Jessica Sheedy's death",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2UGl0UlhobURZLXg0b0RXM3dNTjMtWUFtdjkxU1VWYzRicDZVamREeWFSc19paDgyS2NkZVB1WWxhZnppOXFNakNCQzZXdU1WQjJlbGZhZXRrbzAwcEJUN09mbEJXMjNnSzIzVWc0eEFJY0ZuZmc?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Irish Times",
+   "source": "Irish Examiner",
    "region": "IE",
-   "date": "2026-12-08T19:20:23+00:00",
+   "date": "2026-12-08T18:16:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
     "place": "",
     "flag": "🇮🇪"
    },
-   "topic": "Health"
-  },
-  {
-   "id": "28e6e38d30",
-   "title": "Mother of 18-year-old who died after surgery at UHL seeks information on HSE investigation",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ25pcHpoblRULWItY1ZxTXIzSG9iNnROZDVwYk0yWlNPXzUwLTMxbmwwdENlRzNoOElZa0I2UmpBbzlXY2ZZckJSSTlmRVlfbXZCNDVqWkRqR1Z1aG9xOHFYOXJ4Zy1qVFJKeW1oYkNNTXpJa0ZSLXpfR1gzNXVITHlPSDBTS2RQeG5NVFl3cjZCVC1NZkNxZlBwenVQUjhpSG5NeVMzMEhtSGJFV1IyR3hKdVc0T1BFMlhObFRWSjhhMzhrWmc0VDcwUHR6emFXU0U1eUtpa3dvbXVuMlNCZg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Irish Times",
-   "region": "IE",
-   "date": "2026-12-08T19:17:11+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "13bcd27e9f",
-   "title": "Two security alerts under way in Northern Ireland",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXJjU3RGQXRSLTNFMmVqM0RabzFfYlRnWU9Fd2xOTll6cWNBakdGRjFLejRoWWpTMkNoMWxvMUFESlctUGh2RjBpYlJoc0hqYlB6dHVBMHFQakl5U3NmQUhKZWs0WHBVOWlJWVUySWhJd3VqbU0zWnNwZHlfTmRqRXlBM0tDVzdtVVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-08T19:01:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a1946d08fc",
-   "title": "Jury begin deliberations in Private Seán Rooney inquest",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjbzZPMll6bDkxT3FkeTREa0FJeVJsZjFDZTk4aU9FenZXV2doU0M5bVZCNWRjMERWYUxCN1djNURRUHU0X0pCNE9zdjM4N3djR2NkU0x1Yl8zUmc4UzNvVmstVlRFblF4LVV0eG9tS0puaU9BTy0tT2Vn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-08T18:55:55+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5d40bda224",
-   "title": "Vico Baths reopen to swimmers after months of upgrade and repair works",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaDEza3F0OEdKbHN5dXpvNTUtSGw5emVUbjdEMFBJZlFaS084Vm9ZbzNWYUJyaDh4MlkteTFxeDJZUFRCcndvZF9OQjJ5U0xMSXoxRlhvcEZSempBN0dqOGpYMGItV2NhcWhCbmR5Q01MU3p3aXpPQW1NVUt5U1JEQzZrNWpJMXFBNmNzOUtEcVRRZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Journal",
-   "region": "IE",
-   "date": "2026-12-08T18:44:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
+   "topic": "Politics"
   },
   {
    "id": "0a35bb855b",
@@ -138,6 +155,40 @@
     "flag": "🇮🇪"
    },
    "topic": "Society"
+  },
+  {
+   "id": "59bd024264",
+   "title": "Murder accused heard ‘loud voice’ telling him to ‘kill’ Chloe Mitchell, trial told",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzJtUlNVbmxlT0VLR19OMzZ0bklFYU1xVkxnSGlCanBlMWp4OXNOejRTaGxJX19TaktCTXBmQ0RfeTZ1NEJZVkRrbmxfNGhTTkEtb0VrcVp3NkZ6elR1U3NiMkV0LVg1SDEwN2FyaTJQOGliOUQxNmVFRjhhXzQ0b0MtT1FJSU9TR3hGMlF3ODdlb2xyYjNIMlNvVkhhaEpRWDVZNFpDQmt5a2o3VnBlMGlvT2RfeHNtRG1PNUpMYw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Irish Times",
+   "region": "IE",
+   "date": "2026-12-08T17:53:33+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "467076c950",
+   "title": "US healthcare firm plans 500 jobs at Mullingar facility",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BX3JRTmZ5c2djcjlWZ1RnMWhuTjY4UFhFNXlFTExmTDhud1d1ZkdCbnhENVJmMUZyTG1lVndJTzJXZnB3MjFOS3BRSDM5MnJWN1lFY3hOUEFQM2kySXQ5bU0tSzdqM3c2aVZ4S0VPaldyS0Vy?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-08T17:31:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Health"
   },
   {
    "id": "27a74cea16",
@@ -174,21 +225,38 @@
    "topic": "Business"
   },
   {
-   "id": "fb3393f1b2",
-   "title": "Man accused of Chloe Mitchell murder 'heard voice', jury told",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51UFFib0NwcDRUX3hKUUZOUVR6eC1HZXk0alo2ZDhtZUZseDh3Z21mQlRZX3drempMQXhyMWJQcWdBb0pTVUdwcFVsMVpfRlFuSmV2Y3M1M200UkI1QXJqTjV4aXV2S2JNbXV3cUNYMGRPY3pXMXFrclBR?oc=5",
+   "id": "b2dfa35759",
+   "title": "Popular singer files for divorce months after dismissing split rumors as ‘fake news’",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeUlMaUQ1NzdqWnFXdjJGNGhYRFBKenRadlVPRDliRTNWenRnQlZhVkNCMkl3aG1FbFVEWXFhcXZiN1hBeTRaN1NwRVNRd0xRRmUtWnF5azhERWZkQUN6S3lIY0FKNlpqbTdic3kxM09fNmF6MHBBOUk4VmwtU21mbm9SdlYybG5YN3VxYi1Zc0xLUk45U0FJVExUSUxPc25lZjEtZFlkU0VOM2pUYzBCMGpqVXpDN3NXdnE3dFhQSW0?oc=5",
    "summary": "",
    "image": "",
-   "source": "RTE.ie",
+   "source": "Cleveland.com",
    "region": "IE",
-   "date": "2026-12-08T17:24:47+00:00",
+   "date": "2026-12-08T17:26:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
     "place": "",
     "flag": "🇮🇪"
    },
-   "topic": "Society"
+   "topic": "Entertainment"
+  },
+  {
+   "id": "7b770cc2b5",
+   "title": "Crime gang dealt heroin around Cork city landmarks, court told",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGdUJvNFNxb0w2ZlNGcjV6anFkbHdPMEI2bGZfRWY3eVVlVm1DY0N3Zl93WkVDN0l6WWd6NDFuLWFFR3ByX2FBSUFjd3JKeGRiM2VCYTdsRlVYVHRFUE9MVg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "echo live",
+   "region": "IE",
+   "date": "2026-12-08T17:09:23+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Politics"
   },
   {
    "id": "1ea4533099",
@@ -199,6 +267,40 @@
    "source": "RTE.ie",
    "region": "IE",
    "date": "2026-12-08T16:55:38+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f0335cf942",
+   "title": "Two Donegal groups receive funding to employ managers and staff",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMkEzcmY5RDhlc3RaMmdKQ0ttazVwTkk2SGdraFdWa01UbFIyWVRKVHRBNHVZV2lLQ0diN284VHdwRnBHYTFPS3hkVEV0R05hb0xkcVZhX003VnMzeFU1MEJyTm1JWnBlcEJZd1N3c1dDQlE4VjBsemJUZ2YtazA3NEJ2WE9uYy1vTjRZQnNzRUJ3T0pvNVB3WnBuYk5GLVJBVm9oVC0zdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Donegal Daily",
+   "region": "IE",
+   "date": "2026-12-08T16:07:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0cec688a83",
+   "title": "Jennifer Carroll MacNeill misses Dáil vote on confidence but still wins with 91 votes to 75",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON25ubG9qWVF6LVlEUmpPUXZ2R0FtMDZCNnRBdU0tR2gzUWlSbmhKWXV5dXhBejVRTmRUbE5HYmhBX2htSmRTR1paMFp6Wl9hd1k2dGFTSk9SNHVFZHppcDdBZDJyTnVGdlRkMU9DTE40TjFBa2dTZVJUWHNrc1RqRGwtQ3hMMXNzTDNDaVZxZGNQOTMybkpEaVNtMGlVRkRVVmNhQmhCVWxuWG5hZkpoa3FJSHVCYjViSm9YT2JTeUYzdGRXSGthMThfMWUyQ1RMRXIyem1EV1hxX1A5OXdwT0syUVdoWGl2bHZz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Independent",
+   "region": "IE",
+   "date": "2026-12-08T16:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -242,23 +344,6 @@
    "topic": "Society"
   },
   {
-   "id": "7f6ae87494",
-   "title": "Charlie O'Shea surgery leaves Munster short on out-halves as Gavin Coombes explores his options",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUE1EbmRBemgzdGY4UjZhSWdhdmFTNEhUN3dpbUoxMUpWbjdHNjZKRk9zQXNoUkVoSkRjRG9hQngyYU04a2laMkFqVF9xQXlubnBOdk5SNF9hSnQzTzRBUWVQQ3lJQXU1VUFzQ0k3WmRJcVBHYk10OHF4UVFMRnc4aHBSUzJaZnVYV24tWS1NbVBBZnREbWhGTTdudDYtQVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-08T15:51:50+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "8d89df7c74",
    "title": "Almost 10,000 bicycle helmets sold by Smyths recalled over safety fears",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTgxUE5WY01YTjg3V1RjdHpFcmNfdWRQYmlWLThVSGloSUZzejZuSmtXQlA5a0IzTU43ZG9ZWWVpUkdtZjFMajBzeGV2XzhoWExsTXV0c0o5blRFQWxRTVhPaXRuOWdCLWh0U0dRcEphdHNuUElPZ0NZZkhsOElqZG04UHh5V0ZoRm5pd0pfeDBpS09MUGZFT2VqZUNkQ0h2LW9zVGVmQ2dPYk9sTUR0aEVlRTY3UGg1?oc=5",
@@ -267,23 +352,6 @@
    "source": "The Irish Times",
    "region": "IE",
    "date": "2026-12-08T15:48:30+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "fa35f54ad3",
-   "title": "€500,000 settlement for man burnt by acid at pool",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxZWxrZEZiMVpmdU0tSDV4d3NXaDVuSGlNVEFnaU94YUdtWEJFcFQ2QnpheUJjRUxLcV95aUtyczVkMnI1c0dncC0xOWRZS21sTVBIbTZERnQtVEdUYU1hOFh6SE5PbkhFSEFB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-08T15:35:55+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -365,21 +433,21 @@
    "topic": "Society"
   },
   {
-   "id": "09730314fc",
-   "title": "Cork's Marina Market owner in €563k Revenue settlement",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xTHNLS1loTXdiTG9xZ3llNHNrVC0yTklNV3p0eTRoamx2MU8wVFRUdkRaWjNWX0FqS3h2QW1wb0NEdVViTUVFRzhvRmxuX2JlektIT0o4STdpbWRMV0xtUTR3WVBha0VGamRjRExkdWpNVG51Vnc?oc=5",
+   "id": "282cff57e0",
+   "title": "Munster's No. 10 crisis deepens as Charlie O'Shea set for lengthy spell on sidelines",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EZ1lDQ0M5ZkVZZDBibUhJMldfeXNjNHVPVGlzcDQ1cHEyUmxkYld3dkRLa29LSnhkenZ5RFpYRWlHc3RZSFZqNk84WWVMWk9xVE5uRTZnbXhhcGZFWUl6U2dxY280R2JHVVhZZg?oc=5",
    "summary": "",
    "image": "",
    "source": "Irish Examiner",
    "region": "IE",
-   "date": "2026-12-08T14:21:00+00:00",
+   "date": "2026-12-08T14:32:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
     "place": "",
     "flag": "🇮🇪"
    },
-   "topic": "Business"
+   "topic": "Society"
   },
   {
    "id": "2b9fce09ad",
@@ -433,9 +501,9 @@
    "topic": "Entertainment"
   },
   {
-   "id": "1dc75f45a8",
-   "title": "One of Ireland’s biggest accounting and payroll software firms confirms cyber breach and warns 10,000 companies of fraud risk",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQ3RNS2VpdXNHcTdVdks5VWo5ZDZxRWdLYzBwZWtzeFBSU3JXemhhUUFjWFo3Nms5dHktZEJObzVrcENnWFdNbldnYWVJSXJ4REFETENSd25ocjJ5V2FDd1VpTTd2eEItZE1YQzhEdGNZTWpyZjJ5S25lVXJMRkJDNjktQ1NQU1JsN01zWE82VnVHUXlIVW9zQ28ya3AteUtCMm4tVGxYQ0Y0dmJuZ0MzbnVUN0d2QVhVM0lMSnRGSWdGYzh3cWhNLW9Fc2FQSWp3aV95OV9pV08zN0tkajB3OVZjMjg2b1RWb3BLQUdZc2ViVjBpUmgtSXlVeUFIclpxbHZaM1VtWQ?oc=5",
+   "id": "d01fcecd2b",
+   "title": "Big Red Cloud confirms cyber breach and says thousands of Irish companies may now be vulnerable to fraudsters",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVzRoZHk5dFZoOW9OdzBWM3V1azFNY1VrdlpPamphWHhSY0paaURwRDZiQUJzNHRtMml0eGtoMGxSOUlpeUZncnk3NlVhU25SUFVGS0NnMkQyMGNzZGtMNXF4eTdnZlU3SzYwYWxqcWtka290M1Myb21MbUttWDkyTG95U195UVIyQzNiN0VUYUhlS3VIOGlHWmpad25UMU9wQnVvUktsNkozdjR4NVpCN0tpNkJ1T3hxV3h0MkhqYVl0Q1lMbzBXY0RyRXdETEhCaVcycmFIRUlVWndQVENSR3lhek5TSTNxdWcxaGN2emtCZWRE?oc=5",
    "summary": "",
    "image": "",
    "source": "Irish Independent",
@@ -465,23 +533,6 @@
     "flag": "🇮🇪"
    },
    "topic": "Health"
-  },
-  {
-   "id": "33ad5b8336",
-   "title": "Elephant Goldfish and Visualskies partner to bolster VFX services in Ireland",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2JzVjlfeFRLeXVmeXhuVm1ndHJxRk1mdVNPSWVvMlE4U2FuLXhfVktyVFNZNkZMemo5XzdkV3EtWjdJdDJpcjhzcl9fbmF2WXdPSmJ0bV9kOFZhRVA3ZHdIRE84czI2Q2lJMk8zZ2IyakZZcXFleTc3YWlRUm91WC1zaFZncHdmRVhyUDdPbDNvRnZGMXl6aFoyX3l3ek0wcWZ5VmRxNk4xRUltWDZBdEhVMEFsM1pLTHVISkdSNG11MVVPTzc0bjA3RGU1emZibUE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Broadcast",
-   "region": "IE",
-   "date": "2026-12-08T10:28:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
   },
   {
    "id": "1aaf134a7b",
@@ -518,23 +569,6 @@
    "topic": "Health"
   },
   {
-   "id": "7af39537cd",
-   "title": "Niamh Cusack: ‘Catholic Ireland is a disappearing world now, for sure’",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2VpSnVjU0hxRno3czRmVTVfSlZrb2JCRjBoY25QSklwTXl2X2dXRzNGcWx4a2NuZTZTUWN2UlQzOEY5TFNUczQ4NG1WR2RyZHROcko2bFhlX0dNN2I5NlJ5cWpjaFNoek01MU5HUTNaTlVwUGZHbklJSmJEU1hkTzgzd2VNRWJSYXVsV0ZaLXEyZFkwb3BjRk5QaEtZOGZ3di05MnJCMkczQ2FkZmtjZEY1dzMxTGxkOFNj?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Irish Times",
-   "region": "IE",
-   "date": "2026-12-08T05:01:33+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "07a75bb8fa",
    "title": "NASA’s Roman telescope opens its eyes to an infinitude of galactic wonders",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORU1mNk1vdEZhRk9wLWZYbkN4MjZzaFpxTkplUXBWMi1fWXg3U0otNVd3eWc0ektXUEJlR0wybGpibEpuNTlrcENZaXhaQ2FURDFCWmU5YUtaampKQ1d5QnpibW16emdiVS1PRHlrTHJtMnRNVllodmxBR0MyUk1MQ0pKdDJqaXVQTnVkQ0M3RnZ1aWxDVXdPTWYyZ200UnJKQmgxYUo0aXFGR0FxSDhIQVJn?oc=5",
@@ -543,57 +577,6 @@
    "source": "Ars Technica",
    "region": "IE",
    "date": "2026-12-08T02:25:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3c2c6fa43a",
-   "title": "Immigration into Ireland falls as fewer asylum seekers and overseas workers arrive",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYktIQXpicmczMVY1N1NLNXBVdkF4aVNoZXJCa1ZlZnVwZTdMendWUTFod2FTSEI3ZXBLTkhHb1BobnhiUzV4YWFuRVk2Yk5QUU5feW5SaVBrcWxtQjVWYmtlR3hEcEJ2YzBCNE5kVlBuTHAxVm4zMlBDWnAwZGN0a1NDUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Journal",
-   "region": "IE",
-   "date": "2026-12-08T00:02:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e01a40d2cf",
-   "title": "Catherine Fegan: No ordinary hearse and no ordinary life, as family, friends and fans say farewell to PJ Gallagher",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDc2alp3Qjg0cXpBVGZzZDJvSWR1T3lnMmR0T2F5eTUwQVpRdlpyUEVwTGdtbkFFZjNEcjFIVVpzSTJPLTBELVJ6UnNHR2Q1UFYwdTBUemhzWS1vem13YmFlRDduN1NnVUVvajVuZUV6SmppdVlzZ2FsLWJCWWMwNkwxd2RVSFhqUi1PZXgzS0FMQkhJU2luOGd2Szg0TVVWbV9td2VuOHBwa1h3X2I4RkxwNkNTUkI1UktGQjg0NW5iRml4bWZfZEV1em9ESWw4T0JLYURoN1hpODhvYXlrb1lWLW9DdzNTajhuUHdJQ3R2QUhxLXN4QVN3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Independent",
-   "region": "IE",
-   "date": "2026-12-07T21:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7de590bc85",
-   "title": "Women’s World Cup 2027: Who Ireland could play, how to get tickets and what cities will host matches",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOE5ZRGxEc0xJX1Q0WEZvb2dWdGpMOTJVUV9xNTdydUk0eUJ4S2dDcmZJTkFtMTZNQlFBeTRkbmVRTEFkOHVhN2R4UWY0U1NIWXA5REFLUG5yb1UwTWtPWWJUaHhFUFB5dVlBNFVnZnE4WVo5MVJrWUFPR01sb1ZoLXFwRmpnd0w4LVpkdEhUbXM2d0NvLThkdnVsNktOcDZrQUl0Z3NFYVBhWktDbTk1aDlfRmdYTFhUYU94NGZCTmdFcGNGbmdQQnpPNGM4cjRKR3FoV1kzMW5TY09TU3QzcGtjVQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Irish Times",
-   "region": "IE",
-   "date": "2026-12-07T17:45:16+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -628,6 +611,23 @@
    "source": "The Irish Times",
    "region": "IE",
    "date": "2026-12-07T06:10:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1bbdb31483",
+   "title": "Michael Houghton: ‘My 67-year-old friend is receiving the state pension while working four days a week’",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQnhTRDNScWdFTUljQWJJcnh6SWZTOENxQ1p6cW8xQ0RVbHlTYjNxc1lRREJSdHAyT0dZci1FcjZxWTdrbHd2blcyWm45OEZnVHBhT3pkMW1Eck5xbkE0eFpLeDFSMlFDUmJDNXMxaXM5a0I2OHFuOFRIQjZZc1lYS1M4ZXhZUFN6UVR0N2lublZtdVJDWXUyOHlXTm9vTm5BdzBqelBCanBoVURXMUVGSEUxZ0xYQ2dvUUdNQUlwbHV6WlM3STRKSnQ3c0hSTjNmLWdqNHNSUEFzSFZGUHJaVGNRUVc2TVd6UDJQbW5FX3M?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Independent",
+   "region": "IE",
+   "date": "2026-12-07T05:30:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
