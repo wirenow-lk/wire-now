@@ -1,20 +1,20 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 18/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 24/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 73 stories
+OK   Ada Derana: 75 stories
 OK   Newswire: 20 stories
-OK   The Island: 8 stories
-OK   EconomyNext: 26 stories
+OK   The Island: 10 stories
+OK   EconomyNext: 27 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
-OK   Daily News: 69 stories
+OK   Newsfirst: 16 stories
+OK   Daily News: 70 stories
 OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 41 stories
+OK   Google Warnings LK: 44 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
@@ -23,47 +23,29 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Israel’s Eisenkot says he has formed a new go (6 outlets) | Mahinda Rajapaksa’s former official residence (5 outlets) | Bay of Bengal system may intensify into cyclo (5 outlets) | US Embassy issues weather alert for American  (5 outlets)
+Biggest stories right now: Israel's Eisenkot says he's formed a governme (7 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Nasa publishes first images of the Universe f (5 outlets) | Mahinda Rajapaksa’s former official residence (5 outlets) | Bay of Bengal system may intensify into cyclo (5 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [1 outlets]: Speeding truck veers off road injuring two
-    important (serious news) - researching
+* Newswire [2 outlets]: Depression near Sri Lanka may develop into cyclonic storm by Wednesday
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* PBS [3 outlets]: Golden Globes snubs and surprises from Tom Cruise to 'You Can See Ever
-    important (also on AP News, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Variety [2 outlets]: Cindy Crawford Pens Heartbreaking Tribute to Late Son Presley Gerber: 
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* CNBC [2 outlets]: Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales b
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* CBS News [3 outlets]: Online predator dubbed "White Tiger" convicted of murder over U.S. tee
-    important (also on AP News, BBC World) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: Spoken heavy rain provinces: article specifies North Central, Eastern, Central, Uva and Southern provinces; card's spoken says 'several provinces', which is not clearly stated and changes the specific
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -72,41 +54,3 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    -> no cards; posting with the site's own summary
-* Reuters [3 outlets]: Wall Street extends the trading day, faces test of overnight liquidity
-    important (also on BBC World, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-
-Top 10: 1 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 2
-  photos: 5 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
-
-Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 110 story pages for Google)
-
-Countries: IN 37, PK 36, BD 36, US 36, GB 37, IE 37, CA 37, AU 37, NZ 35, SG 36, MY 36, PH 35, AE 36, IL 35, NG 35, KE 31, ZA 32, GH 34, FR 34, DE 33, JP 6, IT 32, ES 33, BR 33
