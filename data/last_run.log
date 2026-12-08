@@ -1,14 +1,14 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 24/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 77 stories
+OK   Ada Derana: 76 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-FAIL EconomyNext: HTTP Error 429: Too Many Requests
+OK   EconomyNext: 32 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
-OK   Daily News: 76 stories
+OK   Newsfirst: 16 stories
+OK   Daily News: 77 stories
 OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
@@ -23,66 +23,65 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 98 stories
 
-Biggest stories right now: Heavy rain warning issued for several areas (7 outlets) | Cyclone Alert! Bay of Bengal Depression May T (6 outlets) | GMOA launches 24-hour strike in three provinc (5 outlets) | Nasa publishes first images of the Universe f (5 outlets) | US Embassy issues weather alert for American  (5 outlets)
+Biggest stories right now: IMD weather alert: Another cyclone threat loo (7 outlets) | NASA releases first images from Nancy Grace r (6 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | GMOA launches 24-hour strike in three provinc (5 outlets) | Sri Lanka climbs 11 places in global passport (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: 11-year-old schoolboy killed in tipper truck–bicycle collision in Podd
-    important (serious news) - researching
+* Ada Derana [2 outlets]: Three injured as three-wheeler plunges into Dickoya Canal
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [2 outlets]: 30-year-old Colombo resident found dead with cut injuries in Ambalango
-    important (also on Ada Derana) - researching
+* Newsfirst [3 outlets]: Two Bodies Found With Cut Injuries in Separate Ambalangoda Incidents
+    important (also on Ada Derana, Newswire) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    gemini failed (AI error 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 rejected: The card states 'no arrests have been reported,' which is not mentioned in the article.; The card states 'No details about the victim’s identity beyond his age and residence have been released,' which
-    attempt 2 rejected: The 'spoken' section adds 'The case is ongoing as authorities work to establish the full circumstances,' which is not explicitly stated in the article.; The 'details' section says 'Police later identi
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: Date changed: 'early on the 7th' instead of 'early hours of yesterday (07)'; 'from Colombo 12' instead of 'resident of Colombo 12'; 'traveled there' ambiguous, missing destination 'Ambalangoda'; 'Poli
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    attempt 2 rejected: key_facts must have 4 to 8 points covering every main point of the article
     -> no cards; posting with the site's own summary
 * Newswire [1 outlets]: Depression near Sri Lanka: Warning issued to naval and fishing communi
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    cards OK (attempt 1, written by openrouter)
-* Newswire [3 outlets]: Yal Devi express train to operate daily from today
-    no AI summary: saving the rest of today for important news
-* Hiru News [3 outlets]: Sri Lanka’s official reserve assets climb to US$ 7.25 billion in Novem
     no AI summary: saving the rest of today for important news
 * Newswire [3 outlets]: 15 Indian fishermen apprehended in Sri Lankan waters off Delft Island
+    no AI summary: saving the rest of today for important news
+* Daily Mirror [3 outlets]: Heavy rains ahead as depression moves closer to Sri Lanka
+    no AI summary: saving the rest of today for important news
+* Lanka Business Online [3 outlets]: Sri Lanka climbs 9 places to 102nd in the Global Sustainable Competiti
     no AI summary: saving the rest of today for important news
 * Al Jazeera [4 outlets]: UK to enforce under-16 social media ban from May 2027
     no AI summary: saving the rest of today for important news
 * Al Jazeera [4 outlets]: New York subway teens face murder over Chinese immigrant death
     no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 6 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
