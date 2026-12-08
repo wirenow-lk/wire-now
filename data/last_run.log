@@ -1,76 +1,79 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
 
 OK   Google Top Stories LK: 38 stories
-FAIL Ada Derana: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 84 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-FAIL EconomyNext: HTTP Error 429: Too Many Requests
+OK   EconomyNext: 34 stories
 OK   Daily Mirror: 95 stories
 OK   Hiru News: 100 stories
-FAIL Newsfirst: HTTP Error 429: Too Many Requests
-OK   Daily News: 79 stories
-FAIL Sunday Times: HTTP Error 429: Too Many Requests
+OK   Newsfirst: 27 stories
+OK   Daily News: 95 stories
+OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-FAIL Ceylon Today: HTTP Error 429: Too Many Requests
-FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
+OK   Ceylon Today: 1 stories
+OK   Google Warnings LK: 42 stories
+OK   Google Top Stories World: 70 stories
 OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 429: Too Many Requests
-FAIL AP News: HTTP Error 429: Too Many Requests
+OK   Reuters: 100 stories
+OK   AP News: 100 stories
 
-Biggest stories right now: Germany’s far-right AfD takes power in a stat (5 outlets) | Executive linked to Megaspeed charged with di (4 outlets) | NASA's Roman Space Telescope takes a stunning (4 outlets) | Cabinet approves seven new cybersecurity proj (4 outlets) | Alexandria Ocasio-Cortez Senate run gets back (3 outlets)
+Biggest stories right now: Cyclone Kaani Alert: Deep Depression Near Equ (12 outlets) | ‘Cyclone Kaani’ Alert: India issues advisory  (9 outlets) | AfD to lead Germany's first far-right state g (8 outlets) | Deep depression intensifies, Cyclone Kaani li (7 outlets) | Sri Lanka Cabinet approves 7 new projects to  (6 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: Another suspect arrested in Rs. 4 Bn financial fraud
+* Daily News [1 outlets]: Probes into Easter attacks, past high-profile murders nearing completi
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [1 outlets]: Former Richmond Cricket Vice Captain Devinda dies
+* Daily News [1 outlets]: Cyclonic storm threat prompts emergency response measures
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [3 outlets]: Sri Lanka elected to World Food Programme Executive Board for the firs
-    important (also on Daily Mirror, Hiru News) - researching
+* Fact Crescendo Sri Lanka [2 outlets]: Cyclone Kaani Explained: Not Bertrand, and Not Forecast to Hit Sri Lan
+    important (also on Pune City Live) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [4 outlets]: Eight spill gates of Deduru Oya Reservoir opened; public warned of flo
+    important (also on Daily Mirror, Daily News, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* EconomyNext [3 outlets]: Sri Lanka cabinet approves Rs187.12mn e-ticketing system for tourist s
+    important (also on Daily News, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [2 outlets]: Building Resilient Food, Urban, and Energy Systems: Policy Choices for
-    important (also on Lanka Business Online) - researching
+* Watching the world evolve and transform [4 outlets]: Deep depression south of Sri Lanka forecast to become cyclonic storm o
+    important (also on Ada Derana, Pune City Live, deeparrival.com) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* Daily News [2 outlets]: Study to explore LNG-powered public transport services
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* BBC World [2 outlets]: World on borrowed time with AI safety, Microsoft warns
-    important (also on The Guardian) - researching
+* BBC World [3 outlets]: Pentagon prepares to pull troops from Europe and halt Ukraine aid if U
+    important (also on Ada Derana, Daily News) - researching
     news search: 0 results, 0 about this story
-    read 2 articles: BBC World, The Guardian
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -79,46 +82,71 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    -> no cards; posting with the site's own summary
-* The Guardian [2 outlets]: US supreme court seems split on GOP voter purges of suspected noncitiz
-    important (also on USA Today) - researching
+    attempt 1 rejected: the name/word 'Democratic' is not in the article; the name/word 'Europe-US' is not in the article
+    cards OK (attempt 2, written by openrouter)
+* Al Jazeera [3 outlets]: Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian con
+    important (also on AP News, Daily News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by openrouter)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'President-chaired' is not in the article
+    cards OK (attempt 2, written by openrouter)
 
-Top 10: 0 fully explained
+Top 10: 2 fully explained (1 new this run)
   reader summaries from the website: 0
-  photos: looked up 24, found 3
-  photos: 19 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
-  meaning check failed (no AI available for checkers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  Fact Base: 18 facts and 1 people saved
+  meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check: 15 stories judged by openrouter:openrouter/free
 
-Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 112 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 114 story pages for Google)
 
-Countries: IN 38, PK 36, BD 38, US 38, GB 38, IE 36, CA 36, AU 37, NZ 37, SG 36, MY 35, PH 34, AE 38, IL 36, NG 37, KE 37, ZA 35, GH 33, FR 34, DE 32, JP 6, IT 34, ES 34, BR 32
+Countries: IN 38, PK 35, BD 38, US 38, GB 38, IE 37, CA 36, AU 37, NZ 37, SG 35, MY 35, PH 36, AE 38, IL 37, NG 37, KE 37, ZA 35, GH 33, FR 34, DE 31, JP 6, IT 34, ES 34, BR 32
