@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:40:25.407600+00:00",
+ "updated": "2026-12-08T15:42:36.784781+00:00",
  "code": "SG",
  "name": "Singapore",
  "stories": [
@@ -9,26 +9,9 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
    "summary": "",
    "image": "",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "region": "SG",
    "date": "2026-12-08T14:05:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "863c1385b3",
-   "title": "Wall Street now trades 23 hours a day, but news events still drive activity: Analysts",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSktWb0NidkJKNHV1WTJkblU1bk9oOGZqMkxHQW1Qb3JYT2tONy1nWHdFTkdpZkxmOUNsNVY1bFQ5Y2dxWGFMVVZXdkpHU3NFWjZvcVBsaFBaSENYdDhOVW8zbTVqbzA4SDMtN0ZvTmlsbXp1THdtZzFPS1hXeFNVWGJFbk9tNDVjWENfS2pWRWRxWDg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNA",
-   "region": "SG",
-   "date": "2026-12-08T13:28:11+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -106,6 +89,23 @@
    "topic": "Tech"
   },
   {
+   "id": "863c1385b3",
+   "title": "Wall Street now trades 23 hours a day, but news events still drive activity: Analysts",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSktWb0NidkJKNHV1WTJkblU1bk9oOGZqMkxHQW1Qb3JYT2tONy1nWHdFTkdpZkxmOUNsNVY1bFQ5Y2dxWGFMVVZXdkpHU3NFWjZvcVBsaFBaSENYdDhOVW8zbTVqbzA4SDMtN0ZvTmlsbXp1THdtZzFPS1hXeFNVWGJFbk9tNDVjWENfS2pWRWRxWDg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-12-08T11:57:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "5960d85ae1",
    "title": "Neutralizing antibody responses to SARS-CoV-2 variants, henipaviruses and other zoonotic viruses in healthcare Workers in Thailand, 2024–2025",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmWGN4R3J4Rkg1ZEZ6UktmTExrczUtNUEyZUpGd3I5b2czU0ZSbEsxNnVUZnlEWHBXQnVfLTNWWnBWR3hWVUZ3Zm9xc3ZoMXM5cjNVREVrelpNWVJHVjdB?oc=5",
@@ -140,38 +140,21 @@
    "topic": "Society"
   },
   {
-   "id": "4503df4bfe",
-   "title": "Man who smuggled four birds from Batam to Singapore in inner shirt pocket fined S$7,500",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHZCTXFaWXJESUVXQVh4VWJJdmVybmEyUTZwa3F5Z3R6OWFyQWhtUjNzalhRUzRveXl3dEhKcVJWbFhUVnFnNUpPMUxBLXRXNzc3bElXYy03TDlQWnlQUV9halh5TnBDTFMxVUlVVy1NUEw0QjhjZk1kOHRDQk84Ymxwd2gtQlplSUhBelZ2RQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNA",
-   "region": "SG",
-   "date": "2026-12-08T10:56:09+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5822fcbe0d",
-   "title": "Airfares forecast to increase in 2027 amid high fuel prices and operating costs: IATA",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTVEUS1XampEUXRWY192SVBOeE9mazR1NndGZ2Z1ZmtycEVtd3hsRzU4ZEZ5SmJqbGRsZVJXNUp4blJBeE54TE50R2FhcVRjVzduQk5ud25OR2pMSTFZdTh3ZGo5UkRiWDdidUFUc3pRUmxhMVlOanN2TjlCX2hBemsxUE9jYXRzNWZDSDhZMXNGQjFrNjN5T3BuZk91dHlaWWFnSnExZzNnbmVrN1JibjZ5N3ZCTGgyMVRTSzRsRFVRMi1ESDNIZ3R4SklMUQ?oc=5",
+   "id": "d42940ab0f",
+   "title": "Pragmatism wins as Anthony Loke returns to Cabinet in Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTN5NjlaTzBvOG9XMVVab1RjNDlRWFNheFotV2IwTFZXMlg2eGJSd3ZjaW5hOURaYzNCWmt5S0Fqdk9TOGJTV1Raa1hLNFo5dHhlUFlWaHpLaTg5VEVmelJ0MHBkM0FRNmFlRm5fQWQzZGhsbksxOGNzLWh4U09FYll2anV1d211TDBqakpyNEtLNUtGTkVLUjMzZ2p5UF8waHNLM2JxZndUWVBCRlowT29Fc24xTGpFY3pzZDdsTWxNeXNl?oc=5",
    "summary": "",
    "image": "",
    "source": "The Straits Times",
    "region": "SG",
-   "date": "2026-12-08T09:00:00+00:00",
+   "date": "2026-12-08T09:50:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Singapore",
+    "country": "Malaysia",
     "place": "",
-    "flag": "🇸🇬"
+    "flag": "🇲🇾"
    },
-   "topic": "Society"
+   "topic": "Politics"
   },
   {
    "id": "1b64416bd9",
@@ -276,6 +259,23 @@
    "topic": "Society"
   },
   {
+   "id": "ea20ec2653",
+   "title": "Chaos at MBS Avenue Lounge: Laughing man throws punches before brawl erupts, Singapore News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWpzYlpyemZZNlUwcndONE9FX25kTHBESWpJeDhJVkNiMjE1WjVIX0FqcXprUmoyZHBtMllfMVo1aDRKOXhkMUtJckxDa3o5V0Y5RktnaW5fYXUyQ0VUa3JNRFFENVF6Vm5EdllaOG1YM2NlY2t6LTZfX1QyN1Vta2tiaTY?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AsiaOne.com",
+   "region": "SG",
+   "date": "2026-12-08T06:02:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "a740168feb",
    "title": "SingPost’s Year of the Goat zodiac stamps are baa-ck for CNY 2027",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFRVaVFwel9OdWxyUlRVY2hpNFpjZzdQemRmTXJueEpCeVpsYkI0ZWtlTHNERUdReTNPTkpHckNGUGlHX3BFVVlmdE9mZExVV2twTG9ncW9ONFA1QWJlYjhpSHNpMDAzakhZWGFQSHRvekxtdDZ2aWhxUW9rT3NDeXRTS1g5Z3JVZjdoUnVJNEhvaWhQNTFyZTNtWXNUN09nZXE2Qmd3?oc=5",
@@ -309,23 +309,6 @@
     "also": [
      "Singapore"
     ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4f7a0a8c57",
-   "title": "DBS launches tokenised physical gold in Singapore, starting from 1 gram",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHFBN1BTbW5lWEFQeUVpUHNWb0hick5sMkNRMHZFU0Jxa3NpWGR2RGV0b2VOeEp0RWx5RTRab3pTN2RONkZwVWVEQVhGQW9GYnV5RzhKRDZNbHNDbUt1TDZxNTE2OXp4Ri1pWVBLVTF3QVI3MHh5T0VueHZPRjByTUwzQjRhMjBSTjhDU0wyMFViSXpSUXpSeVJISlNwR0lBWEtoOFpJcENUX25JamtOVlhXcw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Business Times",
-   "region": "SG",
-   "date": "2026-12-08T05:27:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
    },
    "topic": "Society"
   },
@@ -381,21 +364,21 @@
    "topic": "Entertainment"
   },
   {
-   "id": "320a3687c8",
-   "title": "Anthony Loke to resume duties as Malaysia’s transport minister following king’s decree",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHpyMnNMMzVjTnZlZm51ZlEtd180R3hkVHVMdjFYWXdjRFhvcVhmOXlib3lzVzlMWEhJaWd6eUdQUHdDTWVxUGxCQjRIVFVqRTJPTk45R1NFaXBvQVV2VVlYUnVicnNxck15MDJaTGx2clBDM2VQY25TZS1tUlprRlJCU015cGlhcExQYi1FSHNjODEtVVZWeWw5U2x6cjV6dTdONzlB?oc=5",
+   "id": "80245d423c",
+   "title": "Central Tokyo logs record annual rainfall: Japan weather agency",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVklGOTRvcnJuWUdIVzdHVW1MQmdJQ2lsNjBrb1pnRHhwMTg5UlBUN19jRnVzLUJwY3gydU1zLXlDMVdLMG1kel9GYkQ5WDhfRkN1M1E0aUhmUk1UOTVfNnFtQnVmWFB6anJhVVFTSlg2MG96ME5uZzZ4MGJYUDJZTUhEMjM?oc=5",
    "summary": "",
    "image": "",
    "source": "CNA",
    "region": "SG",
-   "date": "2026-12-08T00:59:00+00:00",
+   "date": "2026-12-08T01:48:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Malaysia",
+    "country": "Japan",
     "place": "",
-    "flag": "🇲🇾"
+    "flag": "🇯🇵"
    },
-   "topic": "Politics"
+   "topic": "Weather"
   },
   {
    "id": "972afb0360",
@@ -497,7 +480,7 @@
    "image": "",
    "source": "Olympics",
    "region": "SG",
-   "date": "2026-12-07T12:18:00+00:00",
+   "date": "2026-12-07T13:14:08+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -573,6 +556,23 @@
     "flag": "🇸🇬"
    },
    "topic": "Society"
+  },
+  {
+   "id": "e01f5342bc",
+   "title": "China vows to push industrial upgrading as exports carry its economy",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbThMMVp6TTAxcmFSSDFhRVg0elNwTkNnTlVYMmxOZTdic2M2eEplZWo2U1NtODY1eEJka2h6R2hBTE5JU1RTRDM2V2hfOU5WaVIxTmItSkxzcHNBRTRpb0YzeFhzaGJiNHJydGN2VkNpWHJwclhidUE5VENPZkZmSDhsNi1NS18zWEtuUGdpU2pJcmVHeGxlZ3FBeDFGV3o4cGlkYQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-12-07T08:59:36+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "China",
+    "place": "",
+    "flag": "🇨🇳"
+   },
+   "topic": "Economy"
   },
   {
    "id": "ca39b2e399",
