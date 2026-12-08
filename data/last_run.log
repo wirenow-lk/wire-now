@@ -1,137 +1,101 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 26/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 32/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 91 stories
+OK   Ada Derana: 84 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 48 stories
+OK   EconomyNext: 42 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-FAIL Newsfirst: HTTP Error 429: Too Many Requests
-OK   Daily News: 85 stories
+OK   Newsfirst: 22 stories
+OK   Daily News: 84 stories
 OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 42 stories
-OK   Google Top Stories World: 70 stories
-OK   BBC World: 25 stories
+OK   Google Warnings LK: 41 stories
+OK   Google Top Stories World: 66 stories
+OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: ‘Cyclone Kaani’ Alert: India issues advisory  (8 outlets) | A far-right party will lead a German state fo (7 outlets) | IMD weather alert: Another cyclone threat loo (7 outlets) | Germany’s AfD bids for first far-right state  (6 outlets) | NASA releases first images from Nancy Grace r (6 outlets)
+Biggest stories right now: ‘Cyclone Kaani’ Alert: India issues advisory  (8 outlets) | AfD to lead Germany's first far-right state g (7 outlets) | IMD weather alert: Another cyclone threat loo (6 outlets) | Ocasio-Cortez announces 2028 Senate campaign  (5 outlets) | Cabinet approves seven new cybersecurity proj (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [3 outlets]: Mundeni Aru Basin flood warning extended for another 48 hours
-    important (also on Daily Mirror, Sri Lanka) - researching
+* India Today [1 outlets]: Sri Lanka travel alert: Indian tourists asked to be cautious amid cycl
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [3 outlets]: Major flood risk along Mahaweli River within next 48 hours
+    important (also on Newsfirst, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst. [3 outlets]: Cyclone Threat Near Sri Lanka: 100mm Rainfall Warning Issued for Sever
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
+    -> no cards; posting with the site's own summary
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* The Economic Times [3 outlets]: Weather tomorrow, December 9: Heavy rain alert issued as cyclonic stor
     important (also on Ada Derana, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* CNBC TV18 [5 outlets]: Deep depression intensifies, Cyclone Kaani likely to form on Dec 9; Sr
-    important (also on ABP Live English, Daily Mirror, EconomyNext, The Week) - researching
+* Ada Derana [4 outlets]: Anuradhapura–Kurunegala Road via Ella closed between Padeniya and Dala
+    important (also on Daily Mirror, Hiru News, Newsfirst) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* India.com [5 outlets]: 'Cyclone Kaani': Advisory issued for Indians in Sri Lanka as deep depr
-    important (also on Daily Mirror, Dailyhunt, EconomyNext, News24Online) - researching
+* Urban Acres [4 outlets]: Cyclone Kaani: Sri Lanka issues coastal warnings
+    important (also on News Mobile, News24Online, Oneindia) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [5 outlets]: Cabinet approves seven new cybersecurity projects under national strat
-    important (also on Ada Derana, Daily Mirror, Daily News, EconomyNext) - researching
+* Daily Mirror [3 outlets]: Global airline profits tumble on soaring jet fuel costs, IATA says
+    important (also on Ada Derana, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Reuters [4 outlets]: Trump DOJ memo justifies using TikTok settlement funds to pay for triu
+    important (also on Ada Derana, Hiru News, The Hill) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 1, written by openrouter)
-* Daily Mirror [4 outlets]: Vishmi Gunaratne, Sandeepani nominated for ICC Women’s player of the m
-    important (also on Ada Derana, Hiru News, Newswire) - researching
+    article too short for cards
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* The Guardian [5 outlets]: Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate 
+    important (also on AP News, Al Jazeera, BBC World, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    openrouter unavailable this run (AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    attempt 1 failed: no AI available for checkers (last error: AI error 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add)
-    -> no cards; posting with the site's own summary
-* BBC World [6 outlets]: Far right takes power in German state for first time since World War T
-    important (also on AP News, CNN, Daily Mirror, Reuters, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: BBC World, The Guardian
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* The Guardian [5 outlets]: AfD to lead Germany’s first far-right state government since second wo
-    important (also on CNN, DW.com, Daily Mirror, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    read 3 articles: The Guardian, BBC World, Al Jazeera
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -150,25 +114,6 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -187,51 +132,43 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
+    gemini unavailable this run (AI error 429: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
+    "code": 429,
+    "message": "You exceeded your )
+    attempt 1 failed: no AI available for writers (last error: AI error 429: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
+    "code": 429,
+    "message": "You exceeded your )
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 3 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini:gemini-2.5-flash not available (AI error 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/)
-  headline translation failed (no AI available for writers (last error: AI error 404: {
-  "error": {
-    "code")
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-  summary translation failed (no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code")
-  Fact Base: 9 facts and 0 people saved
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-  meaning check failed (no AI available for checkers (last error: AI error 400: {
-  "error": {
-    "code)
+  headline translation failed (no AI available for writers)
+  meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 112 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 112 story pages for Google)
 
-Countries: IN 36, PK 36, BD 38, US 38, GB 37, IE 36, CA 36, AU 38, NZ 36, SG 36, MY 38, PH 35, AE 38, IL 35, NG 36, KE 35, ZA 36, GH 31, FR 34, DE 33, JP 11, IT 33, ES 34, BR 34
+Countries: IN 38, PK 35, BD 38, US 38, GB 38, IE 36, CA 35, AU 38, NZ 36, SG 36, MY 36, PH 37, AE 38, IL 35, NG 37, KE 37, ZA 35, GH 30, FR 34, DE 34, JP 6, IT 34, ES 34, BR 34
+
+Posted today's Top 10 round-up
+
+World Pulse not made this run: no AI available for writers
