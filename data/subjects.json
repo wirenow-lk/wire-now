@@ -752,10 +752,34 @@
   "2028 us senate run": {
    "name": "2028 US Senate run",
    "stories": {
-    "b48c70cb2c": "2026-12-08T21:53:22"
+    "b48c70cb2c": "2026-12-08T23:04:16"
    },
    "first": "2026-12-08T22:09:39.534482+00:00",
-   "last": "2026-12-08T21:53:22"
+   "last": "2026-12-08T23:04:16"
+  },
+  "reservoir spilling": {
+   "name": "Reservoir spilling",
+   "stories": {
+    "bae037726e": "2026-12-08T20:31:20"
+   },
+   "first": "2026-12-08T23:14:35.993050+00:00",
+   "last": "2026-12-08T20:31:20"
+  },
+  "pinterest predicts 2027": {
+   "name": "Pinterest Predicts 2027",
+   "stories": {
+    "c3ec744a0b": "2026-12-08T20:13:15"
+   },
+   "first": "2026-12-08T23:14:35.993050+00:00",
+   "last": "2026-12-08T20:13:15"
+  },
+  "saxony anhalt afd government": {
+   "name": "Saxony-Anhalt AfD government",
+   "stories": {
+    "37aa7497fa": "2026-12-08T13:28:41"
+   },
+   "first": "2026-12-08T23:14:35.993050+00:00",
+   "last": "2026-12-08T13:28:41"
   }
  },
  "log": [],

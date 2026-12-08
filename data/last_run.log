@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 15/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 21/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 85 stories
+OK   Ada Derana: 84 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 35 stories
-OK   Daily Mirror: 92 stories
+OK   EconomyNext: 34 stories
+OK   Daily Mirror: 94 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 27 stories
-OK   Daily News: 95 stories
-OK   Sunday Times: 6 stories
+OK   Daily News: 94 stories
+OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 41 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Warnings LK: 42 stories
+OK   Google Top Stories World: 67 stories
 OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,66 +23,26 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Cyclone Kaani Alert: Deep Depression Near Equ (12 outlets) | ‘Cyclone Kaani’ Alert: India issues advisory  (9 outlets) | AfD to lead Germany's first far-right state g (8 outlets) | Deep depression intensifies, Cyclone Kaani li (7 outlets) | Sri Lanka Cabinet approves 7 new projects to  (6 outlets)
+Biggest stories right now: Cyclone Kaani Alert: Deep Depression Near Equ (12 outlets) | ‘Cyclone Kaani’ Alert: India issues advisory  (9 outlets) | Far-right party takes power in a German state (8 outlets) | Deep depression intensifies, Cyclone Kaani li (7 outlets) | Sri Lanka Cabinet approves 7 new projects to  (6 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* NBC News [1 outlets]: To settle grim debate, epidemiologists create new definition of measle
+* AL.com [1 outlets]: WWE star dead at 38; Cause of death revealed
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [3 outlets]: President to chair high-level committee to transform Colombo under Cle
-    important (also on Ada Derana, Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [3 outlets]: Establishment of ‘Clean Colombo’ Higher Level Committee and Six Colomb
-    important (also on Ada Derana, Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: the name/word 'Chairmen' is not in the article; the name/word 'Ministries' is not in the article; the name/word 'Secretaries' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 2, written by gemini)
-* Daily Mirror [3 outlets]: Michael Jackson’s Thriller jacket sells for $13.3m at auction
-    important (also on Ada Derana, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programm
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 1, written by gemini)
-* Reuters [2 outlets]: US Supreme Court scrutinizes Republican-backed Arizona voter restricti
-    important (also on AP News) - researching
+* Daily News [2 outlets]: World Champion Lankan Carrom team return home
+    important (also on Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
+* Daily News [2 outlets]: Weather shocks cost-of-living crisis What should Govt and CB do?
+    important (also on The Guardian) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -92,28 +52,59 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by openrouter)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'States' is not in the article; the name/word 'United' is not in the article
+    attempt 1 rejected: the name/word 'BEANS'' is not in the article
     cards OK (attempt 2, written by openrouter)
+* The Island [2 outlets]: 41 major reservoirs and over 35 medium-scale reservoirs managed by the
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Key facts call Batticaloa's 2 reservoirs 'major'; article says 2 reservoirs, not major; Key facts claim LEVEL III, II and I landslide warnings for Badulla, Kandy, Kegalle, Kurunegala, Matale and Nuwar
+    cards OK (attempt 2, written by openrouter)
+* Al Jazeera [3 outlets]: AOC announces Senate bid, forgoing campaign for president
+    important (also on AP News, The Washington Post) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (429)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by openrouter)
+* The Guardian [3 outlets]: Steven Cheung to step down as Trump’s White House communications direc
+    important (also on Politico, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by openrouter)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Cards claim Miller's Daredevil stories were darker/grittier and influenced films; article only attributes grittiness and darker overtones to the Batman series and their incorporation into Christopher 
-    attempt 2 rejected: what_happened attributes tributes to his intense hard-boiled storytelling and gritty noir aesthetic, but article attributes that description to his family; key_facts says Stephen King rated it probabl
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by openrouter)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'MPs'' is not in the article
+    attempt 2 rejected: the name/word 'Republic'' is not in the article
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (429)
+    cards OK (attempt 1, written by openrouter)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Spoken says 'a few years' instead of article's 'a number of years'; Claims Roman will map dark energy / study dark matter and dark energy by mapping millions of galaxies; article only says map hidden 
+    cards OK (attempt 2, written by openrouter)
 
-Top 10: 3 fully explained (3 new this run)
+Top 10: 5 fully explained (3 new this run)
   reader summaries from the website: 0
   photos: looked up 24, found 0
   photos: 5 too small to look sharp, using the clean cover
@@ -123,10 +114,12 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
   Fact Base: 27 facts and 1 people saved
   meaning check: 15 stories judged by openrouter:openrouter/free
-  meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 117 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (6 with cards, 120 story pages for Google)
 
-Countries: IN 37, PK 35, BD 38, US 38, GB 38, IE 37, CA 37, AU 37, NZ 36, SG 35, MY 35, PH 35, AE 38, IL 37, NG 37, KE 37, ZA 35, GH 33, FR 34, DE 32, JP 8, IT 34, ES 34, BR 32
+Countries: IN 37, PK 34, BD 38, US 38, GB 38, IE 37, CA 38, AU 36, NZ 36, SG 34, MY 36, PH 35, AE 38, IL 38, NG 37, KE 38, ZA 36, GH 34, FR 34, DE 32, JP 8, IT 34, ES 32, BR 32
