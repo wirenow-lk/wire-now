@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 26/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 91 stories
+OK   Ada Derana: 87 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 44 stories
+OK   EconomyNext: 47 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-FAIL Newsfirst: HTTP Error 429: Too Many Requests
-OK   Daily News: 78 stories
+OK   Newsfirst: 18 stories
+OK   Daily News: 82 stories
 OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 43 stories
-OK   Google Top Stories World: 68 stories
+OK   Google Warnings LK: 42 stories
+OK   Google Top Stories World: 67 stories
 OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,13 +23,13 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: ‘Cyclone Kaani’ Alert: India issues advisory  (8 outlets) | IMD weather alert: Another cyclone threat loo (8 outlets) | NASA releases first images from Nancy Grace r (6 outlets) | Sri Lanka elected to World Food Programme Exe (4 outlets) | Minor flood warning issued for Malwathu Oya b (4 outlets)
+Biggest stories right now: ‘Cyclone Kaani’ Alert: India issues advisory  (8 outlets) | IMD weather alert: Another cyclone threat loo (8 outlets) | Cabinet approves seven new cybersecurity proj (5 outlets) | Padeniya-Daladagama road closed due to floodi (5 outlets) | NASA releases first images from Nancy Grace r (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newsfirst. [3 outlets]: Cyclone Threat Near Sri Lanka: 100mm Rainfall Warning Issued for Sever
+* Newsfirst [3 outlets]: Cyclone Threat Near Sri Lanka: 100mm Rainfall Warning Issued for Sever
     important (also on Ada Derana, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
@@ -43,28 +43,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 1 rejected: the name/word 'Lankan' is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 failed: AI did not reply with JSON: ''
-    -> no cards; posting with the site's own summary
-* CNBC TV18 [5 outlets]: Deep depression intensifies, Cyclone Kaani likely to form on Dec 9; Sr
-    no AI summary: saving the rest of today for important news
-* India.com [5 outlets]: 'Cyclone Kaani': Advisory issued for Indians in Sri Lanka as deep depr
-    no AI summary: saving the rest of today for important news
-* Urban Acres [4 outlets]: Cyclone Kaani: Sri Lanka issues coastal warnings
-    no AI summary: saving the rest of today for important news
-* Newswire [4 outlets]: Sri Lanka elected to World Food Programme Executive Board for the firs
-    no AI summary: saving the rest of today for important news
-* Daily Mirror [3 outlets]: Four Murban crude oil shipments to be supplied in 2027
-    no AI summary: saving the rest of today for important news
