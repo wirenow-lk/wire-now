@@ -1,37 +1,48 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 24/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 75 stories
+OK   Ada Derana: 78 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 27 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 16 stories
-OK   Daily News: 70 stories
+OK   Newsfirst: 17 stories
+OK   Daily News: 69 stories
 OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 44 stories
+OK   Google Warnings LK: 42 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 100 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Israel's Eisenkot says he's formed a governme (7 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Nasa publishes first images of the Universe f (5 outlets) | Mahinda Rajapaksa’s former official residence (5 outlets) | Bay of Bengal system may intensify into cyclo (5 outlets)
+Biggest stories right now: Nasa publishes first images of the Universe f (6 outlets) | Weather tomorrow, December 8: Heavy rain aler (6 outlets) | Belgian murderer swaps clothes with daughter  (5 outlets) | US Embassy issues weather alert for American  (5 outlets) | Flood warning issued for areas along Amban Ga (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Depression near Sri Lanka may develop into cyclonic storm by Wednesday
-    important (also on Ada Derana) - researching
+* Ada Derana [1 outlets]: 30-year-old found dead with cut injuries in Ambalangoda
+    important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsfirst [1 outlets]: Minister and Archaeology Officials to Inspect Deegavapi Stupa Followin
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Depression near Sri Lanka may develop into cyclonic storm by Wednesday
+    important (also on Ada Derana, The Hans India) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -45,7 +56,56 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: Spoken heavy rain provinces: article specifies North Central, Eastern, Central, Uva and Southern provinces; card's spoken says 'several provinces', which is not clearly stated and changes the specific
+    attempt 1 rejected: Details include claim that warnings aim to protect people and property, which is not stated in the article.; Spoken version says 'showers in the North Western and Western provinces' but article says s
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by openrouter)
+* Hiru News [2 outlets]: Bezos consortium wins approval to buy Liverpool stake
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsfirst [2 outlets]: Yal Devi Train to Operate Daily from Today
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: Oil slips in choppy session on mixed supply outlook
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [3 outlets]: German parties back unified candidate in state vote to block far-right
+    important (also on Reuters, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: Al Jazeera, The Guardian
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 failed: AI did not reply with JSON: ''
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
