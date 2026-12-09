@@ -4,24 +4,24 @@ OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 70 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 28 stories
+OK   EconomyNext: 27 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 23 stories
-OK   Daily News: 87 stories
-OK   Sunday Times: 11 stories
+OK   Daily News: 76 stories
+OK   Sunday Times: 8 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 50 stories
-OK   Google Top Stories World: 57 stories
+OK   Google Warnings LK: 49 stories
+OK   Google Top Stories World: 64 stories
 OK   BBC World: 36 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 98 stories
+OK   AP News: 99 stories
 
 Biggest stories right now: Cyclone Kaani To Intensify Into Severe Storm, (16 outlets) | Cyclone Kaani Moves Towards Maldives as Sri L (12 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (8 outlets) | Multi-day vessels warned as Cyclone Kaani int (8 outlets) | Sri Lanka issues red alert as Bay of Bengal d (7 outlets)
 
@@ -29,24 +29,52 @@ Biggest stories right now: Cyclone Kaani To Intensify Into Severe Storm, (16 out
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* EconomyNext [1 outlets]: Sri Lanka to spin off East Container Terminal, faces opposition fire o
+* Daily News [1 outlets]: Floods in Polonnaruwa displace more than 2000
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* ABC7 New York [1 outlets]: Michael Bishop, Des Bishop's brother and North Shore teacher, killed b
+* Daily News [1 outlets]: Trincomalee during World War 2
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
 * The Sun [1 outlets]: Travel warning for popular winter sun islands with ‘worst storm in 150
     important (serious news) - researching
-    news search: 0 results, 0 about this story
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [2 outlets]: Sri Lanka signs deal with India’s Infosys for Rs. 32 billion digital I
-    important (also on EconomyNext) - researching
+* Newswire [5 outlets]: Princess Diana’s legendary ‘revenge dress’ sells for $7.2 million
+    important (also on AP News, BBC World, CNN, Reuters) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: Newswire, BBC World
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by openrouter)
+* Daily News [2 outlets]: Climate change threatens Sri Lanka’s marine and coastal ecosystems
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: Ceylon Chamber welcomes BIA expansion contract
+    important (also on Hiru News, Lanka Business Online) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -57,17 +85,27 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: Blurb says 'Rs. 32 billion' but the article states total capital expenditure of Rs. 32.05 billion.; Blurb says 'register 17.5 million citizens' but the article says 'cover approximately 17.5 million c
+    attempt 1 rejected: Spoken card says 'Ceylon Chamber of Commerce'; the article only names 'The Ceylon Chamber', so the full name is not supported.; Details and spoken card describe expressway projects as 'long-delayed'; 
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 2 rejected: the name/word 'IDs' is not in the article
-    -> no cards; posting with the site's own summary
-* CNN [4 outlets]: Princess Diana’s ‘revenge dress’ smashes record for most expensive dre
+    gemini unavailable this run (AI error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your )
+    cards OK (attempt 2, written by openrouter)
+* Al Jazeera [2 outlets]: US Federal Reserve raises interest rates in final meeting of the year
     no AI summary: saving the rest of today for important news
-* Variety [2 outlets]: Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder
+* Reuters [2 outlets]: US existing home sales tumble to nearly 16-1/2-year low in November
     no AI summary: saving the rest of today for important news
-* NPR [3 outlets]: House panel says CIA interfered with findings about 'Havana syndrome'
-    no AI summary: saving the rest of today for important news
+
+Top 10: 1 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 10 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 429: Too Many Requests)
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  Fact Base: 9 facts and 1 people saved
