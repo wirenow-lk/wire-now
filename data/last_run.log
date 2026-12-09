@@ -1,42 +1,69 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 44/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 53/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 94 stories
+OK   Ada Derana: 99 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 40 stories
+OK   EconomyNext: 41 stories
 OK   Daily Mirror: 94 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 29 stories
-OK   Daily News: 88 stories
-OK   Sunday Times: 7 stories
+OK   Daily News: 87 stories
+OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 45 stories
-OK   Google Top Stories World: 63 stories
+OK   Google Warnings LK: 49 stories
+OK   Google Top Stories World: 59 stories
 OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 99 stories
+OK   AP News: 98 stories
 
-Biggest stories right now: Cyclone Kaani Alert: Deep Depression Near Equ (15 outlets) | ‘Cyclone Kaani’ Alert: India issues advisory  (10 outlets) | Deep depression intensifies, Cyclone Kaani li (9 outlets) | No tsunami threat despite unusual sea conditi (6 outlets) | Batman and Sin City comic book writer Frank M (6 outlets)
+Biggest stories right now: Cyclone Kaani Alert: Deep Depression Near Equ (15 outlets) | ‘Cyclone Kaani’ Alert: India issues advisory  (11 outlets) | Cyclone Kaani forms over Indian Ocean, to int (8 outlets) | Deep depression intensifies, Cyclone Kaani li (8 outlets) | Comic book icon Frank Miller, creator of ‘Sin (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: Woman convicted of killing her husband escapes jail after swapping clo
+* Newsfirst [3 outlets]: Sri Lanka Floods: Tourists Urged to Call Free 1912 Hotline for Emergen
+    important (also on Ada Derana, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 failed: no AI available for checkers (last error: AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    -> no cards; posting with the site's own summary
+* Ada Derana [1 outlets]: Cyclonic Storm ‘Kaani’ to pass off Sri Lanka’s southern coast as red w
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [1 outlets]: Suspect arrested with 2,000 illegally imported cigarettes in Negombo
-    important (serious news) - researching
+* SunOnline International [3 outlets]: Nationwide white alert as Cyclone Kaani 630km east of Male’
+    important (also on BeritaJejaring.co.id, News18) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: “Six unanswered calls” : Health Minister reveals details of baby’s dea
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -50,40 +77,34 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 429,
     "message": "You exceeded your )
     -> no cards; posting with the site's own summary
-* Newswire [1 outlets]: Police probe suspicious death of man found lying on road in Mihintale
-    important (serious news) - researching
+* Daily Mirror [4 outlets]: Kowsalya Narenthiran sworn in as Independent MP
+    important (also on Ada Derana, Newsfirst, Newswire) - researching
     news search: 0 results, 0 about this story
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: Haitian Prime Minister visits Sri Lankan troops deployed in Haiti
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
-* Daily Mirror [2 outlets]: Case against Ranil Wickremesinghe to be taken up today
-    important (also on Ada Derana) - researching
+* Newswire [3 outlets]: Former Minister Felix Perera passes away at 81
+    important (also on Ada Derana, Daily Mirror) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: no AI available for writers
+    -> no cards; posting with the site's own summary
+* Reuters [3 outlets]: Australia latest victim in global surge of AI-fuelled hacks
+    important (also on Ada Derana, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [2 outlets]: Wele Suda money laundering case adjourned until January 28, 2027
-    important (also on Ada Derana) - researching
+* Al Jazeera [2 outlets]: Nancy Pelosi bids farewell to the House
+    important (also on The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [2 outlets]: AI is ‘slipping beyond our control’, top Microsoft executive warns
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on 
-    important (also on Al Jazeera, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, Al Jazeera
+    Google reader failed (429)
+    read 2 articles: Al Jazeera, The Guardian
     attempt 1 failed: no AI available for writers
     -> no cards; posting with the site's own summary
     news search: 0 results, 0 about this story
@@ -97,11 +118,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -112,45 +129,25 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: no AI available for writers
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 3 too small to look sharp, using the clean cover
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   headline translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
   summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  Fact Base: 9 facts and 0 people saved
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 122 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 122 story pages for Google)
 
-Countries: IN 38, PK 37, BD 38, US 38, GB 38, IE 37, CA 37, AU 37, NZ 37, SG 37, MY 36, PH 35, AE 38, IL 37, NG 37, KE 34, ZA 35, GH 33, FR 33, DE 32, JP 8, IT 34, ES 33, BR 32
+Countries: IN 0 (FAIL), PK 36, BD 38, US 0 (FAIL), GB 37, IE 36, CA 37, AU 38, NZ 35, SG 38, MY 36, PH 36, AE 38, IL 35, NG 36, KE 35, ZA 35, GH 32, FR 34, DE 33, JP 5, IT 32, ES 34, BR 32
