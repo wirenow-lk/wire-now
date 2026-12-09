@@ -1,37 +1,54 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 70 stories
+OK   Ada Derana: 71 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 24 stories
-OK   Daily Mirror: 98 stories
-FAIL Hiru News: HTTP Error 429: Too Many Requests
+OK   EconomyNext: 22 stories
+OK   Daily Mirror: 99 stories
+OK   Hiru News: 100 stories
 OK   Newsfirst: 23 stories
 OK   Daily News: 84 stories
-OK   Sunday Times: 8 stories
+OK   Sunday Times: 9 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
 OK   Google Warnings LK: 49 stories
-OK   Google Top Stories World: 65 stories
-OK   BBC World: 36 stories
+OK   Google Top Stories World: 57 stories
+OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 429: Too Many Requests
-FAIL AP News: HTTP Error 429: Too Many Requests
+OK   Reuters: 100 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Cyclone Kaani To Intensify Into Severe Storm, (16 outlets) | Cyclone Kaani Moves Towards Maldives as Sri L (12 outlets) | Multi-day vessels warned as Cyclone Kaani int (8 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (7 outlets) | Sri Lanka issues red alert as Bay of Bengal d (6 outlets)
+Biggest stories right now: Cyclone Kaani To Intensify Into Severe Storm, (16 outlets) | Cyclone Kaani Moves Towards Maldives as Sri L (12 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (9 outlets) | Multi-day vessels warned as Cyclone Kaani int (8 outlets) | Sri Lanka issues red alert as Bay of Bengal d (7 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
+* CNBC [2 outlets]: Nvidia files delayed 10-Q report after missing last week’s deadline
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsday [1 outlets]: North Shore High School teacher, coach Mike Bishop killed by LIRR trai
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
 * Daily News [1 outlets]: Fourteen districts hit by rain, landslides
     important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: More than 40,000 people affected by adverse weather in Sri Lanka
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
 * Newswire [2 outlets]: Sri Lanka signs deal with India’s Infosys for Rs. 32 billion digital I
@@ -42,43 +59,30 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 1 rejected: the name/word 'IDs' is not in the article
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
+    attempt 1 rejected: 'blurb' is empty; the name/word 'IDs' is not in the article
     cards OK (attempt 2, written by openrouter)
-* Nature [2 outlets]: The oldest known elephant butchery event
-    no AI summary: saving the rest of today for important news
 * Daily News [2 outlets]: Turning awareness into action to end gender-based violence
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Al Jazeera [3 outlets]: US House passes stopgap funding bill as government shutdown looms
+    important (also on AP News, CBS News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by openrouter)
+* BBC World [3 outlets]: Federal Reserve hikes US interest rate and signals further rises likel
     no AI summary: saving the rest of today for important news
-* The Guardian [2 outlets]: Canada unveils new ‘North Star’ foreign policy plan to reduce reliance
-    no AI summary: saving the rest of today for important news
-* The Guardian [2 outlets]: House passes stopgap spending bill but Rubio says White House prefers 
-    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -104,10 +108,35 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'Palestine' is not in the article
+    attempt 2 rejected: the name/word 'BBC-verified' is not in the article
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 9 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  Fact Base: 9 facts and 0 people saved
+  meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check: 15 stories judged by openrouter:openrouter/free
+
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 124 story pages for Google)
+
+Countries: IN 38, PK 32, BD 37, US 37, GB 38, IE 38, CA 35, AU 38, NZ 36, SG 35, MY 33, PH 35, AE 37, IL 34, NG 36, KE 36, ZA 36, GH 34, FR 33, DE 34, JP 5, IT 31, ES 34, BR 34
