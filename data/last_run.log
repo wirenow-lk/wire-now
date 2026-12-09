@@ -1,176 +1,68 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 71/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 80/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 81 stories
+OK   Ada Derana: 76 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 41 stories
-OK   Daily Mirror: 97 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 27 stories
+FAIL EconomyNext: HTTP Error 429: Too Many Requests
+FAIL Daily Mirror: HTTP Error 429: Too Many Requests
+FAIL Hiru News: HTTP Error 429: Too Many Requests
+OK   Newsfirst: 24 stories
 OK   Daily News: 82 stories
-OK   Sunday Times: 4 stories
+OK   Sunday Times: 7 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 50 stories
-OK   Google Top Stories World: 69 stories
+FAIL Ceylon Today: HTTP Error 429: Too Many Requests
+OK   Google Warnings LK: 52 stories
+FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
 OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 99 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
+OK   AP News: 98 stories
 
-Biggest stories right now: India Issues Advisory As Cyclone Kaani Intens (15 outlets) | Cyclone Kaani Alert: Deep Depression Near Equ (15 outlets) | Cyclone Kaani forms over Indian Ocean, to int (11 outlets) | Cyclone Kaani moves away from Sri Lanka towar (9 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (7 outlets)
+Biggest stories right now: Cyclone Kaani To Intensify Into Severe Storm, (15 outlets) | Cyclone Kaani Moves Towards Maldives as Sri L (11 outlets) | Sri Lanka issues red alert as Bay of Bengal d (8 outlets) | Cyclonic Storm ‘Kaani’ Forms South of Sri Lan (7 outlets) | Deep depression south of Sri Lanka forecast t (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: SLPP members urged to mobilise and support flood-affected communities
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [1 outlets]: School rugby tragedy: Nalanda College mourns sudden death of rugby vic
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Hiru News [1 outlets]: 1,769 people across 545 families affected by floods in Anuradhapura di
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [3 outlets]: President revises Digital Economy Ministry’s mandate, brings GovTech u
-    important (also on Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: Roads leading to Riverston temporarily closed due to adverse weather
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    attempt 1 failed: no AI available for writers (last error: AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    -> no cards; posting with the site's own summary
-* The Island [3 outlets]: Navy finds abandoned flagless vessel washed ashore in Vakarai
-    important (also on Ada Derana, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
+* Newswire [2 outlets]: Three arrested over fatal trap gun discharge during wildlife operation
+    no AI summary: daily limit reached
+* Newswire [1 outlets]: Six trapped by Malwathu Oya floods rescued in Anuradhapura
+    no AI summary: daily limit reached
+* Newswire [5 outlets]: Cyclone Kaani moves away: When will the heavy rain ease?
+    no AI summary: daily limit reached
+* Newswire [2 outlets]: Number portability: 5 Sri Lanka telcos sign agreements, what’s next fo
+    no AI summary: daily limit reached
+* Newswire [2 outlets]: Anti-corruption drive will not be reversed under any circumstances, Pr
+    no AI summary: daily limit reached
+* WSJ [3 outlets]: Fed Meeting Today: Tech Stocks Under Pressure Again Ahead of Interest 
+    no AI summary: daily limit reached
+* BBC World [3 outlets]: Iran in public shutdown over flu outbreak and gas shortages
+    no AI summary: daily limit reached
+* BBC World [2 outlets]: Israel's Eisenkot expands coalition ahead of vote as deal agreed with 
+    no AI summary: daily limit reached
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 17 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
     gemini unavailable this run (AI error 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 failed: no AI available for writers (last error: AI error 429: {
+  headline translation failed (no AI available for writers (last error: AI error 429: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    -> no cards; posting with the site's own summary
-* The Guardian [4 outlets]: Supreme court to hear case over Trump’s policy of deporting migrants t
-    important (also on AP News, NPR, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    -> no cards; posting with the site's own summary
-* AP News [3 outlets]: Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trum
-    no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: no AI available for writers
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
+    "code")
   summary translation failed (no AI available for writers)
   meaning check failed (no AI available for checkers)
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 122 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 122 story pages for Google)
 
-Countries: IN 38, PK 34, BD 38, US 38, GB 38, IE 36, CA 35, AU 38, NZ 34, SG 37, MY 36, PH 36, AE 38, IL 37, NG 37, KE 35, ZA 35, GH 34, FR 31, DE 34, JP 5, IT 33, ES 34, BR 34
+Countries: IN 38, PK 35, BD 37, US 37, GB 38, IE 36, CA 36, AU 38, NZ 35, SG 37, MY 35, PH 35, AE 37, IL 37, NG 37, KE 34, ZA 33, GH 35, FR 31, DE 34, JP 5, IT 33, ES 34, BR 34
+
+World Pulse not made this run: no AI available for writers
