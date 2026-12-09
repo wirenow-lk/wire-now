@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 80/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 72 stories
+OK   Ada Derana: 70 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 37 stories
+OK   EconomyNext: 34 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 27 stories
-OK   Daily News: 86 stories
-OK   Sunday Times: 11 stories
+OK   Newsfirst: 23 stories
+OK   Daily News: 88 stories
+OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 53 stories
-OK   Google Top Stories World: 66 stories
+OK   Google Warnings LK: 50 stories
+OK   Google Top Stories World: 62 stories
 OK   BBC World: 36 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,27 +23,23 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 98 stories
 
-Biggest stories right now: India Issues Advisory As Cyclone Kaani Intens (16 outlets) | Cyclone Kaani To Intensify Into Severe Storm  (13 outlets) | Cyclone Kaani moves away from Sri Lanka towar (9 outlets) | Depression south of Sri Lanka intensifies int (8 outlets) | Sri Lanka issues red alert as Bay of Bengal d (7 outlets)
+Biggest stories right now: India Issues Advisory As Cyclone Kaani Intens (16 outlets) | Cyclone Kaani To Intensify Into Severe Storm  (13 outlets) | Cyclone Kaani moves away from Sri Lanka towar (9 outlets) | Sri Lanka issues red alert as Bay of Bengal d (7 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (7 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Urban Acres [1 outlets]: Cyclone Gani warning triggers fishing advisory
+* ABC7 Los Angeles [1 outlets]: Celeste Rivas Hernandez's family files to dismiss wrongful death lawsu
     no AI summary: daily limit reached
-* DD India [3 outlets]: Cyclonic Storm Kaani Intensifies, Poses Weather Threat to Sri Lanka an
+* Sky News [3 outlets]: Andrew Tate charged with four counts of sexual activity with a child
     no AI summary: daily limit reached
-* Daily News [4 outlets]: Landslide blocks Bandarawela-Badulla main road
+* Daily News [2 outlets]: Miley Cyrus gets first Emmy nod for Hannah Montana special
     no AI summary: daily limit reached
-* Ada Derana [2 outlets]: Christian Eriksen retires from football at 34 after second on-field he
+* Hiru News [2 outlets]: Infosys signed as master system integrator for Sri Lanka's digital ide
     no AI summary: daily limit reached
-* Daily News [2 outlets]: Dian Gomes re-elected to IBA board for third consecutive term
+* Al Jazeera [3 outlets]: Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK
     no AI summary: daily limit reached
-* Newswire [2 outlets]: Kalubowitiyana Tea Factory pays record Rs.19.1 million divided to Trea
-    no AI summary: daily limit reached
-* BBC World [4 outlets]: TikTok first company to be fined under Australia's social media ban
-    no AI summary: daily limit reached
-* Al Jazeera [3 outlets]: Does the world still need OPEC?
+* The Guardian [4 outlets]: Iranian ambassador summoned by foreign secretary after man charged wit
     no AI summary: daily limit reached
 
 Top 10: 0 fully explained
@@ -51,6 +47,7 @@ Top 10: 0 fully explained
   photos: looked up 24, found 0
   photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed Watchdog failed (HTTP Error 429: Too Many Requests)
     gemini failed (AI error 503: {
   "error": {
     "code": 503,
@@ -72,19 +69,17 @@ What people are saying: looked up 0, 0 stories with Reddit discussions
 
 Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 122 story pages for Google)
 
-Countries: IN 38, PK 35, BD 37, US 37, GB 37, IE 36, CA 36, AU 38, NZ 35, SG 35, MY 35, PH 34, AE 37, IL 36, NG 38, KE 36, ZA 36, GH 37, FR 33, DE 34, JP 8, IT 33, ES 33, BR 34
-
-Posted today's Top 10 round-up
+Countries: IN 38, PK 33, BD 38, US 38, GB 0 (FAIL), IE 37, CA 37, AU 38, NZ 33, SG 35, MY 35, PH 0 (FAIL), AE 0 (FAIL), IL 0 (FAIL), NG 36, KE 36, ZA 0 (FAIL), GH 35, FR 34, DE 33, JP 9, IT 33, ES 34, BR 34
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
+    gemini unavailable this run (AI error 429: {
   "error": {
-    "code": 503,
-    "message": "This model is curr)
+    "code": 429,
+    "message": "You exceeded your )
 
-World Pulse not made this run: no AI available for writers (last error: AI error 503: {
+World Pulse not made this run: no AI available for writers (last error: AI error 429: {
   "error": {
-    "code": 503,
+    "code": 429,
     "message"

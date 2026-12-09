@@ -1,34 +1,85 @@
 {
- "updated": "2026-12-09T16:09:31.430065+00:00",
+ "updated": "2026-12-09T17:44:53.883846+00:00",
  "code": "GH",
  "name": "Ghana",
  "stories": [
   {
-   "id": "927a171ebb",
-   "title": "Police investigate suspected strangulation attack that killed Tema mother, injured baby",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVTVSb3duTFhTdnpWOVFUTmpEOHFEdEZVZ1NHNGNEX0ZSOG9pQmExdy1FUjVWSnRfeENVTkZUenE2cGY0VDZKbmktX2M0OXVyTlE0UWpyeGRiWk4wTHoweGNRaDZBSjVPYjE2QmYyV2pfV2puQ2xudTM0THpNbGZZT0FiZkE3QzZFRGJfd0lnZGxScWMxMjQwcVM5UVJQMUtyZkh4SW5QRWVUeVYxdTNsNGU2MjVZSi1fV0hVTjVuajRtcU1JWTlVQ1E0VGRFOVU?oc=5",
+   "id": "596ec1d1fe",
+   "title": "UK warns of active exploitation of critical Microsoft software flaw",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHpsYjdMMm1KSGplUmtKUUZ6a2JkeUkzSWM4b3Y1UXBlU3hKcDQwOWRKazFxNTh5WWpCb05IU2cxaDQ5VGcxOU9YSkRNN09NWjVQU1h2MkFmQ1NydkZYejcxb3dFS0xBM0hOM19qTGFHb0hVLVFQM0hHQ0E2S1FWZTd6WDJLTmFyXzlOeHgwSXd0NkZwS29wZ19YZlRnSlRvdzNrcXdn?oc=5",
    "summary": "",
    "image": "",
-   "source": "Graphic Online",
+   "source": "Reuters",
    "region": "GH",
-   "date": "2026-12-09T15:02:47+00:00",
+   "date": "2026-12-09T17:21:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "b73b12af5f",
+   "title": "Conflict prevention must be a legal obligation, not leaders’ discretion – Africa Governance Centre",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMm9fdWRfakxQeHF5aFM2Qkw1RHg3RkhJNHpfdGd6SVpydzQ2S0RINDJxLTNRSWlFZ1Fpak1TWU95LWthR2ZHUFdDaHFXLU5hZld6TlFXVVhkVmI1ZlVSWW5Na1N2dXg2RDFSd2dhQ1p1eE54TEtYeG0xS2N3OGxpYTBnUHp4ajBzSGVCbV8xT1FWOHJRNnJldi1INml2S0dVa0VOaWFucmlFSGNvNm5CWjlMTzlQYjdNMEUtTFVxM1dnZk5rNlpCd1NqcTk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CitiNewsroom.com",
+   "region": "GH",
+   "date": "2026-12-09T17:07:11+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
     "place": "",
     "flag": "🇬🇭"
    },
-   "topic": "Politics"
+   "topic": "Society"
   },
   {
-   "id": "574684c678",
-   "title": "In a star nursery close to Earth, astronomers detect signs of three newborn moons",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNMk02UVQ1WXRtTjM0V2xlZmF2Zm1pRzNTcTBsbUVvYUhxS2RZR3VkNElyRXRSTm0yZkNxZGdoZDVDeGdTQkV4MmFweU5rR2dLM1I1MWN5WG1hTEJUNklrMWs0T2NHTGVra3oyQmgzYWZvckE5cE1EenpaaGlZdw?oc=5",
+   "id": "de9cef3ca8",
+   "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9seWdrMXRNcVFNdEotclZ4OGNfQXRzUnBqZk1WVjlQT0pyN2E4UXhiVmNyUXR3bHlwMFIySHhVaFo1bHYzUGhYV2RhLVNfcXk4SDVtUDBnbWRtVDV0Mk5F?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Nature",
+   "region": "GH",
+   "date": "2026-12-09T16:40:46+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "22c5d19f02",
+   "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV25uLTBqSmQ4bk5uc09nUmJqV2FNcUxiTi1IalJvZ0EwS3NFOG9YNGdyVVVKMmx5MEZQcUVZMW9OSG93dmtWNlpkMVN6dThxcU1FejhvcWlvdjRGUVlTS2xMLUtKWW9pTk9KeXFUYkRrV0lRV2NjOGtnMFhibDRlLXFyTDVyVjgtdjVlajVWUWwweFh3VTMxN2t1dzhmbmNNbDZ6ak04dThpX0JBQkxjYg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GH",
+   "date": "2026-12-09T16:01:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ethiopia",
+    "place": "",
+    "flag": "🇪🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "518e4ef289",
+   "title": "Scientists discover how living tissues wrinkle and learn to control it",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iNW9ha3E3NmxsZWY4RzYyREhwY0Q0cWRnRTBjcGpNMUJFUm16aThoTWl4aVRvLVlDY1A1MTdUSWN1VEpEb3VaWUFfQjNwVk1HbHBveVFFbDNpekkwd2Z4LWQwdUpqN1JsRFdPeWh3?oc=5",
    "summary": "",
    "image": "",
    "source": "Phys.org",
    "region": "GH",
-   "date": "2026-12-09T15:00:04+00:00",
+   "date": "2026-12-09T16:00:25+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -38,14 +89,14 @@
    "topic": "Society"
   },
   {
-   "id": "3a3609a4bc",
-   "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ExM0FEQ0U2Vko1ZGprM3FYZWJxM2NlUXM3dmdBUnd5WU1BZ29SeUJJWjNRTXhEbW1HUXRlX0JGVVZlNnVRX3dyd19ianhKMUl0VGQwNS1aN0VOX21qaGxrYUQ3aFcwdnhCWkpQaGJfOVlXU1BmaGJVTTlFMThPT08zX2JNbll5RTlMSENJR1JPTnl0OFpOLUh0M0tnOGs2eC1VT21Ua2IzQQ?oc=5",
+   "id": "49bd4df665",
+   "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmxuT2hHeExvZUhMS2VlcEt1eUJJQ1dKWDk1NFJCYjlXU2U5MjVfVXdzc3habGQ3c01xbjVQb3JmNTFoR2lGX1RuM1o4azhsQy0zdl9seXdGZWlIZzBmR2FadXVzbjhXZmZVMkNDLWpUeS1xdmhGUXFIcWo3blJ2Si1wZE1ZYjNCWGhtNGVnUEV4bnFuTE9IeGE0RmlSMktJRFhIbVlJa2h2aHQ5ZENVQjgxbWJPTm1qSlZua0xramx0b1RCY3lvdm4tZkdDTnR2eHEzcGFLYzBZWjlmdnBv?oc=5",
    "summary": "",
    "image": "",
-   "source": "GamesIndustry.biz",
+   "source": "Space",
    "region": "GH",
-   "date": "2026-12-09T14:20:20+00:00",
+   "date": "2026-12-09T15:18:55+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -55,14 +106,14 @@
    "topic": "Society"
   },
   {
-   "id": "0b407563ba",
-   "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTG9LWThzY2RXVEpfMVhfMmdZS0dXWl9nRW04cE9fNlNHMzlDOHJmTFkyTmJuNGtKNE5EemtCRnhYYTIyb2Z3ZkxtU1ZWYzE4WjRWOFZFU0pnb0U4VF8xNTY1dXFGb1FDZENHSVJxOEZLbVd4aEVNeU9pNU9sRHpBUXBhVnhDYmRrZ0JyQkhXeW1uSms5SFRSMzFDZVFIbHBGS0VHanB1YjFjdVoybmliWTN3VENGZHM?oc=5",
+   "id": "6435c00bbf",
+   "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUGxGMFZGbWMwVlU3aThObHdVZ2M0ZFhLM1QzZWNpNTlka1hINkxTRXZfN2dZTWJnTVJ6dkxhU3dod1lkM3FnNUlxSnZENlhla2NWTTJzY0ZvVnZyQl9aYlFhY2xnRm5nSnA3RVQ5VFlVU3lTcUV5N2p0VXVmeDNvVmJiamp0cW9yQTljY0NQYTFwdG9CSVE40gGWAUFVX3lxTFBVb0Zxam5la2pHWXhSaDNWdzVNSG9JOUdjVGc0MF9OZ1dvb1NvdkdCQ1ZoR0FnRWZxY01HWUlVY3FjdWk5U1FkamZtRkhZcGxYckhfcEQ5YnBtMUhoMS1pUWlJSUVuUE1NODVoYmZhaDBRa1VwVmZIcmY3c2U0bUxpNjZfNTIzZzFRN1hGbzZmLUNCMl9JQQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "SpaceNews",
+   "source": "Modern Ghana",
    "region": "GH",
-   "date": "2026-12-09T14:00:00+00:00",
+   "date": "2026-12-09T15:09:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -72,14 +123,48 @@
    "topic": "Society"
   },
   {
-   "id": "ae2baca60c",
-   "title": "See full list of 43 members tasked with overseeing Ghana's anti-corruption plan",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXVDa3hWaXRHaENiR2tRSXF1ckZUbzd2bU9RdHFrak1palZ6VFZHRnZUeWNPWGwwUy1zWVN1cnFlX2xJYVdCM1BqeEU3TEdXb3AxVjhGcVU4N1ZkdDVmNEZXaUZyVDdNX0V6WUM2QV9TazFKdmpDUGpuVG5ENjJ6VVlkNjBhY2xNTVJINHFqQXJRRHRvdi00d2JSWk5oZXBHS2trMWVnX1ozSlctUXA3VWFTaUNaS2hUc24xUEEtZ3ptWXFZbVFv?oc=5",
+   "id": "f77b405afb",
+   "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUxOWV9TNHFWbWxfc2VlWXpXa0tMZnRCaGJZd21xV2hzY3VQRGVJZ2lSWkpQaEl1Y2pndzN1Q09JbW5DV1VnYTFCZmRnZTVTVmljZDlTdkRWb2kzMmJ6QXFpTml3eUJWUUtmWm8xYkp0dVBYZnB1U2RFUUlxUXh4b1N5NjVQN1d1Ml82NHBma29qcDlDTXI1MzJobDDSAZsBQVVfeXFMTXJjQW1LWjNlRTVMUzFXQ1NiY0lsdkxhSXRTRnhjLTVydWZ4dTlBQllaeUM4X3RKZjdnQ1p5VUZFZ2R0aUIwcGlYVmh3T2NJQ3NVcGxmTy1teHNrbUU4T2xDbjVTU08yX2lTRFlQNFVoSG5zUjJEUEtpbFR2TWg4Ym1pUFZrczNHMlVNTzAtVWdERW0yRlMwVFlIWkU?oc=5",
    "summary": "",
    "image": "",
-   "source": "Graphic Online",
+   "source": "Modern Ghana",
    "region": "GH",
-   "date": "2026-12-09T13:57:23+00:00",
+   "date": "2026-12-09T15:09:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "54982bf363",
+   "title": "Man City's miserable run against Barca continues amid more off pitch noise",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0twbkZ2YkZtdGU0eV8xRlFDdEd3cEptNXFfUDNQWTVOZm5ZQmdxOVZuV3lDcGM1V01aX0NQRVlaVTFYSTd5aFVENENmY0FFTlRGZHJINy0zWjY1N3ZSZHFRNTd1cXhPTXZCQTFUZW9lcE9qeHFDejl5bXlKby1yb3J0YlVjMXNCSDBjSXdOcUk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "GH",
+   "date": "2026-12-09T15:00:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7de43e5c32",
+   "title": "Spacecraft snaps a selfie with Mercury's north pole | Space photo of the day for Dec. 9, 2026",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczFtamtrak9UNkxrM0hHM1JHYVVsV0xPc0Q4bnpGNUdWNUQtdUtiTXFJTGE2ckpuZlRTS1NYMHRFMk51V01DcDVKeHhscU5uVEtJVDZPaUNUUk1mYm5fMWxWc2FwdEZUSVM5eXk2cXZNcVNKT0ROaUhhVkl4bHJOZ1QwcmlfUFIyZU9OcnRuQk11Y3ZvMzE4aW8ycGFNVkMybFpXMktKdVA3XzNYanpVQ3FGMUstMUhCS09aMmVPNkRYdUl4NTln?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Space",
+   "region": "GH",
+   "date": "2026-12-09T15:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -106,57 +191,6 @@
    "topic": "Society"
   },
   {
-   "id": "559f57ab8b",
-   "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWdJSTJlZENsOXJ3dnZHUEJPRWh1eDRLN3lEd1hJamlkZE0yZ1NDNHpaZEQwOGVpMnljNWdaS1MxUS1XbGRWcHVJU2N1YmVHXzIyTU5lZHNYZ1pCRTg0ZDA2T2d1djdQTVo4aHYwaUdkOWE3X3h2aFpDbTBreDVSamY5eVo5SGVYYkVFaWlyQm9HTjJLcFJRMkJXTkIyNzViSkkwSnJhS0x1Q0xqR21WU3pBNDN6bGRLdWs0bndBZUh1SksxZm93R0ZQZWZhd00?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Conversation",
-   "region": "GH",
-   "date": "2026-12-09T13:48:01+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f0c2e4a50f",
-   "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOFo1cG41MzNQQjFyVTRNLU9pdDNXZUhXYjcxVFlraHc5SW53TjdtWmJxM1VBYlhVUkFOTDVFa05Wbjl5SmlPejBHYUJGX2UxUnlXU2FXYlBBaFh2MTJCa0p5dE95Q3N5UUVZbEp2TDNGRy0tTVVjMUtsZjFTOUlrcGRuaGJDczBLWXNtaU4yeE5PYzg0TDZBdHZRZV9IeWtCREJoZXhndHROa3dJY0xXSEFOSlRpdUdWMjdzbFBpcXBpWVRfMmxoLXRHdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Conversation",
-   "region": "GH",
-   "date": "2026-12-09T13:47:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2a09fb7bc7",
-   "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGxidFBxNHJFakxNWGVHeWFTU3VGUXB3cVhRY2pXTTdVaHdqYnJjMGxYbC13dFZjTXlLOUUyYS1BN3ZmdzNPQWt5Q2ZOeTZIR3VBQWtqS2JCQUU0UENhMU1EZ0RwYWZJRE9jYXNmUTUxbm8tY3ViZXFfTFloM0FOaXA2eUZYTFdybEp1eEFEcXBpRlBXVmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "GH",
-   "date": "2026-12-09T13:47:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "043d022e88",
    "title": "Being first to register land does not necessarily make you the owner - Supreme Court rules",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdtTk11T000bU5vT040LWNQUFBjS0pQRkk2QXk2dGRZc2Fmc0xlY0diVU5FdG1aczU2bzVQcUMtNHBhRGZibXZsbnhnUU0yM0UyelBfQ2JHR3NpQXp2ME84S1ExYzJsYWo0WGJVWkRLYmhYd0Z3N3dwdW5haVRBelRVMlVwN2lha2lIc1lUN3A5Unhkd2M2ek9DdEFsMkNaT01NUnR0alJxdS1lcmppQVhXWC1lLXNoMmRYWElWR0czeDQ3Z0diV0Q4aUVxNVFUUlBhWg?oc=5",
@@ -164,7 +198,24 @@
    "image": "",
    "source": "Graphic Online",
    "region": "GH",
-   "date": "2026-12-09T13:42:43+00:00",
+   "date": "2026-12-09T13:42:47+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "b7cc8cc0eb",
+   "title": "Government to introduce civil procedure to recover unexplained wealth",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcDQ3R0NjTVdxeTk4Wjc4em44U3V3RnRRSUJfbHl0TDMtaW95bWluWGtac085Wm51SnprY0tIeWkwazRQRmloVWZjR200b1lTejhuaFBuU01idlNlZllfM0tKbmhrT1ZIR1d4Ul9CeWJmUnlEVVZ5LUhFb2ZlVDFIV2d5RXotZXhVT0g5V3VZTURlbFJ4cHl1dnRiN2ZSWi15UWVkU1BjLVFoaXd3OGM4dDhEUlk0anNGcWVR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Graphic Online",
+   "region": "GH",
+   "date": "2026-12-09T13:22:46+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -208,40 +259,6 @@
    "topic": "Economy"
   },
   {
-   "id": "ebfa42483d",
-   "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT01fVTl2ZDJfRHlqVFZaS3VTN1p6cjl5TWNicEd6OFF6aUR5eFprOGtmOVRVcHhSbHFzU1RGSWkzT3Fyank2T3A5WkQ3NDgzelZoZ1BYYUkxQXFlb1JTTjNzcE9GRGNGd1lHUy1MY1NhNFNmVUJNa3l2aWRkUTAwSi11QklaQXZ5b2hrVFlSWnVFcHp5VXdydGRYc2VVSk5qNjhVNC05LXViRExhelhDX0doSDVfRi1lWjNZY0p0a3pRUUdBREpoR09aMUxGWmNnckE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Space",
-   "region": "GH",
-   "date": "2026-12-09T13:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "366c2e4f17",
-   "title": "Uneasy Access to a Third Term: A Test of Democratic Consolidation in Ghana",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamVoWHp4SkpPNWx6SnMyV1RFQ2VkdlFkNENNTGFtaF9fMFF6WUZHd1RLLTc1MXZCOG5IdXBQaDJlWDdBU2xSejI1N0hCQnh3cU83TzNMbVczSzdxbWJ0WkwxeWZxcHY1blB0UlJUMlE4WXdQMHVSOFFFQmZyY2JFSnNCaHJiSk91ZEhEeFQ3SUZrZ2gxR0k5N1ljSdIBmgFBVV95cUxOOHVFYW9FdkV0Z0RrZkFYcHFhQkpOTVBEd19YRjZINk5yV3A4SG5WYzNNTWdzTVpOWEdFLVpQZWhHNk5yNGNzNnM5aTZ3QnVrTUNzZU1nV0VyT3VMNHVyNDFJaVRZenRnaGluQVZCWjA0OVh4WWtoRGt3NUhTUkJNZ1YxV1BwemJTMUYxRFVOTEg3amdqMlhUVDRR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Modern Ghana",
-   "region": "GH",
-   "date": "2026-12-09T12:59:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "507bf6dcc1",
    "title": "Why Will AI+SME Tango Save the Future of AI",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEFjMEwzZWpwTElXd1lSZXlLQ2pocTdWSzY1Y0kwOWx3eHNxbVV0MjZ4eXMtVWRwZENQSG13U2tnUTc2TGNuN0F2NG5TQk84TF81T1NMQTQzRXNZYjJRQW84Y0dhY0cyU2hTMGk0Rm5lLXFleXl3NGVvWnNYMGVMd2VZYTZBWnhQd2t3bnZ30gGMAUFVX3lxTE90eTJpcWpWbDNhQURha3RwTE9xUTV6N1lNR3k3dXhTV2lEcG5VMTd4X1l3SGU1V1pwbE0wdXpMLWF3ZmQ3VUxRdFpDa3NncDM2WTFTbnR2ZjlDYWFNNEpQcTVwTl9Nb1BoQTZuRTZnMFgtUzZfRy0xMGhJSV9jcmtRUTZiRE9RM2dqWW5v?oc=5",
@@ -257,6 +274,23 @@
     "flag": "🇬🇭"
    },
    "topic": "Tech"
+  },
+  {
+   "id": "c96376aeda",
+   "title": "Karela United part ways with head coach Amadu Nurudeen",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MNXZwQUxqMDdYWDU1X3FVSndCa2tST2VUb0lFOGRmZ1g4azFXMlpvdXdZRWQ0bGUyNE9TVTc0VHlLLU03OEhZVFhEUTBSU1hMNGotb3NZWVZQSjlXVHpQMTBwQlh5SEk1VDVpaFdtbWNJMlZpaDFMeEtxVmpoRTg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "3News",
+   "region": "GH",
+   "date": "2026-12-09T12:44:43+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
   },
   {
    "id": "c6e810681c",
@@ -293,31 +327,14 @@
    "topic": "Society"
   },
   {
-   "id": "1c6914674d",
-   "title": "Records Tumble for Raphinha, Hansi Flick in Barcelona’s Win Over Man City",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanNzbnB1eDlLSjNXWXV3VkNxZTdkdC1ReFNpWlZBTFhKcGFfc0NOQjNBVm5rN3pTbGYtQ3VnS2p6Q3ZacXBIcEZPeU00cWM0Y3l0T2wzV3U0em5hQzlIajlLbFlUdW85MnNJa3pfTzZfVERfdFRVSVNKUFJtQS11aU1nYjlxNTdjdUtOMUFpbEFTeGRIME4xX3BmZG92ZnRvbWI3NVVlbkNoQQ?oc=5",
+   "id": "5a070c7dd7",
+   "title": "Gyau, Nketia and Amankona nominated for GPL Fans’ Choice Player of the Week",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZklkX0M3a1JzbElFeWxWU2dhelNNdjA3UURlNHE3b2RiUjFqUXhtOEtXZ3ZLWlExYVYxRVAteXhWX3NCbTJCbzVDNkhyU3lDZWVrQlpXbVAzbmphb3VDenJ3TU4yTG82QzZ1NV9WRFlFQkhHN0hpZ2w1YU5jS01jb1VpTkY?oc=5",
    "summary": "",
    "image": "",
-   "source": "Sports Illustrated",
+   "source": "3News",
    "region": "GH",
-   "date": "2026-12-09T11:10:57+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Spain",
-    "place": "",
-    "flag": "🇪🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "80872c5686",
-   "title": "Why the GFA took a gamble on 18-year-old referee Angelous Adongo for the Super-Clash",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHAwc05VbUdUZ3BybFAzREtVazdsMmluTjdQdG5RdzJHWkIxWl9MdXBYNncyZk01LVZmdGtBMFpYZ3dUQk9CQi1QeTRZY3JEeTFTR052X25TYXpuUmdaQm1Tb1dpQXlhY2N6ZG92NDRiV2VKT2lsT2Fpa0JoZE1xRDhVWDQtMzhvOTV3Ykg1a2xXLUktOGkzMTNEM2E5TFlpQTUwLWRUUEJQMERZRTE4WHBDYy1VZ9IBvgFBVV95cUxNWFF5TVFTYXVpengtRThwTUkzSDdxckpkUVp1WlZwQVp2Y3dKdzA2ZzNWV2dmTktVM1VkeFBtdzBiVXZzM2YzdGlwcGV6eGFUMk9wVTJuMjJrZ1poa3hCcThNYmFoRUZLSnR5MVpzVHY4U2pZTzVwSkQwMXdXT3pyd1EzVF9xU1FnblBCbkxYamVYOVVOb0VKU3Y4ZDl0NlBJdEFrclhFbFhzVVAxNVFjdUhycUtKdTN5SDhqTmZB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ghana Sports Online",
-   "region": "GH",
-   "date": "2026-12-09T10:44:51+00:00",
+   "date": "2026-12-09T12:21:51+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -327,14 +344,14 @@
    "topic": "Society"
   },
   {
-   "id": "65d1c836a4",
-   "title": "Watch as NPP replaces seized prize for Bawku West female farmer",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3Q2cWU4VDV0b1ZUazBMSFBvTWl1blZpUG1iUUhHdGtWRmJScXVteExPUER4UDRjdl9xRzlfSzBxXzBOWHZZN2RvZWF2ZTQxdXVlWDMxcUVrY2xCU0Y4YThVNE12Vm9LVWE1NVJwYlYtbjNUVHpTbWM2ZWU4VGxvNERBWDhheUt2NUNzMTZOdUVseVlDcDFCbElESzdVUEdSaHp2MjA3d2RwdVp3LWhkUkdaRGdfVFhNS09LR2diSQ?oc=5",
+   "id": "a81ca7c9af",
+   "title": "Ghosts Of The Big Six",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XZTExZXJFVmFNUmpQYnJHc3FNWHRicmROWU1JbW1aZ2pZdDhkbVN3cTc5MlpuWEdIS1JIRWU3TV9OUEFXMEtZTjRPSHJqczdfMXl0Z3Y1cjZIZjc3VTUzdjlNUGhPb0QzdmJVb1ptVkvSAW9BVV95cUxPRHBGcFJLd05sVnJxUVJ3OW9oejBmdnRBN3Zqdk0xTzNUZGZhNlh1ME80M2h6d2d2NzVkci10WWdPdEhCT1hzd0ZWT3VHMEliODk3ZUlOVEtmaF9aM21NLXNWb0ttSnBwNWxzalNCYVk?oc=5",
    "summary": "",
    "image": "",
-   "source": "GhanaWeb",
+   "source": "Modern Ghana",
    "region": "GH",
-   "date": "2026-12-09T10:32:23+00:00",
+   "date": "2026-12-09T11:58:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -344,65 +361,31 @@
    "topic": "Society"
   },
   {
-   "id": "e0fedd1aab",
-   "title": "Bank notes of shame",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlBURElHdzdZa3NLd0pkcEhUcTc5aTlSd21HNnRyWmh4UHRkQ29Gei1vcGc0SUhSVFRhcGp2bnViT18xZHpYdlotSXpBcjVvQTFibkpIMnRVYVJENDNpWDdEVzdiSWZvaHdOaU9aTjVMT0l6NXN2N3NoSUVpU1JDU3daTG5oeVZ6cVRRdnpuWDE?oc=5",
+   "id": "621d282f43",
+   "title": "Sarkodie's property raid linked to perceived NPP ties – Kwesi Botchway alleges",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGVsSWdQVVJzV0VNY2VVMVJVeERhWGZ4RjVXMFpIRFUwY3dscDVOSVJnTE1MMGxZenptV1U3MVZLMzlhN3RBOHVCbnMxNzhGTnQtbjBRMU50MlFjOWJMUmlwT3IwbUhaRnVwaGFVdS05bnNPT1UyYzVRYnBHUzZBWjdnVExCQmRTUmNkSE9Mb2piaGk5THM4RtIBlwFBVV95cUxONVd4LVhOc1QtcXJFUlBXUUZTOThUMFp2c2o1aklTNlpENWFwSlhqSmh2V3MyR2ZrODI5ckxadlVIZTNEclBBM1FFaENYTXZvVVYwVzh4WDQtZWhTQlpoeGp0ZElySEJyUlJfLTNMdzEwY0RfN0pUUVVhcTlkQVdKclZhTDc0dlY3bDUxRUVuZUVOOUVpdFZn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Modern Ghana",
+   "region": "GH",
+   "date": "2026-12-09T11:58:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b4551d6a98",
+   "title": "Third-term debate: Lawyer cites Article 60 (7)",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFRLN09LZzZSWXp3Qk5UcGdJM1h3a3ZEdjhZdG96blhqZ2dtWTZESUJVeThjWDlESkNWYjZaVmo0akVrSFp6ZkdneFBULURFYXBmM3FzM29OT014NlhSWkhMZ2Rmek9wTmtadHZMS2FWcG5VdTJEeUFtcEtYRUlwNFM4a2ppcGkyMnZlMzRaWjFGVTlhVks0aE1JSUxmMGFSZWc?oc=5",
    "summary": "",
    "image": "",
    "source": "Graphic Online",
    "region": "GH",
-   "date": "2026-12-09T10:00:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Business"
-  },
-  {
-   "id": "e3e6fcc25f",
-   "title": "Today’s famous birthdays list for December 9, 2026 includes celebrities Leah Lewis, Simon Helberg",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTnVBZ0pYRTMyc2lTTURFLXlrUU9KZ0V3SWdfMmhvRER4Nlc3eUFzNkM4dS1CVlJQQ3V6WUJpYTBRamNQS0xFT3FEMllyQlN2dFBrRW9rR1NZdzBDR2VVSERqbC1FaVpJNmx0OUNVMWFNdnNPRkRHNmtHaHJYVW1mOV9Nb09CODd3MFg4ZWQwME1Eanp1RU1QSVNTMWNLX004NWZZbnI2OU9lczV2bDMxa3ZnUXV3Nmo2TEN6ZnpEZHZoRFZ0R09tVWpDZ2dMaW04WF9wcklWU1JDY1lzcFd3WA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Cleveland.com",
-   "region": "GH",
-   "date": "2026-12-09T10:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ac5da51306",
-   "title": "Preserve Culture Through Documentation, Agbogbomefia Urges Ewe Communities",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnFncGc1SzNLUW8wSTNKWmhtdWhxbHdEZTRCZlNGU3JGS1VWVW94SmdCZkFtM3NiNUtjOGxmNVdiVFd2U1loZXVpWWQwRmhEMkFmQlRtS1c5eVpQMUtaZGZ5OTRzaWFvYTlTck90QV9hY2RCV19KeXRiSXB0YURQM05ZRFBMb3dIRXVNNnF1QWprSnJ6NnpzZ0JDa9IBmgFBVV95cUxPaVVuVFFobklPcU9lSjVrbGM1UWQ0SkVzaTFDQWZLb2wwVlVZa056VUNrSDhYclJkdl9PVWtIbzNxV3ZlZWo0WktOcE5iSVhLSmZ4MzcwMW1reWF1bkFDWjdHQVNibGNMNDl3OGdDaDFtdzFNNFVIQXlXdTJUVUprbU9oOE9lWW5jWHRfcVdTWlhqMksydi1OYTB3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Modern Ghana",
-   "region": "GH",
-   "date": "2026-12-09T09:37:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4c2ae15343",
-   "title": "NASA's Roman Space Telescope Opens Its Eyes on the Universe",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFlONnpxYVp6Y21FXzlMS2Ftb3VjcDl4aHdsb1VVMy1DNy1GNmFKWnRuX2dzMTVncHhLeTBhcE56dnlnNVBfUDBGbm8zeXdQNDRJcmtPempTRFNUU0Yxa1h3clNtT29nblB1WF9UeUtLai1SeFFYR1psdXQxbXBKMVROMzZiQlEzNXVYXzc2VjNyZ3puQnfSAZQBQVVfeXFMTkJPanNZQVhKbTNqYzE1UTFxNkctR2gxS1RJaENBZzZSbmZDTUJBZ19wZzFjV2NTdEp3SW9RRmdnTkJLajNmTUZvQ3VYSndYX3QtSURyV2F6QVMzdi1HdWdxRHdEazNyZUNqaWg2eVQ4WGpINXRuZ01ZR2dnUlk4ZTI3NW56MGpNUU9kZjNIM3Vxb1dhaw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Modern Ghana",
-   "region": "GH",
-   "date": "2026-12-09T09:37:00+00:00",
+   "date": "2026-12-09T10:02:31+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -429,6 +412,23 @@
    "topic": "Society"
   },
   {
+   "id": "35a1a25e4b",
+   "title": "Aston Villa: Emery's side prove they can still mix it with the best",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EYkdCSUtLWktIdlBCcFNIM1lUYnRBSTZhRmJNRVBiRzhScWd6WTg2dV9zalA2MjBfdGd0QkVNdUE1UThXY3NoUmY0N0QybE1rZlJSdjYtTmtocjRQdkdVQlNLNFF2WXRWblJr?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GH",
+   "date": "2026-12-09T09:28:48+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "e68ad6e722",
    "title": "Obuasi high school: Ghana authorities sack headmaster Zakaria Abdulai wey allegedly sexually abuse schoolgirls, odas demoted",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93b1NrOTUtZ1dESUtCUGZsYmZxRmRwdjJESWFSR0dTQkt6M05YVzFFbkJJQzZMYVdrQnh3SFZ3blY1aUl2YjZhelFTa0lhOXhFcGdNdlZxcHB3NC1qU3fSAWNBVV95cUxQNDRRLXZ6NGtQMkJMdlVVLU9kZkxyWmNidGE3UHBVcGlXTDBQTVpySkliaklxcUljendUWmo1Q00xbEloRlJrd1JmWk5pT19nS0JrMm13LUpCMHJuZ3R5Ny1ESjQ?oc=5",
@@ -446,21 +446,24 @@
    "topic": "Society"
   },
   {
-   "id": "9cc9d9bcfc",
-   "title": "Villa's structure impressive in PSG draw - Robinson",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWRLYU1XM3JvOENYWm9SUnpqMHEtX3VtTUc0bHZHdWRKQXhhUHlld05zTkFiTmRHN2ppUzM0dzRSeS05SW1KWjZiSHVrOW1PZ19NTU9MVm9EZFFyWFY0OXJaMUsyZW1KTzgtUDl1QlVkaDZObjNOenRXNzhWRmEtNFpfN0oyQ1ZCUzNMV1NGYlEtT0tIaHVB?oc=5",
+   "id": "71b9345770",
+   "title": "Berlinale World Cinema Fund backs new films from Angola, DR Congo and Ethiopia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3MzWUF1Mzc2NzVnZTZoVFNHemNCMzBOYk9NNFdJb3dSbXU4YUZFY1FENzVkbHB4OVIxczVlNXZpMllsLUlpZEk5WVU2RGwwUjRIV1ZHVTRUNnBvQ3hrbVZmUFNfVTZoeGlQMG95aERzMGszcVlSYjNLcEtXWFdQRzNPWHNkZUU?oc=5",
    "summary": "",
    "image": "",
-   "source": "Yahoo Sports",
+   "source": "3News",
    "region": "GH",
-   "date": "2026-12-09T08:59:12+00:00",
+   "date": "2026-12-09T07:26:52+00:00",
    "coverage": 1,
    "location": {
-    "country": "Ghana",
+    "country": "Congo",
     "place": "",
-    "flag": "🇬🇭"
+    "flag": "🇨🇩 🇪🇹",
+    "also": [
+     "Ethiopia"
+    ]
    },
-   "topic": "Society"
+   "topic": "Entertainment"
   },
   {
    "id": "70fff39b72",
@@ -480,57 +483,6 @@
    "topic": "Society"
   },
   {
-   "id": "1e8ab7e561",
-   "title": "Ghana: Sarkodie Petitions CHRAJ Over Alleged Police, National Security Raid On Property",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRbk5NbkdQVDFEdjM4Z0xDMXNlaF9PMFItcU1zSmM1VDFCS1lSWjNYR3I0SG04Qm1kT2hNcVhjb1BPVUFaZkw5UEpuT25HUVZHOE9nX0VuVkVWSlE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "allAfrica.com",
-   "region": "GH",
-   "date": "2026-12-09T05:32:11+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "33cbc859ad",
-   "title": "Cole Palmer and Morgan Rogers Reportedly Asked to Leave London Hotel",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV19Ja0tQa0RpLXhMNlRXcEFDMmE3M0dIWE1pSFVTaGE4TVNUZERmV2RNNjNDSjR1VXk0WVFDRGpKU3hyYkhCaWhUMFhuWWlWRDJ4QTh0d3BCM1pVcjdia2VJSm00c3JZSTRmU1pyd3h1dTFvc1pBc0xQZHJ3bTZud1NPSmxxa1FwaFd4VTNvT3BTMnJRMmJrc196YU92M1VWczMybnpJenFvdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Around Prague",
-   "region": "GH",
-   "date": "2026-12-09T02:55:51+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "557db50934",
-   "title": "President Mahama reaffirms Ghana’s commitment to global ban on chemical weapons at OPCW Headquarters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1BiTXQtR3RPUDRORmxnRnV4a0VDNEZITG5mVDdWTlUwMjhGZ19xVWNiVnZuRFlJbjU5NjZwb1k5NlFUZTR2VHpmOWZrSWpjTWJGSFRNSmpZNGhyWW9JdzZaeTVhdWVRLXBLTElFQ3NTb0RYbWZscldmMXF6R3o1LWNna0h5akZzWHhZSGYwSFBxdlJVWURtWtIBlwFBVV95cUxOLUlsZG9GNjNnV1NNbFpBNVlVY2ozSkozNTZiS0FEdEpRQ3pqZy1keW5YN1lySTI2VjBvOWpLVEpVYV90TnNtZExlVGVwUjUwVTZSdEZHdGpLNzBIanVpSGF3N09zd0s1TVlmSWNZdGxIZjlNaEt5VEZqQ2Jta193VDdLeGg3cV96OEdJYjBXaXFrR1dfZmxN?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Modern Ghana",
-   "region": "GH",
-   "date": "2026-12-08T20:21:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Politics"
-  },
-  {
    "id": "ada0113db9",
    "title": "Ato Forson promises US$500m to strengthen electricity grid by 2030",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHVRaWtlZXV3RzBSRi1yWkFveGd0LVBVeENmaDN0VFVNcUxTVjZjZHU4TmpfR0huUjRmcGU1OE1lWnRRX2gxM0pVYmpJXzlyVnBSUmQ1eU5XcWxFeE8tVXJSTUE3WlVaX1gwQ2pGNUw1UVhZMmhFdndjYm9OMjRBbDhn?oc=5",
@@ -548,14 +500,31 @@
    "topic": "Society"
   },
   {
-   "id": "73462fca89",
-   "title": "Ghana to receive new HIV prevention injection by first quarter of 2027",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ0FWZWc3eUhlNzMwOU5lbDh2d1NDa1QtelNBSkM0SnJMdkVDT1d0eTF5bUdqMUtjOUJxaUNtWlU3RGdxdXp6TGc1c0t2WGRfU0xCU3E2Tmg5aXVwZXMxYkpTdDA0SUllckMzczVCa2hkRzJTcTBoNWdZYVBKWW1ET2Fhc0lNMm5PS054OE1aVUtXYkdIeDJoQ0VSM2QwdGxvSUczbjRybnRNSTZrSlhhdVUwOUh3UFJjRGJBMDNreVctVkswWGFCQg?oc=5",
+   "id": "e0ead715d6",
+   "title": "'A world free of chemical weapons': President Mahama declares at OPCW Headquarters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1FZU29JekFhR2JFVTR4aWJCWEMxUkhVVFpvNUZzQVdKSGxSRU1iM0pvSmw5RDlxNXRmTmtwOHNFaGt5aUVBX09fQmRJckNxdzFhLVd3Rm5SMUtUMi1FQ2sxSGJhd0hVQ1NpeVRXX0pQbXhpNTJsb0FfYUZzV0VnX2ZoSG9DcXZwRFJib3NNTGkxaFNUQmdtSGZlYmZsOWhxOGNVSG5YMkxuUUJObUJ6bU9rVlp5TGw0bTYyeTZiRkl0S2k2bjdWaA?oc=5",
    "summary": "",
    "image": "",
-   "source": "GhanaWeb",
+   "source": "Graphic Online",
    "region": "GH",
-   "date": "2026-12-08T17:02:17+00:00",
+   "date": "2026-12-08T17:47:20+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "9496217327",
+   "title": "Do Errors on Ghana’s New Heritage Banknotes Affect Their Value? – Dr. Aduhene-Kwarteng.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTB3RVZncGpwSU1oQ3hMVGRpVmo4Wm1VbFJMT0wzSmQ4SjVDOXFQcDJWYm9ZX1lfVmo4QUFXRFlKNWw3RlRUZHB4a0xWdkdNTVo2X0pVXzNDNlZPTDJKeks3Rzdia0NUaXMxTDU4MXI5a1YtaGRFTzlsSUJCUExYQUw1ODdPWnVKb3BTZ1dVZ2NaT1hrODg4Sk1iY9IBmgFBVV95cUxPMUpoZG9Qa2o1b0Y4RkRpeXFZdTFOWkt1eE53U3UzZl91ZWZpSk83Y2FCdFMwOGdYSUpZa0U4eGtEV2dRY3ppWS1UeWQ5U0EzZlFJMUJzcTJSRFhvek5vQVFseTd3UlV1VzNmaHhUM1pFT09hb3VFekg0dTYtU214eWlBWjE5T3EzZ1dVdndDdHl0N01PQk9wT1ZB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Modern Ghana",
+   "region": "GH",
+   "date": "2026-12-08T16:14:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -565,21 +534,21 @@
    "topic": "Society"
   },
   {
-   "id": "92fc2cf3cc",
-   "title": "Techiman records 1,055 new HIV cases as 5,000-plus remain on treatment",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEx5TzRSb2o4TUdIR1lndmcxN2FRLWVKNEZFUkRiRVU4MmlOLS05V1ZVZHpvdlZDdWVVSzMxS2gyLW9YeG1FWkJEQnZMQnR1NU0yY21RT2ZBTDNLaDRiRHAwRlduVHFuNDZVQjhfMTlZNWNtdHMxNnVZWFlfYUFKWER3bExhNFYxTjRJdVVieWtVSWtIM0E2elRhVnlMd0EyV3JJMjRjWTRhbXEtU01ETUh1V1czYWExUWNoQ3hvdzRUbC1IdHRybQ?oc=5",
+   "id": "955489495e",
+   "title": "Ghana to receive new HIV prevention injection by 1st quarter 2027",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTExQXVRUnI0cWZDei1HQmxHN2pxZ0tIR3BUZlY1Z2ZobG5DQWdXMk5aOEJzNldoWVF6QlVuUkVMYVd6a0pfWnpaOHIzWmdpZ0ljbUNmV195OThzV0dDYktIZkhSVWh0ZG01UWlQRUI1QjM3S1ZoU0tONTgxUGFNRnVQWDU1Y2t4NGhlXw?oc=5",
    "summary": "",
    "image": "",
-   "source": "GhanaWeb",
+   "source": "3News",
    "region": "GH",
-   "date": "2026-12-08T15:07:17+00:00",
+   "date": "2026-12-08T14:11:30+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
     "place": "",
     "flag": "🇬🇭"
    },
-   "topic": "Tech"
+   "topic": "Society"
   },
   {
    "id": "52f2822616",
