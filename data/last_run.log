@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 11/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 67 stories
+OK   Ada Derana: 63 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 27 stories
+OK   EconomyNext: 31 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 19 stories
-OK   Daily News: 91 stories
-OK   Sunday Times: 11 stories
+OK   Newsfirst: 20 stories
+OK   Daily News: 92 stories
+OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 41 stories
-OK   Google Top Stories World: 57 stories
+OK   Google Warnings LK: 38 stories
+OK   Google Top Stories World: 58 stories
 OK   BBC World: 39 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,21 +23,14 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (16 outlets) | Princess Diana's 'revenge' dress sells for re (8 outlets) | Sri Lanka evacuates over 2,400 people as Cycl (7 outlets) | Nvidia CEO Jensen Huang's salary cut to US$1  (7 outlets) | Cyclone Kaani moves away from Sri Lanka as he (6 outlets)
+Biggest stories right now: Cyclone Kaani: Over 2,400 evacuated in Sri La (20 outlets) | Diana’s iconic ’revenge dress’ sells for $5.8 (7 outlets) | Morning Bid - Nvidia to Jensen Huang: 'Bah, h (7 outlets) | Sri Lanka evacuates over 2,400 people as Cycl (7 outlets) | SLAF Deputy Chief of Staff receives prestigio (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Landslide narrows Hatton–Nuwara Eliya road near Nanu Oya amid ongoing 
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [3 outlets]: Two suspects in Kawanthissa tusker’s death granted bail
-    important (also on Hiru News, Sunday Times) - researching
+* Hiru News [3 outlets]: Former Siriliya Saviya account secretary arrested by Bribery Commissio
+    important (also on Ada Derana, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -45,36 +38,78 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini unavailable this run (AI error 429: {
+    gemini failed (AI error 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your )
-    attempt 1 rejected: Claim about court hearing arguments from lawyers, wildlife officials, and defence is unsupported.; Addition of 'already' in the defence detail.; Spoken says 'A court in Mahawa' instead of 'Mahawa Magi
-    attempt 2 rejected: The 'spoken' statement adds 'in Sri Lanka', which is not mentioned in the article and thus introduces an unsupported location/claim.
+    "code": 503,
+    "message": "This model is curr)
+    attempt 1 failed: AI did not reply with JSON: ''
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 2 rejected: place field adds 'Colombo' though the article only states Mount Lavinia; what_happened and blurb say 'Bribery Commission' instead of the article's Commission to Investigate Allegations of Bribery or C
     -> no cards; posting with the site's own summary
-* Daily Mirror [2 outlets]: Compensation announced for farmers affected by floods
+* Hiru News [2 outlets]: Storms tear through Paraguay’s capital, killing at least 11 and cuttin
+    important (also on AP News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [1 outlets]: Landslide blocks access to two villages in Mathurata; 36 residents to 
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: Key fact '36 residents from 12 families to be evacuated' omits 'approximately' (article says 'approximately 36'); whats_next says 'evacuation of 36 residents' omits 'approximately'; blurb says '36 res
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 2, written by openrouter)
+* Hiru News [3 outlets]: Compensation ordered for farmers over flood damage to 2026/27 Maha sea
     no AI summary: saving the rest of today for important news
-* The Island [3 outlets]: The heavy rainy condition across the island is expected to decrease fr
+* Daily Mirror [3 outlets]: Judgment on Keheliya Rambukwella, 11 others fixed for January 29
     no AI summary: saving the rest of today for important news
-* Hiru News [3 outlets]: 2027 'virtually certain' to be world's hottest on record
+* Newswire [3 outlets]: Keheliya’s substandard medicine case: Verdict to be delivered on Janua
     no AI summary: saving the rest of today for important news
-* Newsfirst [3 outlets]: Air Force Officer Receives Prestigious CISM Knight Medal for Global Sp
+* BBC World [2 outlets]: Gunmen kill teacher and abduct 25 students in Nigeria school raid
     no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Mbappe breaks Messi’s Champions League record as Real Madrid beat Arse
-    no AI summary: saving the rest of today for important news
-* The Guardian [3 outlets]: Elephants deployed as part of massive hunt for man-eating tiger that e
+* Reuters [2 outlets]: Nvidia slashes Huang's salary to $1 as chipmaker details mounting lega
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 5 too small to look sharp, using the clean cover
+  photos: 4 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  meaning check: 15 stories judged by openrouter:openrouter/free
-  meaning check failed (AI did not reply with JSON: '')
-
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 125 story pages for Google)
-
-Countries: IN 38, PK 35, BD 38, US 38, GB 37, IE 37, CA 35, AU 36, NZ 36, SG 36, MY 37, PH 0 (FAIL), AE 38, IL 0 (FAIL), NG 37, KE 35, ZA 34, GH 35, FR 32, DE 34, JP 9, IT 33, ES 33, BR 33
+  Fact Base: 9 facts and 0 people saved
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
