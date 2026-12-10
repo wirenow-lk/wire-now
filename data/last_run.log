@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 71 stories
+FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 68 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
-OK   Daily Mirror: 98 stories
+OK   EconomyNext: 21 stories
+FAIL Daily Mirror: HTTP Error 429: Too Many Requests
 OK   Hiru News: 100 stories
 OK   Newsfirst: 23 stories
-OK   Daily News: 85 stories
+OK   Daily News: 84 stories
 OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
 OK   Google Warnings LK: 48 stories
-OK   Google Top Stories World: 55 stories
+OK   Google Top Stories World: 56 stories
 OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,24 +23,14 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (22 outlets) | Multi-day vessels warned as Cyclone Kaani int (9 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (8 outlets) | Cyclonic storm Kaani expected to intensify in (7 outlets) | Diana's iconic 'revenge dress' sells for $5.8 (6 outlets)
+Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (21 outlets) | Princess Diana’s ‘revenge dress’ smashes reco (8 outlets) | Watch the moment Diana's iconic 'revenge dres (7 outlets) | Cyclonic storm Kaani expected to intensify in (7 outlets) | Sri Lanka issues red alert as Bay of Bengal d (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily FT [1 outlets]: When landslide warning comes, where do we go?
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [1 outlets]: State university trade unions to launch two-day token strike
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [2 outlets]: Cyclone Kaani intensifies as flood threats mount in several river basi
-    important (also on Daily Mirror) - researching
+* Hiru News [2 outlets]: Australians warned to withdraw at least two weeks' worth of cash over 
+    important (also on The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -51,4 +41,29 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 rejected: the name/word 'Batticaloa-Polonnaruwa' is not in the article; the number 13 is not in the article
+    attempt 1 rejected: the name/word 'Canada' is not in the article; the name/word 'United' is not in the article
+    attempt 2 rejected: the name/word 'AI-enabled' is not in the article
+    -> no cards; posting with the site's own summary
+* Newsfirst [2 outlets]: University Non-Academic Staff Launch Two-Day Strike
+    no AI summary: saving the rest of today for important news
+* Daily FT [1 outlets]: When landslide warning comes, where do we go?
+    no AI summary: saving the rest of today for important news
+* Ada Derana [2 outlets]: Anthropic tries to block Claude AI from being used to crack security s
+    no AI summary: saving the rest of today for important news
+* Newsfirst [2 outlets]: International Human Rights Day 2026: UN Calls for Protection of Human 
+    no AI summary: saving the rest of today for important news
+* Newswire [2 outlets]: Google reveals Sri Lanka among India’s top 3 trending travel destinati
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Ukraine, US and Europe weigh peace talks with Russia
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties ri
+    no AI summary: saving the rest of today for important news
+
+Top 10: 1 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 4
+  photos: 14 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
