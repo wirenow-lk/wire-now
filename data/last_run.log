@@ -1,47 +1,44 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 8/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 72 stories
+OK   Ada Derana: 67 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 21 stories
+OK   EconomyNext: 27 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 21 stories
-OK   Daily News: 90 stories
-OK   Sunday Times: 10 stories
+OK   Newsfirst: 19 stories
+OK   Daily News: 91 stories
+OK   Sunday Times: 11 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 42 stories
+OK   Google Warnings LK: 41 stories
 OK   Google Top Stories World: 57 stories
-OK   BBC World: 37 stories
+OK   BBC World: 39 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (18 outlets) | Princess Diana’s ‘revenge dress’ smashes reco (8 outlets) | Nvidia CEO Jensen Huang's salary cut to US$1  (8 outlets) | Watch the moment Diana's iconic 'revenge dres (7 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (6 outlets)
+Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (16 outlets) | Princess Diana's 'revenge' dress sells for re (8 outlets) | Sri Lanka evacuates over 2,400 people as Cycl (7 outlets) | Nvidia CEO Jensen Huang's salary cut to US$1  (7 outlets) | Cyclone Kaani moves away from Sri Lanka as he (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Muhammed Fazl arrested amid recent complaints over controversial remar
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 1, written by gemini)
-* Hiru News [4 outlets]: Train services on Puttalam line limited to Chilaw due to flooding
-    important (also on Ada Derana, Daily Mirror, Newswire) - researching
+* Hiru News [2 outlets]: Landslide narrows Hatton–Nuwara Eliya road near Nanu Oya amid ongoing 
+    important (also on Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [3 outlets]: Two suspects in Kawanthissa tusker’s death granted bail
+    important (also on Hiru News, Sunday Times) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -52,23 +49,32 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    cards OK (attempt 1, written by openrouter)
-* Newswire [3 outlets]: Navy rescues 10 people from flood-stranded bus in Puttalam
+    attempt 1 rejected: Claim about court hearing arguments from lawyers, wildlife officials, and defence is unsupported.; Addition of 'already' in the defence detail.; Spoken says 'A court in Mahawa' instead of 'Mahawa Magi
+    attempt 2 rejected: The 'spoken' statement adds 'in Sri Lanka', which is not mentioned in the article and thus introduces an unsupported location/claim.
+    -> no cards; posting with the site's own summary
+* Daily Mirror [2 outlets]: Compensation announced for farmers affected by floods
     no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Haiti gang suppression mission: Sri Lanka deploys final 244 personnel
+* The Island [3 outlets]: The heavy rainy condition across the island is expected to decrease fr
     no AI summary: saving the rest of today for important news
-* Newswire [2 outlets]: Unidentified male body found near marshy area in Angoda
+* Hiru News [3 outlets]: 2027 'virtually certain' to be world's hottest on record
     no AI summary: saving the rest of today for important news
-* Ada Derana [2 outlets]: Oil drifts down on supply outlook, stronger dollar
+* Newsfirst [3 outlets]: Air Force Officer Receives Prestigious CISM Knight Medal for Global Sp
     no AI summary: saving the rest of today for important news
-* AP News [3 outlets]: Trump administration strips American Bar Association’s authority to ac
+* Al Jazeera [3 outlets]: Mbappe breaks Messi’s Champions League record as Real Madrid beat Arse
     no AI summary: saving the rest of today for important news
-* AP News [3 outlets]: Supreme Court revives a video privacy case against Paramount-owned web
+* The Guardian [3 outlets]: Elephants deployed as part of massive hunt for man-eating tiger that e
     no AI summary: saving the rest of today for important news
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 7 too small to look sharp, using the clean cover
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 13 facts and 1 people saved
+  headline translation failed (no AI available for writers)
+  summary translation failed (no AI available for writers)
+  meaning check: 15 stories judged by openrouter:openrouter/free
+  meaning check failed (AI did not reply with JSON: '')
+
+Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 125 story pages for Google)
+
+Countries: IN 38, PK 35, BD 38, US 38, GB 37, IE 37, CA 35, AU 36, NZ 36, SG 36, MY 37, PH 0 (FAIL), AE 38, IL 0 (FAIL), NG 37, KE 35, ZA 34, GH 35, FR 32, DE 34, JP 9, IT 33, ES 33, BR 33
