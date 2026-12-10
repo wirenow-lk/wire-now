@@ -1,37 +1,37 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 11/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 13/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 63 stories
+OK   Ada Derana: 65 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 31 stories
-OK   Daily Mirror: 98 stories
+OK   EconomyNext: 38 stories
+FAIL Daily Mirror: HTTP Error 429: Too Many Requests
 OK   Hiru News: 100 stories
-OK   Newsfirst: 20 stories
-OK   Daily News: 92 stories
+OK   Newsfirst: 21 stories
+OK   Daily News: 93 stories
 OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 38 stories
-OK   Google Top Stories World: 58 stories
-OK   BBC World: 39 stories
+OK   Ceylon Today: 1 stories
+OK   Google Warnings LK: 40 stories
+OK   Google Top Stories World: 63 stories
+OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 99 stories
+OK   AP News: 98 stories
 
-Biggest stories right now: Cyclone Kaani: Over 2,400 evacuated in Sri La (20 outlets) | Diana’s iconic ’revenge dress’ sells for $5.8 (7 outlets) | Morning Bid - Nvidia to Jensen Huang: 'Bah, h (7 outlets) | Sri Lanka evacuates over 2,400 people as Cycl (7 outlets) | SLAF Deputy Chief of Staff receives prestigio (5 outlets)
+Biggest stories right now: Cyclone Kaani: Over 2,400 evacuated in Sri La (18 outlets) | Sri Lanka evacuates over 2,400 people as Cycl (9 outlets) | Eisenkot faces crucial vote to oust Netanyahu (6 outlets) | Princess Diana's 'revenge' dress sells for re (6 outlets) | More kids on Instagram and TikTok than before (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [3 outlets]: Former Siriliya Saviya account secretary arrested by Bribery Commissio
-    important (also on Ada Derana, Newswire) - researching
-    news search: 0 results, 0 about this story
+* The Seattle Times [3 outlets]: AI attacks hit at least 17 states’ unemployment systems and 7 take por
+    important (also on AP News, The Guardian) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -42,43 +42,7 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 503,
     "message": "This model is curr)
-    attempt 1 failed: AI did not reply with JSON: ''
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 rejected: place field adds 'Colombo' though the article only states Mount Lavinia; what_happened and blurb say 'Bribery Commission' instead of the article's Commission to Investigate Allegations of Bribery or C
-    -> no cards; posting with the site's own summary
-* Hiru News [2 outlets]: Storms tear through Paraguay’s capital, killing at least 11 and cuttin
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [1 outlets]: Landslide blocks access to two villages in Mathurata; 36 residents to 
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: Key fact '36 residents from 12 families to be evacuated' omits 'approximately' (article says 'approximately 36'); whats_next says 'evacuation of 36 residents' omits 'approximately'; blurb says '36 res
+    attempt 1 rejected: the name/word 'AI-driven' is not in the article; the name/word 'AI-linked' is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
@@ -92,24 +56,28 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     "code": 400,
     "message": "Request contains a)
     cards OK (attempt 2, written by openrouter)
-* Hiru News [3 outlets]: Compensation ordered for farmers over flood damage to 2026/27 Maha sea
-    no AI summary: saving the rest of today for important news
-* Daily Mirror [3 outlets]: Judgment on Keheliya Rambukwella, 11 others fixed for January 29
-    no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Keheliya’s substandard medicine case: Verdict to be delivered on Janua
-    no AI summary: saving the rest of today for important news
-* BBC World [2 outlets]: Gunmen kill teacher and abduct 25 students in Nigeria school raid
-    no AI summary: saving the rest of today for important news
-* Reuters [2 outlets]: Nvidia slashes Huang's salary to $1 as chipmaker details mounting lega
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 4 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 9 facts and 0 people saved
+* Ada Derana [1 outlets]: Fishing restrictions lifted along southern coast following reduced imp
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* SunOnline International [2 outlets]: Met Office extends Cyclone Kaani yellow alert until 18:00pm
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Island [4 outlets]: Cyclone Kaani intensifies as flood threats mount in several river basi
+    important (also on Inshorts, Island.lk, NewsBytes) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
+    gemini failed (AI error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curr)
