@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 8/80 used today
 
-FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
-OK   Ada Derana: 68 stories
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 72 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 21 stories
-FAIL Daily Mirror: HTTP Error 429: Too Many Requests
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 23 stories
-OK   Daily News: 84 stories
+OK   Newsfirst: 21 stories
+OK   Daily News: 90 stories
 OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 48 stories
-OK   Google Top Stories World: 56 stories
+OK   Google Warnings LK: 42 stories
+OK   Google Top Stories World: 57 stories
 OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,15 +23,26 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (21 outlets) | Princess Diana’s ‘revenge dress’ smashes reco (8 outlets) | Watch the moment Diana's iconic 'revenge dres (7 outlets) | Cyclonic storm Kaani expected to intensify in (7 outlets) | Sri Lanka issues red alert as Bay of Bengal d (6 outlets)
+Biggest stories right now: Severe Cyclone Kaani likely to hit Maldives t (18 outlets) | Princess Diana’s ‘revenge dress’ smashes reco (8 outlets) | Nvidia CEO Jensen Huang's salary cut to US$1  (8 outlets) | Watch the moment Diana's iconic 'revenge dres (7 outlets) | Houthi projectile hits Riyadh's Kingdom Tower (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Australians warned to withdraw at least two weeks' worth of cash over 
-    important (also on The Guardian) - researching
+* Newswire [1 outlets]: Muhammed Fazl arrested amid recent complaints over controversial remar
+    important (serious news) - researching
     news search: 0 results, 0 about this story
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    cards OK (attempt 1, written by gemini)
+* Hiru News [4 outlets]: Train services on Puttalam line limited to Chilaw due to flooding
+    important (also on Ada Derana, Daily Mirror, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
@@ -41,29 +52,23 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 429,
     "message": "You exceeded your )
-    attempt 1 rejected: the name/word 'Canada' is not in the article; the name/word 'United' is not in the article
-    attempt 2 rejected: the name/word 'AI-enabled' is not in the article
-    -> no cards; posting with the site's own summary
-* Newsfirst [2 outlets]: University Non-Academic Staff Launch Two-Day Strike
+    cards OK (attempt 1, written by openrouter)
+* Newswire [3 outlets]: Navy rescues 10 people from flood-stranded bus in Puttalam
     no AI summary: saving the rest of today for important news
-* Daily FT [1 outlets]: When landslide warning comes, where do we go?
+* Newswire [3 outlets]: Haiti gang suppression mission: Sri Lanka deploys final 244 personnel
     no AI summary: saving the rest of today for important news
-* Ada Derana [2 outlets]: Anthropic tries to block Claude AI from being used to crack security s
+* Newswire [2 outlets]: Unidentified male body found near marshy area in Angoda
     no AI summary: saving the rest of today for important news
-* Newsfirst [2 outlets]: International Human Rights Day 2026: UN Calls for Protection of Human 
+* Ada Derana [2 outlets]: Oil drifts down on supply outlook, stronger dollar
     no AI summary: saving the rest of today for important news
-* Newswire [2 outlets]: Google reveals Sri Lanka among India’s top 3 trending travel destinati
+* AP News [3 outlets]: Trump administration strips American Bar Association’s authority to ac
     no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Ukraine, US and Europe weigh peace talks with Russia
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties ri
+* AP News [3 outlets]: Supreme Court revives a video privacy case against Paramount-owned web
     no AI summary: saving the rest of today for important news
 
 Top 10: 1 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 4
-  photos: 14 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  headline translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
-  summary translation failed (no AI available for writers)
+  Fact Base: 13 facts and 1 people saved
