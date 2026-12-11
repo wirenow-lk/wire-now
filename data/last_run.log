@@ -1,147 +1,95 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 51 stories
+OK   Ada Derana: 48 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 27 stories
-OK   Daily Mirror: 96 stories
+OK   EconomyNext: 31 stories
+OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 20 stories
-OK   Daily News: 88 stories
-OK   Sunday Times: 0 stories
+OK   Newsfirst: 18 stories
+OK   Daily News: 66 stories
+OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 45 stories
-OK   Google Top Stories World: 70 stories
-OK   BBC World: 36 stories
+OK   Google Warnings LK: 14 stories
+OK   Google Top Stories World: 53 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Cyclone Kaani: tracking the storm as it cross (17 outlets) | Don McLean, singer of American Pie, dies at 8 (9 outlets) | Eisenkot ousts Netanyahu as Israeli prime min (9 outlets) | Cyclone Kaani intensifies over Indian Ocean - (8 outlets) | First cyclone in nearly 150 years hits Maldiv (7 outlets)
+Biggest stories right now: Viral baby Monkey Punch dies in Japan (10 outlets) | Cyclone Kaani Strikes Maldives After Sri Lank (9 outlets) | Gadi Eisenkot wins vote to become Israel’s pr (7 outlets) | Gadi Eisenkot becomes Israel’s prime minister (6 outlets) | Russia's Putin agrees to a holiday ceasefire  (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [1 outlets]: 60,000 acres of paddy fields inundated by disaster
-    important (serious news) - researching
+* The New York Times [3 outlets]: Milwaukee Mosque Shooting Live Updates: Police Respond to Incident at 
+    important (also on Al Jazeera, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* EconomyNext [1 outlets]: Sri Lanka’s Infosys digital ID card costs and tender draw fire
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [1 outlets]: Advisory issued for multi-day fishing boats in Southern deep sea areas
-    normal news - one-paragraph summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [3 outlets]: Yoshitha, Karannagoda case fixed for trial on January 18
-    important (also on Ada Derana, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [14 outlets]: Sri Lankan Nationals in Maldives Moved to Safety Amid Cyclone Kaani
-    important (also on AP News, Ada Derana, BeritaJejaring.co.id, DD News, Daily Mirror, Dynamite News, Hiru News, Maldives Independent, Nacionale, Rus Tourism News, SunOnline International, The Pioneer, cwibc.co.id) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [3 outlets]: Thomas Markle pleads not guilty in Los Angeles on charges of possessin
-    important (also on AP News, BBC World) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, Al Jazeera
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: what_happened: claims plea occurred 'in Los Angeles' but article does not explicitly state plea location as Los Angeles; what_happened: uses 'federal charges concerning the possession of child sex abu
+    attempt 1 rejected: the name/word 'Democratic' is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 2 rejected: The 'spoken' field adds an unsupported claim that the case is a significant development drawing attention because of Markle's connection to the royal family; this is not in the article.; The 'spoken' 
+    gemini failed (The read operation timed out)
+    attempt 2 failed: AI did not reply with JSON: ''
     -> no cards; posting with the site's own summary
-* The Guardian [8 outlets]: Don McLean, American Pie and Vincent singer-songwriter, dies aged 81
-    important (also on AP News, Ada Derana, BBC World, Daily Mirror, Daily News, Hiru News, The New York Times) - researching
+* Daily Mirror [6 outlets]: Punch the monkey, who went viral for cuddling stuffed orangutan, dies 
+    important (also on Al Jazeera, BBC World, Daily News, Reuters, TODAY.com) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, BBC World
+    read 2 articles: Al Jazeera, BBC World
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: the name/word 'NEA' is not in the article; the name/word 'RIAA' is not in the article
+    attempt 1 rejected: Cards state Punch was 'abandoned by his troop,' but the article says he was 'rejected' by his troop, not abandoned.; Cards imply Punch's popularity led to the arrest of two men, but the article mentio
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
     cards OK (attempt 2, written by gemini)
-* Al Jazeera [6 outlets]: World reacts as Eisenkot ousts Netanyahu as Israeli PM
+* The New York Times [4 outlets]: House Passes Farm Bill, but Its Fate Remains Uncertain
     no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 4 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  translated 30 headlines (gemini:gemini-flash-latest)
-  translated 30 headlines (gemini:gemini-flash-latest)
-  translated 30 headlines (gemini:gemini-flash-latest)
+* Daily News [5 outlets]: MP Chamara Sampath released on bail with travel ban
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [6 outlets]: Can Gadi Eisenkot deliver political change in Israel?
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [4 outlets]: Why India’s Modi visit to Canada is dividing the diaspora
+    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-  meaning check: 15 stories judged by openrouter:openrouter/free
+    gemini failed (The read operation timed out)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-  meaning check: 15 stories judged by openrouter:openrouter/free
-
-Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 125 story pages for Google)
-
-Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 36, CA 37, AU 37, NZ 34, SG 37, MY 38, PH 38, AE 38, IL 37, NG 36, KE 37, ZA 34, GH 36, FR 33, DE 34, JP 10, IT 34, ES 34, BR 33
