@@ -4,91 +4,100 @@ OK   Google Top Stories LK: 38 stories
 OK   Ada Derana: 48 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 31 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 18 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 18 stories
-OK   Daily News: 66 stories
+OK   Newsfirst: 15 stories
+OK   Daily News: 67 stories
 OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 14 stories
-OK   Google Top Stories World: 53 stories
-OK   BBC World: 27 stories
+OK   Google Warnings LK: 26 stories
+OK   Google Top Stories World: 69 stories
+OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 100 stories
+OK   AP News: 97 stories
 
-Biggest stories right now: Viral baby Monkey Punch dies in Japan (10 outlets) | Cyclone Kaani Strikes Maldives After Sri Lank (9 outlets) | Gadi Eisenkot wins vote to become Israel’s pr (7 outlets) | Gadi Eisenkot becomes Israel’s prime minister (6 outlets) | Russia's Putin agrees to a holiday ceasefire  (5 outlets)
+Biggest stories right now: A 117-year-old American woman is now the worl (6 outlets) | Maldives declares national disaster as Cyclon (6 outlets) | More than 1,000 injured as huge blast at Serb (5 outlets) | Man dies after falling into sea at Port city (5 outlets) | US Senate passes bill to avert government shu (5 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The New York Times [3 outlets]: Milwaukee Mosque Shooting Live Updates: Police Respond to Incident at 
-    important (also on Al Jazeera, The Guardian) - researching
+* Newsfirst [3 outlets]: Bus Catches Fire On Southern Expressway Between Kottawa And Galanigama
+    important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, Al Jazeera
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* ETV Bharat [1 outlets]: Rain, Dense Fog Alert Across North India; Temperatures To Drop, Delhi'
+    normal news - one-paragraph summary
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: Advisory issued for severe lightning
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [6 outlets]: World's oldest person dies aged 117
+    important (also on AP News, Ada Derana, CBS News, Daily News, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: the name/word 'Democratic' is not in the article
+    attempt 1 rejected: the name/word 'Kingdom' is not in the article; the name/word 'United' is not in the article; the number 12 is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 2 failed: Extra data: line 7 column 1 (char 261)
     -> no cards; posting with the site's own summary
-* Daily Mirror [6 outlets]: Punch the monkey, who went viral for cuddling stuffed orangutan, dies 
-    important (also on Al Jazeera, BBC World, Daily News, Reuters, TODAY.com) - researching
+* Daily News [5 outlets]: Man dies after falling into sea at Port city
+    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 rejected: Cards state Punch was 'abandoned by his troop,' but the article says he was 'rejected' by his troop, not abandoned.; Cards imply Punch's popularity led to the arrest of two men, but the article mentio
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    cards OK (attempt 2, written by gemini)
-* The New York Times [4 outlets]: House Passes Farm Bill, but Its Fate Remains Uncertain
-    no AI summary: saving the rest of today for important news
-* Daily News [5 outlets]: MP Chamara Sampath released on bail with travel ban
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [6 outlets]: Can Gadi Eisenkot deliver political change in Israel?
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Why India’s Modi visit to Canada is dividing the diaspora
-    no AI summary: saving the rest of today for important news
+    article too short for cards
+* Newswire [4 outlets]: India extends emergency relief to flood-hit communities in Sri Lanka
+    important (also on Ada Derana, Hiru News, Tripura Chronicle) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    gemini failed (The read operation timed out)
+    cards OK (attempt 1, written by gemini)
+* Al Jazeera [4 outlets]: Mourners pay tribute to Punch the lonely monkey in Japan
+    important (also on AP News, Reuters, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: Al Jazeera, The Guardian
+    gemini failed (AI error 400: {
+  "error": {
+    "code": 400,
+    "message": "Request contains a)
+    attempt 1 rejected: why_it_matters: 'symbol of resilience' is not stated in the article; why_it_matters: 'socialization journey' is not stated in the article; spoken: 'won millions of fans' is not stated in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
