@@ -1,56 +1,55 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 48 stories
+OK   Ada Derana: 39 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 18 stories
-OK   Daily Mirror: 99 stories
+OK   EconomyNext: 12 stories
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 15 stories
-OK   Daily News: 67 stories
-OK   Sunday Times: 3 stories
+OK   Newsfirst: 14 stories
+OK   Daily News: 21 stories
+OK   Sunday Times: 70 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 26 stories
-OK   Google Top Stories World: 69 stories
+FAIL Ceylon Today: HTTP Error 429: Too Many Requests
+OK   Google Warnings LK: 27 stories
+OK   Google Top Stories World: 56 stories
 OK   BBC World: 31 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 97 stories
+OK   Reuters: 95 stories
+OK   AP News: 78 stories
 
-Biggest stories right now: A 117-year-old American woman is now the worl (6 outlets) | Maldives declares national disaster as Cyclon (6 outlets) | More than 1,000 injured as huge blast at Serb (5 outlets) | Man dies after falling into sea at Port city (5 outlets) | US Senate passes bill to avert government shu (5 outlets)
+Biggest stories right now: Blast at Serbia explosives factory kills 11 a (6 outlets) | Ethel Caterham, World’s Oldest Person, Dies a (6 outlets) | A baby in Gaza is delivered alive but in crit (6 outlets) | Sri Lanka President AKD to be chief guest at  (5 outlets) | Belgium's prime minister resigns after failed (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newsfirst [3 outlets]: Bus Catches Fire On Southern Expressway Between Kottawa And Galanigama
-    important (also on Ada Derana, Hiru News) - researching
+* Hiru News [1 outlets]: Investigations continue into missing USD 2.5 million from treasury, De
+    important (serious news) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [2 outlets]: Two arrested with over 10kg of Heroin and ‘Ice’ in Homagama
+    important (also on Ada Derana) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [3 outlets]: Mahaweli River flood embankment breaches; residents evacuated
+    important (also on Gossip Lanka News, Hiru News) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* ETV Bharat [1 outlets]: Rain, Dense Fog Alert Across North India; Temperatures To Drop, Delhi'
-    normal news - one-paragraph summary
+* Newswire [5 outlets]: Sri Lanka President AKD to be chief guest at India’s Republic Day 2027
+    important (also on Ada Derana, Daily Mirror, Hiru News, Sunday Times) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Advisory issued for severe lightning
-    important (also on Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [6 outlets]: World's oldest person dies aged 117
-    important (also on AP News, Ada Derana, CBS News, Daily News, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -59,24 +58,15 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: the name/word 'Kingdom' is not in the article; the name/word 'United' is not in the article; the number 12 is not in the article
+    attempt 1 rejected: the name/word 'India-Sri' is not in the article
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 2 failed: Extra data: line 7 column 1 (char 261)
+    attempt 2 rejected: place field 'New Delhi' not explicitly stated as Republic Day venue in article; spoken field adds 'in New Delhi' for Republic Day celebrations, not in article; spoken field changes 'first official ove
     -> no cards; posting with the site's own summary
-* Daily News [5 outlets]: Man dies after falling into sea at Port city
-    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [4 outlets]: India extends emergency relief to flood-hit communities in Sri Lanka
-    important (also on Ada Derana, Hiru News, Tripura Chronicle) - researching
+* Hiru News [4 outlets]: India extends emergency flood relief to affected Sri Lankan communitie
+    important (also on Ada Derana, Newswire, Tripura Chronicle) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -85,19 +75,25 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    cards OK (attempt 1, written by gemini)
-* Al Jazeera [4 outlets]: Mourners pay tribute to Punch the lonely monkey in Japan
-    important (also on AP News, Reuters, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, The Guardian
+    attempt 1 failed: AI did not reply with JSON: ''
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: why_it_matters: 'symbol of resilience' is not stated in the article; why_it_matters: 'socialization journey' is not stated in the article; spoken: 'won millions of fans' is not stated in the article
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
+* Hiru News [4 outlets]: New CM09 Metro Bus service between Biyagama and Ratmalana to begin tod
+    no AI summary: saving the rest of today for important news
+* The New York Times [6 outlets]: Ethel Caterham, World’s Oldest Person, Dies at 117
+    no AI summary: saving the rest of today for important news
+* BBC World [6 outlets]: Blast at Serbia explosives factory kills 11 and injures more than 1,70
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 8 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
