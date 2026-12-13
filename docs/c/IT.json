@@ -1,431 +1,34 @@
 {
- "updated": "2026-12-11T06:11:41.023789+00:00",
+ "updated": "2026-12-13T19:45:39.890343+00:00",
  "code": "IT",
  "name": "Italy",
  "stories": [
   {
-   "id": "ce4aa8bf36",
-   "title": "Condono edilizio, un conto che non torna mai. Come abbiamo speso più soldi di quanti incassati | Milena Gabanelli",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTWtzLU81Y2hGOHdvNEJrWk1FTFVvWm1Za04yWlhibnltU2pBZ3VIMlJMWFluMUdSY01BN1otUDYxT2kwVXFmT1hmemY3cG9xLXdzZEJpU2JKMHhRQzdUUXkwQkNHcHdxOEpWMjdCbGVsMDZzQVY3YTJGeFRNQlZjTGdIR19hVUFSckhCcFltak9qUHFrMFpnRFNCTmhyYXlINVNxZDBoQlEtVVh2WFZtOVEtVWhjQU1fc0pZSmFsRnFMZlBHMEl5Nl9lS3kwclNoZmxUZncwZC1FSHQtZkxaT0NacFZ1bjVGYmwxX0pBNG9wNEZwdFpVcjU4UWdYVzJNLUxlVHhTdlZ4eXozeWpjYk96SQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Corriere della Sera",
-   "region": "IT",
-   "date": "2026-12-11T05:49:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b69d9a64af",
-   "title": "Influenza, cresce la variante Covid PJ.2.1: picco tra Natale e l'epifania, cosa dicono gli esperti",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNDREYVkwRE5vRTR1S193ZUVRc0ZISGg3N0hQN0FINUFxVk1nUHI2YndBcEFIY2ljUUhuVGZxT0prUkdidlVjYnNpbTFYSW4zZExqLUxiUVZObEg5UkhQdDVlNjdaVHo3NWVPNWk2STNRMkg4Y05kNHlILTROYm9NRVB6WkJSLTFJLTlSWHk4WmtPTjFaQ3RPamR2U3FWWVIyS3dIRE1DMVpNZEF1c2tGZ3dkOWkyVWxhRC1faF9Qam1oVVg0Vm9EME9iRmJKdU9BaVBFT2FYblZPMFY2aUxINEF0dDFMdk9DUjJVa2xMYmRRRmFGUW95MXVJTkN0bWFmWkp2T2NfOEdENVcyM2t1RNIBlgJBVV95cUxQTVQtZU95Z3RMYW84LTBENUhCY1o3MzNtdHJzcFVpRU0xN0gxdzRudHdDRHdQWkRKVVBDRVJnMVVmWkZyUTN1eDI2RmZOTEhlUXUwT2xpMHJUM3ZEd2lQU3h2VGY5WmI2LU1kNTE1dnJ5S2cyc0VUSlQwa2xHN0hKRnk5MTZPMWp2TThFUHFUT013ZVVzZHhsVmlqenJTRFM5YTRfMkZCQklhY2piUHRvNzNaZWxQYy0yRnJMOXE0LUJ2V0pRTXhUMF9UWU5KTURfOS1Ec1VXZTBhYndDdTVyc1gwOXQxUkw5MzcyRWdxOGtENzBUemFRUVRzbVNnMXVTRWJXbEp6QmdGUWFvN2FkRER5RXlKZw?oc=5",
+   "id": "6c4932007d",
+   "title": "Serbia, boati in fabbrica esplosivi: 14 morti, 1700 feriti. Non c'è ancora una stima dei dispersi - Il bilancio delle vittime sale a 14",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSkQxSUNNOW9yNWFIWVk1WE1teHgxR1dJbWRwTGw1Nzh4YVBRUi1jQllpdC1tcTFwMEhwczNqaW9jSV81dUpDYlFfY21Md1pyVzd6SE91dHRROTJBWlBEZFUxMmRxRlhjOGd5WVgxSFMyeXBpaVVsQ2Rsd0lQNDh6Q2hFcEszWEZ0XzZjQWhLc2ZtQnJfa1lnZExVSXQ1emU2eXlVbE5pWktkQlFCb04wNzFnRS1mSEVSODNyYW5lQnl6bnFyV1FQaHdEYlRzNVVLclZBUEpUZVdjSTNqQTBQdU91dHpLcmJ4UmFBMnA5MDJZZGRCTHhzX2VCcno1dkpQUThUaWl1YzI2MkloWC1LRTRSR3ZGT3pfSzdQSThEazfSAaYCQVVfeXFMUGJSVmh4T3hUYVhacDd4YUVSR2pMSnJWQlAzZWwyVU1rZl9UdG84ZGY3T3ZiLVJnV21LNjRvWC0zSC1wTjI5aHhxQUVDTlV1VEc3VVFrR2NNTjhiNDRyc1ctOE8yR01oa2Z0V1F5dW50LWZhZ2hoZkp6cFdOMEhYTVhJQi11MDFxbWlTei1KTnpFTTRwVDAtbEJ4TVQyTER4TktvTEJxdnFpUUNvdUFFVElGQzRWbTNOdmFpNDFTWTRrUHZRVHhWLXNndmdVQWdwTFg2WHZTMlNWdU84MW9SanROMFZBM3V5YTFiOGdLX0p0X2FhWTFRY2d5bnMtNGNHUkZsZEZralFvcDdQMFZfdk5pc1p6dFBlZ3pmOEpvYzhLU3h0SUR3?oc=5",
    "summary": "",
    "image": "",
    "source": "RaiNews",
    "region": "IT",
-   "date": "2026-12-11T05:17:00+00:00",
+   "date": "2026-12-13T18:46:15+00:00",
    "coverage": 1,
    "location": {
-    "country": "Italy",
+    "country": "Serbia",
     "place": "",
-    "flag": "🇮🇹"
+    "flag": "🇷🇸"
    },
    "topic": "Society"
   },
   {
-   "id": "48e03a4293",
-   "title": "Bombardato campo ribelli in Colombia, almeno 20 morti",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVNReUxaVnhPSkJZamo3Q0NRQXFFY283RkNzQ3RVcmNlZktLdXN5V3NzVjQ0V3BWOGlhNzRpT0NvODdhTndQMEQ1RUpXc2Fwcmt1RVdxY1RVY1ROQ0ZrUVktM1U3Rlk0MHowdk1UYjlaUm5mdGdYNFVmQldsUzBzdmRNakNpUDdILWVuY205VFRGMjdFZ280bHBTSDJvcnJybjNqYUFMLU8wNGQzQW4zSDc2b21vQzZPdjc2S0VjN2pibE4xSlNnZnZnLVFHbnZFc2FXLTJOcUp0aWZyZ1lr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ANSA",
-   "region": "IT",
-   "date": "2026-12-11T04:43:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Colombia",
-    "place": "",
-    "flag": "🇨🇴"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "314c666412",
-   "title": "Grand Theft Auto 6 è il Gioco dell'Anno ai The Game Awards 2026, ecco tutti i vincitori",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlFMaFZvSnhSMUt6TTBXLVEtOXJTOVdzRzBMN0RkemNwNHJrR3dpcVpNZ0RaX0YwV1BvRk1mdnY4X2VKMlY1YnRLSVZEWFdSdFZUQk5YQko4UWZBalIxaXhTVGhwNmI1YUJPaHYyR0RubEFEX3cxdzdQYXhSOTVTN3hSMEZSOUF4QzVVZUtMSkhTRkRGdzFRUjQydFBkVldqWjZkMnI0YWZPX3lBODlPdDJZWnRkSlJ6WFR0cVJn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Multiplayer",
-   "region": "IT",
-   "date": "2026-12-11T04:26:36+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "4556a4476b",
-   "title": "Sanremo, stasera De Martino annuncia i big: in pole Achille Lauro, Annalisa e Salmo. Tutti i nomi",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlhqbGFDOFNUX0NpYVZUcFNZcXhTNVZNRk1IVGRkVUx3VWtOSlFqSHpJbVc0aGdfWUMzbHZ3MkZTQ0pfRzlfRHJPZjZzc3VuaUhVY2dzbDQ4alNCSkhSOW93RzVrNTVPanpfRmtDS2VFTlZZWnFDV2g0SkFqRWFnbWU3RDFOYk81S3dTRjV6NW1CQTlwYmtjWkZJcVRLTTVSVEM3ZFJtRWRmX0lwYzhHUHpqb25zUG1PY0MzVktJb2RnczdlakdkdEhhMFFFV2MzR3c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "la Repubblica",
-   "region": "IT",
-   "date": "2026-12-11T04:00:22+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "007a642eae",
-   "title": "Tredicesima 2026, quando arriva e quanto spetta: date dei pagamenti, calcolo e importi",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSXBMM0pzVFdNa2xjdE90dnIzT283UExGV2FkQzhIRWQ3YjFucnEta0o2M20tSk1uaGZCNzZTU3lPLUlNQzl5TzNjbmRVbENmVmc2UmdKUGFEX3p1WDlqbXZ1Q3lYN1k2bzNsMFVtbHVndU15bjY0Q3Y5RDEzSU1KY3hUZ04xZlVNeTFCTkVJdktNRElGTElFXzk4emZCMnM1UmUzaU1jOA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "la Repubblica",
-   "region": "IT",
-   "date": "2026-12-11T04:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e5102d3fc4",
-   "title": "FromSoftware ha annunciato Armored Core: Prisoner's Vigil, il capitolo più grande della serie",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOczE1S0c5WkgzcXJFZ0pReHZHRmR3cnBhRDh4WG9NNzRWcVdFTDNZblBYU0lHb2tQS0x0S20zZWwtNkhsT2dITTBNaTFQYXJXX3BhZnVoNG4yTm5yZWFjTG1GX0dlOU13WDN0cUxaeklxSlppYVh0eVJYRlBySDg2b2ZXYXp4VXNKUmpaaXFuTFBxT1VDNlhlendldEpnUENxelBWSXYzOGlfRkNmcjVlXzhVQ0wyMUFLNzJEOHVBYTBBd0lD?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Multiplayer",
-   "region": "IT",
-   "date": "2026-12-11T03:48:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b89ce80840",
-   "title": "Bye Bye American Pie, è morto Don McLean",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOE05OFR4cXA3WW1LTDluTUtCY1NRMkNUSUpQS1lHcmgtQkxqN1hseVJJOHQ1Tno5UDQ4cUJqVDlsalkwalhONXhEalh5d2x1MHBVSHp5Z1Jma09NWFNUMnlFQWY3NkJ3MEFxcVo0UjFETFpmendCWEszcnpxaWdydklfRTRPVnRyQ2Iwc0ozZF9lbVR0eEFFdTd6VzJsekxpcDlpU0NwMHMwUmVWeU9xY2YxV21lcXBTRzRWb9IBwgFBVV95cUxQd3JtRm40cF90cjdFSS1WMVhSSWJmUWxvU3ctbnRYZ0lDSmFNeDNjS2NkLUhQMXBkdndheFRnb3FtbU82Mnlzd3JrTXkzelo0c1NqY2ZyVDJ3RG1WRVVLM0RmOHRiNl9ZckZhV3pXbzhWVjNvd3JKblNmWDlGUW03dlVEWFlRYzRuclczZi1VVVZFamx5Z2VNTGd2eVpkRS1RelhDZk5GdUs4UnotaXdJVFdyODhDek5fYU1ySGtSa3FhUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RaiNews",
-   "region": "IT",
-   "date": "2026-12-11T03:25:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e3d5d88d0e",
-   "title": "Tante promesse ma zero ricavi: a Wall Street scoppia la bolla del nuovo nucleare",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUdKcHJKVkNsN1BBd3hKN05zZlVoMHh0RHJQNFltc2QxNkU4NWFOTzB0MlM2YVMwYmkzQmdxQVV1VmdhVl8xLXZaMWhYNHZ1M25zMW9Dd2FLQ2l3elM4ZTVSWlduek9PaG9QcFh1cVpCaFE0UVVOakFMbHZ3T1BIbzF0ZjVfZzVMTDZ4d0hQZVFtVmNCbWxFVFNocUh6cHFvZXAxd0NtT3FpdjlLUS1URQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Il Sole 24 ORE",
-   "region": "IT",
-   "date": "2026-12-10T23:50:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "67a4321b27",
-   "title": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OSWlfczNrcHRzQmdmS1VTbHJpRjhOZ2tLTDZzMEJOOXMwVmRQcUVZOTFPZjk0M1B2MkJZWHFLei1meHllZDRYTW5nRWhaRGg2WkxjQ0FGM05ybUNjZkZnR0w3b0NOTjVuUHMtN01XOE9ldGpE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky TG24",
-   "region": "IT",
-   "date": "2026-12-10T23:35:57+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "aee9f31ffe",
-   "title": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zZ0NVSHpmR1BoR0N0NkcwN3Q2c0FvbTJwcUxuRmY4NFd4dGJwNWthMExjLXNsdURFMTZyNHRQOG5aaTFWZFkzVFFicGJGMnI4Y3A0R3BpSHh1WU93RE9kYVdNS29vYktuMm4ybG1OY2habkFvYVgwTmVzNA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky TG24",
-   "region": "IT",
-   "date": "2026-12-10T23:35:57+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Iran",
-    "place": "",
-    "flag": "🇮🇷 🇺🇸",
-    "also": [
-     "United States"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "201edfb731",
-   "title": "Accordo alla Ue, sta per partire l’“euro digitale”",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZXlnTlJkUW5UOHVUYnBoYzNFR281TV9GV0dBelZvb0I5TVNiOHdZUEF0SVExQXVvWHZKSzlSdEZSUk1SUVdNLVV4U2dNMmFmbG53eWxmTVpEMkVicFhQLTlQTFJQRGFQV095Y2t1SDNEcGpjeVRJSHVjdnZhMmZrcDZDN3I5ZzBBSXhuMWxxemhmOUJCcWFtaU5ObkV6eUxzVmppa1h1UDF2YVRZQ2k0eFNrVWlLTDNEeHlF?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Il Fatto Quotidiano",
-   "region": "IT",
-   "date": "2026-12-10T23:01:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "b2cd44acad",
-   "title": "Commissione sul 7 ottobre e freno ai coloni in Cisgiordania, ma su Iran e Palestina tra Eisenkot e Netanyahu cambia poco",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOOWs3RGF0WmZscnZUczFGSUlydGxGTmM5Q2E1Ukg2MF9yalh0aVRUUExSdndERnBLeUVxTkVuSW8tS0FBY0wzWHpGcV9Fcm44YUxxNTFVTFFDOTdBcWxPZVJ0MDVXQkJpSDNJcjFQaEpjZDZwRTlHXzI3MVo5eHBkSGUtVUpwMFVGdWNVbWRaNWcxQkRfVG1zMkZMMG9raUQ0VlNDU3BMc3NmV3RHTG9zenhFWlhpY1NhSzNRcC1ZS05VV2NRWl9YUmRMV0g0NWFyUzdZV1BicmJqcHM4Mm5lMVhHcWZkX2FmNDNJT2U3M2Q0TVpyN0N2cjB5TXZwZHFnUXd3YmVCNlhwY015QUgtLVBZVXJDQkFzbGVyajI2YVByOGpoN0RJNGtaQnBjeFVFUXfSAbcCQVVfeXFMTVZubTJuRGJ4M2xHY0g0Y1hkQVNpYTRPSHItNEk1cTcxbHRTbjE2UjE1d0o2SUFHNTBMN002VnVjd1hHQXNlT0x1WWYxd1FacFJuMHJ4QlJVak9RcFE1emE1TnJha0xJbGN5YlVnR3MxbmlZQ3FZMlY2UldEUU9ORW5sTjhuUWJNZUdCMl9zYjZUNTAtQWl3NV80Mm1SaXo0QTRJTTB4UjU5M2xRSFRnNEFnOFJTSjI1TVZFeHp0Q3d0dXgteTNoSDVGQW1NR0xHd3RrQ3J3NHY0S0dNYkJEYk9CTWI1Ukhkd3ZLeXNJRzV3R1Fhd0RpTEVaak4xQ0Iza3k3SGlYTFp0QjJtLUR6cDdQaWVMdmVjTk9SQ1Vid3A5Ymx6ZEgtUzVLSVN1S0JEMzNIc0ZGMXc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Corriere della Sera",
-   "region": "IT",
-   "date": "2026-12-10T22:57:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Iran",
-    "place": "",
-    "flag": "🇮🇷 🇮🇱",
-    "also": [
-     "Israel"
-    ]
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "7e79b25c23",
-   "title": "Pagelle Milan-Sunderland: finalmente Camarda (7), Hutchinson sorprendente (7)",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1FtM1VpU0RwaVFtMEh6WGJiNzlSR200YUE5Z2dNd25zWnROR3pteEM4Z3J6ZzF2ek5qczlSRmZnRTlfUWpPbTRNSWlzU05xWHl2YVk1RzdIVWloUzkyRlFrbzN6MkVtSm8yd0NHSnUwSkVtNGJacWhSaFY2ME5KVk9aNk9TZGlnLVFGcVpZX0MxS3gwUVV1cnp5SUJBV0Vhd1RQbU5vMlI1Z1hSbGhNalRUMnAxZkwzNm5mRnBoNGx2TVBV0gHKAUFVX3lxTFBKM2dGcXdFUFZOVnVlUXByRVM0R0I2RU5BTnJpVFAzRVRSV1JPU3JhRWI4SzBaUFFULXFxT3p0ank4OVg2cV9qM0xHbHpUZFlleDlNRVcxZWFuOFZrMVFvU244ZGFtVVg4aVJGN0t4WnFqZjJOZHdKSXNGNlV1VWwwcEJiVXQ0eTUtb0l4OWptckVrdUVOYkVOVE5NTHpkN1JFekU3LVh1WFVUdHFOWFUwWDZKdEVDbXRZZkhtTTFuNVdQVThmLUQ0RUE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Corriere della Sera",
-   "region": "IT",
-   "date": "2026-12-10T22:18:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "11b5c6f7cf",
-   "title": "Zelensky, 'i russi hanno colpito Kiev e Dnipro con missili balistici'",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY3I0MGdZNXB6N25oTHZKTC12RFFrdzZGV3hiOHhFQ1hfc2p0cEVER1dZTUR1eWd4NVdQRmVHMkh2N3ExcWxFMnd0Z1YyckVZNmtjWlJkR3BRTDIxaDRJdms3bHNHQnc3Z1MtOFBSZEtTLU9UN18xTE1oZkl4VHRnYnViRWhoX2NrQk8xNTZpelhRY3NqWEZDaEJMM0VmYXpIc01acnFOelBOYVRTQjR0SzN1aVVkSTRCSnJlN3gxbXU4OTVJeVI3MUxNbEVNU3hiVXZ1b0VwOTdSblI1Njk0aXMwZmp6bW5NR3M2a0xGek9FUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ANSA",
-   "region": "IT",
-   "date": "2026-12-10T21:25:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ukraine",
-    "place": "",
-    "flag": "🇺🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5f66e8e52c",
-   "title": "Donald Trump accusa la Fed per un colpo da 2.300 miliardi di dollari al mercato azionario dopo l’ultimo aumento",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVC1LbVRaeDg1SEt2WVlKa284aWFzbkhfZGV0bjctWWFPUDQ0d1ViZm5HaVFPUDZnb0dudzhwVWFaN0Nyd0llcUNlaTJ4X20xWXVUcEREX1lpRThiUDVFM2o2QTFIa0xyWlRkZ0VIMmt1dER5XzBDaEQ3Q0pKd05VVWFRRVM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo Finanza",
-   "region": "IT",
-   "date": "2026-12-10T21:00:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "fb869ef5ba",
-   "title": "VIDEO. Spalletti: 'Abbiamo creato l'umore giusto per le prossime gare'",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaF9STUVZLVZuZTVhS0hnWENCNk4xUm5EajdXUWE0aDdhSUpwZ2x2d1ZuNFVlUWhNSnhucnJkTkNSZS0zYlNCbnVWUXFESElSM0dZdjNEWUtvUEZUY3BFdzZiU0I2c1Rfc0lLYmhaU0NqMlNoR0FRZEJtREJmV2NZU0NxWTNNa1gxX3pMNmxPcDB2QzdaZzNBUG5OSjNsY1oy?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky Sport",
-   "region": "IT",
-   "date": "2026-12-10T20:46:23+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4e2a7cff6d",
-   "title": "Maserati rilancia: patto con i cinesi di Hima (Huawei) e Jac per nuovi modelli e taglio dei costi. Rinasce la Levante",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXRYZC1MVndQNm5SekNYN0ZyT0RQaWd1Nmw3UjdaYkhVUXh2THM4U3paLUlvcmZjRG1EWEhsbmhLU2pMOG9Hem5xa1VWWGVSdE9WQTlTeThvSUVDd0FTbk9yZFQ1YnQ0WGpMd1JyLVVmSldKQ3hoZ0JvNGF3UFloYzdFa0tJSHdNeVktRk1SZ19FQVBrSTRLdTRQU2kxZGhlenpKSWh6YndLTi1VRnUyc09HUTQxdDBzcU1VRkpNdDZHNnhmRkZJMzRkZlZHTjltbmRQczVNMjZWSF9BWGZfeUZn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Il Sole 24 ORE",
-   "region": "IT",
-   "date": "2026-12-10T19:42:58+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "702f7b561e",
-   "title": "Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Il Sole 24 ORE",
-   "region": "IT",
-   "date": "2026-12-10T19:32:54+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "557410c145",
-   "title": "Meloni al Senato incassa rinvio su bilancio Ue. Scontro con M5s su Scarpinato - Conte: Meloni squallida, getta fango su chi ha lottato contro mafia",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWGVZWXU0UXkta01Mb21NaWhPN0g3bl84bHFyYWdQNkJ5VnJUUFVqTzVFZmQxSXRIVUFNeGprcXNNb0xmT2pmU2Z1NjBpSmN5MkNaT25FSzc5ZkdSa012N2JMUjFjclBvVDJGRWZCd3pGVkNOUkxieC16ai1UOS1ydk41dTFESEVZeFpQYzRBZEpDT3k2NTloTEs3TDc3dE5lVFZ5Z3B3SXZmT2dFdDhtUjA1N3NPbk1pMkVBaElCand5NjlLdndSX0xpUDBOU0plXzMyQkVjWU9UR1pjMVhWcWFQQkp0TGZaTDB5T1J0cnRLd3RPcFgwZVRwZnBBczTSAYQCQVVfeXFMUFo1M1FPb0xKNlpuQnduWU5wa3kyYTBzdTk5eHUxTmFjeVh4MC1PUEx4VzJ0bVY1emV5Qkx6NUhDdWItS0VXX0FJQWZVRTFIXy1YSE05Tnd5LWlEMHJ0dTlWMzJMWGhFQlBzYnRUcWNrQmoxTGNnYkI5Szh5VVNoaWxqT2JIaHgtblVMY19iN0FZNDhsbEl1UnJkVTdnSWM5c3ViT09fX3ZldmZuelVweGFzdXY2RjZ0alJLWUJEN3Z5b2RkYzd2QlRsb2VxV2tuUWZwVVZVRTVJNUtQRFdwaWtOLVZPalA3NjdkdmpGTEpZLWtmc2pudndMMHI2NThxOGZXR3A?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RaiNews",
-   "region": "IT",
-   "date": "2026-12-10T19:24:18+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d55c1df161",
-   "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMGZQNnA1a2gxVXFQN2FoY3JCazVKSGNhRjZQNS1aM2NyR21KdkRIaHNCZWNpcS11U01QWWtYQmFkSzRxMllDQXhZMTRld0JxUXNROFNVZ0JYOUpvVlRPa3F3VEpLV0w1WHNiZ1ljLWJqMHQyZUIxUWZWTFhOUnMxSWdRWko3bW02ak9CNWMyZ1M2R0hNSm1iczNPY1BwVnZ0cnZnbFFEb1dQWTN3LTBHZENnempPSEZwdUcyZ0FjQXppdnlMQWhsVmhXeVcxZVh4aFJ5Zmc0WE1SMFdmbDBROWZOeWhFQmh1VWtSRTF3a250bnNhU25INFF30gH_AUFVX3lxTE43SGszVlJpR0RibmVkeEhOYjlYMHAzck5YQ19Ua1BNZ1ZrQUlLTVRNejdrQjViRnpQb1RidEh6dXBnVnoyb0wxdzNBLUJUYmlMalFHcTdNNGM1eHdsTXFMUmtaWlA2UnVLTllHT25ZNmotV2pObW1BVm9HeUN2cnlZazk4TW4zSVpJSE01SFA2UXQxdmRYaUJ2Q1QyMDVfbVFZRVBiZmFEcUNSV0sxaVZVVFJmYnJNUkpnemlzWU5QNE92bGFsV3kyVGpRQ0VzWTlXbFVMWDNJbHhDdnJKVWNNUDlaMF9OUWFvRFZidmxfV0I3dzk2ZTZSX1NtS3FJYw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ANSA",
-   "region": "IT",
-   "date": "2026-12-10T18:38:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9f00f20e76",
-   "title": "“Le convivenze ormai la forma più comune di famiglia”. E Leone XIV conferma le aperture di Francesco",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSU1VUFRBRkEzNktlM1JKU1EzdWkzWF9teE1hQWh3NS0yOWhLX094bkVSUVVYN0FuY19hSFJJdjFSWmdoUjJwbjVBZ1JPd1FFc1BSbmRjWkJMd1ZVcUJnMXlUYVBjcEpMZlhXNEp3TEc1UGpoTHZ3alBlZm1aU2t5UDBnendDZnV6bVBiNGU4aEJpc2RlZDlUSFdPdl9NNDhIcGx5bE1kUWJYNC1nSS1FMEhJYjdRdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "la Repubblica",
-   "region": "IT",
-   "date": "2026-12-10T18:28:33+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "13ac928157",
-   "title": "Vigilessa uccisa ad Anzola, il processo d'Appello conferma l'ergastolo per Gualandi",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWlKRDJPLUVBYmczVnZYUlB0a2o5SFNkMlQwM3ZiX0drVWNlSlYxT1cwMnFWMG44Z0JmdDhLS0UzY2pVY0JrM0FLa2ZiQjR2RllQM3k4WDFkOHo2ZFVIdS1hdmlyek00dGU2VnhMbTNQWTZia3BtYUZlNjZzOE9vRjI5cG1LWlk2Y1RBOThoV25XUURKcVRSQWpDT3RTZ1lJNmJlaUo1Z2o?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky TG24",
-   "region": "IT",
-   "date": "2026-12-10T17:50:28+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "02aa7a0c17",
-   "title": "Max Pezzali porta in tour il bar dove è cresciuto: «I miei genitori mi hanno trasmesso la paura della catastrofe, per questo non mi sento mai arrivato. Ed è un bene. Shiva a San Siro? La musica va separata dal comportamento»",
-   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZ2RrbjA1WTBLRmt3NFZ1V3kyVy11YXEwaWdVdjdLeHVPUVBnaFdXT2twemk4UTlXS0FMMEhGQjJVTFlwTkpjYzBLRVIzZ1N1WjNLQWdrTTFycV9weUxITHlnRDh6RnRLMlpwUHp6T3RuTE5KMGtTVGRnM3RhTm51blFIRXdrUDB3MXhqYUJpYjFkT0JSdTR6cFZSdGNWZ1lkSDZobUZRV3lyMGhPYnFrRmtTV3ZhUEtndU05VjNVeVc3dnBCSF9XOGZUX2JQZGlBNm5ZRXBXQndSSXQwRkVBT2RQWHRwejVUb0RrNUlhSWplOXI4ZEhldkhSNFhyWXRHcTBISEg4ZG92dmhvZ0dlYmdSSGg5eVZiVVFGR2piZWdPYkZCYXpEeXc0ZGx4dk1ERkdlRDY1VWg3THE4NzJaNWhPUdIByAJBVV95cUxNUWxSSFA2U09qRnV5eFBWVmlQTEgtOGs0cURCYVJXdVI1N0JGdDNDNzdGRERPM2pDa0phNVlfWDg5LVJuZnpBMEh1XzdDYlZWZnNOaUphTVlpVHdoQng2VEZ0TUlhOGNaWGZYczlXNTRmRFAyX1gxajh1OVROeUFKNzh3bExINWtuOFF0Tzd4VFNVYWJmeXBpNmhvZm1Xd0VISTlJRmdBSUVhY2pFNU56c3FOU1JHQXhwWE1pU1ZvTzRyd24xd0FMSVpGeFdzY19LUGhXRUV6MkFLQ2ZnazlNcDllMi1sWjlEU0ZvNTdISzM2dmIwSnBXNENmUkJtRnBGZGYwUXViSTN6a2dHei1LYmUxdnFHUEVFLVRMT3k3MzRabU82MUZLalE5a1gzX3pYU3NiU1hYWEtabG5hMm05WUZGTEpwcV9u?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Corriere della Sera",
-   "region": "IT",
-   "date": "2026-12-10T17:41:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Italy",
-    "place": "",
-    "flag": "🇮🇹"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "dd42834f0a",
-   "title": "Rossella Izzo, la voce di Meryl Streep morta a 73 anni. La sorella Simona: \"Aveva una malattia\"",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0NZRmFST19rUEttajBLbGw1UlB5ek43VEhOb1kzMml6R1E1QWdHSnRMMG9QQnBvVmhtZGh1NmJucGRtdHo2X3laclFWNWxjMUdyWV9KRHRpN1BBdDVoaWc1dHMxYUVMWm8xenBzemNtTmtlS1RmNFpxOUREaDFUaWUzU3ZJZWNXNXY3UmlQT05UQzJWbDlTV3NlNjVqM2NwNTQzRmI5ZGoyQ3dvY3ZlMHdlVXdQZlZ2bzFESDM4VXpuX2UwTWZTQ0JZMUE1NFnSAdQBQVVfeXFMUHEwb0h4VHhPSzVLeUpKM0dHa2Z1NHlaUm1lcWR6SkJKazFCZk1NdUgtS0FEZWRfN2o2VWJHeXN5eEJzbXZDdzJ1aF9OV2t4c1B2Tl83QTlYMklYUWZPZHhoZXJXRlpEUlNDTmxNV0hGVG1rUTMyQTJyYU01dVREOEw3aG5GcFpXYUdjZldfNTRWandob2VBQWJ2d2gyRkFDSFl2NXpkdENHdzQxdTRkdDNvRFNUUjU4WXFDTEYta2xKYV9BYXhaMTJrTEVqRjZNMEFUa0c?oc=5",
+   "id": "4a1da04515",
+   "title": "Napoli-Milan, le formazioni ufficiali: Allegri con Giovane dal 1', Amorim punta su Hutchinson",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcXJ1Uldma1lyWFVjX3luUjNieE5sa2NDY0MySURKVWkwLXhlbTl2T1FrOUppWjFtd1R0ZEF2VzRSOUZmTnNxM1F4Mk8wWms5UzI5ZVpxN2xmTF9LbUhEekRNdGN2ZzFBOXo0LUFFajRYYmZXTGNKeWx5U2ZhV214REpQbzhiYjlidVptUWFfUXJEZGVVLUJvUlQzS0M4Mlh2eWtKV2cxdXREMWdpWkxsNtIBtgFBVV95cUxQYjItaWtFWmZkTHZ1ekkyS0RSSWpnMWxtNWNPNjFWM2g5Vk5FRy13MTRrTktfOGpPNHNYdXFmeE9kTE5qeXlLdHkxbHVfQ21RRXAxQWVhbTlvakUzVlR1X1gtQnVxZlJrNnp6cEpGR0YySjVEcFYxS1c2c2NQS3FSRzZraFVFclRwRXNWaXJtdUp6RzFLZm1GUzJqYk55cm41dEdOUlg3UEZIUFY5aFFUZFBWdTJndw?oc=5",
    "summary": "",
    "image": "",
    "source": "La Gazzetta dello Sport",
    "region": "IT",
-   "date": "2026-12-10T17:40:26+00:00",
+   "date": "2026-12-13T18:43:58+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
@@ -435,14 +38,14 @@
    "topic": "Society"
   },
   {
-   "id": "678cf54ed9",
-   "title": "100 km dei Campioni: ecco i 46 partecipanti in azione al Ranch di Valentino Rossi",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSU9NUmtwclg3XzVMbVZuQ2NfQVdjWF9hcHJIYTI2MHhiSEJwX3FnUWhBUFF5REtaajIyUW0wQkdNUFpmVDVpRTlCcG9SWlBydVZPcmNJY3VSckl5LWhNRFBld3BNX1JtUEtXTU1QMVBCREd3YnVWVjRVY2dNSE03dVJkY2lTUFNCbFprdTRaQWRXRU5JSUxUYXpVdS0tTEhMY1RxMHpfUEFvdkZWeHZhQUZLWTdHWTFXXzNYUHUtR2lxQ205bUE?oc=5",
+   "id": "3a673d34b7",
+   "title": "Maddalena Corvaglia: «Mio padre è morto in un incidente in moto mentre era con me: mi ha segnato la vita. Canalis? Non ci sentiamo più, ma l'affetto rimane»",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTDJkOFhQc3loRzh6T3M0Q3RSNzlnRGYyYWpQUGsxUW11MzBxZ0pwajNIQjIzWC1pc3JRbW1jNkJoLVc3Tm9zcGRmRElGamhNZGh0a0dEeklMU3g5Y0J4VjFwc1Z5bTYzZHBHelVyRFJvNDY4S09WZlBHc1B5VnZ6enk2VXh3UXpuV1dSSEh4akQtNWZuYW1tN1VpY2JiaUpmLXVOTFR0aFFQclFFVmdPOGpGWFBpbkVpVTNMTmJwRU5hdWlXTDJGYmFPYklodmtOcXFQdm52ZEdUN3I2ZjRLWGtNaWg2NGlvRUFtenBTZUx4eFFBczctb0ZlWDhGTWdMRG5RMFMyTVNFQXRWRmV2QVpCTXo2MS14ZkZnU2lfWGJYbDNmR1gyYmc4RnpCZGFaOGlTSUQxdy1pSVRvQjlj0gHEAkFVX3lxTE54ckVqdG41VDFxS1JObnEybWFtNFdxWnJ2WGZGSVVYT3U2bGR2eWhHOVZFWTkwODlzWVhGek5vUTRHcUVCaEt1bjMyU1lGVld1SlZDTmxxbndvVk1PVlZ6d2FqTy1ZQVBOdjRNYjg3NnBfQThNWGFzaTJSYXB0ZUg4Q3BXNmxwaEI3aHRFRXlOMWhObWpIelhyVTJzVFY3Ym84RWEtdm5ra2lyX0dzenhxaXdaeDUyeC1MUXNsLVBwWlpwdEVoWkdFUmh2d2gyV2pYNWhRZjYzcWlhTDdkcm1sOTB0T2VxU1dYb0x2MHlCUHZNMnZZLVJEZGUxbWdISjUtMlRlYmllNW9FMUV4UFZpSzFPNUJCLUptTWdvdWNEUmtLV29XME1idjlmQkVPZXJndExraHRFU21FSWJZdEQwXzJreg?oc=5",
    "summary": "",
    "image": "",
-   "source": "Motorsport.com",
+   "source": "Corriere della Sera",
    "region": "IT",
-   "date": "2026-12-10T17:14:23+00:00",
+   "date": "2026-12-13T18:43:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
@@ -452,14 +55,65 @@
    "topic": "Society"
   },
   {
-   "id": "64b6c49f25",
-   "title": "Mondiali U17: 3-0 alla Francia, Italia in finale",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVdyQzRwdVJHYTBiYkJIVThraU1iRDAwWVRST2NrWFVHamhabEp0WHpzaVJpWkpEOTZENndxanA0Um82dlFNdmJMazkxaExweXc1SzdleTdxckYwQ25WelNKNGozRkZiSTVnUDJpeGNjdGVOOTI4YVY0bFhHcXFQQ0g0bTFBcnh5YWZlNnZteXRwbVdTOVRmZkxmaVUxb1dBV19ObXNzZmpkY3NlZ2hlQ1NCMTNTY2llVU1Zd3lId0pmOE9lcWZjZ05yMTRDWkNzNWs5NGR2SQ?oc=5",
+   "id": "18eef49118",
+   "title": "Italia-Spagna, finale Mondiale U17 in diretta 3-1: trionfo azzurro, è il primo della storia",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdm5JV2ZLQ2RHT0paRV9Sdk1YNC1oVmhGd1N4S01yY2VUTU9mX2lnYVRYRGtKNDhLQkxncmJ0dnBIT2RtUUVHSVZrUXF4Uzl6azlTRG5FWnNaaEZmbkZrLXZqNjJOTjJROHVPRnVfdnBSWnpybklRa2QzMWVra0FxQWx5N3R6bWc2aDJTRENYWk5FWUFaWS1FSzFwMDZxVk9nOHdncUFOVXc0bzY1cXdOUl9iSmhoaTJkRnVwWnBpQdIBxAFBVV95cUxNNGgta0dFdjA2akhHVTJmTXc5N2VYekdzWUtCVXA0TmkzYzI5V2tJTnlITnBQTzZtcTRDb2NMUmtPQ3hNZk5vS2dYSXYyNW1QY0pBSWt4eWtlVjJZWHh1d0s0a08ydFFheFRxLTVnTEJBc0taUWFMR0ZBZXpmd0lTLUZmV1p5alRSWllicTBobzVrTUlFS2pUN29LTXdsRWc2N2FxbUhIWjE3bnp2TXJ4ZXdTYlFmN0NuMGQ2UGRQWnlidzRO?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Corriere della Sera",
+   "region": "IT",
+   "date": "2026-12-13T18:27:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "343fcad11a",
+   "title": "Guerra Ucraina-Russia, le notizie in diretta | Putin: «Il sistema missilistico Sarmat è già operativo. Pronti a respingere un'eventuale attacco dell'Europa». Il presidente russo parteciperà al G20 in collegamento",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNeGVjdzZrcF92LWMwd211bWNOSTZRV2h6eklBTHBISkVGWmQwRVlIb2otbHM1VV9XQUVTVjdWdzljT24yeHd6MG54cl9vd3FOOHhiX19ab1V0ME1yV2I1dU5nYXdBbnBXVkxtU3NkbElhOGFTR0g4eElZTGxQQjh0VHJiakFFTzlfTG1DTDZudlpuT2FMeC00ZWhTMDNpTVBJd3BvQUVWcFNvRU1EOFZBQTdmblg5LVZPeTJzQ3NMdG5jUXJzaEoyUVBOM1RUdXRHem9WYy1EVkJpUEJjVzc5XzN6TDRwOTI4SGp4YUloQkVQRnIyMkJwRWN6MFVSdVRSUHJsem1uWlRXeVJkd3d0RnJYSmM1bzJNbURBX9IBogJBVV95cUxOZ25HcGlHRnNTWm96RnAtZ2tiU1lhRUdTbVprNVlMYjFBZG1qMUxac3gwTzdNbnk1RmVXQW1DcVVDOWx5eGo0RFlsTXFpM0FIQlYtbEhqcXFWNThkb1ZWSGRub3diVUtId0lnU2ZTbWNPZS1GaEVYUmphQXdfaGRmTERydGJMRmw5TTc1MTg5eHU3ZHMwRDdvQ1Y1THZvdk9jQnJUcXFnczVERjJCS1N5WDRYVmgwTjMwSHBNSHJKQ3FNQ0l5dm5iRGkydFVka1o3Si1yaHN6MmFJSTh0NDFSSTVGSy1IUmZUNjVXYUlxY2hMYUFEZl81bkRncExqbzRQRUNyX1dEZEgwMDRmOThEaTFZckNYVW1hUl9UeTdPQ1hrQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Corriere della Sera",
+   "region": "IT",
+   "date": "2026-12-13T18:06:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "babd0bebdc",
+   "title": "«Ha superato le nostre aspettative»: i ricercatori scoprono come rafforzare la riparazione dei muscoli con l’età",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdFNWV0hBdVBtbWt2ZjY1YW14VUZHZTVNOHRpM19wc1BSVDVybWlQUk1XRThYWGN0V2E3TmlZaFZYRlR1WXNBRTZHbDVwUDZpUVo1VlBCLTk0dW8wbTZHYk9BRkZWNEp6WE1oX2JBRE13cjhjbjl3Z0liVnV6RWltZGFFd1FKbjhXNVBvZjFJSmZ2eGlMMVJ3NEV1WHotTEhhUy1tVlFvMmdpdXdJWWJuZVc2TXFUZ1lwRTZSd1BNZ2hHQnQ0a3lzU2dWd3lDRU1VaTRncEdvODBtZDJaN1ZjUlZZQ3VaYS1FNFlQbXBn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Futura, le média qui explore le monde",
+   "region": "IT",
+   "date": "2026-12-13T17:58:21+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "61ae1fa52b",
+   "title": "Von der Leyen a Eisenkot: 'Pronti al reset delle relazioni Ue-Israele'",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVmV0dUUzRXJGWUhfa24tREc5WkMtbTMtOU5wcGNzRDZqRDNDRzlLY2NOeGNQdlkxb2lvWDJjcjk4UUFyS2hCQUtfZW9jRTNueFdGWlBBc25sVkVOa2JHQ1dYektzS2hSN2ZZay0tZktPdDU1eVBTT2JDdzlPTnhGUWNXNXJ3YkV0TS1WVjlMVlJObk5fZE01dXlxTkxiNnlNcmoxbFRESEgyZTc1SVh5NFlsVHREQVYwYWN5UVFYTzdsUWtic3Z3RUNIYjlyX2VvbV8yWmw0eWxhdUNGRGFtb011WFFxU2EyVzBWejRUcHfSAfYBQVVfeXFMTjJUQzhIY1loOUxSTF85MHdYaWt5UEFFMV80QU9vQUlEclJ5VXluOTNidndJcVFzY0k5cnBiMEdlRnpWUGhOSGx3SFdjMjR6enZZM05KeVVTR2JDS3FYUWJGTUpLM0QteW45ckNCTDNjLWJ4QzZfZ0RKa1BoT1FfQkdTa2hLbWFnNGp1QTRRbHU0ZURjcG5iVGdERWVCN1d5MDkxYXNHY0dicENReXgydkVHSjdWOXRlT1R0V0Y2OTE3NjdmV0Zqcy1lRWF4SC1sZlkwcFIzY1VYQThBcG1rZzdra3dUN0ljcW5jck1VeWxqUXB4dnpR?oc=5",
    "summary": "",
    "image": "",
    "source": "ANSA",
    "region": "IT",
-   "date": "2026-12-10T16:54:00+00:00",
+   "date": "2026-12-13T17:41:52+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
@@ -469,14 +123,116 @@
    "topic": "Society"
   },
   {
-   "id": "bc12a0ecf3",
-   "title": "Kaliningrad come leva per pressare l'Ue: Putin rinforza, Zelensky avvisa l'Europa",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1F0OXlGbDVSSU5yc1N6SWVHaW5KaUNQb1hCMDh3eUU1NW5TbHVQQnhTelhIa1RiSVZ4bVczZ0JiUzVldnRDRy1BbnlkTEdrQjRTS21Jd3c3X2Z6bmljR0N6dFZ3WlNLZjctWmw3MEdvVHU2bU1YQ2ppRWYtQWJDNG5IV0Z6a3lJeDVwSjNGYzZnS083bWtsUnFzQUs?oc=5",
+   "id": "143eff7b56",
+   "title": "LIVE! Super G femminile: Goggia all'assalto, al via anche Shiffrin",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPX0NoaEhjZnl3M0ZPN0lkb0Q0WEZ3dWNnUGVldllhcU9PbGE4NGVIV3RUbHh0VlZwR0xrUjB6NEp2dW5XcC1BNmk5bHhJbUJqN2o0amtMTW5jZU4tSGJUcVJnamd2dUtmXzhfYVAyS3Q0ZUloQkJ4LWNGd0o2a1lQcExlNHNSa3Vzc01lM2lDZk5CZzQxNWExZW1JSGRBSldhV1BHUVVwazRKN25MQk9iaVVLNkV2WnRNb0dCd3B5Q3EyWDNRWDd0YzB6Wm9UWFhqTENFNlBJRFREam5leDUxdnNlYi1OVEE1U1FRVDNxSlNiaVNSV1NFTlBoTUlacmV6OFN1bVZ3TkJoOVZRV3lkeDhDOFNzX0MwdkloSlgta0RPNkVIRktTTDBKaWFTMFZLZmowdFM5dEQ0b0ZNM0JBeg?oc=5",
    "summary": "",
    "image": "",
-   "source": "Il Fatto Quotidiano",
+   "source": "Eurosport.it",
    "region": "IT",
-   "date": "2026-12-10T16:35:44+00:00",
+   "date": "2026-12-13T17:34:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f8c41939e3",
+   "title": "Tragedia a Peccioli, schianto auto-camper. Muoiono una donna e un bambino",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb3lqd2puRGthMk53Z3ViaWptVjFCM0k3cmRUb21RMkhlZXlTRUhHSlFhU3dVT09UWE1BNmh5eWEwaXd3dFN6aG5PWkdiT09zNnNNb3ZjbFpBb0ZBNkRnMXNYUVVhRUZHb3g3UHU1RVR6elVmdHFCU29ndUhlZGJsTDN6NnpRQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "La Nazione",
+   "region": "IT",
+   "date": "2026-12-13T17:25:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f056c3bc94",
+   "title": "Rowling diserta la prima della nuova serie di Harry Potter, pesa polemica su posizioni transgender",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNelNTN09GT2ZqOTBZbWxGRU1CbGM4djlPeVJjY0RqZV9PVXBlVE5Lc1UyWmJuWWc5RHVUMHlrVU50eFBoejEzRFg3UnJ1MFF1bGktX3J4NDBobks3X2dsVU54dXk2Z2lYRzJhWERreFNkSC05NDVhSGR3bVdYb2dwYVpHSXdwczYtcmxBdjdGRy1CMFQyZmVYYXZzQllDdHNtVjRPNUd1VG1sOTJzX0RGdVBaRV9YdlR1US1uWUJVVm5PckRiaThFWG1yWTVLOHo4LWJOX21yNDlTZzVwUWVIVWU3aXBaa0VJOUJ4WXZURkl1RkNSWnZENHRHRXBpdk9rM1pTX2xWRm0yUXE0c0FCRF9IUENMX2RZOHZDR0p0dklISlNZZGxiODBXU1FWcnPSAbQCQVVfeXFMTUs1aG1XSHRELTNiXzRJUzlOZ1JRN1hxcEtnZVMwS1p0MmZkSUV4dFZyV3RiRFZDWnJsUWEyNGlZR1dYWV90cUFaX3F0THkwaks4S2x0SFlPcXlVZDVfYXFuOTh4UGdZaTFoU25zRVFEVDNtWlNtWnJnbVNxbHl4SWI2ZEp4M2xqQlFwTGVacmw1U1l1VVRld0hQWnQ1YW5UVFBYVlFXVi0ybHJGX1dfU1BHMWxLa2RhbEpiMnpiUDhBTVFTV2VkN0hTdDlKbENIdURJMTZnU09DakRCOGNOVEN5bXhOTGxOMmhLSWRqOGhaRGp1ZjhZUzlzMWJoNG81dUd0d0tZRlViYUtiZzFFUXMxNk1ieTVvNmJZMTBFS3dfMTk2ZGY5ZXc5Tl84YmZoYzZBQk0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Corriere della Sera",
+   "region": "IT",
+   "date": "2026-12-13T17:16:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "bafbc7de67",
+   "title": "Campo largo, rischio rottura su invio armi all'Ucraina. Domani incontro Conte-Schlein",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZ19qbTBNMzR4V0c0LUtGZksxc3ViT2hFNjh2Y3cxUnd3U2RYZzhCaEZiWktaNi1ISC1YX19NOUVleXNYNTE0bWM4N05BcHFqQ0djcU9PMndTWDRiZWQxUlJubXdGZExJTmVTVWs5THFVRUF6NEJPUEN2UEJYVmM?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky TG24",
+   "region": "IT",
+   "date": "2026-12-13T16:46:06+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e18e116197",
+   "title": "Inter-Torino 3-3, Lautaro evita la sconfitta ma la difesa nerazzurra fa ancora acqua",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUZKTXo3SkQtcjlkbmF5Y3owT1JmaVhhdEcyNzBhdE8yVGV4RFhIZWpGbl9sSXpmRl9wQnd0ZS1uMm81ZXN3OUZFcFEyeG9KcXFrVHgxdS1lMDNMS3hYU0wyMUE1Vnk2TnFiYTlsZlZ0d0NXUDE3NmJpT0ZGNE1HZ2pIWWtfVW5CWmFJT1M2cFM2eUp2ZDhaajdBSDZ4Wms?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "la Repubblica",
+   "region": "IT",
+   "date": "2026-12-13T16:28:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "78efc87282",
+   "title": "Lee Majors, morto l’attore di “L’uomo da sei milioni di dollari” e ex marito di Farrah Fawcett",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZG1GeWctbEkyUm1qWFhCdVJCSldmcm5Kb2w5MFBMc29XbkpiUFNvZXNhT204UnJmLUs1SEwwZXprcnUtdWtSZXhXckwta0N1NHRWNHF4ZTcyN3BMODE3RUJVWWhBRl9adkVUZ3FQTFc1S1U3R0Y2dm0zaldMdV83R2tLdnUxX19aT2x2Z1ExZHB4WkdBamhvZzZlYmJjR0lQSkxqdUZjNGxzZEFza2FySVZZV2d0VUtJ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "la Repubblica",
+   "region": "IT",
+   "date": "2026-12-13T14:35:14+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "805ea49677",
+   "title": "G20, Putin collegato, Zelensky non invitato: \"Non dimenticare che Russia è vero aggressore\"",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVks1RnRtZEJjVnluVmJiRjFxT20zakFPN0xaQmtvakZPX285cU5fR1FETUxDVXVicHROQUtZUG5zTF9fU2RGUlBuMVBqTXh6SUhGUmlaVzMzVVJCa1EwM0k3SFRFWWFQbHNsZkdqQjRMdGZMNDg0NXB4cF9mcEl3UEhxaGVNTEN5cGFuTkZtaUlXSUU3dFlYWkZiNkVqOE5xVTRNNUFUX01qRy1Od29xQ09mNHFya2liWmJnVEhhU1YyRkJtQ2tsWTFnOWl3bzZEejJrVnhGa3BtRGk0bWFpc0lTVVZ5aTVvQzh4eF80UVd6ZUl3b0NNZWZmTVNTSWEwNUk2QmxOMkluRXFrQmVZSTBkYlY4TmZKVW1DSHZn0gGjAkFVX3lxTE5uYldSWUVmUVdzbEp4T3FwcXBuc3pBTXF6dUdHUDJHX0sxNFFRR2hkbllHMW9zbXRyRHF5WUoxcWpJMGhOOVBHR0RpTG5icUY5ZXJIMG5Lc29RMmM5aW5Vdm5KOEJjMzlZYmRvR2ZHMHdvcXVXb2dfRkRkTEkzX0lZcjFTY0tzOHdaUDhmMUx5RndxRWhJLUNsMFc5cWR4UUpwaGxvbndWSGRVMmJ3cGhPd01BRUhHVndWMlR3M284ekhSdHhYNUR4SUdaLWZOSTJFUnR4c1RqRi1HYjV2MDR4LUkyOENrS2luZ3prWnpmcmpOWV9KT294Q3ItUjd5elNEVVJNbjZCajhob0tHSzNMLTVUN2tJdHZnYzF3X25lWmxtSQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RaiNews",
+   "region": "IT",
+   "date": "2026-12-13T13:23:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Russia",
@@ -489,14 +245,65 @@
    "topic": "Society"
   },
   {
-   "id": "da3ca3aa18",
-   "title": "Omicidio Riccardo Argint: fiori, peluche e messaggi in via Dezza, dov'è stato ucciso. FOTO",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUxTUzVvbFdid1FIcGFDN0JiS2FJckN3Qm5iNHlWZmpDSi1TU01YTDJyV2piNmZaZVVJMmFHY214bl9CUWhCRnBxaU1KRTJnY2pGbXQ4WFJ2UEo4QnZldFdUSXdsZEZzYUlnZVprV0JTYi1ZZndaRDRkbGVoY0FUTjZsaTNITGtaMW5SNVBB?oc=5",
+   "id": "bea9a4da3c",
+   "title": "Fontanaluccia, cacciatore sprofonda nel ghiaccio del lago: salvato dai presenti, morti i suoi due cani",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSXpsSXZ3Qlp3d05JOEZNOWFvbDVRd2FDamVsOF9ScmhzM3ozQi1Bdk1pRzVYQVFYR29fX2QzUnM1N2pzNHN3VFRMV1NnaU50N3ZkYzFma1UxQTVJM2g3M1FXel80M2NNN3hMR2VnZ2ZUN0RuNmNWemg1bjYyYTV5Mnhlam9wM1VLOTV6b2xabjJnbDJFLWo3QlMxc3NsVkYxX0hJOUlqcGVvNDlxYnB4MThSLWZ0dFRRaVVORDQyYVc4TGtxcGQ1cHdCSHlYR0FLRFVrSlV3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ModenaToday",
+   "region": "IT",
+   "date": "2026-12-13T12:58:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "511e982615",
+   "title": "Europei cross: Nadia Battocletti fantastica, terzo trionfo di fila",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHBSSFl4a2czNXhKcnVGM0JiaXl2a000Z1NlSEhCS0Y1Qk9SRWxQN1N0NjNmd0RlSk0wQzNtNDR6VEpIUWZCb2ZheWlqRnVsNm83cFJpS3o1T2EzQTUwOWQ4RTZNYWNsSEJBUjlMbl9JVmdFaTNKeGg2UEpYa1NHVFYwRllEWXFJQ1NZeVcycVVRUHZ5S2VSQzl6T3MyMk43eFdYUVJJMTF2Yk55?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky Sport",
+   "region": "IT",
+   "date": "2026-12-13T12:42:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2ee06f6fb3",
+   "title": "5 cose da controllare su WhatsApp dopo l'arrivo di Meta AI",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1R5eXJqUVZjQW1MeUVwRXZsajhCQ2xHeHdtTFlfOVNRLUw3RGFnLXc1TV9xY1BzVXdtcVNOUmJ1WHRwYlB4bktXd1djSzktSDhqN2ZqMGVPLTNXd2xwR1BGalFQWmdZd2hyNktOWUgwanVkS1d2NHdsaGRaLWVVSGNHQXJqYUZodHMyejdwRmM?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Studenti.it",
+   "region": "IT",
+   "date": "2026-12-13T12:36:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "cac5fb5d42",
+   "title": "Milano, Calabresi: \"Senza piazza Fontana mio padre e Pinelli vivi\". È polemica",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnB0MGdxWHRubldnV1N2OGYxMTI5aXhiel8tdjhGV2xZUkNYRGoxU2tZWlFPT2FwREdVRldqLVZMaDI2RGZ5ZDVOeEhJbS1JelRReVY4dGo5LWlkWHc5eVQ4M1hjbzBtSkgtVTZLZ2pnZS1jcEptVTl0azAyRHAtcXpFZTkwQ2VMaVltMXdDNnFPREhMd09maw?oc=5",
    "summary": "",
    "image": "",
    "source": "Sky TG24",
    "region": "IT",
-   "date": "2026-12-10T15:41:50+00:00",
+   "date": "2026-12-13T11:37:05+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
@@ -506,31 +313,31 @@
    "topic": "Society"
   },
   {
-   "id": "1d4f6271cd",
-   "title": "Data center in Usa, l’inquinamento prodotto per alimentare i server associato a 650 morti premature",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPamsxLWt1Z2V5aWoxaDh0S3VtWWlNcWcwLTk4cTlRWFlMY2ZHR2laV2ExaUlEQXhOWC00dnVtZkdlWnVCbll4ZHpZNWJnRzFzLXVxMF9CRTBkWU5yNXQ1Ry16b3RSVG0zV05aMnExLXM5bVpWU3JQUnVpcXJjdUZYOWJ4ZnlaY1VaY3lMbHJJQ2JmOU82eFhPUUFGU01teXlvZjFUZ29wdHhvcmNQcWlDcVFNbzEyVDFKMmNWWXRXMEZPUDdPamZzLVFFcktkazVqMF9oQ19acEFmNTdLZXpHcFJ5THdpVmdMeGUwVXJXaDRJczFVTk1DdnRhdnFxdDBlbHl6Ymp2TnFBa1ZP0gGSAkFVX3lxTFBQdFpqMzg0RWdzdHdKbV92Tks4cW0tZzhwSW1mWTRxVHBmMjhIUkNRMGdTUXdmOXFPMnpIX2VoZjBhQ3ZZS0RhbW8xYXJNWG13X01IOEE2Uno2b2pfclY2MzJqeVZ2a3g0eEl0VGxPTWNtU1pVVF90ZzlLc3JPbXEwMXB3aE5DTTBEREVzbkJRdzJYbUpXZDJUZ1dmd0JPbkNQOTFxUHdVX3l2eEF4QXFDZTgzQ3NkYVdOeXFqc2J3QmRzYk1BMS0xeDBCWHFmOFFiM3VXSVIzdG40MXFseGZwNm5rWjJWal9LZTFVbjBpaEdDYjNxb1VxZ3ZaZE1KcnpjX0RjNmZkVmVsM2hrRW9JeVE?oc=5",
+   "id": "c23bde148d",
+   "title": "ChatGPT si accorge di un ictus dai messaggi di un 60enne: \"Il tuo modo di scrivere mi preoccupa, cerca subito aiuto\"",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGJ6NV9mdXBJY0YxaEFjQXZPVUVva2RySW5SY3hnVFZlOWE2cFN0VC1JS1VNSEJ6Q1U4OXZpZkF4WHZrOVhMWnJMTVNoblBjdnJEWVNXdHJ5RTBLVS1mdXFBSWFsUzIwektxTWNPWVhzdG0ySS1LZTFJNGQ1Q0hzWmYtdFR1MV81aF9xWC1IQXcyZUs4UmdOOV9rTXDSAWhBVV95cUxNVTFwYXBIYkRXbzZkNWdwUzNwRUJrWVp0eWJqUGE1WE5lUEtEWHRoM0Ntc0RfQXBVNDluV0hULWFaV1FRQkNHNVFBN19Gb1NST09xd0RtQTNPN2Y4c01sWFdfeGlEUmlSUw?oc=5",
    "summary": "",
    "image": "",
-   "source": "RaiNews",
+   "source": "Tgcom24",
    "region": "IT",
-   "date": "2026-12-10T15:24:00+00:00",
+   "date": "2026-12-13T10:38:19+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
     "place": "",
     "flag": "🇮🇹"
    },
-   "topic": "Society"
+   "topic": "Tech"
   },
   {
-   "id": "b997498e4c",
-   "title": "Tragedia in ospedale: mamma muore dopo il parto a 34 anni",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcUlINzAyVlpoNDZMaFAwXzFNdHJqWnJmakpNWk8xdTVuTnJOMHdNRHQ0YVhrcVF1N0xCa0s3T3piOTA2ekNvQ3k3eHhCU3hHYnBtVzIyM2Rhc3FfX3FGUXBoZ1ZyZ3U3cklLanFRN09MVjUyLWNOMXpueFZibTc1c1cxWkdxWXhHRmc?oc=5",
+   "id": "3be1920cd6",
+   "title": "Bollette del gas, inverno di fuoco in Bergamasca",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNak9VUHBjbFN6UnYwSjFLN3U5a1Q2SXFNcUNWUk41TWZWWWhzR1VVVjA3RmExUzNQMkhPZmVUdUEzUnRIbndXcE1QOGVmWEpydEZVVy0xVnZ3dEgzR3U4dUlLLVBJNXFIUFhURkxUQzljVmt4c3piNEpwdm91U3YyMG5kaXVoRUJNU1dOcWtHekliNjlUQ3VEOV9RWEtKR2VVZko5VDZQVmhUb2o5M0k5RjFqOFF0bVd0WUZZ?oc=5",
    "summary": "",
    "image": "",
-   "source": "TrevisoToday",
+   "source": "L'Eco di Bergamo",
    "region": "IT",
-   "date": "2026-12-09T18:08:53+00:00",
+   "date": "2026-12-13T10:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
@@ -540,31 +347,31 @@
    "topic": "Society"
   },
   {
-   "id": "037f95a04e",
-   "title": "La NASA farà costruire in Italia le prime basi per la superficie lunare",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04ZzczdVZmdEtobXZDcmJDVnR3Z3o5dVBsdDdVR1NFR0pFNlVkVzMwcWlGc2JEYmFkLVdjX085WUh4SEV2eXJBNWstRzlkeWcwWmk4bUIxSU1ab25Bc3F4cFY1YmFHUTBfTkFXc1Z6b0doVEM0cFJaYVRzZFpYdw?oc=5",
+   "id": "4d7e6f1cae",
+   "title": "WhatsApp non consente di togliere la nuova icona: breve guida per disabilitare Muse",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFhLMXB3ZU4xTWYySkhfd1hiLWhKVmFBaUdvTTAtalF2RUlkMmFqaE04bTFpQ0pTdkNYMnpCTFFrQjlORW9YSFltUnI2QXE2dlpBQUNVNV9PNGR1c1dPUVBoODh3NV94TkhXNkVkaXFpTGR0RnU0Z2l5MjFyUFJLQ3p2RV90OThJNFlUU19FMDZJMGFDUnJocUlBc1BxSGxrekItMDE0X2R1WVRraDJLdXEwVzFzWjFvYkJFZGFFYjhrb0Y2ckxfbg?oc=5",
    "summary": "",
    "image": "",
-   "source": "Il Post",
+   "source": "Fanpage",
    "region": "IT",
-   "date": "2026-12-09T16:09:34+00:00",
+   "date": "2026-12-13T09:43:49+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
     "place": "",
     "flag": "🇮🇹"
    },
-   "topic": "Society"
+   "topic": "Tech"
   },
   {
-   "id": "2418877a33",
-   "title": "Mente lucida: bastano piccoli gesti per abbassare il rischio demenza",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2VjVy14eFNTOXZuYkVHY1BmdlpfV2hNdWFsWWl5LWkxYml5UVJTVmlFd3VCZFRzSVZpczNfNmFsSERPZEVfTUVLYkg4TjN2Q3JzOGE1RGRzUWlIdEpGUi1RUHAtcW1NSGRNc2JYWUlqbVIxcWZ2OHdtSU9VclZNdlhIME1uRVpYMnlvRHhWb2lYZnJyV3JXazVabk1wVnZRdnp6TWpBdzFhWUdtUUV3cVcxNU0tQjhub1E?oc=5",
+   "id": "953a3eefc1",
+   "title": "Statine dopo i 70 anni: quando continuare e quando valutare la sospensione",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWdHVDUzQjR0ZW1EMm45YU9RVXA1VUtTY1BvZUhHV2U5dThzV29MMFgtREtmV1hzajdQTURLb0k5ZGtGOG5BeUVBaEFrV1FLVEctdU9Wd2ZtOXkwbUlGaHM3d1A3VWR2YTMxVzJySGc0RzNiN0RVZnlIdko4MDlQMkVzQmdYQUpRN0JKUlFwdmFUdFEwYlJxalVQQ1hmb3Nt?oc=5",
    "summary": "",
    "image": "",
-   "source": "Mondosanità",
+   "source": "My-personaltrainer",
    "region": "IT",
-   "date": "2026-12-09T12:54:38+00:00",
+   "date": "2026-12-13T08:50:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
@@ -574,14 +381,184 @@
    "topic": "Society"
   },
   {
-   "id": "d456edaf7f",
-   "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdnZLb3VoTFlPdEd1cnBHMEpjQ3locDdCZEgtWDRsMmVqODRKQzBIbWRraGdlUzFERjBNV0NRWWZESG10UkR1UGQ4T1hfdGNtdEZYcHRSVGNicXNvZUZ5Z2ZHYXNidjlqNTg0b3VUaUtkOERHdHlGLW1VX3hFdWxYQWRvbWM0WkNDRE0zY2VzY2dNTTFYYmpLY29sZ094R1FETVMyMWlKem1fQUtqZG8zbi1ORFlVd2xKaUR3NGM2eHpXMFpOUzluMkpDRHFFdWUzYXNMbUVIamNkblEwbWVDXzJMUXl3Vy1zRzNWMmltMUI1aXAxWm1oWVFQQ0w5Nm14Q3R5ODk0NENRTlZaQWVfRGJIaEZ4QdIBmwJBVV95cUxPaTZOZzlfUGlnNDZOT3hoZmFzOXhhVjlZa1FsRXpZNEkwTVgzN29UbEVHanY5VDcwYlVuajVUbnRseVV5NUEtcWM2X3A3UDNYQzZNRWYwU3pnUjh3ZHpiSEpnTVB2ZVhRZkIyTWR6VDA2cHFNQnE5NXg2SXNuMm9ha0t3N3F5bzhkcEF6bWw5RVpCYnplbXFYMl92UkFKQ1ZmYkhtMWMxbEkzcUNaRDh5U05NbS1ibjJ4QXAtbHVLR1RiVHBKUXpRWTVKVUhNMXZ5WWJsRUdkVTJSSUdLaFd1Sm9WSWotZWlDa0o4VDVDS0RtNE02aDlWTGNQbUNCcGFuN2VkdXg5ejNmeDJVdmxvUGdjTXJFZWtpeGQ4?oc=5",
+   "id": "d3c4475ea7",
+   "title": "Tre ragazzi aggrediti a Milano, uno accoltellato è in gravi condizioni. Fermato un 21enne per tentato omicidio",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRllmTTlWLVlFVWhIR2diSkYwdExXamQydzlTQ2tUOXlzRU9FSER4SzVnTWNyNkdEY0pDWnoxYWhVUF9rYTZZeEtaY19EX25iSk9oSTRpbF9pZVVORXNBWkZzeE1jOXdRUmVWZmRmcVdBenZ3bVZqazdIby11UWVmSjN0bXpheVl2QmtfOW5QSV84UEVoQlBQM0hwOUZCRjA0d213SllxbjctdDRpVXBkMzBwLTU0UkExT0pnejIzX1k1aWMyQ3FubE9IeEZGNFVESzkwNWV3TmNlQS1sVmZtcnBIMTVlS29NcHM5QW9BMkZHbk95RUHSAfsBQVVfeXFMTmhMS1JfbFAyVnhkVWdUb0NNTkJGd01KUEY2eGNUeFVQQlJ6TExaV3hheEhXcjllVVNGQ2xFUlpTcnhLVzNIWFRFaktFdmxtVHZ3UFJTRExabEo3cFlxU2NlVnEwTWZZRlg3aDFIX3NuRG92dE1MZTE3MlVvWnQyVmExd2lkZ0QwUThQaFRZaFVhSkdZd0hSWTBzVS1pUVlOREJ6OEg5WjdJenFHRFAtaVcyNjUxdUs1YU5ZUFdMN01IM05zN19nSGk3aWFkOGxIa0JsZFRYUU9TdTdpZzFvODhLdVRNUjA3SkV1NnczSGV0WlNEczY3R0ZjYzA?oc=5",
    "summary": "",
    "image": "",
    "source": "ANSA",
    "region": "IT",
-   "date": "2026-12-09T10:46:00+00:00",
+   "date": "2026-12-13T08:30:06+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "687114dcb8",
+   "title": "Ballando con le Stelle, la classifica e chi è stato eliminato ieri sera",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQy0wY0VadTMwWlN5dEdrVGFUdWtNcnNuODdETjE2d2hVblZxaWxqUUFIZTdvT3ZPOHdrY0QzdEVYbVJ5ZUdsbDVGR0NrUVprVnN6TW42RnNpUTJVU2dUdDJBc3dHZ21FRXhWSFludEowcFpkS0dySWZfZzZRUmxPbw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky TG24",
+   "region": "IT",
+   "date": "2026-12-13T08:17:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "14bf7c265b",
+   "title": "Di cosa si parlerà al G20 di Miami (senza Avvenire). In vista bilaterale Trump-Meloni",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmRHYnc0VkFrTHl1QktmTjVrY2ZEc2Z0b0laSXhMN1RtZmxZa1B0cW1hYW1tME92NXpFem03LUU4a3J0TGNiczFkSzEtTDlOU3RYQV9lVlp4a09YaUtyVkNLQllsTzhaWFlBS3E0QWZKRnU4ZjNrVFhFTWxldkxOckcyZFQ5X1VuN0MxNFRWNWlTUG5vbVFMeDh1ZnBzeWpZRzB0VnFqZVFXNWlSTGI0UlJnenRwSl84eHBHOGd1MA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Avvenire",
+   "region": "IT",
+   "date": "2026-12-13T08:07:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "63a980b897",
+   "title": "Il biglietto dei familiari del 16enne Riccardo Argint sulla panchina di via Dezza a Milano: «Abbracciamo tutti»",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNRElQUkt5WjE1N21VMmZuUWZvTWliZ3AwQk9rX1BxXzQ0UFpnYUYtSE1JWllRSFJqNUJjR0x5dWRwcGZqNG5xUEw2NGd3X1R0RnJzRXdlRlh6ODZLMDZJaTdTa2lfamNpT2JMaUh4M3pPczBfNDFqNGgzNmJTQ3ZDa3l6YU5nMVJMaFZBR20yWGxqWFNMeW9WSUxXWmd0djg5c255ODhqRmx6TDVYdGt4dnJTZWlhNjNVbS1XU0FzVlhRTlFHNGoyODlqVm50MzlYeFM1TW5uZk5RMDg4YTFGeEpiZ0dzbGFRb21JMVZxTW9POXBlUTNBc1BLODA1U1dENHFSTzJHZ0Nza29PU3FwQzVIbEU4N3dmeGpSRUhOQ2RWYTZyTGhGRDhNR2lmaUM0enFZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Corriere Milano",
+   "region": "IT",
+   "date": "2026-12-13T07:23:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1a19e51769",
+   "title": "E' corsa ai regali di Natale, ora si scelgono anche con l'IA",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYXp2aFVfRDBhX3JrVmI0OHlhQW1XUGttS0E0bnEtdnlKN29yYlEyUWtBODM3Uk9Dcnc4R0ZoRWdoOXlDaEJrNEZqNDJDNXpWUmdJYnMxS050b2s3QXdvcWFWTm95NUNmbmVIOXRZbG84NWhudmFEZnFhTFhaMzRBU1Z1VkVxM3l2c2JOLTFIMTBLU190c3dndDl3UTJIVVp1OUpyUDR6N0lKQ2IwazlmRGtBR1E3TGZ3TmlhbThVczJlSUFSTURBM00wYzZ3cGlSVnZLZWNaUTBwUXJ6UlNZbjlENzhVNll4Y0VGcdIB8gFBVV95cUxNb3hLRFJkLWNlangtUThIa1NWcDVVZzBWam9WekxQUFV3OEpRNy0xWkEzUWQ0QlRFTlBDYjdYMG1ZVnZ1X0FfSkVlQjd4TlVDUWdERTExU1dJRGtSTlZzcjFjMk5EaGlPcEVlQk5wYmxZaUpKVlBISWVJbTNmR19pT2J4Z2laWVF2VjlWeTl3SXE2SFB5RG9pSm5zdUk1TWhYNWoxWklTWW5mMUw4WGFxS1FvVU5KVHNkTnlrYXhsWTVmNkt2S3lydVBKbUhGR1Y3dEQwajZocHFYZmVkakMzVWdrNXJOSGQ3NE5iRTNVOVh0UQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RaiNews",
+   "region": "IT",
+   "date": "2026-12-13T06:55:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "84bf204233",
+   "title": "Supermercati Gs (ex Carrefour), sciopero il 23 dicembre. L’azienda: “Chiusi anche la Vigilia”",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHhpNUNuRDdpQUtNSVMycnE0dWZhTzY1UU9fWXdObXFtMWJYSmJlQk5PM2tlci1jNWgwWGJhQU95clF0Uzd6Wks2UUxtcGlGeUNFSlVndlFEVV9ROTNHNUc4RkhxWjlBekNPREVueVp1Vm04QlpKdzFfNHBQUzFTVFJmUzBlbmdPOW8wRnB5TVB5ejd4cXptdV8tWFozYUJrQTYyaHV0aGs1M0R1Rkh3Sm5pVQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "La Stampa",
+   "region": "IT",
+   "date": "2026-12-13T04:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7a8940297f",
+   "title": "Manovra, fumata nera sul condono: stallo nella maggioranza",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeldYdXd4QmJqQ0otNHdTc2J1WjlJWGVMa3UtdEVSc0tINElBcWtJMEpOUTNBeUFkaHdZQmRMQzhDUjlEalYzbGxJRS1EeXotQ2RHdjJzNi1SVktNZ244aWVoNzRqYTktaG9rUmwxdm9zcHJPaHJQX2k1bHF0QjNPd2pKUE5LYWItWGxiMlZ2SEs?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Il Sole 24 ORE",
+   "region": "IT",
+   "date": "2026-12-12T21:48:34+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "27879b4622",
+   "title": "Abascal con Meloni ad Atreju. Ovazione per il leader di Vox. E Vannacci attacca la premier",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTBqcS1zZll1WS1ldmZiUV93UlU1U1ZPMXk5MXBHOUx4RkpDZm56WXVPYS1YQkxsbFBxWFlQOFc1MWVyVmRWejFoSF9mY1VTZDRRU0VMbmpKaXZoWlVlN3FiOFF2MW5WVHNLSEF0Snl1bURsZm1uRGZ6SktzTDNrLWVfUDhqTkRkWVBvVUFXTnZhQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AGI",
+   "region": "IT",
+   "date": "2026-12-12T20:38:36+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "736efecae1",
+   "title": "Addio a Graziano, il ferroviere che contribuì a fondare la Pro loco di Roselle",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wMGJvdkg2eVhWVkpsdTJYZF9ROTFlcEFTRTZUZWZmLTZHOGxWVDlLRHVKVW9nX1pJZlNDZWZETGFTRnNQYW5CMjBsd195cWdCUFNqLUlxanBTaXpIaG1Tcm1QSTJ2TmlK?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "MaremmaOggi",
+   "region": "IT",
+   "date": "2026-12-12T15:13:53+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7b63b11550",
+   "title": "Borse, Europa in rosso nella settimana della Fed. Milano (-1,3%) limita danni con la difesa. WS contrastata",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVZoM1Jsak9OeWZGTmVNZzgwT0xFcXBvV2M2SHFjbGNhV2VOUWxMcGJVd0dBdjRzRUk0S2w1WDFyVzB3cU5rblZTZHJBeW50V1BGSmx5Z3dWeGtpc3FOSC1YWmVwcGQ2bU9pVjU0VTFoR2R2TVUxS1JjaDh0SnRVSnc2UkswTzhIX0xvRm9IM0FGLUNNQ3MyU2FPUERrUTJ6YUI0UA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Il Sole 24 ORE",
+   "region": "IT",
+   "date": "2026-12-12T07:09:20+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Italy",
+    "place": "",
+    "flag": "🇮🇹"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ae7367e666",
+   "title": "La nube inquinante di Colossus 2, il data center di Elon Musk, si osserva perfino dallo spazio",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWktJaTl0OUxjLTdUbnNLelhKUTR2NVFZY2pVZU9uRlRwRWpRQ3gtNXlibmpnc2oyRncyM0NfSVE0ZGplQm9KQ1BpMTJwbHJsVXY3bWRpY3NjXzU4c1drX3NZdEsxa2t0eW5PcDZneWEtQ0N3ZnpjdWtQSUxPaUdKT01NZ0lWV25HNnhIekdiNS1aXzBucF9Uck0zSFZYaDByWl80ZkY3SEpwS2pLeEIyWjRCUk51QXA4X3c5d0lMaTJScFlQV1dud2FGcmd0WG9pbFVwZHRfRl91VGg5NFV2UzFCb2UyT1JO?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "la Repubblica",
+   "region": "IT",
+   "date": "2026-12-12T07:06:55+00:00",
    "coverage": 1,
    "location": {
     "country": "Italy",
