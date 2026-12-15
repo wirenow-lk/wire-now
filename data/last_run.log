@@ -1,11 +1,11 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 92 stories
+FAIL Ada Derana: HTTP Error 429: Too Many Requests
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 31 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 29 stories
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 16 stories
 OK   Daily News: 77 stories
@@ -23,7 +23,7 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Billionaire Warren Buffett leaves millions fo (6 outlets) | Former State Minister Nalaka Godahewa Remande (6 outlets) | Earthquake Kills Dozens in Northwest China (6 outlets) | Namal granted bail in Airbus bribery case (5 outlets) | India-US agree to trade deal, targeting $500  (5 outlets)
+Biggest stories right now: Earthquake Kills Dozens in Northwest China (7 outlets) | Russia and Ukraine to swap 3,000 prisoners in (5 outlets) | Billionaire Warren Buffett leaves millions fo (5 outlets) | India-US agree to trade deal, targeting $500  (5 outlets) | Raoni Metuktire, Indigenous leader who campai (5 outlets)
 
 8 new stories to post
 
@@ -41,31 +41,50 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-    could not post: <urlopen error [Errno 104] Connection reset by peer>
 * Hiru News [3 outlets]: Six tour guides arrested over unauthorised visits to Nildiya Pokuna
     important (also on Daily Mirror, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* NPR [3 outlets]: Judge dismisses classified leak case against ex-FBI director James Com
+    important (also on AP News, BBC World) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Daily Mirror [3 outlets]: Oklahoma town reels after police force quits following violent traffic
+    important (also on BBC World, Daily News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'Howe-liday'' is not in the article
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
     gemini failed (The read operation timed out)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    attempt 1 failed: AI did not reply with JSON: ''
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
-    gemini failed (AI error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is curr)
-    gemini failed (AI error 400: {
-  "error": {
-    "code": 400,
-    "message": "Request contains a)
+    cards OK (attempt 2, written by openrouter)
+* Newswire [4 outlets]: DIMO secures Rs. 688.52 mn contracts to upgrade Katunayake Expressway 
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [4 outlets]: Trump hosts G20 summit with a few leaders ‘he doesn’t like’
+    no AI summary: saving the rest of today for important news
+* BBC World [5 outlets]: Russia and Ukraine to swap 3,000 prisoners in largest exchange of war
+    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    attempt 1 rejected: the name/word 'USGS' is not in the article
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    cards OK (attempt 2, written by openrouter)
+
+Top 10: 1 fully explained (1 new this run)
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 11 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
