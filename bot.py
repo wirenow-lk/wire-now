@@ -1117,15 +1117,29 @@ SERIOUS = re.compile(r"\b(kill(?:s|ed|ing)?|dead|death|deaths|died|dies|murder\w
                      r"resign\w*|impeach\w*|assassinat\w*|coup|outbreak|epidemic|evacuat\w*)\b", re.I)
 
 
-WARN_WORDS = re.compile(r"\b(warning|warns?|alert|advisory|red notice|amber|evacuat\w*|precaution\w*)\b", re.I)
+WARN_WORDS = re.compile(r"\b(warnings?|warns?|alerts?|advisory|red notice|amber|evacuat\w*|precaution\w*)\b", re.I)
 HAZARD_WORDS = re.compile(r"\b(landslide\w*|flood\w*|cyclone|tsunami|rain\w*|storm|thunder\w*|lightning|wind\w*|"
                           r"drought|heat|monsoon|depression|sea|tidal)\b", re.I)
 
 
+# a warning about another country is only shown if it is big enough to reach Sri Lanka: a tsunami or cyclone in our
+# seas, or a disaster next door that the report itself links to Sri Lanka (owner's rule, 17 Nov 2026)
+REACHES_SL = re.compile(r"\b(indian ocean|bay of bengal|arabian sea|laccadive|south india|tamil ?nadu|kerala|maldives|"
+                        r"sri lanka\w*|lankan|island-?wide|our coast|coastal areas)\b", re.I)
+BIG_HAZARD = re.compile(r"\b(tsunami|cyclone|depression|low[- ]pressure|storm|monsoon|earthquake|oil spill|outbreak|pandemic|epidemic)\b", re.I)
+
+
 def is_warning(story):
-    """A disaster or weather warning for Sri Lanka (flood, landslide, cyclone, tsunami, heavy rain...)."""
+    """A disaster or weather warning for Sri Lanka (flood, landslide, cyclone, tsunami, heavy rain...). A warning
+    about another country counts only when it is major and can reach Sri Lanka (e.g. an Indian Ocean tsunami, a
+    cyclone in the Bay of Bengal); a flood warning in Japan or a storm in Texas is news, not a Sri Lankan warning."""
     t = story["title"] + " " + story.get("summary", "")[:200]
-    return story["region"] == "sri_lanka" and bool(WARN_WORDS.search(t) and HAZARD_WORDS.search(t))
+    if story["region"] != "sri_lanka" or not (WARN_WORDS.search(t) and HAZARD_WORDS.search(t)):
+        return False
+    country = (places.location_for(story) or {}).get("country", "")
+    if country in ("", "Sri Lanka"):
+        return True
+    return bool(BIG_HAZARD.search(t) and REACHES_SL.search(t))
 
 
 def is_breaking(story, now, hours=2):

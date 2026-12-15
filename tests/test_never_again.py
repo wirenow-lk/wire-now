@@ -156,5 +156,13 @@ _bk = open(os.path.join(os.path.dirname(__file__), "..", ".github", "workflows",
 check("the backup is encrypted before it is stored", "openssl enc -aes-256-cbc" in _bk and _bk.index("openssl enc") < _bk.index("upload-artifact"))
 check("every backup is restored into a test database and compared", "restore test passed" in _bk)
 
+# 17 Nov 2026 (owner): warnings are about Sri Lanka; a foreign warning only if it is major and can reach Sri Lanka
+_w = lambda t: bot.is_warning({"title": t, "summary": "", "region": "sri_lanka"})
+check("a Sri Lankan landslide warning is a warning", _w("Landslide warnings issued for Kegalle and Badulla districts"))
+check("a flood warning in another country is not", not _w("Flood warning in Texas as storm hits"))
+check("a far-away tsunami warning is not", not _w("Japan issues tsunami warning after 7.1 earthquake"))
+check("an Indian Ocean tsunami warning is", _w("Indian Ocean tsunami warning issued after Sumatra quake"))
+check("a Bay of Bengal cyclone warning is", _w("Cyclone warning: depression in Bay of Bengal to intensify"))
+
 print(f"\n{'ALL PASSED' if not failures else str(len(failures)) + ' FAILED'}: {len(failures)} of the never-again checks failed")
 sys.exit(1 if failures else 0)
