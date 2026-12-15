@@ -1,43 +1,50 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 100 stories
+OK   Ada Derana: 92 stories
 OK   Newswire: 20 stories
-OK   The Island: 9 stories
-OK   EconomyNext: 15 stories
+OK   The Island: 10 stories
+OK   EconomyNext: 31 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
-OK   Daily News: 73 stories
-OK   Sunday Times: 2 stories
+OK   Newsfirst: 16 stories
+OK   Daily News: 77 stories
+OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 15 stories
+OK   Google Warnings LK: 11 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 31 stories
+OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Billionaire Warren Buffett leaves millions fo (7 outlets) | US and India announce trade deal at G20 summi (7 outlets) | Arjun Aloysius arrested on bribery allegation (7 outlets) | Nalaka Godahewa arrested by Bribery Commissio (6 outlets) | China earthquake kills 61 as rescuers search  (6 outlets)
+Biggest stories right now: Billionaire Warren Buffett leaves millions fo (6 outlets) | Former State Minister Nalaka Godahewa Remande (6 outlets) | Earthquake Kills Dozens in Northwest China (6 outlets) | Namal granted bail in Airbus bribery case (5 outlets) | India-US agree to trade deal, targeting $500  (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [5 outlets]: Former State Minister Nalaka Godahewa arrested by CIABOC
-    important (also on Ada Derana, Daily Mirror, Newsfirst, Newswire) - researching
+* CBS News [1 outlets]: 3 people injured after 2 aircraft collide on taxiway at John F. Kenned
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [2 outlets]: GMOA postpones planned islandwide strike
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+    could not post: <urlopen error [Errno 104] Connection reset by peer>
+* Hiru News [3 outlets]: Six tour guides arrested over unauthorised visits to Nildiya Pokuna
+    important (also on Daily Mirror, Newswire) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 400: {
@@ -49,38 +56,15 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 1 rejected: The claim that no further details have been released is not stated in the article.; The blurb says 'after visiting Bribery Commission' but the article says 'after arriving at the Bribery Commission'.;
+    attempt 1 failed: AI did not reply with JSON: ''
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
     "message": "Request contains a)
-    attempt 2 rejected: place is empty, not specified in the article
-    -> no cards; posting with the site's own summary
-* Newswire [1 outlets]: ITAK protests against PTA and proposed anti-terrorism law outside Pres
-    no AI summary: saving the rest of today for important news
-* Hiru News [2 outlets]: 25-year-old arrested with over 55kg of cannabis in Thanamalwila
-    no AI summary: saving the rest of today for important news
-* EconomyNext [5 outlets]: Sri Lanka parliament passes 2027 budget
-    no AI summary: saving the rest of today for important news
-* The Island [7 outlets]: Arjun Aloysius arrested on bribery allegation
-    no AI summary: saving the rest of today for important news
-* Newswire [7 outlets]: Billionaire Warren Buffett leaves millions for longtime employees
-    no AI summary: saving the rest of today for important news
-* BBC World [5 outlets]: Morocco appoints first ambassador to Israel after Eisenkot becomes PM
-    no AI summary: saving the rest of today for important news
-* AP News [6 outlets]: Strong earthquake in northwest China kills at least 62 as rescuers lar
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 4 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 400: {
+    gemini failed (AI error 503: {
   "error": {
-    "code": 400,
-    "message": "Request contains a)
-  meaning check: 15 stories judged by openrouter:openrouter/free
+    "code": 503,
+    "message": "This model is curr)
     gemini failed (AI error 400: {
   "error": {
     "code": 400,
