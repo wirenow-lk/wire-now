@@ -1365,6 +1365,16 @@ def minutes_used():
     return (time.time() - RUN_START) / 60
 
 
+def _api_msg(body):
+    """The useful part of an API error, on one line (the log used to cut it off after "Request contains a")."""
+    try:
+        j = json.loads(body)
+        e = j.get("error", j) if isinstance(j, dict) else {}
+        return f"{e.get('status', '')} {e.get('message', '')}".strip()[:200] or body[:200]
+    except Exception:
+        return re.sub(r"\s+", " ", body)[:200]
+
+
 def ai_chat(model, prompt):
     """model is "provider:model-name" (e.g. "gemini:gemini-2.5-flash"); plain names go to OpenRouter."""
     provider, _, name = model.partition(":") if ":" in model and model.split(":")[0] in PROVIDERS else ("openrouter", "", model)
@@ -1383,12 +1393,14 @@ def ai_chat(model, prompt):
                 data = ask("flash" in name)                    # no "thinking" for quick jobs (faster)
             except urllib.error.HTTPError as e:
                 body = e.read().decode(errors="replace")
-                if e.code == 400 and "thinking" in body.lower():
-                    data = ask(False)                         # a newer model wants its own thinking setting
+                if e.code == 400 and "flash" in name:
+                    # newer models reject "no thinking" with a vague "Request contains an invalid argument": ask again
+                    # with the model's own thinking setting (this silently broke every Gemini call from Nov 2026)
+                    data = ask(False)
                 else:
-                    raise RuntimeError(f"AI error {e.code}: {body[:300]}")
+                    raise RuntimeError(f"AI error {e.code}: {_api_msg(body)}")
         except urllib.error.HTTPError as e:
-            raise RuntimeError(f"AI error {e.code}: {e.read().decode(errors='replace')[:300]}")
+            raise RuntimeError(f"AI error {e.code}: {_api_msg(e.read().decode(errors='replace'))}")
         parts = ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
         text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
         if not text:
@@ -1648,7 +1660,7 @@ def council_call(role, prompt, settings, avoid=None):
                 DOWN.add(p)
                 print(f"    {p} unavailable this run ({msg[:80]})")
             else:
-                print(f"    {p} failed ({msg[:80]})")
+                print(f"    {p} failed ({re.sub(r'\\s+', ' ', msg)[:160]})")
     raise RuntimeError(f"no AI available for {role}" + (f" (last error: {str(last)[:80]})" if last else ""))
 
 
