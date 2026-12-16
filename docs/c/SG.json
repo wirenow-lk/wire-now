@@ -1,255 +1,51 @@
 {
- "updated": "2026-12-13T19:45:39.890343+00:00",
+ "updated": "2026-12-16T22:06:18.353665+00:00",
  "code": "SG",
  "name": "Singapore",
  "stories": [
   {
-   "id": "8b53659392",
-   "title": "Man Utd XI vs Crystal Palace: Starting lineup and confirmed team news",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMnBtX3hVUzRNaFZ0OVpOblRTMFU2bE1WWUROQzNNaS1BMlRNSlN3X1lZeE1WOGxDWDVGdjgweXg2bmFvMWQ0eHNkVlZZbV8wcWlocXIyYU50VXJNUHk2eHh2RTZpamJWam5qdU5XWUF5V2xNTXJzODYzclUzMjNaN0NPVW9WYzVyXzJhcHJLT2Nta0xJSmtaMkFBU2xuV0stbUpzM1ZwdUNuSVc2ZUs2dkExYlRWSDdkWlAtbFdoSmJjQlBpSGFpb3I1UTRQMTREQ0cxTGFRY0t1TjBDS056R3QzM0pVbDBNcTd2RlY5Vm4wUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "London Evening Standard",
-   "region": "SG",
-   "date": "2026-12-13T17:49:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1d2f5cb3cb",
-   "title": "Arsenal ratings: Martin Ødegaard stars with 9/10 and brace vs. Bournemouth",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnJxNDZRV1o2bFZWeUVpbkVZc21IbEtTQnBYNzJJOHgycTdOcklySHVPc2tDdzhqdlpZNVNJSHhHS3RJMTM2NUVjNGdzeUtzdXJhQ09OMkROV1ZrU3g4cmtmN1R3d1JIY0ZRMWZEMGRIbmlDZ184OVRWeUYwTEQtUjVNR3NLbFZkLXo3cXNlVHZMdktidzZHNlU4N2l4dw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN",
-   "region": "SG",
-   "date": "2026-12-13T16:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ce013047c9",
-   "title": "Sgcarmart, MyCarForum membership database hit by cyber breach",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRHRXWnhBck56SmtSTVp6bDREV1I5ZjRkd1VDQXdJTGJXQ3BoYnlHSWxoVkZTeDVzUmYwVHU3elZ6Ym1aLXJVb09uQ3dCRS1OcTBjcVZIRjNteGZPZ0V3UFVMVFpKUExRUW9mSDNxY2pnMGZuZUlpY3JCeGt6NFZYXzdFTnlyR2tHa3hWbUR3cjRVVmRFRUdOaldMOTJwYXZia19UVQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNA",
-   "region": "SG",
-   "date": "2026-12-13T13:11:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "e8c540bc5d",
-   "title": "More spaces for migrant workers to unwind and learn launched on International Migrants Day",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1FFak02UW02N3h2czN5QUIzZjV5ZDJ4Nk53WklJRnpqaGFSbmxueDZBNC1jSGlzbHBvR0syUDlsWFhua3dNSUU5TUp6UmwxTjZWZWNsdmhvS1JhNERfVDhHMUl4SGZCY2hybGN2aVRiYjJMTTR1Vk5KZFJpRGlnRThLSWFHUFM4bE9kZF95cUZyeXNqRFdzazE0M1haWDJHRGRDWUxURExEVFFaQXYxc3JseDBTUmJSSDhLSkc1SHB0WGVBanJDYw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-12-13T11:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "cbadfed6db",
-   "title": "KTC’s 4K Gaming Screen Has Mini-LED Backlighting And Dual-Refresh Rates",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTWhwWkUwTi1tZzlKLXM0aFFncGh0YTFJV1FhYndDWVdEOGU2Yk9DSXBsdldBZ19KcVUtQjN2RVNucDl2TXA5aS12STV0RU1HblRnYnlma3VfT2RGUzVtbDREaWhwMmdXZDdncXRzZ1JuQU1VeWp1WUExam55M3BJeUdUbU8tN2RWOXQwS1UtZ0FEWV9aVlFnRkVtaFgxajdVa2RPeWlRLXlDZVdtWEVBcTFibTNQQlk0cVI4WXJEb3g?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Forbes",
-   "region": "SG",
-   "date": "2026-12-13T11:00:44+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f98129d29e",
-   "title": "Buying Guide; Less Is Much More With These Seven Skeletonised Watches",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc0xjM3NQNVRFTEtEV21WZDYzUDBoYU1pOWN1d0xvNnNpRWdVSlNPRUw3NDFJejJ5RnVSdnZITUhZeFZqcF9xTjRwa240YS1UZkdfZ2llS2JOZW9iRlJSUlYxaEpBbnJLa1hHb28xbXhaZi0tazRrLUVQRWFuUWw2ZVQ1aUVYekg2R19Ha0NYWm83SHVJYXlKX2hFTmk3anhCNEJJbGlxRzN2cW9NRWVETUVhU0ZUYktwWGtub2g3N1EtRUVjaVZkZUZzU09OVWpnR0VicEE0OU1lZXNmNHRocXpoZmdqRFFaNk84T0pxNW1GcWJyY0JuQkNR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Monochrome Watches",
-   "region": "SG",
-   "date": "2026-12-13T10:35:41+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a452427764",
-   "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUnlYNXFOR2kxMl81MUZkM2J6RzFib016dXR1dk8xRjd3NWpRRXNrV1VldVAtaTdSNXlPWUt5V01CcTJaLUdVd2pNZzMtOUY2c016WUhlU045M2JLVlhRZkNGUTdOQkJzMF80YXNTS21UWmptRjgxUm9xb28wS0tGaFZTZUJqUFVXRWpWT0xrS0VrQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNA",
-   "region": "SG",
-   "date": "2026-12-13T10:18:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Serbia",
-    "place": "",
-    "flag": "🇷🇸"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "1407f7836b",
-   "title": "PM Wong to visit US from Dec 13 to 16 for G20 summit",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTEJVVldDZ2J2VHJhWjRkeXd6LTJnUEhab01tZ3BSQ2dhS28wQ2xadjIwcVJ3aWlPdWtJLTJUZkpJdE1VQ3FXbnFzcUMxVWtsZE9yZll4Umo2V2lKcjFHekJNbUdHdmloOEJicEJjQ0V3NEhieDZuNm1YMGlQSVNLTERER3FuMjhCZUEtaVc5V0pRUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNA",
-   "region": "SG",
-   "date": "2026-12-13T10:00:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b2b6ebb8c9",
-   "title": "Foreigner arrested after allegedly breaking into Bukit Timah home, hours after arriving in S’pore",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXpmdUIycVh1dS01SzVqTkphaUhsUmxNUVd5N1dQOFppLXdQdi1iQ0FjcFVzQ3JCXzFQQkdvTDB3VnJtejR5TnM5VVh3Z24tTTNIT3hjVnFuOXJqZ0Y1bWJfX1RoZEpfSkZzdHZsUVBWWjZlVnFxT2dFbHFzM1B5U3pSdVVOMXJHbE91T2FkSndKalRRckR6YUc4LVJYYjM2UUVXazhhbjdzOWYyR0hFZjFBNjEyTEtFX0JoZUtYUHNJN29ncmdWbTdSVWtKWmx4cTdTb2FOQk95enpReGxadQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-12-13T10:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "fcf7949236",
-   "title": "'With great pleasure, I introduce my wife': Malaysian singer-composer Hael Husaini confirms marriage to singer Dayang Nurfaizah",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNW03UG9yOTBKcGZrNTR3SEF2S1NyS1U5TldNSzJoMFZqLUNNTHNtanpnWkI2dE94MU5nSGM5SEc2dFMtNEs2akZIWU5WbG5HR0xFZ2VZeGNUQXczdy1oWkxrelVwaGRjMHR4WVBKWkZWLTl3dHYxUUdhal9ELW5qUlFjWVBZTk8tejdSV0dOdkp5MXNLMENXYWVxMEhNcE5XTUZCOEY1UTExd1pBQy1MTjlRd21qS204WGJ0dg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AsiaOne",
-   "region": "SG",
-   "date": "2026-12-13T09:16:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Malaysia",
-    "place": "",
-    "flag": "🇲🇾"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "3a1dae1953",
-   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmlUeVFkWnpFM1l0WTFuOWlHM05UT2lFUWN6Z3UxSWpiMHp0WFpMczd2NGREWEN2N3NNQ25Wcjc1eEFoTGJ3RWpxLU04NHRMOTJsektHeV9zbmZiX3Jjc0p3YnR6b19jWUFrR21qWm82ODlGU2c5UFVDZDB3TGgwczJXRzlfVkVaTHhaTHQzS25ORWhSVV83eWRPLTExOTk2V2Rwd21STnloMUxRRjNETE1kaTZ6LUE3VzNpT3M4TE9sNUJEbVVCeTd0aHI?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Help Net Security",
-   "region": "SG",
-   "date": "2026-12-13T09:00:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "8f8f0402b0",
-   "title": "Female cyclist dies after accident with rubbish truck in Woodlands",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9tTTVteVYzdC0wRy04SnFOMFpCZWdtaS1YQUFJMFBZcUJHLTVzeHQ2Qm40MWhISk5WQUVBcTRYd3RTSXgxT1lpOVRTbzVVeVlqNXRGVmFvQlhXLWZaaXNzQUFjMU5RWWgtajgxczRrYVV2VkNveW1GU0tTMHU4b0IyUUxtUGh0V3N5VEZPNzY1WWlJMHJFbk45d1hzaVotSXQ3MExYX1E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-12-13T08:19:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "28e1664e58",
-   "title": "Ho Chi Minh City’s dengue cases top 2,300 a week in unusual year-end surge",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGxTdk5UbW9pNF9PNWxPQ05ZTE5sa2dOMWtPSlh2QmFBS2x2SkNBOVJxUTE0OS1mdEg4RVJTYy0zVFJHal8taHpyV0VycUNxakRxQnh6UTVfSzZlcGRiX01ORURobHRIZHh5UDVVQXk1dTFENkdpb1NPdGhwX3VvREFPRWE4NFMxVW1rWTc1a3lkcHoxQ0ZhUXRtWFBzNFE4cHpIOFNiMFhlaTBILTJ6b3VQNA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Vietnam+ (VietnamPlus)",
-   "region": "SG",
-   "date": "2026-12-13T08:10:26+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "83eb50ceca",
-   "title": "Charité oncologist reports major progress in bowel and pancreatic cancer therapy",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3pOc1NrUXc5cEVzQ3JScHNXMG82czVjbGRvb3RiRlJkX1FUMm9McE9zNFhKT0VtalpudWVIOVBpQmxweHlkSWF0NWNzcHh6MXAtUGNZb0c3MW9ONXBibGlMY0VqalQ5ZU9IUHQ3YnR6MEtJNzU0eElqVWNMN052MnZ4Tmg0MzNJ?oc=5",
+   "id": "0ef54c41ad",
+   "title": "No one had ever filmed a colossal squid alive in the deep sea. Then a robot found one, and it was barely a foot long",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VVGw4ZllRX3ZWcWNyWG1rNk1iV0FHdlBlZkZfNU5xaE55YzlxNzh5YTVKcnkyY0pkZUxpZXlqZFJCX1pkZGtCVlNXTU16Um1IVkJvZjh6RlFwZDR3SS0tTzhCeE9rbWIyNWJWZ0pESkI?oc=5",
    "summary": "",
    "image": "",
    "source": "Yahoo News Singapore",
    "region": "SG",
-   "date": "2026-12-13T07:31:00+00:00",
+   "date": "2026-12-16T21:13:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
     "place": "",
     "flag": "🇸🇬"
    },
-   "topic": "Society"
+   "topic": "Entertainment"
   },
   {
-   "id": "37741a5826",
-   "title": "William So Funded The Construction Of An Entire Primary School As A Wedding Gift To His Wife",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWZwNHlMMk9tTTBTY2xwb21xMU9mWXNPeG1HdUJNaE9FelJYUWtSal9ITmJTWnVIUV8wT01vM1VrdEgzOHNzSHp1LU9aZklhMFVXMHJiQ3ZRNUlWMmJwX01LdmRSQkJIc0ZNM3NnSlFLUUpRcWF1V1Y2dmZDd3pubHlhWVItLXRLMHpEQUNBN1U4QzhVSlE?oc=5",
+   "id": "47ef9017e6",
+   "title": "21 Internet Finds From The 'Thanks, I Hate It' Community",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SQkE5VDEzVmtJQlEyWGNkYU5SWmZvZ1B5T0NrTVJuSXRMWEU2Y0VjZzl6cUtHM1V3WFdNck9wV0VCU0xOV1c5cldhQ1VTMzdHdUpsVlVKWFltNDUwRnZvRmNvTkpZbnZzd2ZWSGZpeTFjS29wTWstSndR?oc=5",
    "summary": "",
    "image": "",
-   "source": "8 Days",
+   "source": "Yahoo News Singapore",
    "region": "SG",
-   "date": "2026-12-13T07:00:00+00:00",
+   "date": "2026-12-16T16:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "6f7b81ed6b",
+   "title": "New carbon–carbon coupling reaction uses UV to turn alkenes into alkylating reagents",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXMzSVI4YlhuMzBNZnhHR045UUdFN1Z3S2JqV0x4MzEwN09EZEdLdWtxU2lzMnpleDN1V1lTLW5wdzBoVXZ6aU02MFRtT3p4WW1abWFodTAwQWJPOGhHRHlKXzk4ZUJmTU0yY0FCVVlFVmRTOEJ5Y181WXhra0N0QUxubEtzbTZodWRtZHpOOHVxOXpUTkM5TXFkUnBBcDRyQjNPVnZPMGJZUVpLLUdFZ0pYZUZTNV9mQW5sOUQwRVRCZGJsWVFTRmQtenRpVHFzeEE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Chemistry World",
+   "region": "SG",
+   "date": "2026-12-16T14:33:55+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -259,14 +55,31 @@
    "topic": "Society"
   },
   {
-   "id": "5aacef4a05",
-   "title": "S’pore’s Sheik Farhan is most successful silat exponent after clinching sixth world title",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWQ2U0Q0dlN5U0o2SW9nbGZPZkVJTGhpS3NJVGFNYlU0WjhkXy1ZM25DR0xjTFFpMlVrSmxxUHh1elJwV3lVaWFmdGduZnZJaEJPb04yZjlQRW42YWJuVlBVZ0RjVUxacHQybDE1bDFtVlRiNDBhSXJKajhZbnN5TXRILUFiaXBnaldwMFpXS1lXNlR3U25ybHhfNGxxMi1ZTHEzT2FJWnd2ZFg2WEo1UEVXSGVaUQ?oc=5",
+   "id": "8e7d55ed7d",
+   "title": "Flu kills unvaccinated baby girl in Hong Kong, fifth child death this season",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV2E1UzEtUmNwUkU5Z0NzQU1BaVJPSVZSQXV6ZFdiNFBEaVRpanV2ZXVnMWNVT2tOV2xkbVZ6MTRiMVBJQXF5bFJyVjhQNmJ0dWJkS0I2SFlsNnRZSU8wa3V2c2hqVV9sSFNtUWhHNm9Wa1FxTFpPcDNDVXJyaGVNOFdnRVhBaXZ1bnBaTFE0aloyeHh6UEMwVjNxS010Z2pkYnJwNmxQb242bDVDRjhsTnFhU2N4TGRUc0xIazZUS0tyejcwNG5kQVFoSk16eHFYRW94eEVXUGNYaHBh0gHcAUFVX3lxTFA3ekQ0bEJTNWlsVkRuMkVYRVAtcTBPRk1KTzF3Z1lyVHR6SDR1emVuakJCUW1taUhoZDVTS2FmRy1BWjVJZXFodzFHc0JzMHduOW8zd29qTENpYkJuZG9LUnVLOHc3TnR4LTBpMEI0YlVOV1hjSUdRaC1BMWdvcXZyQkN1LXVqc2dyOTdjMno1cmlLLXdCWE9BZDJiOXlMOUtVN1A4U0xMc3d0eVNOZkJaZVJsbnowamd2ZElSWjB2QTBPM3FsTTdWR0xjSHJiV1UwN0w5TTRWV1o3dng?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "South China Morning Post",
+   "region": "SG",
+   "date": "2026-12-16T13:25:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Hong Kong",
+    "place": "",
+    "flag": "🇭🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f05429caac",
+   "title": "Haven’t used your SG60 ActiveSG credits this year? 2 weeks left to extend their validity",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHRpQVBKT3pPaEFCVGdfUGUwRXU5LVVQY2hQMVdwTFhMSHFMbjQwTW5EN19aT19lcFY3NjhSeHdLRWRhRkFmNjhkTlNMN19xMy16OUFhQWlNaEVtcWpzWkxBZldwM25sOUt2Y0JvM2VmYnpGQTFfU1ZtSzBES19PY3B2OERpQXBuRGFCM0o4SHUxQktWaXFKRzVOWlFZS3I2LVdfRHlEU2tmckdDbGo2Mmpwd3huWXZIRGRDNE13?oc=5",
    "summary": "",
    "image": "",
    "source": "The Straits Times",
    "region": "SG",
-   "date": "2026-12-13T06:44:00+00:00",
+   "date": "2026-12-16T12:56:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -276,14 +89,187 @@
    "topic": "Society"
   },
   {
-   "id": "e24ce3cb22",
-   "title": "GPS' landslide win in state polls hands Sarawak greater leverage in Putrajaya talks, GE16 arithmetic",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHF2WWRwTFpaM1hZMkNoT1lvcUdRMVJhei10NjVpWV9ZR2FadlFLUFFIQ19GNVNudlVhOVdpcnFzVjNzVkQyRXEydXVNYWdQbGR1Z2wzWm5YaEhuR1l2SXFHNWRodTN4V2tfTlZldzd2bUhsRExxaUNVTHN5aURuWG9zc3Z4bXN5NS1Yb1ItWVgzR2JYTW9wSU9oUQ?oc=5",
+   "id": "b8a9f3046d",
+   "title": "expert reaction to obesity and risk of stomach cancer",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmRqdG5QQ19uQXRyZENlWVdiSEh5UWRVRFJ5TTZGM1NWRG5qV2YtNk1xei1IWGJNYVNDM18tOVNGV2lwLWl6V2N0UEIxMjhnLXZqbmR2OWNzM2pZWEpicVJqemY5LXZSZWI1Z0ktM0V3VjEtWDBQYWVPYTdoNV9ya3l3bzh2eF9kTG5XQUxQZHRydUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Science Media Centre",
+   "region": "SG",
+   "date": "2026-12-16T12:42:35+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9451f0d7f5",
+   "title": "FairPrice Brings Cinnamoroll & My Melody to Its Latest Bonus Points Collection From December 31",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTN0ZEIzcU1FQ3pwT0EzVVdzMUZxUFlrekdzN2xqS0lLTklDXzc0NDhHQVk2bExyelk2cWQzUXhnNVZ5R3dPaUJCMXY5VzdfQWlfTXpQeDRTMXg5d29Fd2lWMmRoZlJsbm9GT1FtN3JGZ3NKNGdxaml1MHVXc2dSZjVmNDRwRGMtamJhbFctcGtjOFBrSVNraldoTVRaWVYy?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Great Deals Singapore",
+   "region": "SG",
+   "date": "2026-12-16T12:29:51+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9149e40faa",
+   "title": "Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUxKY3ZQRWdXU1Y0V1RmX0Y1d1l6d00tQXc4WUp0dmNKUVM4MXc2UGdMeUg2eWxrZFYwSnhXN2xjN2Y2SmtJLVdVdTMwQkI3cS0xUUhpXzFnR0lMQjJUVmNpdWlZcXVzNmFvcmFQTjVjSUQtdzhDMFBVTHhTN1FDTjg4azNjLWFKZlBTZndKazdTNm1xd3dJ?oc=5",
    "summary": "",
    "image": "",
    "source": "CNA",
    "region": "SG",
-   "date": "2026-12-13T06:40:16+00:00",
+   "date": "2026-12-16T12:22:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "215e00b183",
+   "title": "15 People Share the Obscure ’90s PC Game They Bet Nobody Will Remember",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tOEtoRUFTQngwa1VNaGlpVXZoQlkzMzJka0JYTjR3aHJaUWFHT3c1SkJnZUppU00xNG53MU8zUnVEWnYwd0tOdmlqNTJYNk1SZXZ4M200RHdvNDBXcUlVQ3FXZm8wZXV5Z0dWbXJMMHJYbS1QTkln?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo News Singapore",
+   "region": "SG",
+   "date": "2026-12-16T12:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9effb980a2",
+   "title": "Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVk5YTlBMjRBN01vTktmWkRFOUFVd3IxTDcwaFFIM2FpMU9mRmpzY1ZWc2lnVFNzYVZSWXNyNWl0RWRsUnE2VVVtZ2FwQTFNZDJ4aDBJLTZvNDY1YUw3amFtVmUydFE4cnlvTlpHWmgwVndtVF9Na2t6aGhBbGtuR2NYbjVrZmFxV2tWWDZydUJ5Q0M3RHVtV2RSYXdENHNTdnRZeWVn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-12-16T11:17:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "38b0c95594",
+   "title": "Introducing: Lorige BL-Evolution JOTA #109, Made From Actual Parts of a Porsche 963 Racer",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3prVEwxcXB6UUlGemJqaEJEOVR6VDVZUzRXX2tzQjZiNXVlbERvTDdfR3FGeDZXbDRwWExvZVBvby1PQ0tocVU2ZGZzSWhVZzBPME1idVVrYVFuczJ1elh3cVc1bEphWjNsdDJpeWN4WFA4bHVhdzlwSWQ0TFF1N1RBM0ZBWlNlaDN6ekZoQmV1VldIMm1KRmozUWJTeXEzSlM1WmFxYVhQUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Monochrome Watches",
+   "region": "SG",
+   "date": "2026-12-16T11:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "452ffb2699",
+   "title": "Indonesian police probe locals who helped Malaysian fugitive Devid Udin evade arrest",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRzBmcEJoeGRHbWVRQkxXNGhVRkFSbkFZSmxNU3VCUVFROFM0MFlIV2hmV3VhNmlKYlVHRmdpUXI5SXhfb1kxYlFMNFFORHRFNkF1WV9ReGxSNkZLV3ZCbTFnWkdpQ1JZblAwVjdiV1dKN1Y2SC1TbEh0b2k5eW1lM0xNMzdnX1hSQlQ5UlVmXzJKTnFkeW1KTmx5VEdsWjNDd3I3bmxkU2JVVzdCX0U0cW5VYTZ4NHBOaWlEaHp4aWM0VGloOWhSNGpFUUxQSkJ2UGJLb240eTM4Zw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Malay Mail",
+   "region": "SG",
+   "date": "2026-12-16T10:50:52+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Indonesia",
+    "place": "",
+    "flag": "🇮🇩 🇲🇾",
+    "also": [
+     "Malaysia"
+    ]
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "d6d3987ab6",
+   "title": "Osaka University Discovers \"Surveillance Network\" That Eliminates Abnormal Cells; Mechanism Elucidated in Zebrafish, Function Declines with Environment",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuLVdGTjg4TXY0X2dwSG1tUkYtX2dUeU1Bc3YzVlNsUlRBcmhLLUozTVZLTDN0V3pIRDBKNEh0VThNUmh2UE1IT3JiVzJOejBxeVZPTjFrclRHWE5SNGVDQnduckxQVlVRTTNUU21laHlpUFlsQnc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BigGo Finance",
+   "region": "SG",
+   "date": "2026-12-16T10:25:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "fbbc2db18e",
+   "title": "BTS photographed around Singapore even as ARMY urge fans to respect their privacy , Entertainment News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVE0yZTdFdWhGXzVjajJLNGwzQVMyUHpCZDNvMWl0MS1xZ0ozakFyXzBYR3U4aU44azVoVmowWG1IQWJrQmQyeXhkLTltNWpNMXFZTjk3Y3JFSi0tbUFxa0lPc19xNUIxYmJNcjVjLWREN2R1VXlIUkFFZEo3NHZsTTBwZlpNUlU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AsiaOne",
+   "region": "SG",
+   "date": "2026-12-16T10:11:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9855fea7a5",
+   "title": "PM Wong to make first visit to Canada from Dec 16 to 17, framework on future bilateral ties expected",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTDVjUjA5M0lKNmhjbHpHWTZxLXlwdUZwb0pTYVEtbkpOTFpaMkdUQkhKbVlqbnlRQVdNMmpHaHNmQm1ZcnZYMXBPNHluUjlMWTZURWhyLTRPQmtFVV9KUTFtbDRDRXVzb2M5SjRtZVd1R2ROcVkxNHcyNEIxZmNEdlRJVlV0UF96VkVVRUM5Yw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-12-16T10:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6487ca05ac",
+   "title": "More wet weather expected for rest of December; a few days could get as hot as 35 deg C",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2Q4VjVadWF1ZklfOFozcURyVjYwWklsaEdIX3MwSjdLYndydDI1VXZSMl9tLUo2V3R4ZDJYLXdOWDczdzB5LXM3cTl2VzhKdjhuc0V5TjhRVDRKb1dLZWJKS192U253ZGg3aV90R0RkekRsN3g0d3FKNzViYUprSUxyQXBqemY2ZFo3ZVdITlV6NUFxS1NMbkJFbThtWGlVWnk0Q0FNLWZadUZ0bzNkdEEzb1hvWGVDV0FlbWt5YjlKdEE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Straits Times",
+   "region": "SG",
+   "date": "2026-12-16T08:08:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -293,14 +279,14 @@
    "topic": "Weather"
   },
   {
-   "id": "d3c598ec3e",
-   "title": "Found: 20-year-old man last seen in Ang Mo Kio",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmxmdzJhY3VaREJMaDFiRzQ3U1pDVUFvUXRxNVpYTGluSENMS0x5VE9SZkJGV1ZrTjF4Z2dwcVJibXBPZnZNOXljTlJZRUtON0F1VjRDa3dsNWNlQnZxeHUyQXc5cnRhcUlNWWlTb1hRblRpUnRaQmF0Y3BHSE5MLXNRZmg5eDZEdk5SanJRdw?oc=5",
+   "id": "110aa2aa8e",
+   "title": "Radiant World Executive Admits Fabricating Glencore Emails",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUQ3YzlCdDB0V0xKUlU4Zi1iQ1ZsbG05Q1o3ektIX3h6MkJRd0dNUENDQl9KN25vbnctcld4NHd1TkN0RzN2ODdOdGJ1RnQ4X3Nqc1JES0JPWEZRT3l4SkIza29COU1ic01yTmcycXpUcFowSXFIT21yWC1jSl9LczZVaUthclZhcVdSd3UwakVuMTRUUnA1cy1mcHhDT1NsX2w1ZUlHNFB4MWFQd3NvVXhsaTQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Straits Times",
+   "source": "Bloomberg.com",
    "region": "SG",
-   "date": "2026-12-13T06:33:00+00:00",
+   "date": "2026-12-16T08:02:23+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -310,141 +296,159 @@
    "topic": "Society"
   },
   {
-   "id": "2ca87b0820",
-   "title": "SIA flight from Amsterdam to Singapore diverted to Istanbul after cabin smoke",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUTFEakRTUmUzQzFFVEFXZmlic2Fkd1c4RVBOcnFTXzI0dTNjdks4V2tzVFJOZGd4azNGRllrU0JwOHd2R2ZQb2tiZE9QS2lSaVVUaWFpYWM1cm03YnJGbXc5cS1qOHB0MFl6bXVGcFhvT2xBMThOdUVCbUtjcUxuWnhLdnd6a1RNeUhVVmU2cXo2VGNGeDlwUl9WS0FRRGhtX2NuMTJzeGU1WWZGQW9RMDk2ZTM0NnM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-12-13T05:05:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Netherlands",
-    "place": "",
-    "flag": "🇳🇱 🇸🇬 🇹🇷",
-    "also": [
-     "Singapore",
-     "Turkey"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "411472c847",
-   "title": "Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXVMeENxRE1DNWlKSDZoenpqbXhpemtJN283QV95TUNNcFAtSHdyRGwyNTdFQVZTU1JXcDk0WUttRFVRRi1nUm9QT3Njb2s4NTNLaUhqSDN4YmVoWWZMOTNBeU45RTBjakt2TEhaczJZZ3BVRG5fV0l4aWtEWXExeFpZcDk3UFU3cUItTGNhUkliYUpBTjNLLVpkaTZPaXdHd0tKTl92b1JSQUZzUDM4c0hBSXhXeGc5cDhNcVlJaHFtSUx0MmgzTUFB?oc=5",
+   "id": "30d5bff72c",
+   "title": "China enters 2027 with upper hand as US trade tensions rumble on",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOU5pajlEaklraTBLMUNQU0RmM0ViUEJfQmdxcUx2M1l4WTVJUE5tT0ZpNHkyWmFIclYxVkRjeDhNRzZIaTY3MFM3M1h6QWNzN3NnXzktd3N6blUzUVRaZ0swOUFrdlFYTVdITVJ4eDhITzEtY3VSLXBLZThlTEtmd3p1NHJsazZtOWJ5UmlnWHdjLXAwS1otd2tpdDVtRTZWc1RDSmpTUy05UkpYR0E?oc=5",
    "summary": "",
    "image": "",
    "source": "CNA",
    "region": "SG",
-   "date": "2026-12-13T04:40:00+00:00",
+   "date": "2026-12-16T06:59:39+00:00",
    "coverage": 1,
    "location": {
-    "country": "Thailand",
+    "country": "China",
     "place": "",
-    "flag": "🇹🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0a2050d5fa",
-   "title": "Three men allegedly spotted fishing beside Merlion; PUB to step up patrols, Singapore News",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3pBa1VBXzhNUzRKSzRuMzZldkFFeng2TjNLZ2JZLVdKMUlpVWxtZjd6TFZlZVhRbHNQZElXWHRleFhKMXFOV3NES1pVdEx4WXdGaWhOelRfNDZQSG1oaDRua3FlRlFkWUNBRkFNZE9tWnNUWjQ4ZXE2S2c4UFM5eExkTQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AsiaOne",
-   "region": "SG",
-   "date": "2026-12-13T03:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "564de7689f",
-   "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUlTZTB6aXRwNF9QdkRDcll4Q3dnS3JFS3oxN3IydGpfM0FXeHhDaWNwdk5kU1hiSUM3eTNicUpkLTdPZDg3THVZU3VBOGl4dDczRG9ZZy1seDlQc0xudFhTd0RTRGZQX0NYcnc0SWE0OTBZR2N3dktIam1YR3AzUkNoOWRKWVYyR3J1T1EzYW9kQ2tuTjBIblFBUkdnTW5NYkpsX0tYSmFMcDQzNTBV?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN Singapore",
-   "region": "SG",
-   "date": "2026-12-12T22:03:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "62d9bd7257",
-   "title": "HPB fitness trackers will sport new function that nudges sedentary users to move",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcU9ZTExoRnJ4OHo5SFhYcmlpaWducjNMdmwxQ1hsbk1VbUY4d3MtVTdCU2FYNGtFUEZxMHl1R1VDY3Jvek51WGZPS2lvakwzdk9RMWJILTFFOExESjlObTFmUmZhY2Z3dHROVlZoZlN4S09sTHVZSVFGVDQ4SGNpcWxhYk9pMkgyd0plZnIxSnRRMk1ZUklVTHJrTEVkV1FjUEh3SkxNU1VJeWhHLTBjeFZPb2h0ZVBqbVZZc3ZDdEV2cXpv?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "SG",
-   "date": "2026-12-12T21:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "dc54c83000",
-   "title": "14 new mpox cases in Singapore in a week, pushing infections in 2026 to a record high",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVFGSk5famt2MHhfLUZCdUJwWmpEY0lXb1k5TzVjMnZuQjE0ZUd3NXUxenJ0VnJLdDQzWDRjQ0MxVnRNejJaWUpsQ0duOG85d2FTUlhCMTJYajFxVlZSMTM1WmRLcjY3X2JDU2VYTUtHTVp6RXdKTlRQRnJkcVJ5SUJLTkV1WDdmMENlOVF4S1pmbUdsS0hfRVp0TS1RamhwMkRVREFialdsUWgzOTBvRGJlYTF6M3F1XzdaQVA0MjJSdndzcmgySk40N0t5NnVjRU45ZDRzRWwxajNCYW1zNg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Star",
-   "region": "SG",
-   "date": "2026-12-12T14:22:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "efc3ed7fbc",
-   "title": "Malaysia’s China-backed US$18 billion East Coast Rail Link takes maiden trip",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVlqUkhLaEhTNmIwemRKOU1sTFVjbUVBWEF6OHNXNGIyY0d4VDlfLTF4TFpPMGhfTjN5QXRnZlF1ejZnX2NrTzNVNG9IQ2xnRlJFRm8xZG1XWjZrUTlIRDdSRUVRSFNNZUEyei1SeXR6WEpjNTBnVUp1N2RtdXBjcTdQVUtvMWIxYS0xd050TTQ2TmF0U0VIMDBrbHF3c2tUeW9yRzhqNTAzeGpCQVZaWjFQNkJ4X0t5dzh0Q3ZSTV9LQkdEbUt0ZFpwQi1DNXRheGfSAdIBQVVfeXFMTkpveTJQQnhTbUJTR3VPcm4wc1YyTThKMmlyeHktX0VqUFRYTTMyWGZrSkFXOWVLVDBkN2NMS3YwMktfM1BRVmg3Mm8tMmJ1RGVoei1QTWgtSDM1b1g3NllWNDZiMTRxQll4eUk1aW1fRnhHZ1hFaFZYWmJ6UWFGNmhnNWtNdTVENUF0cG1iNEVxMnpJd1BZTWZ0aVZ4VXVRNUkzQ213QmVYMmx6d1FCeGRCUG1RT01NV1JtQkVKeXBTX0wwQmI2eW1QNE1rdWRZaDl3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "South China Morning Post",
-   "region": "SG",
-   "date": "2026-12-12T13:21:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Malaysia",
-    "place": "",
-    "flag": "🇲🇾 🇨🇳 🇺🇸",
+    "flag": "🇨🇳 🇺🇸",
     "also": [
-     "China",
      "United States"
     ]
    },
    "topic": "Society"
   },
   {
-   "id": "3fa19e23c5",
-   "title": "Elite gather for billionaire heir Eric Fok’s wedding to actress Narana Erdyneeva",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDVnd05ubFZjaW1aVEdtOVNwUHphTlE4UF9lUjJ0emVTbjVoOU5kSmg5OENRS1oxbVhqQ3NhUmMwa0RlSFZRYnJQSVllR3FLNDFyN01WQ0h4VVl6WDRzLW1CZ3lQZEs2bHgtRGZ0NGY0d0NZYnN5S2JpZk9NRndVOFdaUldxR3FHeC1TMm1HLUVrYXEwZHZDZlNjYzVUejgtd3BvQjhBSFpVS01XOFpkU0NUdE9wMENqLTZOc1lFNVNfLXdYV2lBLURQd2bSAcwBQVVfeXFMUEdmQ3QyYnNjX0IzcEVxa3BNY1l1SUFMc1dmQmFHc21YNFhVWkYtbnZNOFRSRnEteXU4aklhNWVfN01ncEw4azFBVHdkbkFLYlVmQ05PcjVYS2FUQk4xNkF1QjViWEhIQWpScGJVcmF4RTRsYUQtSDUtNWxUY0ZNTFVvWWZnTE1Ia3BnTjlIaDFjM3k4b0I0amlYRzNxMUhfS2pXTGZ4c1Rsd3ZBZGlJMEMxT1VFLUF1UFRLeFFEdV9pOGNOdTJVWXJWOXBt?oc=5",
+   "id": "a5fbf0e802",
+   "title": "Australia's Woolworths says online shopping down until 2027 after hack",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjJEMkZYRTdrdTVrZEkybmNhM0F4bF85aXdqMi1CaWEwMlJfOWgyN3pwbmU4SmtIMXlaZ0RjUlNtVExfRXZVdVhTNEtLMFdpeU5IRWhqc3BrSmd2S3gzb3dvdzVIVFhLN3BlbWNVUVZSRXNzQlgzSkJRS0V1c2V2M1Nra2J3NXR2WHdlNlJYbEpNRVphRGpvc0VZTjlFNlEzand1bQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "South China Morning Post",
+   "source": "CNA",
    "region": "SG",
-   "date": "2026-12-12T13:11:18+00:00",
+   "date": "2026-12-16T06:26:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "c78c5bc1bb",
+   "title": "PM Wong meets German Chancellor, UK PM at G20 summit",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3ljMDRvdEI0a2lsU2N1Y1V0NmZMV0NBdWU0NF82ZDhLTEVvRkhURlpJSHRwMFNPaUpidXlPclUyeFQ2MlUtYUsxTjJrdnFRNW96SHA0SnNFTGxuRVhVR2o4RDkyNkc5TWlTWmV6MEdYQkUzRlNoX1VVaFBDUmFTR1pSRlUtX0JQQWZZeXBuT1N6cXE2TV9YazJPZHlWd2NP?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Straits Times",
+   "region": "SG",
+   "date": "2026-12-16T05:11:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Germany",
+    "place": "",
+    "flag": "🇩🇪 🇬🇧",
+    "also": [
+     "United Kingdom"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "badfa2ea54",
+   "title": "Xi, Trump agree to cooperate in semiconductor sector: Chinese state media",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUZJV2pwQ2s3RWotcUlCVlE0VEY3RDE1dzF5UEhDV29kamVXQ1N2T2xLdnl6MXpETFk2dlBpMXlFX1lUZW90NElxWnJJVEZVSFc0a2tfekV1enFlaWk4bFA5ejdRSUdxVW1RaWRFRFUyNzRleTRjREcxelFNQ2VkT1VCTHc3aF9ER1FZdEd4RmNvbGluY3BiQmRubHNvTTNWc3poNkp4bFBWTFVTTUg5VU11SVJzUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Straits Times",
+   "region": "SG",
+   "date": "2026-12-16T05:10:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸 🇨🇳",
+    "also": [
+     "China"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2cb6cdfb1d",
+   "title": "Three former NSFs handed 14-day detention order over harassment of recruits at training facility",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS1pHQlhFaFpLTml5ZWVvTzNSQ3UwZnotRms0SjN3UW1uSXhuRndTRVJpaXpBWUZMcDlhTTEzRFlTaUk2OHF3eVR5SDVVX1lOTzcyWXowNFNmWjd2THhDZWlaSzZCQmp6YmpCamhmd2Z1cWt5OFdBYU1MZHo2ZnZ5a2VITG9heU9DWW94bmRoQ3VTTGhfcG1vLTVhcUcwRXVFcWt6S2YwQVk2eGc2UDRrMG56b0c1YkRscXpCWGJNSnlqeXY4b3N3RU41YWlPODB1UWI4dHhicUhmLVRoVUJMM3Fscw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Straits Times",
+   "region": "SG",
+   "date": "2026-12-16T04:24:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a028bb157f",
+   "title": "Enzo Maresca sends message to Rayan Cherki after starring role in Man City rout",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUU2eV9mWkdsX01zbFlmQU5zdktmWS1mRWUwQkxlQWhvNDNya0tLQm1hOGVBcFMzaXFTNGNFbGtGTWY4aGdualZKaGdUVzlpWWZGcFRYTkdEZ3djUUgwb0NvRFc3R2dvQmt2RlBEQndmTFdfWFctczU1djAwOW1RaTBnTTZBaG0tRGp5LWNoNmRXRHBVOUdJSmV4REVoTGwwaGR3TEpjTDUtdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ESPN Singapore",
+   "region": "SG",
+   "date": "2026-12-16T04:17:53+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2ade8f1b56",
+   "title": "Nvidia’s Jensen Huang admitted to sex with more foreign women, prompting national security concerns",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUGcta29XWUE0T0VaT3JtOXo0bW44YUQ2MDVtV1VXc0Z4TW95LXJpa3l1N0hNd1EwOUtkU0YxN3N2QXV0N0RGTmlnQVZhR0FoU09DejRVZ1N3b3VOaFlGSzVKRUhuMHBkWlE4em9EX0FjZFZ4M2ZTbjNXQmVjWUZXVm1pNHVBVDV3cTVZTXMtMWcwQl9fdGZ3VjBuMTZlNk5CbDFRS05fdTQtdkN5Z2xKZmt1b0pnRUJFeVZfVGdBWndEQWVES0diN2tOWFhrcGIzeXc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Business Times",
+   "region": "SG",
+   "date": "2026-12-16T02:21:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "8cd665ad42",
+   "title": "The “energy crisis” in hereditary Parkinson’s disease: Neurons burn “emergency fuel” to maintain normal function",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPa3Z2VWtLb0RpNmxkRUZ5WnE2N3JxOVhpTnlPSW9pSVlxd2NoXzJ1Njg1VkxGazZrWjVrUU84N21QUXNvZFFtTmNGTWVxb3ExNUl3YzFET1RPU3NYSU9xMVQ5ZVZ4R3dIdFp4Y1dWRW9OQjRTM0ZuWU9OcmY0SFE3U1BTcmhyUVVmekVFXzNzSjFOVXZuQTJES3pXQ0I2ZWdZMVVGaEgwdUdHZ1ZPVXZZMEZjWWppVFVrRFVXUG02eHl1Yjc3MWpZUXdlSlBNQTRLYldCSFdIU0Q2ZE1xV3pRT19zWm10dHFTeWo3OUg2TnpvQWVxdGtoVWs4dkxaWDVxRGFR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Asia Research News |",
+   "region": "SG",
+   "date": "2026-12-16T01:36:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "832545c18b",
+   "title": "Avengers: Doomsday guide – 10 essential MCU facts to know so you don't get lost in the movie",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk9WTzl1S2pLQmdwVmItajhoWTktMWg4NjM2TWNzOUJUWW9Fcm9wckVmWVRuTXU2ZVdnRGgtamhJZkRQTmxEN09xNk5SQzN4YTQ3eUQ3QnhSMGNYSUNfQ3RCemlyVkdUaFpZeU8xenAyT0hkVVgyVndQSnB0WTZ4UkhleWhZRlFWaWxFclJtQ24?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-12-16T00:51:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -454,31 +458,31 @@
    "topic": "Entertainment"
   },
   {
-   "id": "21bfe9b5d8",
-   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYkVSclBKbjNjZktSaWV5Q3lGbXl6RDJOMGl5U3VmRDFvYjItQ21DZWFwektaT2RqNXFpMm1WcUhBM3NUcTdiQTNNVHZaZXVsdmhtbWdhaE1IWFZKOGdVTWZHVE9hcklnSllCQXZHSDFaeF96Y0hPaUstRDN1YXlZUC1JQ0xjMnR3VHdfQUlPeEhPWERZSllKZGVaV0UxdS1jT2ZfOHliN1JJLU9lVG5KOU4xMF9xNU9aeDRoUi1QTE80Q2xEVTFJSEpzNnM2SXFsNy1QOGVHNEdfTl9jMnNlVWZnbC1IZTNWYktqMjJyMFFidHlhUXJNcjZNUkdhdFhOQ3pmYWtsYw?oc=5",
+   "id": "a77320d0e1",
+   "title": "Why these BTS fans in Singapore spend hundreds making ‘freebies’ to give away at concerts",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd3UyVmhPaFhhLWhwS3o0cENKY09CQVhxZGhUdWxXcmZST1hNRkxIRWUzQ25aUVFzbklSSDRUd0RXUk95M1lmMWZncmtQYnpkaS03NmI4Tk1TN01NZWczWXdwZ3pyYjZpMUJNTWQ3dmVmZzltU19TVlFCNmI2NlFGekhvbTg3MlhaMS1ERlVxYjZycG1zNmxPU0ZpSUdqQ3hMWW05Nkt5U3hlWTlHUElybDBHZVNNZjRjWlNWRko1ZEYyYUhCVl9nZnk1YVBoMzFE?oc=5",
    "summary": "",
    "image": "",
-   "source": "BusinessLine",
+   "source": "The Straits Times",
    "region": "SG",
-   "date": "2026-12-12T10:48:58+00:00",
+   "date": "2026-12-16T00:45:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "China",
+    "country": "Singapore",
     "place": "",
-    "flag": "🇨🇳"
+    "flag": "🇸🇬"
    },
-   "topic": "Society"
+   "topic": "Entertainment"
   },
   {
-   "id": "bf41d50d6c",
-   "title": "What Singapore’s night sky loses to the light | The Straits Times - newspaper",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXBrOE5GeHgteV9oUUczNG5Ga3dHTUxHNnRMYnd5QkFYdUtlWE9vbUROdXFRbVVRYmtrRlRfT3MzMmc2WU9OLVU2Ui1XR3FrbS1ES0JqNWFUN2hkQ2VmNHNjMGJRemc1dXl6dG9TQ1F2ajA1Tml1SFd3a044TG96NDB0X3hKdmlueEFwSXp3NFR5VnhuYkZDV2xza0kybXo3SUVKZVM5MA?oc=5",
+   "id": "bc8deec74d",
+   "title": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmg2YjI2XzNRZm55bGNLZ0twU1hfU0ZScUdLMVhwVmlsOWhaNmxJeVVRRVBDWmpSVGpuVVJ0eElOQXdlcTk1RGhOb1ZIS21yUFpCLUt2b3VWS0xrUjNxV2RTYU0xSEhYLUhuT2F0VjBlNVFEb1R6ejJ2b0R1c3FMQjFvbWxCM3dWWkY3ejBMb2E3SnFlMGN2TWkwYXRVOE5LSU1FVUktSQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Magzter",
+   "source": "ESPN Singapore",
    "region": "SG",
-   "date": "2026-12-12T04:15:58+00:00",
+   "date": "2026-12-15T23:27:51+00:00",
    "coverage": 1,
    "location": {
     "country": "Singapore",
@@ -488,19 +492,141 @@
    "topic": "Society"
   },
   {
-   "id": "00a6598d11",
-   "title": "‘Try before you buy’: China’s dog rental platforms offer pet lovers a glimpse into ownership",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2cyMnVlbFFZSE1KN25nNVVlSVdLOExWZkdNblJqcU1YV21wOExPdUhWeUFuTjlPZ3kyRVpkd1ZHbHRJbl9FM3otTUwxUnkwUkpHUmZmemxFdl9XcmotUzVJYXFFNGpxLWdFdEgtd1VraWRqeEU3aE1OZWxkZ0VqdXlqZDRKYTNfTE5RZGdSYVJ0Zm9uZ1E?oc=5",
+   "id": "d80691040e",
+   "title": "Seiko’s Shohei Ohtani Watch Arrives in Stores",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRldlWlRmY29naG1LcVV3VzAtMkJNZk0zR1VtRjZlU3NOaktCemU2M1RKU3I3aWwxbmRvM0xzYXU0b1VVaE1YZjY3eU5iY3RfY0xXZzZFajNRVkE0czJOOXB6alJzYW02UE9pNEt6RGZKN2xlSU1lVjJ5NzM?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "SJX Watches",
+   "region": "SG",
+   "date": "2026-12-15T21:48:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "eab97b47cd",
+   "title": "Liverpool XI vs Bournemouth: Confirmed team news and predicted lineup",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcGlzQTU3VHBjRkZ2MVBQdWVsZ2FJaHdyWm55S2JGQUN2MUFnMkM3TDFoRWR4RlNoNVVfcGNLNkpYRGIzNUYtemhVaU9JbnBpMVFQWHRYY2R4SkN4dENVd0pScHhWRGpFVkNSUG9PVmNJNTFkR0k0VGFyZjBjam8xSElTX3phaUpmTUplMF9qcGxHYzFvNEs1aGdrOHhHMUJtbzg5OE1XMS0yYjd5RC1uMWlOQVNENWx5blFNXzdUSVl2RnFxZmNnQkFqSXFFSzVtQ0ktb0lKSEctellHQ1QxR01KZHpVMjBaZUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "London Evening Standard",
+   "region": "SG",
+   "date": "2026-12-15T21:20:55+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "acb8a582ae",
+   "title": "15 Memes Made For The Video Game Enjoyers",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TX3A4QV9GQi1aWXp6SUNGZTRBc3VmYnBtMTgxN2ozSEpKb1pKb2RfemxEMlZqTThOREdFOXF4X1ItTEVVaXF0RzZyYXNBT0txd0Ewck5Hc2U0QnAyZGktYjlFd21vekUwVndLRVh1WEFCWk0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo News Singapore",
+   "region": "SG",
+   "date": "2026-12-15T12:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7be1710cba",
+   "title": "Aid network SG for Humanity contributes more than S$200,000 for Gaza winter relief supplies",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMXBjRnNGSDdnVzlTY1JEV1gyOXpMbkdJTGxUNW1yUU5JVzZqZGJPQ3VZX1hIU2w1RElMMGg3VGZCZnZWUkpPY1FpdERMRkFWZTlTQWY2S3c5VnppbXotM0syTkV3OXRPUXdTOVItUms3QjBLWFlVdmhGZDZRQVYtSnVIOEJwRjZOSGhBaEdjRUE?oc=5",
    "summary": "",
    "image": "",
    "source": "CNA",
    "region": "SG",
-   "date": "2026-12-12T00:00:00+00:00",
+   "date": "2026-12-15T10:00:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "China",
+    "country": "Palestine",
     "place": "",
-    "flag": "🇨🇳"
+    "flag": "🇵🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "06118d249e",
+   "title": "The big unknowns in Vietnam’s US trade deal: rates and rules",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUIwRGlDZXRSdGhaTmhvR0tLc2hIRTNvcjQzSWRGUVVRMExSVFJLRTJ5NUp5X0J1N0xTUHBfM3lFdGxZbmtMalJNRXlMUTYybjFoRlNhejh2ZXRFRDBpQU1kUjZzWGMtR2FOa3h2TTFCTzU1eDdUOVV6YlNUb3dUMVNDNGo2Njlpa2NzM21ueE5tMTZiWnhxR0JfZmIxMDRXR0xIUHlwZk9QRlk2RjJqVEpremhhRHRuTzFZS9IBvAFBVV95cUxOaHdRX3dKUTljMkZFMGlQZkJzSW5pRnpSdDR1b3ZsWXlVLUlBWHZtM3VQanNkdjlnNWh4MEs3MENwSGZvTTRIR1VaM2NMU3ZhZjdQSnRYbElWZkNKendSRDFkUFFxZlVnZnNCcW9yYk1rWDBkTXJ0UnRYUmtPQWVkU2VNaWtPaUhlT29EajZTR0RSd0cwYURxbm05ZFROUDB1aHpFTUU0X0tnUzZZdFRrSUVhYUxlUXFSY3R3NQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "South China Morning Post",
+   "region": "SG",
+   "date": "2026-12-15T06:49:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Vietnam",
+    "place": "",
+    "flag": "🇻🇳 🇺🇸",
+    "also": [
+     "United States"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "cb43fb66b7",
+   "title": "Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnF3bXJMR2R0VzBBem9qOVZOTkNCU0VhZU5LNkljWlFlOWFrZTdwek9KOEFvXzZnbUlTWFUxZGNCaS1qY0ttSjBjTGdaMDRKOF9PZEEtUENqNzNVbHFxSHpSWkNIZjgwelJLVUNZSG10N3ZRYzB6aGFIb1VXU1VETS1VNDFSS1BnOU9HXzczVGhGam5pTmtMbE9WSEVjVFNW?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNA",
+   "region": "SG",
+   "date": "2026-12-15T04:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "34675c79c5",
+   "title": "Man arrested for allegedly molesting woman at HDB block in Sembawang, Singapore News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01MDVRbGVIX2hHR3VtenF0bU53NmFBQ1JEelB0N2o4V3lfOWZ3YXJ3bU5ZSHZvZ1FsNjJ3aHFuSnc3ZVVUdFJKTFozZzBmRkhxQ2VwZ1JEQW5wS2pxSllHa3RpYW8yU01VR0QyRGd6QVdUYWdBdmVPN3FnX3ZjZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AsiaOne",
+   "region": "SG",
+   "date": "2026-12-15T03:23:14+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "52cfe6fb42",
+   "title": "Chiral recognition mechanisms in clay intercalation compounds as investigated by VCD spectroscopy",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04RVBDcHVSd0t4OU5QR01KYkRJampWQWMtYnZiV1ktekthRFl0R2t0RmVmamw1bDVweXVNbnc0MTFrQms3N3hHbWRYV2M0b2NZMWlCSEwzaUVfWldZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "EurekAlert!",
+   "region": "SG",
+   "date": "2026-12-15T00:26:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Singapore",
+    "place": "",
+    "flag": "🇸🇬"
    },
    "topic": "Society"
   }

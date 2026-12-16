@@ -1,74 +1,95 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 69 stories
+FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 62 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
+OK   EconomyNext: 18 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 32 stories
-OK   Daily News: 97 stories
-OK   Sunday Times: 3 stories
+OK   Newsfirst: 37 stories
+FAIL Daily News: HTTP Error 429: Too Many Requests
+FAIL Sunday Times: HTTP Error 429: Too Many Requests
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 5 stories
+OK   Ceylon Today: 0 stories
+FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 31 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 98 stories
 
-Biggest stories right now: Hamilton Reserve Bank ruling clarified (7 outlets) | Russia and Ukraine begin largest prisoner exc (7 outlets) | Trump closes G20 summit saying Putin wants a  (5 outlets) | Colombo Dockyard begins building second cable (4 outlets) | Severe Lightning Warning Issued for Several D (4 outlets)
+Biggest stories right now: IMF Says Monitoring Hamilton Reserve Bank Lit (5 outlets) | Hamilton Reserve Bank lawsuit judgment: Sri L (5 outlets) | US Supreme Court to review E Jean Carroll jud (4 outlets) | Israeli fire kills at least four UN peacekeep (4 outlets) | Three workers injured after wind turbine coll (4 outlets)
 
-7 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [3 outlets]: Three workers injured after wind turbine collapses in Norochcholai
-    important (also on Daily Mirror, Newswire) - researching
+* Newswire [3 outlets]: Two minor earth tremors reported near Hali-Ela
+    important (also on Daily Mirror, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The 'spoken' field contains a detailed radio announcement ('Hello listeners...') that is not present in the provided article.
+    cards OK (attempt 2, written by gemini)
+* Ada Derana [5 outlets]: Hamilton Reserve Bank lawsuit judgment: Sri Lanka to seek legal advice
+    important (also on Daily Mirror, EconomyNext, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsfirst [5 outlets]: IMF Says Monitoring Hamilton Reserve Bank Litigation After US Court Ru
+    important (also on Ada Derana, Daily Mirror, EconomyNext, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* BBC World [4 outlets]: Four UN peacekeepers killed by Israeli artillery in southern Syria, ag
+    important (also on Al Jazeera, Reuters, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 3 articles: BBC World, The Guardian, Al Jazeera
     gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (The read operation timed out)
-    attempt 1 rejected: The spoken card mentions 'they are looking into the incident', which is not stated in the article.
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    cards OK (attempt 1, written by openrouter)
+* BBC World [4 outlets]: US Supreme Court to review E Jean Carroll judgement against Trump
+    important (also on AP News, Al Jazeera, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: BBC World, Al Jazeera
+    cards OK (attempt 1, written by gemini)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: workers used instead of persons; sent to the hospital instead of admitted to hospital; when a wind turbine generator tower collapsed instead of after; while they were fixing it instead of while engage
     cards OK (attempt 2, written by gemini)
-* Ada Derana [2 outlets]: Five sentenced to death by Tangalle HC over 2014 murder
-    important (also on Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: details[0] states 'beyond any reasonable doubt' whereas the article states 'beyond a reasonable doubt'
-    cards OK (attempt 2, written by gemini)
-* Newsfirst [5 outlets]: 2022 Sovereign Bond Default: Hamilton Reserve Bank Secures US$370M Sum
-    important (also on Ada Derana, Daily Mirror, Daily News, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* EconomyNext [4 outlets]: Sri Lanka loses US$370mn Hamilton Reserve Bank litigation case in U.S.
-    important (also on Daily Mirror, Daily News, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [6 outlets]: From US$250 million to US$370 million: The story behind Sri Lanka’s Ha
-    important (also on Ada Derana, Daily Mirror, Daily News, EconomyNext, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+
+Top 10: 2 fully explained (1 new this run)
+  reader summaries from the website: 0
+  photos: looked up 24, found 4
+  photos: 8 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 33 facts and 2 people saved
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 111 story pages for Google)
+
+Countries: IN 37, PK 33, BD 38, US 38, GB 38, IE 36, CA 38, AU 38, NZ 32, SG 36, MY 37, PH 35, AE 38, IL 37, NG 35, KE 29, ZA 34, GH 32, FR 34, DE 34, JP 9, IT 32, ES 34, BR 34
