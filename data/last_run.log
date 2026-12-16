@@ -1,90 +1,39 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-FAIL Ada Derana: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 94 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 29 stories
+OK   EconomyNext: 28 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 16 stories
-OK   Daily News: 77 stories
+OK   Newsfirst: 15 stories
+OK   Daily News: 98 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 11 stories
+OK   Google Warnings LK: 7 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 26 stories
+OK   BBC World: 30 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 99 stories
+OK   AP News: 98 stories
 
-Biggest stories right now: Earthquake Kills Dozens in Northwest China (7 outlets) | Russia and Ukraine to swap 3,000 prisoners in (5 outlets) | Billionaire Warren Buffett leaves millions fo (5 outlets) | India-US agree to trade deal, targeting $500  (5 outlets) | Raoni Metuktire, Indigenous leader who campai (5 outlets)
+Biggest stories right now: Russia and Ukraine exchange more than 3,400 p (7 outlets) | Trump says he thinks Putin, not Zelenskyy, wa (6 outlets) | Former State Minister Nalaka Godahewa Remande (6 outlets) | Namal granted bail in Airbus bribery case (6 outlets) | Live Updates: Minnesota Charges Immigration A (5 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* CBS News [1 outlets]: 3 people injured after 2 aircraft collide on taxiway at John F. Kenned
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: GMOA postpones planned islandwide strike
-    important (also on Hiru News) - researching
+* The New York Times [5 outlets]: Live Updates: Minnesota Charges Immigration Agent With Murder in Alex 
+    important (also on AP News, Al Jazeera, Reuters, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [3 outlets]: Six tour guides arrested over unauthorised visits to Nildiya Pokuna
-    important (also on Daily Mirror, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* NPR [3 outlets]: Judge dismisses classified leak case against ex-FBI director James Com
-    important (also on AP News, BBC World) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Daily Mirror [3 outlets]: Oklahoma town reels after police force quits following violent traffic
-    important (also on BBC World, Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Howe-liday'' is not in the article
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (The read operation timed out)
-    cards OK (attempt 2, written by openrouter)
-* Newswire [4 outlets]: DIMO secures Rs. 688.52 mn contracts to upgrade Katunayake Expressway 
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Trump hosts G20 summit with a few leaders ‘he doesn’t like’
-    no AI summary: saving the rest of today for important news
-* BBC World [5 outlets]: Russia and Ukraine to swap 3,000 prisoners in largest exchange of war
-    no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    attempt 1 rejected: the name/word 'USGS' is not in the article
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    cards OK (attempt 2, written by openrouter)
-
-Top 10: 1 fully explained (1 new this run)
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 11 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
+    read 2 articles: The Guardian, Al Jazeera
+    attempt 1 rejected: Operation Metro Surge is not mentioned in the article.; Nationwide arrest warrant is not mentioned; article says state issued a warrant.; January 24 is not mentioned in the article.; Renee Good is des
