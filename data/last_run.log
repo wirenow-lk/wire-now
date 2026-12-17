@@ -1,21 +1,21 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-FAIL Ada Derana: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 69 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 14 stories
+OK   EconomyNext: 12 stories
 OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 30 stories
-OK   Daily News: 87 stories
+OK   Newsfirst: 28 stories
+OK   Daily News: 82 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 2 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Top Stories World: 68 stories
 OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 24 stories
@@ -23,38 +23,103 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: TikTok hit with massive €1.91 billion fine ov (9 outlets) | House of Lords to be replaced by elected Sena (8 outlets) | What's in the new Epstein bill and why is Tru (8 outlets) | House to vote on overriding Trump veto of Eps (7 outlets) | EU, India Sign 'Mother of all Trade Deals' (7 outlets)
+Biggest stories right now: Epstein files bill becomes US law after both  (8 outlets) | TikTok fined record $2 billion by EU over har (7 outlets) | Strike on UN peacekeepers: Why are Israeli tr (7 outlets) | House of Lords to be replaced by elected Sena (7 outlets) | TikTok fined $2 billion as EU targets feature (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily Mirror [1 outlets]: Development Officer arrested over Rs. 50,000 bribe for Cyclone Ditwah 
+* Daily News [1 outlets]: Plot to kill King, William, Kate, Harry and Meghan exposed as terroris
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [1 outlets]: 16-year-old abducted, assaulted over romantic relationship; 3 arrested
-    important (serious news) - researching
+* Daily News [3 outlets]: Two arrested in Aparekka with nearly Rs. 30 Mn drug cash
+    important (also on Ada Derana, Newsfirst) - researching
     news search: 0 results, 0 about this story
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [2 outlets]: SLT-MOBITEL strikes Gold at TAGS Awards in Telecommunications and Digi
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [4 outlets]: Heavy rainfall expected in several provinces from tomorrow
+    important (also on Ada Derana, Daily News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [4 outlets]: Wellawatte Railway Station renovation begins under ‘Dream Destination’
+    important (also on Ada Derana, Daily Mirror, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [4 outlets]: Siriliya Saviya treasurer remanded
+    important (also on Ada Derana, Daily Mirror, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* AP News [5 outlets]: Rescuers continue search for survivors as death toll from Indian coal 
+    important (also on Ada Derana, Al Jazeera, Daily News, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [4 outlets]: ICC seeks arrest of two Venezuelan officials for crimes against humani
+    important (also on AP News, Al Jazeera, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, Al Jazeera
+    cards OK (attempt 1, written by gemini)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: The spoken card mentions 'Sri Lanka', which is not stated in the article.; The cards state the victim was 'beaten'/'beat', but the article only states he was 'assaulted'.
-    -> no cards; posting with the site's own summary
-* The New York Times [1 outlets]: Prosecutors Use Federal Law to Intervene in Subway Attacks, Following 
-    no AI summary: saving the rest of today for important news
-* Newswire [4 outlets]: Akbar Brothers brings a Century of Ceylon Tea Heritage to Sri Lanka Ex
-    no AI summary: saving the rest of today for important news
-* Newswire [9 outlets]: TikTok hit with massive €1.91 billion fine over addictive features
-    no AI summary: saving the rest of today for important news
-* Hiru News [3 outlets]: Ansell opens global talent excellence hub at Port City Colombo
-    no AI summary: saving the rest of today for important news
-* The Guardian [7 outlets]: House to vote on overriding Trump veto of Epstein Files Transparency A
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [7 outlets]: UK’s Burnham announces plan to replace House of Lords with elected sen
-    no AI summary: saving the rest of today for important news
+    cards OK (attempt 2, written by gemini)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: what_happened: omits 'indirectly' and 'of the Nations and Regions', stating 'elected Senate' instead of article's 'indirectly elected Senate of the Nations and Regions'; key_facts: item 2 omits 'indir
+    attempt 2 failed: AI did not reply with JSON: ''
 
-Top 10: 0 fully explained
+Top 10: 2 fully explained (1 new this run)
   reader summaries from the website: 0
-  photos: looked up 24, found 1
+  photos: looked up 24, found 0
+  photos: 7 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 9 facts and 1 people saved
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
+
+Countries: IN 37, PK 36, BD 38, US 38, GB 36, IE 35, CA 37, AU 37, NZ 33, SG 35, MY 35, PH 34, AE 38, IL 35, NG 36, KE 31, ZA 34, GH 31, FR 32, DE 34, JP 10, IT 33, ES 34, BR 34
