@@ -1,125 +1,92 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 69 stories
+OK   Ada Derana: 75 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 12 stories
-OK   Daily Mirror: 98 stories
+OK   EconomyNext: 14 stories
+OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 28 stories
-OK   Daily News: 82 stories
+OK   Newsfirst: 27 stories
+OK   Daily News: 85 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 2 stories
-OK   Google Top Stories World: 68 stories
-OK   BBC World: 26 stories
+OK   Google Top Stories World: 57 stories
+OK   BBC World: 29 stories
 OK   The Guardian: 45 stories
-OK   Al Jazeera: 24 stories
+OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 99 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
+FAIL AP News: HTTP Error 429: Too Many Requests
 
-Biggest stories right now: Epstein files bill becomes US law after both  (8 outlets) | TikTok fined record $2 billion by EU over har (7 outlets) | Strike on UN peacekeepers: Why are Israeli tr (7 outlets) | House of Lords to be replaced by elected Sena (7 outlets) | TikTok fined $2 billion as EU targets feature (6 outlets)
+Biggest stories right now: India and EU sign 'mother of all deals' as Tr (8 outlets) | New Epstein files bill becomes law after US C (7 outlets) | Strike on UN peacekeepers: Why are Israeli tr (7 outlets) | Siriliya Saviya treasurer remanded (5 outlets) | UK PM Burnham sets out plan to replace House  (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: Plot to kill King, William, Kate, Harry and Meghan exposed as terroris
+* AP News [1 outlets]: Judge releases the 15-year-old girl arrested after the NYC subway beat
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [3 outlets]: Two arrested in Aparekka with nearly Rs. 30 Mn drug cash
-    important (also on Ada Derana, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: SLT-MOBITEL strikes Gold at TAGS Awards in Telecommunications and Digi
-    important (also on Hiru News) - researching
+* Daily News [2 outlets]: Khalid Oshman attempts 24-hour Galle to Colombo Challenge for OrphanCa
+    important (also on Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [4 outlets]: Heavy rainfall expected in several provinces from tomorrow
-    important (also on Ada Derana, Daily News, Newsfirst) - researching
+* Daily News [2 outlets]: EDB concludes mentoring programme for women-led exporters
+    important (also on Lanka Business Online) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Daily News [3 outlets]: Rs.660 Bn allocated for Provincial Councils in 2027
+    important (also on Ada Derana, Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [4 outlets]: Wellawatte Railway Station renovation begins under ‘Dream Destination’
-    important (also on Ada Derana, Daily Mirror, Newsfirst) - researching
+* Al Jazeera [3 outlets]: US House votes to approve Chinese car ban, sends to Trump
+    important (also on Reuters, The New York Times) - researching
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'American' is not in the article
+    attempt 2 rejected: the name/word 'American' is not in the article
+    -> no cards; posting with the site's own summary
+* The Guardian [3 outlets]: Burnham proposal to abolish Lords in 10-year plan sets scene for showd
+    important (also on Ada Derana, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [4 outlets]: Siriliya Saviya treasurer remanded
-    important (also on Ada Derana, Daily Mirror, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* AP News [5 outlets]: Rescuers continue search for survivors as death toll from Indian coal 
-    important (also on Ada Derana, Al Jazeera, Daily News, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Guardian [4 outlets]: ICC seeks arrest of two Venezuelan officials for crimes against humani
-    important (also on AP News, Al Jazeera, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, Al Jazeera
     cards OK (attempt 1, written by gemini)
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     attempt 1 failed: AI did not reply with JSON: ''
-    cards OK (attempt 2, written by gemini)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: what_happened: omits 'indirectly' and 'of the Nations and Regions', stating 'elected Senate' instead of article's 'indirectly elected Senate of the Nations and Regions'; key_facts: item 2 omits 'indir
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: Spoken section claims the deal lowers tariffs for European cars, but the article only mentions increased import quotas for European vehicles, not tariff reductions.; Spoken section states European win
 
-Top 10: 2 fully explained (1 new this run)
+Top 10: 1 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 9 facts and 1 people saved
+  Fact Base: 8 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 112 story pages for Google)
 
-Countries: IN 37, PK 36, BD 38, US 38, GB 36, IE 35, CA 37, AU 37, NZ 33, SG 35, MY 35, PH 34, AE 38, IL 35, NG 36, KE 31, ZA 34, GH 31, FR 32, DE 34, JP 10, IT 33, ES 34, BR 34
+Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 35, CA 37, AU 37, NZ 34, SG 32, MY 34, PH 35, AE 38, IL 34, NG 36, KE 33, ZA 32, GH 34, FR 34, DE 34, JP 12, IT 32, ES 33, BR 34

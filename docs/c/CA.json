@@ -1,17 +1,119 @@
 {
- "updated": "2026-12-17T19:59:39.720754+00:00",
+ "updated": "2026-12-17T23:31:49.398105+00:00",
  "code": "CA",
  "name": "Canada",
  "stories": [
   {
-   "id": "3cb0059417",
-   "title": "Europe balances its trade policies",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNWJDWGNCWjZaaGFKOEFZbEpJRG1IUE1oeVhTN0VxNXJERG9hQnZMYm1lZ2Z1a3diZEpVZzAtVG9tbXloV0pQb2hlSHNpdHF4MkgwM2tzZDBsWUtFUFFDYUxnUjg0S3NTaXRzN014ZnlBUmFVQjhQRWdUdUl4ZnEzLVpKLWNOdzVNVUlCckViUUtBMUZVbFgw?oc=5",
+   "id": "bbc0702dde",
+   "title": "New York judge orders release of teen girl arrested after killing of Jacky Liang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONG94M1l1alNIVUJCTG53QjBCWjdKejRoVjdaVTR2QlZxbTdmLTRLYnc4aTBzM3NUUVNZbVBNZDVNSV8tVWlodDdyMjIyQWtwM1A0NlJ3SU9FY3JVczFTeFBvel9hRm40THBkdm5sVjVmcmFfQkkyTUc3V3RlR25QbnRJcGRXNmhUbmszMVFNMWM?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Economist",
+   "source": "The Guardian",
    "region": "CA",
-   "date": "2026-12-17T19:35:26+00:00",
+   "date": "2026-12-17T22:51:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "82ca3853f6",
+   "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkRPRXc5elNYcURCY3pXeGphSFJQVHdSa2t0UDVNMTVHbmFKWG5MSGdBOEFJbTlZcmVCRWthOXFTRGhaeDdsVFBtSWMxSkh2RDhlNktpTEhRX1FGSnJLU1Q0WU5GNUtFR08xLW1HcmUxMVpjazNBbnRMWGg0S2xSLVNHUzNIOGxLYkJqTTVB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-17T22:44:12+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "c04423536c",
+   "title": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkNtY1ZKQWl1RUgtTDBveTJMX2x4VGxlVm55RlpkcER5TEJOQW5QbEpNci1wcWNhQS1BcjJmNzJ4aG00WWJTZWtEeWdUdXRPdlRaZ0xKc2FScGZRbjFUdUR3UUtlWmhZZXlSaHZaOG9vd2VfYmhuMTB4MFM2eHg1THQ0ZDFGSmpCd1dPUWdYdFc0MHhPcGIxaWdLSQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-17T22:29:08+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "90d06e979b",
+   "title": "How safe is your bank account? Why cybersecurity experts say don't panic",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YTjZ5RXVrNXlCVExCOC1BeTlucHoxOHdRUTBySUUzMzUtNmQ3MU1mOWFCRjg0WGRYcl9saDlXa1A2ZldzdTRFQVpxYkNrTS02dVRuR3dwR0lLUzF0SzdIemdvYVR6QjN4N0tJSXdKLUtQVlMwREtReQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-17T21:46:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "1ee7ff76e5",
+   "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3ROOTZDMURQTWViMzA1TjZZZXdiUTNvT0FmVW0zQ01HdExUQ3ZEM1dpQzJCUGRraGRmaHVQZXNVN0FMb1h3VFFYRGt5dUJ2VFhjRUVfMVlqdkZaRThfTlFvOFJuMzFFTjAyNkE0N3hudUtEOVN6akZsd0tuLXZGOVFFQnI5QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Global News",
+   "region": "CA",
+   "date": "2026-12-17T21:34:51+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "22f7b5dbe6",
+   "title": "‘You realize how crazy this is?’: U.S. senators slam Howard Lutnick over Nvidia AI chip sales",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVF2cFZuOFQySEZibnRfUEttalVmbGlFWlZ1UWFpUk9temMxWjM5RVd6ZGpWdXh0ZzI2b3lFV0ZWNml4LXdPUHVHMDIxeGtNOV9nZ2JTTVdlZmswN2VUOTZUVTVEOTRDTHFXcnlfbVNGYmJ5M3pzT1lmNk5oNklDbGVMZ3RGNG5WVTNxMHphSkpmb2FueHVReFBQMEpDSl9Jck8xQnloNDlLOVVtNDh6NlVINkNFREEzQXUw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-17T20:59:37+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "cab2078e31",
+   "title": "Raptors' Kawhi Leonard undergoes knee surgery, out at least two months",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdHZ1VaZlRoWDRkemZBcUNWWXJ1SXJyU25xajdLMUZld044cDlkOHRTMnBKc20wYllBNVlBY083N3c3TmtCLXZZTkloNzVadXRyNWJaSzFTaXlxWmh1S1VlN2dnT25SekxJaHFpVzUwdVg3ZUNILWJQMGRYMFNLYW1vU1prZHVUbWYwNXIzbUttNks4ZzU3VDRqcFpjZnBJWVhGQkNkWFloUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sportsnet.ca",
+   "region": "CA",
+   "date": "2026-12-17T20:22:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -19,6 +121,40 @@
     "flag": "🇨🇦"
    },
    "topic": "Society"
+  },
+  {
+   "id": "1af30bb612",
+   "title": "Premier says Definitive Agreements on Churchill Falls Will be Brought to House of Assembly for Vote",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVBZcFJGdG5wanEwLTA4Z1FtZFNVOEx5M1drTFpsYk1VSFY2T2lQSWt0NjBUdElXQjNMeDZacEludGM4a1hXXzAzb2FsTm1aaUttT0Z5bkZvb1JjbWxMUm9raTJQV3lfVmhXYVBzazhuYlVjNEp3QlV4X0RGWHlWTUNpZVhIaDJ3MV9DTkpHVnRqZ0x2dmQ4UUZFN01lV3d2RHhwaG1tMS1OMXl6LS1FZmV5WVVablo0OXdCWG5rb0ZBaHZHZ0tZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "VOCM",
+   "region": "CA",
+   "date": "2026-12-17T20:09:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a4b66d251f",
+   "title": "Saskatchewan withdraws its pronouns law case at Supreme Court",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNODBkaUNTaE56WXBxenhSRlZ6c3p3UHRtMExWbkFkeGhjcGVFQi1sZVpzckVIYkdJQm9QMld5Tk91NGcxZlktVzNVTnJFcW5KRE5uMnlnb085Y091SUtOUXoycVNLcW16LU5HNGg1SXR6bENlYzZNZjNBMF96YThINVdhd1VjWUJuWU1EVDlkckF2S3gxNXFiLTRLMm16bUk2d3FCR2daYWV6QlZPMnc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Globe and Mail",
+   "region": "CA",
+   "date": "2026-12-17T19:37:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Politics"
   },
   {
    "id": "b101d41c1a",
@@ -38,21 +174,21 @@
    "topic": "Society"
   },
   {
-   "id": "40ed3f8e6f",
-   "title": "Officials give update on Nova Scotia Health cyber incident",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjFPY0pXOTJHTml1Z1I3Zno4NmJNVXl1dVBQVmlKa2RacVAwOHJwWVJwdDdOQzVXSU10Nm5mcDlSM2tVYTZCZ290YURaMVRuX1VRREtoclAyMTIyNnVRYndJWWViaV9XbmpfSXc2MU9aSW9oMk54YUtXenkwYWxDRXZSTjVabWxNcmJSeDdqMA?oc=5",
+   "id": "27827e59fb",
+   "title": "MLS Cup final: Whitecaps' Muller says team must 'prove' favourite status",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVc2WUNadTJDSUFQd2ZWLWVYOGE5WWtRTmh6bUNRZi1PSkFPZGVGU1hxQXdQNU5GRmRyU3VzbmJwLTRhdVNRa0JzaVBOQXpTc3luOGk5Smt1MUVpZ09INW1EdlpFZTRMd1dfSFhXUVpVR0lRbmh6UWhfVXBpQWVKRWxXVFg4R0g4NmhKSjFGdjM?oc=5",
    "summary": "",
    "image": "",
    "source": "CBC",
    "region": "CA",
-   "date": "2026-12-17T18:24:17+00:00",
+   "date": "2026-12-17T18:56:01+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Health"
+   "topic": "Society"
   },
   {
    "id": "271be5fa4f",
@@ -72,14 +208,48 @@
    "topic": "Society"
   },
   {
-   "id": "9a0efea61a",
-   "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUpLMERMelJPSlJqZlBxRGtyc2xuZEVJVjMzVEhraU5ZekNiMWV4ZUllQ01mT08zeHJ0ZGhhTlFGOUZScWRJZ0VkbFh2WE1MbmYxM1pzXzVFYTN4VU9fdm5wZndOYmZ5YVRuM1ZFeGtVN1ZNM0x3UXloTGVIQ3NSNE9tRzRQVm9DQnk5bzIwc2tNVGtjSGRWSG85ODE?oc=5",
+   "id": "f4912fc3d4",
+   "title": "Top 5 Infectious Disease Content of 2026",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RaWkwODZFMWRsazZZcGJuQ2xVTjdSekdvTXdPV1VWYnVUUE84eE1aSHk5QkpTTDB0anhqNFdxa1hYbHFXd3l3NjVYTFd0OFBLMWhwazNESlVzMXVCeVZzRzNocmNaSmdiQmNOeFpTaG02RVAy?oc=5",
    "summary": "",
    "image": "",
-   "source": "WSJ",
+   "source": "The American Journal of Managed Care",
    "region": "CA",
-   "date": "2026-12-17T18:08:00+00:00",
+   "date": "2026-12-17T18:14:22+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "f4a54095a3",
+   "title": "MedStar Health receives $3.8 million to study the link between glucose levels and memory impairment",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVUJZamNVaGszUE1fNXBVWVVYZzJnYzJCcFdtekdEdmJkOS1RclJxaU5YeWZsWVZWZjBmUS1TcHNONTZsSWR1SWkwNk96X3ZVZWRMYkxjYUFTM3dVbXAtc1lUQjhUMWt1aTdwMTdyQlA3UjhxN0lIQ192eUJBSk5BUy05N0l0Z3VmY0w4VkhqTmpwUkdEdmtYVFpEZ0RvMlRhSGpfbmhwNTdjbFZzcXpGeVktNUppY2pNRTdLel84SHVQcXlSeWQ3VG02eTZzczlzSGVCNjJMdE1Icm5CN2htbw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "News-Medical",
+   "region": "CA",
+   "date": "2026-12-17T18:10:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "78b7537fa1",
+   "title": "Beamsville, Ont. man charged in Golden Horseshoe human trafficking investigation",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzdlM0lWOGJGSUZmUGpfaVgyRDdBb0Ixa0hiVmNTWFF2N08xdlZTdEtuUHoybkhwNVBtTmlwUzd0dGN5WFd0UDg2d3lYU2pLVWZESVhua29jamhQdFlxY0tESmJUNlp2anpyQV9MVURzd05ZaVVnV0VfNUg3c05BMGV1UllfRWtVYlJLeWdRdHlXa1lOZ1Blbm9qR2tfMlN2X0ZIRnh6cE5DWldDMlNkTkRCSXZhcXRsLXc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-17T17:52:44+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -109,23 +279,6 @@
    "topic": "Society"
   },
   {
-   "id": "f4b884c2e5",
-   "title": "NHL power rankings: Every team's world juniors cohort",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWkySHYyRGQ0MFpjNGFHdm5haWgtTFhYajFZUkZPbGFVYXBEZ05MSGt3bHlJZWd0czFvTWlfNGNNUEI2dE9uMDFkNWtNQTRwc1ZNOG1VZXQ4cU1IaVVWa29KLWlKbDA0TmJDNDh2eEU3dVVialVoRkpaTjhwRENpWUJsZVNZRlMtVFBfSllvVXhsUVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sportsnet.ca",
-   "region": "CA",
-   "date": "2026-12-17T17:49:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "638f3ddca0",
    "title": "B.C. government cancels tunnel at Massey crossing, commits to Fraser River bridge",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGtXV3ljZUlnOEh5MGdxbGVRUXkzckw5dzNpQkxIWFN0WndiVHRGQi1aZ3F2REhtdmk4b1R4MVRrUnJlSmVCYi1xZU5GX1VaTUhIOU1oYmZEalN4Q1ItbGF4UEllbE1GSWx0RGwtLUVOZkk1WmFranotVEtyeGVFWXd3c2ZBU1kydV9yVHNzZkdwcFlDMllqbkVhSWhDc0VDb3RR?oc=5",
@@ -143,14 +296,14 @@
    "topic": "Politics"
   },
   {
-   "id": "a8b2645800",
-   "title": "Flames prospect Cole Reschny named captain of Canada's world juniors team",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzFyNWlGeFdoN0dqbUpXd001UmxxQm41aWhDSzZEQ2RPOUdUN1hObnlhVGJGdG1VcHM1cE9KT3VIQndiTUpoenIyNWMtaldzWTA2dUhXN2ZEeFVoQjdJTDk5ZWNWcGxWWEZMc1pEMjNhSlNkNmxITG9sR3dkS0VPa2tPbGkxaUg4cEt6RHVZQ0hiWjgtNmtWdzhhczBpSTdCeUJNSHBSd2tUSjB5QUpj?oc=5",
+   "id": "c47f9d1e2b",
+   "title": "Alex Ovechkin removes himself from NHL all-star ballot",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUtzZ1BBa0ZMZ1lKODBxVUhwNGZxYVhEZVB0cWVHSXJLZ3R2a2dtX3hCd1BDX2d3Nm4yLXVHVW1lTXJkMVVsX3pHUW1kM1RXaWJJbkRJQmtFVmZHOUU3MWJkem1jZkhxdzloVmdkc1VfZFg3bm5jYlEwMThFWjJYUU9ZVWRoS2dBbXYxUHlEVjBocjZIVWdUWA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Sportsnet.ca",
+   "source": "CTV News",
    "region": "CA",
-   "date": "2026-12-17T17:16:00+00:00",
+   "date": "2026-12-17T17:36:07+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -160,31 +313,14 @@
    "topic": "Society"
   },
   {
-   "id": "3176616f6a",
-   "title": "Carney warns AI-powered cyberattacks could ‘shut off’ urban centres",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWl3VTNJWm9LaGRqZ0FyTDhoZEstempDRUZIOTRPRmo0amFqUEZEZFhWMFpkMktXcnhrdkxtcTlqNmg4N292NVdteXpfUjNnNHNRTWJZbUV3S3IxTTZEcC1VS3M5bXMzeW5zemtobUxYOExXSExxeldwLXFIdHBzOW4wU1VfTEFMRmlkYVRvbFFLYVZJVVlLRWQ1ZkNJb2dsMUlwQVNiR0ZKVENMLUxEdlZ3S2wtYkx2V1E?oc=5",
+   "id": "4be7960c72",
+   "title": "U.K prime minister Andy Burnham lays out plan to abolish House of Lords",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYzN0cGp2Z1o5LVRfaVpJSVQ5OXpTRy1TMTVYMThmUVVHZkpObGJpN3JFS1ZoUzZlVlRJZDRKMzR1TUdVNHM3cmtuX0haVVJ3MW8wa0oxOEdWVWxNS0Yzc2VNVzJjWFlGUWlveXQ3d0haWGh5TWc?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Globe and Mail",
+   "source": "Global News",
    "region": "CA",
-   "date": "2026-12-17T17:15:34+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "3309043c1d",
-   "title": "Jobs Minister Patty Hajdu says she understands unions' anxiety over C-39",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2lQQXlVbWM5RFp4akNNel92d1U2NzhtaUpQdWJuR0YzUFN1cWtLX2pXM0RYS3ZkdEZrT3lPZ2h0SS1fWTZZeEF5NzBBTFEyZjlWc1k1WGotajRyRFNnb3ZRSFgxNkE5d3dxVEpXU2VINUN2REx4dUFzYXRJeVJPQW9jWXZxVVAtdlRQT1VUN2RtWUs0MzZRNFJTZVVMbE5ZNUFfT1pSMlg0RmZLaEszaXVFYjV6UQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Castanet",
-   "region": "CA",
-   "date": "2026-12-17T16:49:00+00:00",
+   "date": "2026-12-17T17:27:58+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -194,21 +330,38 @@
    "topic": "Politics"
   },
   {
-   "id": "e1a95227f4",
-   "title": "Federal Justice Minister Responds to Ontario Premier’s Call for Changes to Criminal Code",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGUWtQTjNaZ0ZuOGxEUkM1UG1QSTd4UTNNRWFPM2hpZ0ktSEoxWGNiX0F6UnVtQ1BRQ1BWYVc4S21LLWNTZm1pSlc5cw?oc=5",
+   "id": "c290aa0168",
+   "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUZEeU5ZN2RxNUJXUmZfSHFzMFVXSk1yRmgtRjNZbGhzamZMb2ZWTG1XYlZPNUxIOTducU9MeFB0aS1Na1VKMHJWS3VIRXZmUG5rdUx3VTM1Mk5yeGJaRWNCRENXejl3NXVBQV9BcWlxYzJVU0tkWVk4YzBaSU84akY5OEF4ZTEwVDR6NExYU3JHbTZVUjZHQTFMNG9GTTgzNnZlaDByZ21oSkZFU1NnS3dqQ2ZQMGhT?oc=5",
    "summary": "",
    "image": "",
-   "source": "VOCM",
+   "source": "PBS",
    "region": "CA",
-   "date": "2026-12-17T16:42:00+00:00",
+   "date": "2026-12-17T17:19:43+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d675ae98fd",
+   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLV85R2VFZHVnZnF6V2xGYl9kLTc1S1BTUGg3b3U4NDBnTzZaTUZkWm9Qakx6aFhSakd1Y1V0MkZMOWR1YmMzY2stT0NLVmFFX3hHX3RqbnJfNHVSa2hEUjFlT3NURlVlMTZCZTdQb2NYYjllRVlKaUFxTGN4anp5ZW43dS01N2RTMDhDb3g4Znl5Z3lkM0FJeA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "CA",
+   "date": "2026-12-17T17:04:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Politics"
+   "topic": "Society"
   },
   {
    "id": "f6e2af2ca8",
@@ -219,40 +372,6 @@
    "source": "Phys.org",
    "region": "CA",
    "date": "2026-12-17T16:40:09+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f4912fc3d4",
-   "title": "Top 5 Infectious Disease Content of 2026",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RaWkwODZFMWRsazZZcGJuQ2xVTjdSekdvTXdPV1VWYnVUUE84eE1aSHk5QkpTTDB0anhqNFdxa1hYbHFXd3l3NjVYTFd0OFBLMWhwazNESlVzMXVCeVZzRzNocmNaSmdiQmNOeFpTaG02RVAy?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The American Journal of Managed Care",
-   "region": "CA",
-   "date": "2026-12-17T16:19:10+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "1b89e43ca2",
-   "title": "New Antibiotic Found in Canadian Soil Targets Bacteria that Causes Tuberculosis",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOODdhNzQ5c3k0QUtpRkh4TUJidHJCWk9TZ1RlXy1FYi1EUFBjNVliYWRxTWRUWkRCQWYzM2NuTktXMDRUX3RGZVVWZTFYQXVvaDRHWTlnZ2lIenhXajFldEhCNWJqWWJIbG9qZ1BSdjloS3JxTzZSMUtRY096QUM0VDBGc1dFWW8wMzBVamxDRWdMU0NRdFR2Q0l0dzYtUi1CczVqRmg5THFrbGdPeklqd2VUcEU2d2M?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ASHARQ AL-AWSAT English",
-   "region": "CA",
-   "date": "2026-12-17T16:12:02+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -294,77 +413,6 @@
     "flag": "🇨🇦"
    },
    "topic": "Politics"
-  },
-  {
-   "id": "1e5944180e",
-   "title": "Chelios talks Blackhawks, enjoying Germany at NHL Global Series",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXJKZUp6dTkxQnpyXzhKSDZOb2szVDRyc252WWpuWnZkbHUzZzl2SXFEWGJtZWZzeGE0enFUN2pGOTd6ZGNuZzBJdy1XRG9odlNudDN3TUNsMDNaMHVlWHc0a3pYSElQLUU5elB3dU85dFM0UzRsdGpYQmlERkItOTc3bmZzSmFB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NHL.com",
-   "region": "CA",
-   "date": "2026-12-17T14:48:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Germany",
-    "place": "",
-    "flag": "🇩🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "20cbe0f434",
-   "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "CA",
-   "date": "2026-12-17T14:30:55+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Philippines",
-    "place": "",
-    "flag": "🇵🇭 🇺🇸",
-    "also": [
-     "United States"
-    ]
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "8dafb5999e",
-   "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUxic2lPMWlqNDRWYjBqSjUzYXZTYks4NXhTZXY3NFkzV004cUZkRWVCVWU4YXN3cGktUE9oMWRpSlhOUjJIMEJvNnFxMnJpdW9Bd2h4d1d4SEhpeDktMFFDeTBVQnAyVHdIVThRZEpKdU12eEVvRHpkQ2VzMGU1M05sQldPeldOVzdiT3BaRzJZVms0MGsxcU0tZXBqcHc3S2g3REFKeF82em5ENlJ3U0trSDI5R0ZjTFVoTA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Castanet",
-   "region": "CA",
-   "date": "2026-12-17T14:02:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "93bb448681",
-   "title": "What Mark Carney did to get a laugh out of Donald Trump at the G20 Summit",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1NISE9EM0lDQmRMTTdZSmFKdE1rSGYyZ0xJa1VxUlJocVBzRkg1RUFCcG1OdzFaYVF0QnVEVldNd0FQeXdLcWhMNW1jTUxuOWh5S0lDT0YtSUttR0Y3NDVOOEdSeGFGdENyd1VRSmVqenJvZnZURzNmdGJsQUROUFEwNHByMDdObU9vZC16bUw4RUQzMUhiQ0dueDYyRmN1YzRudFlwWnROcTFkeFF6dQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "National Post",
-   "region": "CA",
-   "date": "2026-12-17T14:01:28+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
   },
   {
    "id": "de326c2f28",
@@ -418,23 +466,6 @@
    "topic": "Society"
   },
   {
-   "id": "a474aff205",
-   "title": "Parents Can Use GTA 6 as a Springboard to Talk to Teens About Relationship Messages",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmtnRC1pamhDNTJIRG5BOGRoc1V5VzVobnpGdmNoSGhjMnpZSVctX3o5bkRTUllaeVNUN3FxZnRhTzd6WGgxaTN3SVJ2b3A1VmxQM0ZLbl9Eb0J3SkstcUc0aU1CaDljQ09DTmQ2Y2NfNFBZUmpLaHlZTVFtamVvS2wtT0lsRDJvSkhqeUNCYUt5ZnQ3VnBQQ3NzdEVhTjJz?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Child Trends",
-   "region": "CA",
-   "date": "2026-12-17T13:19:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "d494c81075",
    "title": "Richard Crouse: Timothée Chalamet a consistently compelling screen presence in ‘Dune: Part Three’",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNnpwWS1mVkNpSzRkV003TmdFVUJCem55SUNtS2N0cUNRSHZhbXdjQ28tMVVGZGFtTUxKZVp0b1k3SzctMU9yT0l3LWFQQ21UczFUdzhpSmlZZGdfOU1fd21GeHNGenpYOWdPTGwxQzYyU2VPamlndzA5bm5SeU53MHpaNEJ1ME55QlRya05tRGExaHUtVXF6b1FYdnpIU2lFYlc3MWJLcWhxT09ZQUprd3BDTVFmVVRSVWt0TWtjQ2dGWjFzeDljU2hDd044clFVTGJUWXpB?oc=5",
@@ -452,31 +483,14 @@
    "topic": "Society"
   },
   {
-   "id": "22f7b5dbe6",
-   "title": "Howard Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVF2cFZuOFQySEZibnRfUEttalVmbGlFWlZ1UWFpUk9temMxWjM5RVd6ZGpWdXh0ZzI2b3lFV0ZWNml4LXdPUHVHMDIxeGtNOV9nZ2JTTVdlZmswN2VUOTZUVTVEOTRDTHFXcnlfbVNGYmJ5M3pzT1lmNk5oNklDbGVMZ3RGNG5WVTNxMHphSkpmb2FueHVReFBQMEpDSl9Jck8xQnloNDlLOVVtNDh6NlVINkNFREEzQXUw?oc=5",
+   "id": "6eebb60d22",
+   "title": "Alberta’s $15-a-day daycare to continue until March 2028",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlJfQWNyYnNiOXNOVTQwb1h3MjdvVzM3b3djNVpPcFNlSEVzRmlhMERXZlZPRnRTQXV3MkpQX2JnWVpyZjNCYXdjR2ZudjFyT0lBenoyMFdHNTZqX2Mzc2tUMzJoM0xYbTJxYXA0OGxBaG1jdFM4ZmV1enppOVY2ZERNZWtMRXdJR3FweExCWmxUZ0o0WVpianhmTXJvaTlNQ0dOWmR1OA?oc=5",
    "summary": "",
    "image": "",
    "source": "CTV News",
    "region": "CA",
-   "date": "2026-12-17T13:14:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "e56fdc8c5a",
-   "title": "Niagara adults 75 and older urged to get free RSV shot",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzgwOEt6eXc2R1JENzNLdmtfVTNzR18xTXM5TnByeGVJTW9rY2pvaFZjZFluaDhsM3dHLU4yeHl6c0o4LWt1cmozaFJVODRtNXJlZmFTemw3aVQzT2pzMkJQNkFMa1lJbC1NU0dKX0dOWTdiNFVNd0g0OTh3dVpPTE12ZmFIQ3ZCaVNTaDZnWVE5SFFCMU9rNE9HbFVCZUc3LW9zeQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ThoroldToday.ca",
-   "region": "CA",
-   "date": "2026-12-17T13:04:57+00:00",
+   "date": "2026-12-17T13:04:12+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -486,14 +500,48 @@
    "topic": "Society"
   },
   {
-   "id": "083d11a906",
-   "title": "Mother speaks out after pediatrician accused of sexual assault",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUliX290bGJlVWQxcm5TZlZfNEFsbEZfVGlxMUZ2TFhqZF9SZmE1elRmZ3Q2Wk5RejZKMHR5dHE0RUtiblJwYXdleTkyeFZSeVdaZ0owb2JzS0hYSUxVcnZIelRFUHhWWERuZFg2WE9mamF3ZV9IZWlqWDFyZFY3WEtEX0lSWXRRSEtpbmY0ZnhiZHNPeHBvampkR3dqZjhXMDBsaFV2OEJXT1dOS09LV1FuNA?oc=5",
+   "id": "429b6b1241",
+   "title": "Sara Duterte of Philippines, VP and 2028 presidential contender, impeached by country's senators",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xLXRWTWN5RUpmQk1ha3EtRllvcG90aC0wQ1ZvLTZNQW5qNVcxcUo2NDZUd1VhdVpOUWxNYi15ZFljdF9HSzlMaFZlQ3J4akJDMjFQR2VSc2VpZ1NHUEU1eUViWmJHd2RsOFdpS1lGallCcHV3djZCeFVrellROTg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-17T13:03:32+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Philippines",
+    "place": "",
+    "flag": "🇵🇭"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "848c545e86",
+   "title": "Researchers find antibiotic in Sask. soil that can target infectious diseases",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkhBTmMyUVV6dVBtNE5ZYnZJTDlOOExXUzBDVVVESFFIVXltSWZ5eHVScDF5RUN0VE5LdWgyamlFeTNWWmZrV3FTTHV2amgzTy1URTJibnNTYkw4clhXT1pXMWNLeHNtRVVDZVFEYnZPNnlvMFZHMVpQaUxIbDZUanRnS0RabmllSXNPTW52SG1jM0NfME5mLUNVNm81S3RwWVRVVy0wN0drZC15eUVmRFp5YUs5cVd2VjBkVUhrRmpsUQ?oc=5",
    "summary": "",
    "image": "",
    "source": "CTV News",
    "region": "CA",
-   "date": "2026-12-17T11:36:55+00:00",
+   "date": "2026-12-17T10:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "8327bf836f",
+   "title": "Oilers add Brazeau in trade with Penguins",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlVa3c1WUprU1BfQ0FVdEdjSTF4YVlldm5XZ1NiQ05Ib3o0ekVmVDhiQVZoMmpmdW5Fa1BQcjZSNTFhMWtIMmYxTW1BNE9INVo2VlRVMUQ4T3N2akdXQlphSUZIbzZyWnBkdGVCa1kycUloUjg4aU1keVZmV29vYUQ1eVFVTmdocUpZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "theScore",
+   "region": "CA",
+   "date": "2026-12-17T06:41:05+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -503,89 +551,21 @@
    "topic": "Society"
   },
   {
-   "id": "7fb110edbb",
-   "title": "Inside an audacious Canadian planet hunter’s search for the next Jupiter",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pc3ExMXE5MmZoY3hDb1I3WXFrWE90cnQxRE9sSEdXS0V6ZFdpeWFucGt0UmdibGVYVFhwc0JLaURQN1RPNnp4alVTNHpnVFNRTFV5Y3AxNVhITVAtcnZ4dUpBXzVDa3pqcVhnbHhfMmZ0N28?oc=5",
+   "id": "df885e4c36",
+   "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT091OVVvanRnZndLWGFQZTZaNXY0OGdVTklmbndNbmJqZjRVamZrb2kzT2VTNW91WjlLTmotNlc0S29oSzdZdGVVRXJqNVBaczUtVFhWMk4yR1ZpWS1DMmZ5U0FuWl9xdkN1YkF3cTltUV9fZUtwOHhPMkw0eXRCc1JPZkZ3dThLdV9WR190dGRYRi1adUpnWnJpM1FsT0NPX1VUQ3h1eVotZXVXTUpQMERtaUJEdjZ0WnVLV0RsbnJHMFNYU1FLUXJYX3c1TXVjTTJTbmZ3WDM4VE0yS25VbWRJYmYzM3JaazVUWA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Be Giant",
+   "source": "IGN Nordic",
    "region": "CA",
-   "date": "2026-12-17T11:00:04+00:00",
+   "date": "2026-12-17T01:13:39+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "a8d65e0379",
-   "title": "At MLS Cup final, Whitecaps hope to recreate success of the 1979 Soccer Bowl",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGc3WTVKaE80NGtHNUJIZ1RBMzZzaFh5dWdGUENkaVN2a1N1dFY2Rm1TQ1RxVXdVT1QxbGFNOHYzRWtYTEpIbDFTSEIyUWg1MUxWcTNISGJlc1RBejdqa1NWdi1ESTJnQzY0Y0QyZU03NGdLazhUTEZzRkZYVlZfOXNHdmZvSnFIY2VINTluX3VVME1oSDdNOUVJX0xHekN6SF9KU1NWS2dRYy13azlRUVUxSEltdFFiRmp2OUhWd1BaOHM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Globe and Mail",
-   "region": "CA",
-   "date": "2026-12-17T11:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "eaa5244cc2",
-   "title": "‘Group of Eight’ Calls for Resignation of NL Hydro’s Board of Directors, Hydro Responds",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FOGNvSEFqM0JiNV82YlctaGJZR2w1NzIwcHQ4WV9IVTMzMFk1NmJ2aFBWUVFIekhER2lzQzNfaVAxUUhrTXpqYzdUNA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "VOCM",
-   "region": "CA",
-   "date": "2026-12-17T10:32:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "885a45e54f",
-   "title": "NASA's Sun-spying MUSE observatory set to launch on SpaceX's Falcon 9 rocket in late 2027",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzZ2b2pNdkYxVm44NjdjRnpmTVpPX0pKWUFJQndrNE14aUh0MnpKQWZmMGVtallpREJNUFNlUHBNS094VlhwQXF6d3lza21DbmlMRVFDZlE0RUFvRVVIVFVoVl9sZ19zUjZTdmpTUkRBbkFKa1hQcWRlSUtwNk5FaDBpZ3ZtQ2JxenlZVDFibTBhQ0gtenY4MVRud1dreFBtcDl4RU5MZkxsTjJHVVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Starlust.org",
-   "region": "CA",
-   "date": "2026-12-17T10:23:30+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "981d27f980",
-   "title": "Pilots Strike Averted at Porter Airlines",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kOXdGTUh0MENTa1NxaEFpc00xTTJsSmJMR3kwcGljSHpWZ0s5VjJMZE42U1pLZE5FcURGVW1DZEJMdGtYMVpZcmNCbWlBTGktMXZHV1dLTzdhMXBqcDdZOEZnSDZIQWhsWkREbjc0YlNSdG9ULXpwVQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "VOCM",
-   "region": "CA",
-   "date": "2026-12-17T09:35:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
+   "topic": "Entertainment"
   },
   {
    "id": "13594ef833",
@@ -605,14 +585,14 @@
    "topic": "Society"
   },
   {
-   "id": "167d95a9ca",
-   "title": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDYzaDhwNzZhX3BvT0JMbHdhYmlQV2NRU19IVWlJdW4wVXFBRGV5OWJLREZBSWg1Q0J5QldFd05FLUJ4cEl6X1BjYkJKaG5ldHlISVlVWDBpMThicDJlRWxpMUZGNFhFODBtd3E2YVJORENzS3NRenZjVl9FMlpBUzJmcVotUzROQTR5WWdEU19UVXRsbW9KZGJIZ2plXzlJNlo1RmY0Rmt6RW9abmw5OEtn?oc=5",
+   "id": "5fb2f1fe89",
+   "title": "GTA 6 Is The Perfect Relationship Litmus Test",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUoyZjJNbl9hS2J1SnptQlF1UWU1M2E3TllocEQ0TGVwMzJOZk91LVJDa3BMeHJtLVpTbUZ2bVgwRTF2RVRnemJpdXVSdG1NVkRURGhNU3plckR5ZmhXWVNHTDF4Z0hHTDZWSHR2dVpXU1ZxQTJrOUU2dmszMUY0ZzVSb3d2cjA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Euronews.com",
+   "source": "GameSpot",
    "region": "CA",
-   "date": "2026-12-16T16:16:40+00:00",
+   "date": "2026-12-16T17:02:45+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -622,21 +602,38 @@
    "topic": "Society"
   },
   {
-   "id": "192bf0c8a3",
-   "title": "Concert review: Rush showcases 50 years of music in Vancouver",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkRwbm8tTVZISGlTSVI3X3o5djZNMGJhVUN1UDhPZjcyMWV2djNoRjhiYy1kN1dNU28xeEZUV3ZjaUxoMXRhX2ZyQzhrQUFVaU5TbG9ENjV6UC15NWpfLUhCRC1ZdHJyblFaWU9wdm5oMzVMZUJndjBYX1RTQUFLckpveVo?oc=5",
+   "id": "a1bcc672f8",
+   "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObEFpZ3RQeEdUUjljT0U0WDdlVHRGcXR5eU9tQjQ2OHlnYzhad0E1V1d2dGhIZmpuUi1OdHdrbkNObVpYYmE3WjllNDh1LW9uQ2szZWNLbzZ4TEo0UEIxNm9PbmNabmdlWk55RjZ5MllHczV4MjF4ckJMYmo0Qm9rV28wM2RrT2pOTG81bmtZbnM5WnZtSmR4UG9ibWhkZ2Y0M3hNVi0xWkZ6WGNUUXhzVE9VakNBSzh2OUVPUXp3ajE2cDJnMUdSUjlnRnJmbXN2N0hoemFB?oc=5",
    "summary": "",
    "image": "",
-   "source": "Vancouver Sun",
+   "source": "Space",
    "region": "CA",
-   "date": "2026-12-16T15:47:51+00:00",
+   "date": "2026-12-16T17:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Entertainment"
+   "topic": "Society"
+  },
+  {
+   "id": "589bf3f9a2",
+   "title": "Ursid Meteor Shower to Peak Before Christmas: When and How to Watch",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWg5bERndW9lQ0Z2NTJIaTJ3emhvUjhMTnRCX0VvOExkX0ZqVzZORVp0MVphdWFqNFNQSXpTQ0Z5MzBHOWRIZ3RLNXgtV1VtbVVjVlA5ZVFnT080cVJ1SWkyVm1FU2FmSDV4dUNJdzZqWTNIZWFYNDBoMHUtTERGZXdHSjZTSW9CYTNfeTFoYThHSFhDaUo3TVdncUZ5VXJx?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Tempo.co English",
+   "region": "CA",
+   "date": "2026-12-16T11:14:17+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
   }
  ]
 }
