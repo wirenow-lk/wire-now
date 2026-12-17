@@ -1,114 +1,60 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 74 stories
+FAIL Ada Derana: HTTP Error 429: Too Many Requests
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
-OK   Daily Mirror: 99 stories
+OK   EconomyNext: 14 stories
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 39 stories
-OK   Daily News: 90 stories
-OK   Sunday Times: 4 stories
+OK   Newsfirst: 30 stories
+OK   Daily News: 87 stories
+OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 12 stories
+OK   Google Warnings LK: 2 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 33 stories
+OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
-OK   Al Jazeera: 25 stories
+OK   Al Jazeera: 24 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: Trump vetoes Epstein files bill minutes befor (9 outlets) | EU, India Sign 'Mother of all Trade Deals' (8 outlets) | Israeli Strike Kills at Least Four Nepalese P (8 outlets) | Russia, Ukraine exchange 1,004 prisoners of w (6 outlets) | US Hamilton Reserve Bank claims US$ 370 Mn fr (6 outlets)
+Biggest stories right now: TikTok hit with massive €1.91 billion fine ov (9 outlets) | House of Lords to be replaced by elected Sena (8 outlets) | What's in the new Epstein bill and why is Tru (8 outlets) | House to vote on overriding Trump veto of Eps (7 outlets) | EU, India Sign 'Mother of all Trade Deals' (7 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily Mirror [2 outlets]: Ministry to investigate wind power tower collapse in Norochcholai
-    important (also on Ada Derana) - researching
+* Daily Mirror [1 outlets]: Development Officer arrested over Rs. 50,000 bribe for Cyclone Ditwah 
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newsfirst [4 outlets]: Wind Turbine Tower Collapses In Norochcholai: Three Workers Injured
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+* Newswire [1 outlets]: 16-year-old abducted, assaulted over romantic relationship; 3 arrested
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [2 outlets]: 32-year-old woman killed in alleged attack by partner in Dickoya
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [4 outlets]: Sri Lanka Secures 500 New Employment Opportunities in Tatarstan, Russi
-    important (also on Hiru News, Newsfirst, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Island, Newswire
-    cards OK (attempt 1, written by gemini)
-* Newsfirst [4 outlets]: Train Services Between Colombo and Rambukkana to Resume Today and Tomo
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [4 outlets]: Police warn of firearm seizures over failure to renew annual licences
-    important (also on Ada Derana, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Al Jazeera [5 outlets]: India and EU sign trade deal covering 2 billion people
-    important (also on Ada Derana, Newsfirst, Newswire, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, Newswire
-    attempt 1 rejected: Key fact states the deal was 'Signed by Narendra Modi, António Costa, and Ursula von der Leyen', but the article says it was signed 'in the presence of' these leaders, not that they themselves signed 
-    cards OK (attempt 2, written by gemini)
-* BBC World [9 outlets]: Trump vetoes Epstein files bill minutes before deadline
-    important (also on AP News, Ada Derana, Al Jazeera, Hiru News, NPR, Newsfirst, Newswire, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 3 articles: BBC World, Al Jazeera, Newswire
-    attempt 1 rejected: Key facts item states Trump vetoed the bill 'on Wednesday night' but the article only specifies the date as 17 December without stating the day of the week.; Key facts and spoken items claim the bill 
-    attempt 2 failed: AI did not reply with JSON: ''
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: The spoken card mentions 'Sri Lanka', which is not stated in the article.; The cards state the victim was 'beaten'/'beat', but the article only states he was 'assaulted'.
     -> no cards; posting with the site's own summary
+* The New York Times [1 outlets]: Prosecutors Use Federal Law to Intervene in Subway Attacks, Following 
+    no AI summary: saving the rest of today for important news
+* Newswire [4 outlets]: Akbar Brothers brings a Century of Ceylon Tea Heritage to Sri Lanka Ex
+    no AI summary: saving the rest of today for important news
+* Newswire [9 outlets]: TikTok hit with massive €1.91 billion fine over addictive features
+    no AI summary: saving the rest of today for important news
+* Hiru News [3 outlets]: Ansell opens global talent excellence hub at Port City Colombo
+    no AI summary: saving the rest of today for important news
+* The Guardian [7 outlets]: House to vote on overriding Trump veto of Epstein Files Transparency A
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [7 outlets]: UK’s Burnham announces plan to replace House of Lords with elected sen
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
-  photos: 4 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 14 facts and 1 people saved
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
-
-Countries: IN 38, PK 36, BD 38, US 38, GB 38, IE 34, CA 37, AU 38, NZ 31, SG 34, MY 37, PH 36, AE 38, IL 34, NG 33, KE 32, ZA 33, GH 30, FR 34, DE 34, JP 9, IT 33, ES 34, BR 34
