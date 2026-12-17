@@ -12,23 +12,6 @@
    "first": "2026-11-14T11:52:46.868447+00:00",
    "last": "2026-12-01T06:01:11"
   },
-  "cyclonic storm": {
-   "name": "Cyclonic storm",
-   "stories": {
-    "3abfd7b66c": "2026-11-16T02:57:33",
-    "9850888cc8": "2026-11-17T03:16:29"
-   },
-   "first": "2026-11-16T04:00:35.764272+00:00",
-   "last": "2026-11-17T03:16:29"
-  },
-  "police incident": {
-   "name": "Police incident",
-   "stories": {
-    "ab59f61869": "2026-11-17T04:01:04"
-   },
-   "first": "2026-11-17T04:40:33.847393+00:00",
-   "last": "2026-11-17T04:01:04"
-  },
   "laugfs gas prices": {
    "name": "LAUGFS Gas prices",
    "stories": {
@@ -797,6 +780,22 @@
    },
    "first": "2026-12-17T02:27:33.787352+00:00",
    "last": "2026-12-16T21:13:00"
+  },
+  "firearm licences": {
+   "name": "Firearm Licences",
+   "stories": {
+    "59fd356238": "2026-12-17T08:04:34"
+   },
+   "first": "2026-12-17T08:46:49.146567+00:00",
+   "last": "2026-12-17T08:04:34"
+  },
+  "foreign employment": {
+   "name": "Foreign Employment",
+   "stories": {
+    "60066f00bf": "2026-12-17T02:35:53"
+   },
+   "first": "2026-12-17T08:46:49.146567+00:00",
+   "last": "2026-12-17T02:35:53"
   }
  },
  "log": [],

@@ -1,99 +1,114 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 71 stories
+OK   Ada Derana: 74 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 19 stories
+OK   EconomyNext: 23 stories
 OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 38 stories
-OK   Daily News: 96 stories
-OK   Sunday Times: 5 stories
+OK   Newsfirst: 39 stories
+OK   Daily News: 90 stories
+OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 10 stories
-OK   Google Top Stories World: 68 stories
-OK   BBC World: 28 stories
+OK   Google Warnings LK: 12 stories
+OK   Google Top Stories World: 70 stories
+OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: IMF Says Monitoring Hamilton Reserve Bank Lit (7 outlets) | Five die in Kenya after eating anthrax-infect (6 outlets) | Israeli Strike Kills at Least Four Nepalese P (6 outlets) | Hamilton Reserve Bank lawsuit judgment: Sri L (6 outlets) | Supreme Court to hear Trump's appeal of E. Je (5 outlets)
+Biggest stories right now: Trump vetoes Epstein files bill minutes befor (9 outlets) | EU, India Sign 'Mother of all Trade Deals' (8 outlets) | Israeli Strike Kills at Least Four Nepalese P (8 outlets) | Russia, Ukraine exchange 1,004 prisoners of w (6 outlets) | US Hamilton Reserve Bank claims US$ 370 Mn fr (6 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Duo wanted nabbed in Thambuttegama over murder, cash and car robbery
-    important (serious news) - researching
+* Daily Mirror [2 outlets]: Ministry to investigate wind power tower collapse in Norochcholai
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [1 outlets]: Mahaweli River water levels gradually declining; no flood threat repor
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [4 outlets]: Magistrate asks NR to get bail from HC in Krrish case
+* Newsfirst [4 outlets]: Wind Turbine Tower Collapses In Norochcholai: Three Workers Injured
+    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [2 outlets]: 32-year-old woman killed in alleged attack by partner in Dickoya
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Island [4 outlets]: Sri Lanka Secures 500 New Employment Opportunities in Tatarstan, Russi
+    important (also on Hiru News, Newsfirst, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Island, Newswire
+    cards OK (attempt 1, written by gemini)
+* Newsfirst [4 outlets]: Train Services Between Colombo and Rambukkana to Resume Today and Tomo
+    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [4 outlets]: Police warn of firearm seizures over failure to renew annual licences
     important (also on Ada Derana, Hiru News, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* USA Today [6 outlets]: 5 dead after eating anthrax-infected hippo meat, dozens hospitalized
-    important (also on AP News, Ada Derana, BBC World, Daily News, Hiru News) - researching
+    cards OK (attempt 1, written by gemini)
+* Al Jazeera [5 outlets]: India and EU sign trade deal covering 2 billion people
+    important (also on Ada Derana, Newsfirst, Newswire, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: what_happened: 'dozens are hospitalized' not in article (article says 'more than 20 others are in hospital'); details: claims 150+ people showed specific symptoms (fever, abdominal pain, vomiting, swe
+    read 2 articles: Al Jazeera, Newswire
+    attempt 1 rejected: Key fact states the deal was 'Signed by Narendra Modi, António Costa, and Ursula von der Leyen', but the article says it was signed 'in the presence of' these leaders, not that they themselves signed 
     cards OK (attempt 2, written by gemini)
-* Ada Derana [3 outlets]: Sri Lanka Showcases MICE Tourism Potential at Global Congress in Mosco
-    important (also on Daily News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* BBC World [4 outlets]: US immigration agent charged in Alex Pretti's death continues to avoid
-    important (also on AP News, BBC, Hiru News) - researching
+* BBC World [9 outlets]: Trump vetoes Epstein files bill minutes before deadline
+    important (also on AP News, Ada Derana, Al Jazeera, Hiru News, NPR, Newsfirst, Newswire, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: In details[3], the claim 'and later admitting the crackdown was 'too tough'' is not clearly stated as such in the article; the article states 'Trump says immigration crackdown was 'too tough'' and 'Pr
-    cards OK (attempt 2, written by gemini)
-* Al Jazeera [4 outlets]: Outrage after Israeli strike on UN facility in Syria kills four
-    no AI summary: saving the rest of today for important news
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 3 articles: BBC World, Al Jazeera, Newswire
+    attempt 1 rejected: Key facts item states Trump vetoed the bill 'on Wednesday night' but the article only specifies the date as 17 December without stating the day of the week.; Key facts and spoken items claim the bill 
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
-  photos: 8 too small to look sharp, using the clean cover
+  photos: 4 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
-  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-    gemini failed (The read operation timed out)
-  summary translation failed (no AI available for writers (last error: The read operation timed out))
-    gemini failed (The read operation timed out)
-  summary translation failed (no AI available for writers (last error: The read operation timed out))
-  Fact Base: 8 facts and 0 people saved
+  Fact Base: 14 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 112 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
 
-Countries: IN 38, PK 37, BD 38, US 38, GB 38, IE 35, CA 37, AU 36, NZ 31, SG 34, MY 35, PH 35, AE 38, IL 36, NG 33, KE 30, ZA 34, GH 34, FR 34, DE 33, JP 12, IT 33, ES 34, BR 34
+Countries: IN 38, PK 36, BD 38, US 38, GB 38, IE 34, CA 37, AU 38, NZ 31, SG 34, MY 37, PH 36, AE 38, IL 34, NG 33, KE 32, ZA 33, GH 30, FR 34, DE 34, JP 9, IT 33, ES 34, BR 34
