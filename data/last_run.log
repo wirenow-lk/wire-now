@@ -1,92 +1,85 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 75 stories
+OK   Ada Derana: 63 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 14 stories
+OK   EconomyNext: 11 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 27 stories
-OK   Daily News: 85 stories
-OK   Sunday Times: 1 stories
+OK   Daily News: 84 stories
+FAIL Sunday Times: HTTP Error 429: Too Many Requests
 OK   Lanka Business Online: 10 stories
 FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 2 stories
-OK   Google Top Stories World: 57 stories
+FAIL Ceylon Today: HTTP Error 429: Too Many Requests
+OK   Google Warnings LK: 3 stories
+FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
 OK   BBC World: 29 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 FAIL Reuters: HTTP Error 429: Too Many Requests
-FAIL AP News: HTTP Error 429: Too Many Requests
+OK   AP News: 98 stories
 
-Biggest stories right now: India and EU sign 'mother of all deals' as Tr (8 outlets) | New Epstein files bill becomes law after US C (7 outlets) | Strike on UN peacekeepers: Why are Israeli tr (7 outlets) | Siriliya Saviya treasurer remanded (5 outlets) | UK PM Burnham sets out plan to replace House  (5 outlets)
+Biggest stories right now: New Epstein files bill becomes law after US C (8 outlets) | TikTok fined €1.9bn and told to stop 'addicti (6 outlets) | UK Leader Burnham Vows to Abolish House of Lo (5 outlets) | Siriliya Saviya treasurer remanded (5 outlets) | Police warn firearm owners to renew licences  (5 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* AP News [1 outlets]: Judge releases the 15-year-old girl arrested after the NYC subway beat
+* Newsfirst [1 outlets]: Deeghavapi Stupa Collapse: Experts To Discuss Restoration
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [2 outlets]: Khalid Oshman attempts 24-hour Galle to Colombo Challenge for OrphanCa
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: EDB concludes mentoring programme for women-led exporters
-    important (also on Lanka Business Online) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Daily News [3 outlets]: Rs.660 Bn allocated for Provincial Councils in 2027
+* Newswire [3 outlets]: Bad weather closure ends: Kumana National Park reopens Dec. 21
     important (also on Ada Derana, Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [3 outlets]: US House votes to approve Chinese car ban, sends to Trump
-    important (also on Reuters, The New York Times) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'American' is not in the article
-    attempt 2 rejected: the name/word 'American' is not in the article
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: Burnham proposal to abolish Lords in 10-year plan sets scene for showd
-    important (also on Ada Derana, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     cards OK (attempt 1, written by gemini)
+* The Island [4 outlets]: New climate fund approves first tranche of $84m for five countries
+    important (also on Ada Derana, Al Jazeera, BBC World) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    read 3 articles: The Island, Al Jazeera, BBC World
+    cards OK (attempt 1, written by gemini)
+* The Island [3 outlets]: Minister of Foreign Affairs of Sri Lanka holds bilateral discussions w
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'POWs' is not in the article
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    attempt 2 rejected: the name/word 'Lankans' is not in the article
+    -> no cards; posting with the site's own summary
+* AP News [6 outlets]: Epstein records bill becomes law as a united Congress swiftly override
+    important (also on Ada Derana, Al Jazeera, BBC World, Hiru News, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    read 3 articles: The Guardian, BBC World, Al Jazeera
     attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: Spoken section claims the deal lowers tariffs for European cars, but the article only mentions increased import quotas for European vehicles, not tariff reductions.; Spoken section states European win
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
+* The Guardian [4 outlets]: US to ban Chinese car sales until at least 2042 if Trump signs bill in
+    no AI summary: saving the rest of today for important news
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
-  photos: 7 too small to look sharp, using the clean cover
+  photos: 11 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 8 facts and 0 people saved
+  Fact Base: 14 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
 Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 112 story pages for Google)
 
-Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 35, CA 37, AU 37, NZ 34, SG 32, MY 34, PH 35, AE 38, IL 34, NG 36, KE 33, ZA 32, GH 34, FR 34, DE 34, JP 12, IT 32, ES 33, BR 34
+Countries: IN 38, PK 36, BD 38, US 38, GB 36, IE 35, CA 38, AU 37, NZ 32, SG 33, MY 35, PH 33, AE 38, IL 33, NG 37, KE 31, ZA 32, GH 33, FR 32, DE 34, JP 8, IT 32, ES 33, BR 34
