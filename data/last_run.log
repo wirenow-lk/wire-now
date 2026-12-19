@@ -1,93 +1,72 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 60 stories
+OK   Ada Derana: 57 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 9 stories
-OK   Daily Mirror: 96 stories
+OK   EconomyNext: 8 stories
+OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 33 stories
-OK   Daily News: 71 stories
-OK   Sunday Times: 10 stories
+OK   Newsfirst: 22 stories
+OK   Daily News: 60 stories
+OK   Sunday Times: 6 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 11 stories
+OK   Ceylon Today: 0 stories
+OK   Google Warnings LK: 14 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 22 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 99 stories
+OK   AP News: 83 stories
 
-Biggest stories right now: Tsunami threat lifted after magnitude 7.1 ear (13 outlets) | Death toll from mudslide in Peruvian Andes ri (6 outlets) | Johann Peries becomes first Lankan to ski to  (6 outlets) | Luigi Mangione sentenced to more than 35 year (6 outlets) | 23 crew members rescued from fire-hit oil che (6 outlets)
+Biggest stories right now: Japan warns of possible major earthquake afte (11 outlets) | Galle Railway Station shooting victim succumb (5 outlets) | Luigi Mangione sentenced to 35 years in priso (5 outlets) | Ukraine strikes Russian bridge to Crimea, Rus (5 outlets) | Sri Lanka and Russia sign Sports Cooperation  (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: Two arrested for posing as police officers and robbing woman in Uhana
-    important (serious news) - researching
+* Ada Derana [5 outlets]: Galle Railway Station shooting victim succumbs to injuries
+    important (also on Daily Mirror, Hiru News, Newsfirst, Newswire) - researching
     news search: 0 results, 0 about this story
-    attempt 1 rejected: The spoken card says the two people were arrested 'in Sri Lanka,' but the article never mentions Sri Lanka or any country — only Uhana, Weranketagoda, Ampara, and Inginiyagala.
-    attempt 2 rejected: The card states the suspects went 'inside' the house, but the article only says they arrived at a house and does not state they entered.
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Spoken card says 'tragic news from Sri Lanka' but Sri Lanka is not mentioned anywhere in the article.; details[0] says the man was injured 'during the attack'; the article only describes a shooting an
+    attempt 2 rejected: Changed 'succumbed to his injuries' to 'died from/of his injuries' in what_happened and spoken.; Changed date from 'this morning (19)' to 'this morning on the 19th' in spoken.; Blurb 'died of his inju
     -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: Deegawapi Maha Seya collapse: President orders expert committee to ove
-    important (also on Daily News) - researching
+* Newswire [2 outlets]: Dramatic CCTV footage emerges of Galle restaurant shooting
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: key_facts states NBRO will provide a technical report on foundation stability, but the article only says obtaining such a report was discussed.; spoken states the National Building Research Organisati
-    attempt 2 rejected: Place field is empty while article mentions the Presidential Secretariat as the discussion location (and Deegawapi Maha Seya as the site).
+    attempt 1 rejected: 'fled on a motorcycle' in what_happened is not stated; article says they fled the scene.; 'was rushed to' in details[0] is not stated; article says 'admitted'.; 'on the same motorcycle' in details[1] 
+    attempt 2 rejected: CCTV footage has emerged showing changes 'has emerged of' (details[0]); Source Newswire reported is not in the article (details[0]); Police stated that is not in the article (details[2]); to investiga
     -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: 43-year-old dies in house fire in Kochchikade
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Newsfirst [2 outlets]: Police Urge Motorists To Use Designated Parking Areas During Festive S
-    important (also on Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily Mirror [3 outlets]: Ganemulla Sanjeewa’s close associate ’SF Jagath’ brought to Sri Lanka 
-    important (also on Ada Derana, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [3 outlets]: Harini calls for evidence-based national strategy to protect children 
-    important (also on Daily News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* BBC World [4 outlets]: US soldier found guilty of wire fraud in $400,000 bet on Maduro's oust
-    important (also on AP News, BBC, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: secret information should be classified information; was convicted on Friday - date not specified; inside knowledge should be information; unlawful use of confidential government information - article
-    attempt 2 rejected: In key_facts, the prosecutors' statement is changed: it omits 'for personal gain', saying 'misuse sensitive and classified information will be held criminally accountable' instead of the article's 'mi
-    -> no cards; posting with the site's own summary
-* Al Jazeera [4 outlets]: Trump threatens to pull US troops in meeting with South Korean leader
+* Newswire [4 outlets]: Heavy rain warning: Low-pressure area remains southeast of Sri Lanka
+    no AI summary: saving the rest of today for important news
+* Newswire [4 outlets]: Navy seizes over 100 kg of heroin worth Rs. 2 billion from fishing tra
+    no AI summary: saving the rest of today for important news
+* Hiru News [3 outlets]: Trincomalee Port revenue reaches Rs. 3.28 billion, surpassing 2025 tot
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: Traffic restrictions in Minuwangoda today due to annual Perahera
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: UN to appoint caretaker leader after failing to pick new secretary-gen
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [3 outlets]: Rubio clears way to deport Somali refugees without permanent residence
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
-  photos: 5 too small to look sharp, using the clean cover
+  photos: 3 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 7 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 109 story pages for Google)
 
-Countries: IN 36, PK 36, BD 37, US 37, GB 38, IE 32, CA 36, AU 36, NZ 33, SG 31, MY 33, PH 36, AE 37, IL 36, NG 34, KE 26, ZA 31, GH 33, FR 34, DE 34, JP 10, IT 34, ES 32, BR 34
+Countries: IN 38, PK 34, BD 38, US 38, GB 36, IE 33, CA 36, AU 37, NZ 30, SG 32, MY 36, PH 36, AE 38, IL 36, NG 35, KE 26, ZA 28, GH 33, FR 32, DE 34, JP 4, IT 32, ES 33, BR 34
