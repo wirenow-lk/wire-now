@@ -1,72 +1,96 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 57 stories
+OK   Ada Derana: 52 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 8 stories
-OK   Daily Mirror: 97 stories
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 22 stories
-OK   Daily News: 60 stories
-OK   Sunday Times: 6 stories
+OK   Newsfirst: 21 stories
+OK   Daily News: 52 stories
+OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 14 stories
+OK   Google Warnings LK: 16 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 22 stories
+OK   BBC World: 25 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 83 stories
 
-Biggest stories right now: Japan warns of possible major earthquake afte (11 outlets) | Galle Railway Station shooting victim succumb (5 outlets) | Luigi Mangione sentenced to 35 years in priso (5 outlets) | Ukraine strikes Russian bridge to Crimea, Rus (5 outlets) | Sri Lanka and Russia sign Sports Cooperation  (5 outlets)
+Biggest stories right now: Luigi Mangione sentenced to 35 years in priso (6 outlets) | Vijitha Herath will undertake an official vis (6 outlets) | China cancels ‘Dune: Part Three’ screenings a (5 outlets) | Trump threatens to pull US troops from South  (5 outlets) | One Person Shot At Galle Railway Station Rest (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [5 outlets]: Galle Railway Station shooting victim succumbs to injuries
-    important (also on Daily Mirror, Hiru News, Newsfirst, Newswire) - researching
+* Hiru News [4 outlets]: Motorcycle and car suspected to have been used in Galle Railway Statio
+    important (also on Daily Mirror, Newsfirst, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Spoken card says 'tragic news from Sri Lanka' but Sri Lanka is not mentioned anywhere in the article.; details[0] says the man was injured 'during the attack'; the article only describes a shooting an
-    attempt 2 rejected: Changed 'succumbed to his injuries' to 'died from/of his injuries' in what_happened and spoken.; Changed date from 'this morning (19)' to 'this morning on the 19th' in spoken.; Blurb 'died of his inju
-    -> no cards; posting with the site's own summary
-* Newswire [2 outlets]: Dramatic CCTV footage emerges of Galle restaurant shooting
-    important (also on Hiru News) - researching
+    Google reader failed (The read operation timed out)
+    cards OK (attempt 1, written by gemini)
+* The Island [3 outlets]: Special discussion on current state and conservation of the historic D
+    important (also on Ada Derana, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: 'fled on a motorcycle' in what_happened is not stated; article says they fled the scene.; 'was rushed to' in details[0] is not stated; article says 'admitted'.; 'on the same motorcycle' in details[1] 
-    attempt 2 rejected: CCTV footage has emerged showing changes 'has emerged of' (details[0]); Source Newswire reported is not in the article (details[0]); Police stated that is not in the article (details[2]); to investiga
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The card states the President 'led' the discussion, but the article says it was held 'under the patronage of' the President; 'led by' is not clearly stated.; The 'spoken' section says the President di
+    cards OK (attempt 2, written by gemini)
+* Lanka Business Online [6 outlets]: Foreign Minister Vijitha Herath to Undertake an Official Visit to Rwan
+    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: Lanka Business Online, Newswire
+    attempt 1 rejected: the name/word 'Lankan' is not in the article
+    attempt 2 rejected: the name/word 'Lankan' is not in the article
     -> no cards; posting with the site's own summary
-* Newswire [4 outlets]: Heavy rain warning: Low-pressure area remains southeast of Sri Lanka
-    no AI summary: saving the rest of today for important news
-* Newswire [4 outlets]: Navy seizes over 100 kg of heroin worth Rs. 2 billion from fishing tra
-    no AI summary: saving the rest of today for important news
-* Hiru News [3 outlets]: Trincomalee Port revenue reaches Rs. 3.28 billion, surpassing 2025 tot
-    no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Traffic restrictions in Minuwangoda today due to annual Perahera
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: UN to appoint caretaker leader after failing to pick new secretary-gen
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [3 outlets]: Rubio clears way to deport Somali refugees without permanent residence
+* Hiru News [3 outlets]: Sri Lanka crowned Asian Under-19 men’s rugby champions after beating H
+    important (also on Ada Derana, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Reuters [4 outlets]: China cancels premiere, early screenings of "Dune: Part Three" over re
+    important (also on AP News, Financial Times, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: The claim that China cancelled the premiere is not explicitly stated in the article; the article only mentions early/first screenings being cancelled.
+    -> no cards; posting with the site's own summary
+* BBC World [2 outlets]: Romania accuses Russia of attacking three cargo ships in Nato country'
     no AI summary: saving the rest of today for important news
 
-Top 10: 0 fully explained
+Top 10: 1 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
-  photos: 3 too small to look sharp, using the clean cover
+  photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 15 facts and 2 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 109 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
 
-Countries: IN 38, PK 34, BD 38, US 38, GB 36, IE 33, CA 36, AU 37, NZ 30, SG 32, MY 36, PH 36, AE 38, IL 36, NG 35, KE 26, ZA 28, GH 33, FR 32, DE 34, JP 4, IT 32, ES 33, BR 34
+Countries: IN 37, PK 34, BD 37, US 37, GB 36, IE 32, CA 37, AU 37, NZ 29, SG 31, MY 36, PH 34, AE 37, IL 37, NG 36, KE 30, ZA 29, GH 32, FR 31, DE 34, JP 6, IT 33, ES 32, BR 34
+
+Posted today's Top 10 round-up
+
+World Pulse sent to the owner (gemini:gemini-flash-lite-latest)
