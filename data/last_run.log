@@ -1,82 +1,57 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 62 stories
+OK   Ada Derana: 61 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 15 stories
+OK   EconomyNext: 12 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 30 stories
-OK   Daily News: 68 stories
-OK   Sunday Times: 10 stories
+OK   Daily News: 71 stories
+OK   Sunday Times: 9 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 0 stories
+OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 11 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 21 stories
+OK   BBC World: 22 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 100 stories
 
-Biggest stories right now: Tsunami threat lifted after magnitude 7.1 ear (11 outlets) | New Epstein files bill becomes law after US C (8 outlets) | Ukraine strikes Russian bridge to Crimea, Rus (6 outlets) | Sri Lanka and Russia sign Sports Cooperation  (6 outlets) | Johann Peries becomes first Sri Lankan to ski (5 outlets)
+Biggest stories right now: Tsunami threat lifted after magnitude 7.1 ear (12 outlets) | New Epstein files bill becomes law after US C (9 outlets) | Luigi Mangione sentenced to more than 35 year (6 outlets) | Sri Lanka, Russia sign MoU to strengthen coop (6 outlets) | Ukraine strikes Russian bridge to Crimea, Rus (5 outlets)
 
-7 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily News [1 outlets]: Mother of three killed in elephant attack in Anamaduwa
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Washington Post [1 outlets]: Nearly a quarter of this year’s reported measles deaths were announced
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [4 outlets]: ‘Avengers: Doomsday’ crosses $100 million internationally on opening d
-    important (also on Daily News, Hiru News, Variety) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [4 outlets]: Police warn public against sharing obscene content on social media
-    important (also on Ada Derana, Daily Mirror, Daily News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [3 outlets]: Diana Gamage Sentenced to One Year in Prison Over Forged Birth Certifi
-    important (also on Hiru News, Sunday Times) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* BBC [3 outlets]: At least 21 killed by mudslide in Peruvian Andes
-    important (also on Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Al Jazeera [3 outlets]: US farm bill passes Senate, heads to Trump for signature
-    important (also on AP News, Reuters) - researching
+* Newswire [3 outlets]: Low-pressure area develops southeast of Sri Lanka, amber advisory issu
+    important (also on Ada Derana, Daily Mirror) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     cards OK (attempt 1, written by gemini)
+* Daily News [3 outlets]: Open warrant against Shamindra, Neomal in Airbus case
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: Ven.Omalpe Sobitha Thera appointed Anunayake
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Euronews [7 outlets]: Magnitude 7.2 earthquake strikes off northern Japan
+    important (also on AP News, Daily Mirror, Manning River Times, Newswire, Reuters, bsinews.id) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -85,41 +60,26 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: what_happened claims Japan warned of a possible major earthquake, which is not stated in the article; key_facts claims Japan issued a warning for a possible major earthquake, which is not stated in th
-    cards OK (attempt 2, written by gemini)
+    cards OK (attempt 1, written by gemini)
+* The Guardian [5 outlets]: Luigi Mangione sentenced to 35 years in prison in killing of healthcar
+    important (also on AP News, Al Jazeera, BBC World, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The what_happened field claims Congress overrode Trump's veto, but the article only mentions the veto, not an override.; The blurb claims Congress overrode the veto, which is not stated in the article
-    attempt 2 rejected: old news should be old yesterday's news; his party should be our party; lawmakers should be members of Congress; over withheld documents should be over documents they believe were unlawfully withheld 
+    read 3 articles: The Guardian, BBC World, Al Jazeera
+    attempt 1 rejected: The card says 'sentenced to 35 years' but the article states 35 years and 5 months (or more than 35 years).; The card notes a discrepancy: Guardian says 35 years and 5 months, Al Jazeera says 35 years
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
 
-Top 10: 1 fully explained (1 new this run)
+Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  Fact Base: 14 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 10 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 4 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 112 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 114 story pages for Google)
 
-Countries: IN 38, PK 34, BD 38, US 38, GB 37, IE 33, CA 38, AU 38, NZ 32, SG 33, MY 36, PH 35, AE 38, IL 34, NG 35, KE 32, ZA 32, GH 33, FR 34, DE 34, JP 11, IT 34, ES 34, BR 34
+Countries: IN 37, PK 35, BD 36, US 36, GB 37, IE 33, CA 38, AU 37, NZ 33, SG 32, MY 35, PH 34, AE 36, IL 35, NG 34, KE 31, ZA 32, GH 33, FR 34, DE 34, JP 7, IT 34, ES 34, BR 34
