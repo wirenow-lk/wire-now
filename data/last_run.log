@@ -1,15 +1,15 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 61 stories
+OK   Ada Derana: 60 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 12 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 9 stories
+OK   Daily Mirror: 96 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 30 stories
+OK   Newsfirst: 33 stories
 OK   Daily News: 71 stories
-OK   Sunday Times: 9 stories
+OK   Sunday Times: 10 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
@@ -21,65 +21,73 @@ OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 100 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Tsunami threat lifted after magnitude 7.1 ear (12 outlets) | New Epstein files bill becomes law after US C (9 outlets) | Luigi Mangione sentenced to more than 35 year (6 outlets) | Sri Lanka, Russia sign MoU to strengthen coop (6 outlets) | Ukraine strikes Russian bridge to Crimea, Rus (5 outlets)
+Biggest stories right now: Tsunami threat lifted after magnitude 7.1 ear (13 outlets) | Death toll from mudslide in Peruvian Andes ri (6 outlets) | Johann Peries becomes first Lankan to ski to  (6 outlets) | Luigi Mangione sentenced to more than 35 year (6 outlets) | 23 crew members rescued from fire-hit oil che (6 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [3 outlets]: Low-pressure area develops southeast of Sri Lanka, amber advisory issu
-    important (also on Ada Derana, Daily Mirror) - researching
+* Newswire [1 outlets]: Two arrested for posing as police officers and robbing woman in Uhana
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    attempt 1 rejected: The spoken card says the two people were arrested 'in Sri Lanka,' but the article never mentions Sri Lanka or any country — only Uhana, Weranketagoda, Ampara, and Inginiyagala.
+    attempt 2 rejected: The card states the suspects went 'inside' the house, but the article only says they arrived at a house and does not state they entered.
+    -> no cards; posting with the site's own summary
+* Newswire [2 outlets]: Deegawapi Maha Seya collapse: President orders expert committee to ove
+    important (also on Daily News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: key_facts states NBRO will provide a technical report on foundation stability, but the article only says obtaining such a report was discussed.; spoken states the National Building Research Organisati
+    attempt 2 rejected: Place field is empty while article mentions the Presidential Secretariat as the discussion location (and Deegawapi Maha Seya as the site).
+    -> no cards; posting with the site's own summary
+* Newswire [2 outlets]: 43-year-old dies in house fire in Kochchikade
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     cards OK (attempt 1, written by gemini)
-* Daily News [3 outlets]: Open warrant against Shamindra, Neomal in Airbus case
-    important (also on Ada Derana, Daily Mirror) - researching
+* Newsfirst [2 outlets]: Police Urge Motorists To Use Designated Parking Areas During Festive S
+    important (also on Daily News) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [3 outlets]: Ven.Omalpe Sobitha Thera appointed Anunayake
+* Daily Mirror [3 outlets]: Ganemulla Sanjeewa’s close associate ’SF Jagath’ brought to Sri Lanka 
     important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Euronews [7 outlets]: Magnitude 7.2 earthquake strikes off northern Japan
-    important (also on AP News, Daily Mirror, Manning River Times, Newswire, Reuters, bsinews.id) - researching
+* Hiru News [3 outlets]: Harini calls for evidence-based national strategy to protect children 
+    important (also on Daily News, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* The Guardian [5 outlets]: Luigi Mangione sentenced to 35 years in prison in killing of healthcar
-    important (also on AP News, Al Jazeera, BBC World, Reuters) - researching
+    article too short for cards
+* BBC World [4 outlets]: US soldier found guilty of wire fraud in $400,000 bet on Maduro's oust
+    important (also on AP News, BBC, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    read 3 articles: The Guardian, BBC World, Al Jazeera
-    attempt 1 rejected: The card says 'sentenced to 35 years' but the article states 35 years and 5 months (or more than 35 years).; The card notes a discrepancy: Guardian says 35 years and 5 months, Al Jazeera says 35 years
-    attempt 2 failed: AI did not reply with JSON: ''
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: secret information should be classified information; was convicted on Friday - date not specified; inside knowledge should be information; unlawful use of confidential government information - article
+    attempt 2 rejected: In key_facts, the prosecutors' statement is changed: it omits 'for personal gain', saying 'misuse sensitive and classified information will be held criminally accountable' instead of the article's 'mi
     -> no cards; posting with the site's own summary
+* Al Jazeera [4 outlets]: Trump threatens to pull US troops in meeting with South Korean leader
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 7 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 14 facts and 0 people saved
+  Fact Base: 7 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 4 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 114 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 111 story pages for Google)
 
-Countries: IN 37, PK 35, BD 36, US 36, GB 37, IE 33, CA 38, AU 37, NZ 33, SG 32, MY 35, PH 34, AE 36, IL 35, NG 34, KE 31, ZA 32, GH 33, FR 34, DE 34, JP 7, IT 34, ES 34, BR 34
+Countries: IN 36, PK 36, BD 37, US 37, GB 38, IE 32, CA 36, AU 36, NZ 33, SG 31, MY 33, PH 36, AE 37, IL 36, NG 34, KE 26, ZA 31, GH 33, FR 34, DE 34, JP 10, IT 34, ES 32, BR 34
