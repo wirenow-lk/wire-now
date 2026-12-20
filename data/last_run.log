@@ -1,104 +1,80 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 44 stories
+OK   Ada Derana: 50 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 4 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 2 stories
+OK   Daily Mirror: 21 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 22 stories
+OK   Newsfirst: 23 stories
 OK   Daily News: 14 stories
-OK   Sunday Times: 68 stories
+OK   Sunday Times: 86 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 18 stories
+OK   Google Warnings LK: 11 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 23 stories
+OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 99 stories
-OK   AP News: 76 stories
+OK   AP News: 78 stories
 
-Biggest stories right now: Violent protests erupt in Tel Aviv against Is (8 outlets) | Foreign Minister Vijitha Herath meets Sri Lan (8 outlets) | Gill and Kohli hit centuries as India beats S (7 outlets) | Australia's Home Affairs department hit in la (6 outlets) | Vijitha Herath will undertake an official vis (6 outlets)
+Biggest stories right now: Violent protests erupt in Tel Aviv against Is (7 outlets) | Foreign Minister Vijitha Herath meets Sri Lan (7 outlets) | Gill and Kohli hit centuries as India beats S (7 outlets) | Jordan executes three men over deadly church  (6 outlets) | Cyberattack hits Australia’s Home Affairs Dep (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newsfirst [4 outlets]: Army Lieutenant Colonel Arrested Over Alleged Links To Easter Sunday A
-    important (also on Ada Derana, Hiru News, Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Hiru News [1 outlets]: Man dies after falling from coconut tree in Piliyandala
+* Ada Derana [1 outlets]: Three dead in train accident in Mount Lavinia
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [2 outlets]: 'Angoda Bawantha' arrested with over 200g of heroin in Nugegoda
+* Newswire [2 outlets]: Galle fatal shooting: Police seek public help to identify gunman
     important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Spoken field mentions 'Police in Sri Lanka' which is not stated in the article
+    attempt 2 rejected: Phone numbers for Galle Senior Superintendent of Police and Galle Headquarters Chief Inspector are swapped in details[3] compared to the article (article: SSP=071 8591452, Chief Inspector=071 8591455;
+    -> no cards; posting with the site's own summary
+* Newsfirst [3 outlets]: 19 Arrested In Udawalawe Hotel Raid
+    important (also on Daily Mirror, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [6 outlets]: Gill and Kohli centuries lead India to series victory over Sri Lanka
-    important (also on AP News, Al Jazeera, Daily Mirror, Reuters, The Star) - researching
+* Newswire [3 outlets]: Travis Head offered record $15 million deal by PSL’s Multan Sultans
+    important (also on Al Jazeera, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'One-Day' is not in the article
-    cards OK (attempt 2, written by gemini)
-* Newswire [6 outlets]: Foreign Minister meets Sri Lankan community in Russia
-    important (also on Ada Derana, Daily News, Hiru News, Newsfirst, The Island) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Newswire, The Island
-    attempt 1 rejected: place field is empty and not mentioned in the article; why_it_matters field is empty and not mentioned in the article; whats_next field is empty and not mentioned in the article
-    attempt 2 rejected: the summary is too short (177 words) for an article of 1022 words: it is missing information. Include EVERY fact the article gives (aim for at least 200 words in what_happened, details and key_facts)
+    read 2 articles: Newswire, Al Jazeera
+    attempt 1 rejected: The spoken field incorrectly states the contract starts in twenty-eighteen (2018), while the article specifies 2028.
+    attempt 2 rejected: whats_next field states that Travis Head's management will decide on the Multan Sultans offer, but the article states that Head has yet to decide whether to accept it, and the decision rests with Head
     -> no cards; posting with the site's own summary
-* Hiru News [3 outlets]: Vance confronts heckler at Turning Point event
-    important (also on AP News, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Fuentes'' is not in the article
-    attempt 2 rejected: pre-recorded cheers should be pre-recorded audio of applause and 'USA' chants; welfare resource usage should be using up welfare resources; against bureaucrats is not stated; false impression of unpop
-    -> no cards; posting with the site's own summary
-* BBC World [6 outlets]: Australia's Home Affairs department hit in latest wave of cyber-attack
+* Newswire [3 outlets]: Police announce designated parking facilities in Colombo to ease traff
     no AI summary: saving the rest of today for important news
-* BBC World [7 outlets]: Dozens injured as Israel anti-government protests turn violent
+* Hiru News [3 outlets]: SLTB and NTC announce additional bus services for festive season
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [4 outlets]: Pakistan and India summon diplomats over border incident
+    no AI summary: saving the rest of today for important news
+* BBC World [6 outlets]: Jordan executes three men over deadly church shooting
     no AI summary: saving the rest of today for important news
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
+  photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
-  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-    gemini failed (The read operation timed out)
-  summary translation failed (no AI available for writers (last error: The read operation timed out))
-  Fact Base: 12 facts and 0 people saved
+  translated 30 headlines (gemini:gemini-flash-latest)
+  translated 30 headlines (gemini:gemini-flash-latest)
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 114 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 113 story pages for Google)
 
-Countries: IN 37, PK 34, BD 38, US 38, GB 34, IE 30, CA 36, AU 36, NZ 31, SG 32, MY 37, PH 33, AE 38, IL 35, NG 35, KE 29, ZA 24, GH 29, FR 33, DE 34, JP 8, IT 32, ES 34, BR 34
+Countries: IN 36, PK 35, BD 37, US 37, GB 36, IE 31, CA 36, AU 36, NZ 31, SG 28, MY 35, PH 33, AE 37, IL 0 (FAIL), NG 34, KE 29, ZA 23, GH 27, FR 34, DE 34, JP 0 (FAIL), IT 32, ES 34, BR 33
