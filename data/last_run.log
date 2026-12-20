@@ -1,59 +1,104 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 6/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 43 stories
+OK   Ada Derana: 44 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 6 stories
+OK   EconomyNext: 4 stories
 OK   Daily Mirror: 97 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 21 stories
-OK   Daily News: 10 stories
-OK   Sunday Times: 3 stories
+OK   Newsfirst: 22 stories
+OK   Daily News: 14 stories
+OK   Sunday Times: 68 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
 OK   Google Warnings LK: 18 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 22 stories
+OK   BBC World: 23 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 95 stories
-OK   AP News: 71 stories
+OK   Reuters: 99 stories
+OK   AP News: 76 stories
 
-Biggest stories right now: Police arrest hundreds as anti-government pro (6 outlets) | Vijitha Herath will undertake an official vis (6 outlets) | Three people survive strike on drug boat in P (5 outlets) | China cancels ‘Dune: Part Three’ screenings a (5 outlets) | One Person Shot At Galle Railway Station Rest (5 outlets)
+Biggest stories right now: Violent protests erupt in Tel Aviv against Is (8 outlets) | Foreign Minister Vijitha Herath meets Sri Lan (8 outlets) | Gill and Kohli hit centuries as India beats S (7 outlets) | Australia's Home Affairs department hit in la (6 outlets) | Vijitha Herath will undertake an official vis (6 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [2 outlets]: India beat Sri Lanka by 9 wickets in final ODI to win series
-    important (also on AP News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Gizmodo [3 outlets]: James Bond Will Return In a ‘007 First Light’ Sequel
-    important (also on Ada Derana, Hiru News) - researching
+* Newsfirst [4 outlets]: Army Lieutenant Colonel Arrested Over Alleged Links To Easter Sunday A
+    important (also on Ada Derana, Hiru News, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Hiru News [1 outlets]: Man dies after falling from coconut tree in Piliyandala
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Politico [3 outlets]: JD Vance booed and heckled at Turning Point conference
+* Ada Derana [2 outlets]: 'Angoda Bawantha' arrested with over 200g of heroin in Nugegoda
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [6 outlets]: Gill and Kohli centuries lead India to series victory over Sri Lanka
+    important (also on AP News, Al Jazeera, Daily Mirror, Reuters, The Star) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'One-Day' is not in the article
+    cards OK (attempt 2, written by gemini)
+* Newswire [6 outlets]: Foreign Minister meets Sri Lankan community in Russia
+    important (also on Ada Derana, Daily News, Hiru News, Newsfirst, The Island) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: Newswire, The Island
+    attempt 1 rejected: place field is empty and not mentioned in the article; why_it_matters field is empty and not mentioned in the article; whats_next field is empty and not mentioned in the article
+    attempt 2 rejected: the summary is too short (177 words) for an article of 1022 words: it is missing information. Include EVERY fact the article gives (aim for at least 200 words in what_happened, details and key_facts)
+    -> no cards; posting with the site's own summary
+* Hiru News [3 outlets]: Vance confronts heckler at Turning Point event
     important (also on AP News, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: what_happened invents the chant “crying never Vance”; article only reports “never Vance”; details says Turning Point USA was “founded by” Charlie Kirk; article says he was a “co-founder”; key_facts li
-    cards OK (attempt 2, written by gemini)
-* The Guardian [4 outlets]: US strike on alleged drug vessel in Pacific Ocean leaves three survivo
-    important (also on AP News, Al Jazeera, Reuters) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, Al Jazeera
-    attempt 1 rejected: press statement not in article; videos posted on both website and X not supported; start should be activate for search-and-rescue system; moved should be transferred for survivors; cut down should be 
+    attempt 1 rejected: the name/word 'Fuentes'' is not in the article
+    attempt 2 rejected: pre-recorded cheers should be pre-recorded audio of applause and 'USA' chants; welfare resource usage should be using up welfare resources; against bureaucrats is not stated; false impression of unpop
+    -> no cards; posting with the site's own summary
+* BBC World [6 outlets]: Australia's Home Affairs department hit in latest wave of cyber-attack
+    no AI summary: saving the rest of today for important news
+* BBC World [7 outlets]: Dozens injured as Israel anti-government protests turn violent
+    no AI summary: saving the rest of today for important news
+
+Top 10: 1 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 7 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
+    gemini failed (The read operation timed out)
+  summary translation failed (no AI available for writers (last error: The read operation timed out))
+  Fact Base: 12 facts and 0 people saved
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 114 story pages for Google)
+
+Countries: IN 37, PK 34, BD 38, US 38, GB 34, IE 30, CA 36, AU 36, NZ 31, SG 32, MY 37, PH 33, AE 38, IL 35, NG 35, KE 29, ZA 24, GH 29, FR 33, DE 34, JP 8, IT 32, ES 34, BR 34
