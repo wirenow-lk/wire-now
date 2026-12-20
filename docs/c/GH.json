@@ -1,102 +1,238 @@
 {
- "updated": "2026-12-20T13:06:30.892304+00:00",
+ "updated": "2026-12-20T21:14:07.883694+00:00",
  "code": "GH",
  "name": "Ghana",
  "stories": [
   {
-   "id": "778aa8425b",
-   "title": "Soldier rewarded for rejecting galamsey bribe donates GH¢10,000 from peacekeeping earnings to GAF Special Needs Centre",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjR4bXlGSHdHWEp2bDZDRDkxMVptS0J6Tmd5OHRxOENEeU5Md2hwSlJuLS1mZVVyTUxLSDdRaTZjaU9YMXdhVzFzWTVEcXE0dTN2a01JbjhZYm1iOGZiRmllTEtzeUZXbzNlMllkMXhmX01UU0lrQ050X3ZFQzhiVzJtdjA3YTFZc2hHdXd3WjhTQ0VITlB6d3c4bnLSAZsBQVVfeXFMTkthdUdXOVd1MkFNbXBhNTBUaV9nZUQzd1Z4NmE4bWpkR3ZmZmVFSDVoZ3EwUENveDc3azB3VGY1bkhITGRRRFF6ZlhlZ1lOUHVuSTU2RVdxblE2YlZJVHA0eTlkbEgtT0FjV2g1UXhqQ2UxVURCV3hWVEs5NEpfaVhoZmt6d1JOa2xrMUNoLW1xZTYxV2lIblBqU0k?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Modern Ghana",
-   "region": "GH",
-   "date": "2026-12-20T12:54:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2ef1525a5d",
-   "title": "Hisense Takes On LG With World’s First Multi-Primary RGB MiniLED TV",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEZnbmExV2t1aEpsQWcxR0F1bVc0UmE0VGVsQkFDeWxyQnNGRDQxQnFPVnNmZ3Z6RFpKV1FjQmN2Z3ZmLXVJMW9lbUt1RjcwZ1AteVZ3eW5lWno3dVdHRUswM1ZQVVFfWFMzaFVqUE9nczR2S25kdnRFR1l4dFNWZTVyeGhKZE5jX0c2SEktdmpndFNrV3YwaGc0WEY4eXp6S1VET01seTVfYUozZVhEQlRoN0lZb2p0dVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Forbes",
-   "region": "GH",
-   "date": "2026-12-20T12:38:44+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "19b5376a4d",
-   "title": "Scientists discover a hidden weakness in “forever chemicals”",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sN3J2TDMwby1EeUhKWkNqQXVjUUg5UU11RTBuN00wM0w4VFRST0UtVGZpczRKS1IxcTZRbEpDNDB2cWdKVnBfVXU0QjJNRkJrcGRNMXRGTDBCei1JWUN1MUZIY00tSEtqY0JHbG93?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Science Daily",
-   "region": "GH",
-   "date": "2026-12-20T12:31:25+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "cd5c518d37",
-   "title": "Spin Master buys Israeli AI startup UG Labs, doubles local R&D",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalBiOExrWXJ6YnNocXh3LUpGcTFoYThIaGtsVXdRYWhJLUpBN0Q2ODF0N19odEhIbGYxaDJYZWthdTJGQXFYTExGNUNDdHhqVjFaNjZvLXBYckY1R0syY2JpbXFPWC11d1Q5Mm1ELXdNa2MtUHVzaGEta0NNckpXZFkzMkptVjJZczdhNjZteFVLODRxWTNSSWRpTQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Dealroom",
-   "region": "GH",
-   "date": "2026-12-20T12:24:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "f343ce6843",
-   "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHR2QjRlZk5LYnVvcDhraHdpUEN2c3drZGdNYVRPLXAzMXRKekM5SG14b1hfai1WTWkwbm5PZkxqeXUzZ2JIdmU1S0hXZHVRbXBMSERiaHVmT3Fua3NyS1BldkE4OU5PSTU4MjRaOEdxZkx5YU5mUzZ4amxNZUVvZUFLaUNQQy1xOHFXWDV2cjdraXRsc3pvdGpFd2VRUWV4NEh2UnBOUk5NYUJiZThyUmQ4aWFtQjR2UHFLcVR5TTN5WjRsZEdmcUdyV0NJV1ZXQWFESEJFTQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Graphic Online",
-   "region": "GH",
-   "date": "2026-12-20T12:13:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b07ec9f6f9",
-   "title": "A fossil hunter dug an Ankylosaurus skull out of Montana's Hell Creek Formation in 2024. It is only the fourth ever found, and the Smithsonian is showing it through Jan. 3",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObjRoV0ZQTWNpbW11NnJiQ1ZobEMzN3hVVlNCY3VQSXk1cHo5eDk2ZGZaYnFZbHIxVmF1Y2huOTBVdlBpOHd4Q1RoOE1WcUZ0cVZfVXRTQXg4UFJkdW9VamlGTlVUeFUwb2tKMHd0Y1g3LUxWR1JhZVA4TVRIU2I1NjlKTjkxakZyUHc4Wnh4SUgwUHJ6Z2dOMWVWQlNnT0lkMHZjYWFrMVlzVU1lNXNBYTZUMmdHVXMyZEhEQ2FFUnVuR3Z5R0MxX3V4b2pxam92NjQ1dTEzYzlmRk9YZnZ0dVJYR2F2WnFHSzFJWVFlRmh5bHlHWlMzV213YmNkUWNYdjJzcEdQcDNvV0hZZllxMGtsSlMteUdXZlA3c1RtM0FQSi1vWDVOaGcwZjJ2bGhaUklFMQ?oc=5",
+   "id": "ad5ae4d50e",
+   "title": "Since January 2022, the Hubble Space Telescope has dropped about 28 miles toward Earth. NASA has asked space companies how to save it, with a 50% chance of reentry by December 2033",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcV95RkxIdHhHbEd0UkxyUlBOUmFKRFEtbTcyU3phQ3NlZjk2bmJVYTBfV0pqdDJVRnhZYm91VVpRLWJYRkhoVlltT0Z3WjlOT0tmZjhwZkpYMDd0Um5MaTVMV050WXdBR05ESk1KTDA3WlBldG56OWFKR3FRdmlHbWN5RlBIWHFlWnZDQWIyVGgyenRDYlFDV2Jma0h1TE5rUEZiVE5kT1RXMW5DRzZ5RlZoNzJGalhHc1kzRm4xWnpkcU5tSlJJY0pZei1fU3ZiYmRwbG9uNkdObTB1eGZ2WjJkenphZWhMQnY4ZjdJRFI4cGpqQTRyRnBJYV9La1Z3WTJVY0dGcDBrUDJCZ09RZXh4SklkRmxrVVM0US0wWXlzaGlNZXFOSW5FeTdoeUxMcHRnOXV1OGc0V19DTHVOaA?oc=5",
    "summary": "",
    "image": "",
    "source": "Futura, le média qui explore le monde",
    "region": "GH",
-   "date": "2026-12-20T12:04:39+00:00",
+   "date": "2026-12-20T21:14:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9a81afa85f",
+   "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hdXJYcGk2cHdpb2puZzFhQURDemhITDUwa1R0bFR1M3g2S2hZT0xZbGZKM2xqb3NLMXVlUnJ4V0lMQUloaC01NGRXM0I4Q3hjLUt3S3QxUlNvamVzQ0s0anhsUnZTcENnQjJXbDBrcGtZNS1DNVU2NUtYTk40UQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Phys.org",
+   "region": "GH",
+   "date": "2026-12-20T20:30:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "063d9e07b8",
+   "title": "Noeline Kumor: 50 blood donations, one mission to save lives",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSk15TGs4RW1PWWJHTjhCbmhLNERVcEpZZ0pEMzFEVkJmMFc2OW8waERiMDFRR0dhNXlYclVWTGdHMU9Za241b19wcEcyX3g3RDgyOHhJTUVvZlZjU2xsbXFsbDkxZm9pdE5FRlBhQmNqeTR6YmRWTjhoYkg2WXR5cV9zWFJ3YVBCREZCb1JzOVBKaFR6TTljVlc2U3VPdnVvQnpVTFgwY2o?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Graphic Online",
+   "region": "GH",
+   "date": "2026-12-20T19:28:21+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "4d04996215",
+   "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTdzdk83dGM5QWE2UUFjVmJYNnJtNDJKRG5EQUNHWDIzYlVhRFFsVjVaenhoNnpQbXE3SzlmUU1kcF9zdUl1MkI5NlNqR1VqUnBQOXpUUThyUlNYdDBsTDluaWEzUmVNdXEyeU92UVVUdE9zYmxmMzk5YXA4U1luNzFxaVpvWWQySVZfQThqRjM0ekZ6bnVaM3lZTk9wSHd0d0VvV3BSMA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "GSMArena.com",
+   "region": "GH",
+   "date": "2026-12-20T19:21:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e66cad7941",
+   "title": "Jarrell Miller vs. Tony Yoka live results, round-by-round updates, ring walks for today's Ghana fights",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOU1SRGM4QnZ4S1FndmRRTTNZR1MwUlp4ZFBEY1V4amRhY2ZnNEpVTkVsRnZZNms1UVFXOFVnSkNMYVRZb2lnd0JXLVBNellUYlF5Y21KZzZMZmw1eDdjeWJULUNfQVg3SHB4am1pbWJ1WjBIbVEyekVta2ZYaDdFLThKeUhsQ2ZkX1NPRjNqTU56MFFKaWZsSHVSYXJyS21sN1Fra0ZjUEFqeFdNOWZVaE01UkZSdHhSQUhVZEEwSXRZeWVPTmExb3lseWpGY0NLZFlJTWhMT2E2Z2h5SUwwMjRCeGE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "GH",
+   "date": "2026-12-20T19:18:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "8f376552a4",
+   "title": "Koku Anyidoho congratulates new NDC executives, hails 'new beginning'",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRC1TVGp3QUpiRFVIRUp4U016SnRpSkNHWmdBcXREQTBoYTZVRWg3UU1LSnYzVmpOQVZGZmJNeFZId1lNQ1B5dElYdHQ2dFhpNUVQU0FieEEzdnVXa0RUNGJ2Z1VnYWZ4N2diZ1ZqdmNTOG5iMll4SFE3R0dFM1dPRnhxUENXMFJERUtNUXhMdmFwV0JoTHVj0gGWAUFVX3lxTE40WGVSVGh6MHg5UnB1bVBueXpCZ0ZWc1dvVzFCYTlZb1NRY1JEUndEVE1pMV9GNGloT3dYRUZLaTBZZ0F3Y3NaSHFoRTlKN0tkWE5menZySnBneGtmSnRBdGd6dEU4MFNWYTFYLWd1ZFVncnJad2JCeklQbDdfb2ZkR2hmNG5UQS1pd3RnY2U1T21VMFFBQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Modern Ghana",
+   "region": "GH",
+   "date": "2026-12-20T19:17:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "30c6bd49ec",
+   "title": "There are two affordability crises",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tSVFaMmxRTlR5QlVqMmhxLTJtZjRqczRQa1F6cXFOV2Z3NEx5UVFUZUVMUFYyUW1qbjlmVTI0cGtKWlcyb3RKSG50NktBZm5xNlp0ck5hTk10aXM3QUhCbDMtbE1iajl0SHdtZl8wN1A?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "MyJoyOnline",
+   "region": "GH",
+   "date": "2026-12-20T19:08:12+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ba34dd2a3e",
+   "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcXFsY253MDF2Si1qd214S1ExRlJMS2tLTlQxQTY1b3YxV2pXMVd5UjZtM1JVY09QSFM3T1lyclBkQWl0S2VvcG43V054QndkNC15bXNhYmpPanNhTGk3NFl2TWhBVGl4N0VXY0xHUThTOUl1RGIwZzJRbzBOZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Phys.org",
+   "region": "GH",
+   "date": "2026-12-20T19:00:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9074c97e81",
+   "title": "Woman killed as Hyundai Elantra splits apart in Oyarifa-Madina road crash",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVlBLYUV2WnZocEZ3OGNZMU90eU1GVXNFUWh3SGdreVZCNHMwNXdIWjA4WXMtRjd0Rl9kbDhSSWlQbzJtdXBTX2t2cnRlNVhsNXpTUVV4bS03Q2RsamIwWDlLX1VFYm5sdXZFYVJjNkdiRzg5TUd6UHhaRU03OVptQmZmTXZBdWlqRW1FMHJ5UVNmbm11allRQ3dySkxiU3piVDZ6X2puRHJmRlk5a3hreFVaaTFEMXZFQUdkTWJFLWpnVTYxbGhSM1BRQ1o?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "GhanaWeb",
+   "region": "GH",
+   "date": "2026-12-20T16:55:47+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1492e3fb6a",
+   "title": "Crystal Palace miss chance to escape relegation zone after blowing two-goal lead at Sunderland",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHU0cXp0T29mQmJzd29pX1NfWUlNdFlEQk9HOXR3V0ZHUm5QVTRPLXdMTEZLWm1jbjUyc1ZGNmNKTnZjTFczMWszWjhlMXlhZHlkQ3plSGFKbDJ0QUl2bzM4YTBNMUlnaTBJMU1uMW9WaXE4QWhsby1hd0M2Z2ljdjRzaWEzY1J1YVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "GH",
+   "date": "2026-12-20T16:20:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a499e55bda",
+   "title": "Can you apply for a MacKenzie Scott grant? Not right now. Here's how Yield Giving picks recipients",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUpIaDRGLTRwTk5XazdYVlZtUFdDUm9QUmFjM3NqWHRMMVZab1BXMmNWVHRsZFBZb0UwRnlma2pKSDJnWHpZZTJ0c1NjZlRuRGRKamtZTkMtN05zTnRfamE2ak9uYW9jb00yajh5S1RLVTlFSEhMclJBVzFuVS1lYVdROHBWYmduM3ZBWmZ6YURwYm52dHg4MmtnOVpYOGR6cTZVM0xpYlczdHlOcUpkMjVR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Nacionale",
+   "region": "GH",
+   "date": "2026-12-20T16:18:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "01c3696bec",
+   "title": "'Crazy right now!' - Odegaard warns Arsenal over Man Utd quality as Pochettino reveals big Rashford and Cunha calls",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEtCd0s0MUdUN296VjhDa1ZzS3lPRG8wWXEzMjN1UDBOcHJEZlk0My13bmJ3di13YnJ2dHhNSmpITExnVGdGRmNEa1BSRjhhd0hwMTBlOF9VUVRndW1TZm5iamU3R1JWUXdnX3V5YngtbEhONmVETWluQXZlN2ZpOTIyMFhQdHllZU5nUTdsV1hLUmQ0c2dHWWNKblJhY0VJcWg3QkdrQkZMdTNNcDBlazg3bXVFelE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Goal.com",
+   "region": "GH",
+   "date": "2026-12-20T16:07:55+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0663bd893e",
+   "title": "Mussa Dankwah’s polls can help redefine your strategies, don’t dismiss it – Edudzi Tamakloe",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1VCZEoxV2I2ZmdsQ3hUUktLOEp4X1lDRk5xZm40anBXRkxoUzlPMTJyQVdiVkNFamo4VDhkTzJwT2ljUmYwSjZsdHNyU1Bqa21aU09pSnd0c2tBdFdlS3RtaUhFbjlGaU93WnM1dkZfMURFQW5wcWpQU0pRWnBxdmctZTdiSmdOV3dvTGRUVHBHWWdDSmJhZElKMNIBmgFBVV95cUxOUjB2akdubDV6S2V3Z0psVUFfcnZqb0tGOXppSElIN2dxUnMtU09lMkhpaWR6MkJTMnV3Z3E1b1VXUTF2TlhiT0M0OGZDN2xrQkh4WkExWUp5S252TjVmbjhCZlVNOXFYeHRqNG8zQ2J1cW1JUmpYSlBsbWY1VWtCV2toMjRmV3NUSzdhQm9hYnM5WE5fWDdPMUJR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Modern Ghana",
+   "region": "GH",
+   "date": "2026-12-20T15:52:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5a3e09e41e",
+   "title": "Global water pledges must translate into local action, IDOS researcher urges",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3RJOEpXWWJDcUhITUpON25SRWNya0pHMHlaWDNQZUZIWEtQMXFwZU5KSU8zNkpRa2duZjdMZ3Q3c085YnpWa0VnamM5NkJrQmVQdFJZeWV5alNsLXBQODBQMEVYNXVhVUVReWZ1NDJzSDc2S2JwSlRYOFBhbVRsYXVHTUl1RlU0cXJKcHpCWkxXOFpBY1Fz0gGWAUFVX3lxTE1MMjktTDEwNVVqd1JYZnppcDRubDFBWEdOb2VQeEluVThiMzR4MG9YbllWTktGVm9qWmI2RjZNV2JydWI3REZMYjl6VUZGYUc4aXlZcGRVUTVVMkN5cWJaUkNHYkhxMXhZM2tLQXJiN3ppZWtUUWtRdlNERjBTY3BabTZ2Q3pOSG1GQktGWUttdFg2LWF3UQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Modern Ghana",
+   "region": "GH",
+   "date": "2026-12-20T15:21:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -113,7 +249,7 @@
    "image": "",
    "source": "GhanaWeb",
    "region": "GH",
-   "date": "2026-12-20T11:40:47+00:00",
+   "date": "2026-12-20T15:05:47+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -123,14 +259,14 @@
    "topic": "Society"
   },
   {
-   "id": "665f71ab96",
-   "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
+   "id": "1968f11cd0",
+   "title": "Credit union disburses GH¢2.28m in loans to members in 2025",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3JSRVJ6M25abkhWQ0ZhSlc3T2hjZVhhb0dsOHFPZkVzajJoc1VUTVlHMGsteDhvQjVPRDVzSzRrMVZWZTQ4dHQwaHpFVlc0SlpxeGlBZFhjaDZlR2xkc1ZRdmlRZ3NBUkdLdGJqdzBXcnhWaDZHMnY2UTEycVBoTGd2eWdwNUZRTmpwMEdzUTdnYV9MZXFrb0g3VTdWbU8tMzlNS0VWQ1k3ZWdPLWxz?oc=5",
    "summary": "",
    "image": "",
-   "source": "Space",
+   "source": "Ghana Business News",
    "region": "GH",
-   "date": "2026-12-20T11:00:00+00:00",
+   "date": "2026-12-20T14:10:16+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -140,52 +276,48 @@
    "topic": "Society"
   },
   {
-   "id": "54514f761c",
-   "title": "Visa Refusal: One in Two in Ghana and Nigeria, One in Four in the UAE",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZzdfeThSNlZPZklHMzRPOExiNlhCRTJuaGdQMk42ckFpNXdaUi1ZZTR4VkJOUkdFSUVjNExZZWhYWkJRRnBxZHlQeEZHSmxDcjl0RmxVS280NDZRQXhuOVNJT1RIektCejd0YzNJaGFSSDM2RWdoS2NKYzgxWEFnVDJzUVp6SXZkbXhHVlgyQmI2Tkg40gGTAUFVX3lxTFBLbFM5TndpRjc3U3hOZTdTcTZqOUxjTUIzR25tb3FNUzA0ckZURnNrQ3F3X1VxMDZMc2NFdTJCakExQWY3cThWd04zdHlwRXBXWmM5NU1TSk9YM1I5ckcyNllKSUpFLW5mN0JyTmVtd3VlOTk3MUZPS3BfVGp2d25nRWt5MVk3NU9uYXE3QmtnOUhQZw?oc=5",
+   "id": "505e81e0f8",
+   "title": "4,844 graduate as TTU calls for investment in technical education",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem1XNXVjS2FJUk1IQkE4dlFTVG9tWmt2MWZxcGtqNHJUelM4bDdFLWFZRGRyVjlZa2Ywd3cydjNPeUlEZDhlTE5DdzhkQWdRRER1XzRDaUxUSmMyMXNPYy1lc1YybFBaa0MzM3Q4QjNHSjVQdV9pYnlnZy1DSzFBbThhVXRWUDJjcTU5U3dUdTdEdkRjeEJyRA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Modern Ghana",
+   "source": "MyJoyOnline",
    "region": "GH",
-   "date": "2026-12-20T10:39:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭 🇳🇬 🇦🇪",
-    "also": [
-     "Nigeria",
-     "UAE"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4554ce12e9",
-   "title": "NDC, NPP fall short of 30% women's representation target in national executive elections",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQVhJVG9WejR5NlYwVGs0Smdhd2VLVE5BTnhQc1QzUXB1R2UtZW5DaWdvSV91MmhCM3RzNzR0VGU3QUl1cFhpZXpWSERvYkh4RFhNbFVTbEZGUFFWZmFzVHZETk4tSjZZY3MyeTB2UjJiWGl3eTdnUmE3ZHVyY2RPSUp5ajZZcjIyX25zbTJuaXZtcVE1b29wejNiS3laWTJoTEZzakk0OEVvTU5qVXBZZlVUQ0poVmtPZmpReVk4ZFktMmdtUGZJcjAxNEpCNzdBcWdpX3c4Q2RobTQ1akE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "GhanaWeb",
-   "region": "GH",
-   "date": "2026-12-20T10:14:33+00:00",
+   "date": "2026-12-20T13:55:23+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
     "place": "",
     "flag": "🇬🇭"
    },
-   "topic": "Politics"
+   "topic": "Tech"
   },
   {
-   "id": "2938831c37",
-   "title": "Provisional Results: Dzifa Tegah ousts Barbara Asamoah, Mustapha Gbande survives",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0dmODdESUwzMWk1U1FqVTZqSjF5ZDZ4Z3N6QkI1ZmpGTTVqbkw0X01NSGRnTWpVQjlmTF9ZUjZqbXhjNjlMYVJ2cWhiUUQtNVkyUVc4MUl6M2p3UjBmQUhOUW1fOGNlMVk3NGwtV2FtNDVGcHB2MkNfaFoxOEVVaWEwbFE1RXhlajIwOWkyMkVWRmFJREdRUFFRN3VHWm9FeEtoa1lOQTd4bVFDdEx4TmdCRUg4SndqdWhKNmJDN0p6VWxJMVg1eTNjclBfQXJBWmQw?oc=5",
+   "id": "b632eb6fce",
+   "title": "Bahrain marriage laws: 4 categories of women men are prohibited from marrying",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTN2Z0Z5ZjJiazZOTXljMW1nWC1FWEVnU2pEOUszeDZ6NmlHSW9jTTRscWNnRlZTcTBFNDVncUUxRkl2dHRxVG9KY1lmODdkOGE1RXpCcUprb2VBNHdYOGdvNVFmc1BUUVhPUHJHcldvR1FKODJsSGVzeGJFVnR0THFrUjFLT1JiVGNFN3hwcU4tYWdlcEFRTjFR?oc=5",
    "summary": "",
    "image": "",
-   "source": "GhanaWeb",
+   "source": "Yen News",
    "region": "GH",
-   "date": "2026-12-20T09:40:47+00:00",
+   "date": "2026-12-20T13:33:24+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Bahrain",
+    "place": "",
+    "flag": "🇧🇭"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2da638b86f",
+   "title": "Reel Change targets GHS200,000 to support children affected by HIV",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHFuUFRHT3c2UlgwcDFhc0xVQ3p6ME5TRWkyXzdMLXY4QzY1dDdHcFFFenRfZ1BKdjNubjhYZXJYb08zQ0VNUFVVMGNMWGxqUUpQT1k3ZjJycF9SWGoxYUJGeXI2OFZvbWZEM3Y1X01uaFh0WXVDTlBza3FjVzZxQVo2ZmZrajhLUGF5YWlSTnBwMHdtVXAwag?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ghana News Agency",
+   "region": "GH",
+   "date": "2026-12-20T13:29:43+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
@@ -195,21 +327,55 @@
    "topic": "Society"
   },
   {
-   "id": "e9d16250ac",
-   "title": "President Mahama’s overly friendly nature poses security risk – Frimpong Ziega warns",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWnFlcUg3UE1keWtWcFBHdDc3djI4UmVZREZONzk5QzFMRmFlTFdJZmpkX1hRWUlOQnNhMW1aU1FrdzhFRWw5WDVPQTRRN1haRmlsT1NWTWhDV295QUVxa1dqVEdJMjZYZFYtTUZpZE04YnF1eS1BSDhFTUtZSE5DYTlRNERlc0l1UDQwOGdjVEU5VHZuMFhOalBfS1RLa1ZWTFhzallOU0tSckxIaWxaeDZweUcyYUZCLW5hTVN3MzJHNzUwLUdWOTRLV0QycnY2cXRRQjIzWExRZGs?oc=5",
+   "id": "d3506852db",
+   "title": "Germany keeps free citizenship by declaration open until August 2031",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NbzV1MGJyT2dVaUxITTNoa0FCWXhycEY0QnlBOFB3VGx6bGJrYjQ2cjZrSzRaRHFkWElWUGs3S3BWOS1FOVFlTzk1dmswaWNCN2NRUnJqRjJCZDd0TDh5VWdTUk9oYzJZMTB4c3JLREk3cE9vOWFDdVdJbw?oc=5",
    "summary": "",
    "image": "",
-   "source": "GhanaWeb",
+   "source": "3News",
    "region": "GH",
-   "date": "2026-12-20T09:35:40+00:00",
+   "date": "2026-12-20T13:29:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Germany",
+    "place": "",
+    "flag": "🇩🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "76c3aef07d",
+   "title": "Ghana Tourism Authority considers animal welfare policy",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLS1CcFU1b09KMm9GZFduSl9XeGdWeHE0cDJNdGh1SnpKYXAzRWRFTVhnX2NucGtYS2JPOG5XWFJhWExTZkljVGlKQzhvLXloZ2s5b0NlQlVHRVZDcDB3aGFsZmFzQjVUX1V2YThFVVhaaXlqdm9lNmlaUm5xbVdiWm8xTHNDbV84bDNR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ghana News Agency",
+   "region": "GH",
+   "date": "2026-12-20T13:19:43+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
     "place": "",
     "flag": "🇬🇭"
    },
-   "topic": "Politics"
+   "topic": "Business"
+  },
+  {
+   "id": "5d87ae0bfe",
+   "title": "Ghanaian Genomics Association inaugurated",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTlJUWGtYeV9aYktGUnI5dWtDcFZwSXJkTVB0aWRHdzF2R1Fmc3FmdmZhbzE3RDQ1c21pdFlzMURzNGJ1OFRaaXJ3VzQ3LVpPVG90SzktZzdad1lEYTlCQjVFUFFLSVdDalhFYjZrbUp0YjBaMTRhVGlPUWdMNDVVQ0JROTRab0J4WGhXYi1laDg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ghana Business News",
+   "region": "GH",
+   "date": "2026-12-20T13:02:58+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ghana",
+    "place": "",
+    "flag": "🇬🇭"
+   },
+   "topic": "Society"
   },
   {
    "id": "4d0e837108",
@@ -229,23 +395,6 @@
    "topic": "Politics"
   },
   {
-   "id": "8092f03504",
-   "title": "Africa is not poor, but much of its wealth goes uncounted",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGRtd0FjVVRyb294MWxaT3NhZXFOUkRReFVCTHBVRkpuUjMzbUplMS1TZ3NwbUpNWjg3RnVIbmM4dHdnM3luUmlubVkzSEdFX1hnVTdENXBiTldzU21zaUg5dTNoSDFpVXR4Uy0zX1dhaXFYUU9pRURCeGRHalBpNFNvb2xVVGpWdTloNnl3LWhtaGlMTmUxS0ZsMzZlX3B0eWhFbjRybzZTemRtcVBaTW1B?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "GhanaWeb",
-   "region": "GH",
-   "date": "2026-12-20T08:48:18+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "49ff0be0f7",
    "title": "Malaria drug resistance in Ghana: The silent threat we must confront before our medicines fail",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3dOZ1V5blgxMS1iTUszdjhxYmVyaXowVmlRSHBlXzc2T1NoNG1WTDF6bFdUckxNUThhcWl6dTRpX2xmWjBnWUthb0x4MHYxdHMyblBKX1Q0R3ZkR0VKcmtRTm16WWViQVRyWjhzVGpvNUpCVFphYVVtQmtXTzNGWEQxTzZKaWNwb2xPcGhuV01vbzN2b21TLTRzRHVzS2lNdzdvZjZEMXdvSHBQdDBqemljZG5PbHFMMndqdlRPOA?oc=5",
@@ -263,14 +412,14 @@
    "topic": "Health"
   },
   {
-   "id": "73ead90ab1",
-   "title": "Full text: President Mahama addresses 2026 NDC National Delegates Congress",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDZOZkw3c2ZQM1duLVAyeTE4U1NKQ0RfMzdOOGtMZzJCMlZQV3ZTeXRDUFl0ZGItdkcxZVktUVMwVUM0bUptdDdwaFI5LTBxb00tdzVLYlpUak55cDByRGJEUzZYN0hXeGR1YzIzd1BfY2VCd0RtUWpzbHFzelFFOHYwS3VocXg5S0lySEltY0pTeVNRenfSAZQBQVVfeXFMT1ExTEt3YlBUYlR2ZzVCbjc4TTA2OXB0eWhHeUppUGw0YzlDNU1USy1BeElaQ1dIVjZ5Z0VReW5iQWRoSTlzVXhHb1c5b3dYTF90NnF1TF9saUlYaWhjNkZkZWJxZ2l4MmlHYy1UbklFczc3dm5zRkFEcWZnUW4yY2ZfamR0c1pMSWpRbE54ZmFvcVJYeA?oc=5",
+   "id": "ce9d5bba66",
+   "title": "'Be gracious losers' — President Mahama tells NDC after congress",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWpPbGZOYm5qRVZiUFZ0Vjl3WWR4TF8xYjAwWmVTZTFMMm1jQlhHTUxmRTNNOVdOSnc2ZGtaRzByX2hRa0tmTWZ5WVBJb2lZSlBENjJHTEpZNWVhd29OWEJxN1IteVJmWEppQlRTVlJLU2pudjhneTJWeThORFU1RFNZQUZYQ1l4T3kwNHMyZHRLQzhKZUVWRlBkWERqanJaVS1XSnNHOTFRUQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Modern Ghana",
+   "source": "Graphic Online",
    "region": "GH",
-   "date": "2026-12-20T06:11:00+00:00",
+   "date": "2026-12-20T05:58:36+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -280,21 +429,21 @@
    "topic": "Politics"
   },
   {
-   "id": "4f28e623af",
-   "title": "NDC 11th Congress Results: Vanderpuye takes Chairmanship With 61% as Gbande, Tegah, Karim win party posts",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTHc0WThjUXFraFJxVmpUQktaQ1VObWNtQWk1dG1GQ01Uc2ZkaWpTY3VmOE1MclpkOEU2S2xqNWhvWkdwR0tveDkxTWdWZ2tJN2hzSUJrWGFhdW1Ob2d3ZnRIaHpELUgwM1VGZWg5M2ZKX2lxeTN0VHp1a0syYlZpNXBVZEw3ZDlQQmRaV3FtWEZEUXBfYXJmSHZQQzhPWnZDOC1GQXVPSkNzZ0JtYVpTOTB6Y2FxeVRvQmp5czh6ZXdLZFB3MGJNZjJpdVhHZmg1ODhFcEJ0TVJDWDVyc0tv?oc=5",
+   "id": "9d43a81e06",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGNyR0pPQkxlWTlvdzJxMVEwZFE1M3FIbGJ6ZzBFSUJEbU1ZZkVROWhvZGhrVTNBampmMTlUbGFZTWNDcGVabEMwSmtPSVlMNUw5by1odlA2Rk9IQ1ZVUWt2Z3dNa1IwZ3d0YTVPWE9SMy1PQmt6VS00a0tROG14Z1pZTFo0SHZnOVNjaEJiR01NUXhKMkFxV25FQWIzUFB5b0ZiaTVrNHFicDJBdDMtTk1FaC1hNDA?oc=5",
    "summary": "",
    "image": "",
-   "source": "Graphic Online",
+   "source": "BusinessGhana",
    "region": "GH",
-   "date": "2026-12-20T05:08:25+00:00",
+   "date": "2026-12-20T05:57:30+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Ghana",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇬🇭"
    },
-   "topic": "Politics"
+   "topic": "Tech"
   },
   {
    "id": "e834102315",
@@ -314,150 +463,14 @@
    "topic": "Society"
   },
   {
-   "id": "2246a926f6",
-   "title": "Jarrell Miller vs Tony Yoka: How to watch and live stream, date, ring walks, start time",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTjFqWkRjTlZUQjlUYUh1RkpMMjM3bmUxeDZOSzE5MG14ZUNhWGxlNWVfUVFKcDZVc184R2Q2b0hnRDNUZ09aeHl1cHpCSnQ1bkJTTFg4ZklFOWRlb2dCTUtHeXVrVkJaRmt4elF0MkJPMU12TXQ4TmlyNlBSLUhhTW40QkItSzAtdFdtbEp2bVdidm81U1E?oc=5",
+   "id": "a823c5d34a",
+   "title": "Acids From Male Bees Help Fight a Gut Parasite, and Lemons Have Them Too",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDh6bkp5SEFScFJ3aTBEQmRxRUxyVVNJUVA3YXE5SHQ4S1IxWEZYVjRBVHdwT0xtLUIwT1I4QUpBNHpCV1M4UlM4LWRHSEtYbUQ1RGd1MDJnQzVNc25ydFZFcnhvZFZxcXZ2THk3WFNfLWxJa2hoZnE2VzlyZGx0Sk54TjBXVEJkRE9Bb0VWTFhvUmpGOXFzd25ydDMydkl6Rzd6d2VsbGV2eDMwUDMtNw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Goal.com",
+   "source": "Around Prague",
    "region": "GH",
-   "date": "2026-12-19T18:19:24+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "12a205e933",
-   "title": "CRISPR Cuts HIV Out of Human Cells and Stops It Spreading ‎",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RodmtRcW92X0dGNGtSdS1xdWxNbzNKNFBsVG1qakE3aEFNQXRIc1VLQ0doRHZvS2ZNTW9nYzlZbV9RVE1QM0w0UWV3X1IyTUVTYUQ3TVQycjQ1dEFzbVQ3OHdpRkpxYmJMR3AxM0pwTmRuU2xqZmljblZUWXN3aUstbTlTcEYyVm13WnlvS3JqekhrODVlMdIBlwFBVV95cUxQWExxaTBnX2pmSE9jQnVsNXo0b3pvNWdhZFVwVlprQU0tbi04bHNmYW0tSk84R3hNN21kRW0wSFB2TVV4V1liTm00WFVnZlE0U1ZScUNNNW1ScjFwRXZqUEdIRGhxRmZaZ3ZpaEZ4NUNGeVJxY0tHSVJLWnZkMDRfMkxPckRRemFfcTk4SVp1ZmItbmN1OFJn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Modern Ghana",
-   "region": "GH",
-   "date": "2026-12-19T11:14:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "725dc8af63",
-   "title": "NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUl9BYnBMQXhST1pzSjB6c1BBVUxhaHp0cjZvOV8xZkdpQnBRWkt5V0lLLThDYWo2eEZ0Yk9OQTRyM3FOOFMyZUpiUzZBS0xCV1dWeUF6Zlp4U0g3WHdLeTlGb3BGYzVWZTU5eTRHVHVMaXpFN2RkNFFwSEE1QVFJeGpRcjdsQ19fWGQ1STEyS0E4dHgyc0hwdHBRVjhiOTVJ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "MyJoyOnline",
-   "region": "GH",
-   "date": "2026-12-19T08:47:10+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f9b2eef17d",
-   "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmdndzJwUVR6MzJ0MWw1ajVnSnN1SG44NGRVOHItMWlWcHJRTlJXN3RFV2lfeWZjQkVBaklfWUdwak9uUGRZU3ZPR3ZwWUNxaVdweVE2ZG9XNzZqTlFYUGJPN2NNZ2sxeEQ5eEJ3MW9PNlVFX3h6S0ZmaUt0Z0lXaDlvSUtlWWRnRjR2YXpUNlhkWEUyOEJWNi1wTHI2NTZaT0FCTl9Oakw3OWs4cTU3Y1pWWDYwc1ZSVG9YWTVTWkJ0bVpiUFpVZmIxY2Z0NGM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "France 24",
-   "region": "GH",
-   "date": "2026-12-19T08:32:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d9479f61b1",
-   "title": "Honeybee Semen Holds Weapon Against Deadly Parasite",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnpUX1RZcmN1WDZieUVRQlpha3MzR1pCVndZZ2lzeVZZU0tXZ1lyWTRadnJHWmZMWTFfQk5zSF81N05rUk5acnRReFNRQmxPbHNFTjR0NDlpb0l4dE90a2NkYTRGbjItdXlGS0JWMTh4ZkJDcGFsVUNxZEhCRS1MT3lyTjM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Mirage News",
-   "region": "GH",
-   "date": "2026-12-19T04:14:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8f2efe82cf",
-   "title": "GNPC Explorco targets first exploration well in Voltaian Basin - Acting MD",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDQ5OUlKNkxMWmwwRkZxSVlreG1jWmhIUThFOXN1dFE5REg0eEtKRE5iUHdpYjFQLVk3eWRFeWFyeUZXYlk4Q0JVRTlUUXhuaVVHOFh6cThka095N2Z0ZGlLcGs1eW0yQ29LTEdMNThGS0FSTTNic0YyWVZuNi1tbG83RXN6X3NfRzJ4NVhmMA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "3News",
-   "region": "GH",
-   "date": "2026-12-18T19:59:32+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "771dce4c33",
-   "title": "CR Bélouizdad and Maniema Union Set for Tactical Battle as Group C Remains Wide Open",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWZxWVoyMHM4X1VlUE1YS2hqNFg3eWFQeHUyTERzTGhDa0J1eXpOcGx4TU9rQ05Fa2NremRCa0R6ZlMzOElReE04anlCVXlEOVlxRGxvNHo0SzZaMnA4SGdBRlhCeDU5bC1rLTFQSGU0YlBITjBybEtvNUFUc3phSFNya0lLX3ZXWERiYW1RdnE0X3ZTVmltZjFSVi15X19CRkYxNTYtUmNfUTZ0M1B3bV95azJwSEU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Africa Top Sports",
-   "region": "GH",
-   "date": "2026-12-18T18:38:49+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b91de0e4b2",
-   "title": "World malaria report 2026",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3lrRTdTS2t2MHpYNHozeUhKTS1lR001a2loZ2RZakFzSWwtY0h0UmFiZWlyQldrbFhjUmFXd0QyaC1OLXVPYzFESHhTeThoWnY1NFJhOG0zeGRwemUyRHVxX242TFZXUFpkdUxPZExoVTIzTzlMT0s5SUtWYjVVR1hiOHVNcWs?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Naked Scientists",
-   "region": "GH",
-   "date": "2026-12-18T15:13:39+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ghana",
-    "place": "",
-    "flag": "🇬🇭"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2a79ab6477",
-   "title": "Ladima Foundation Adiaha Award 2027 In partnership with Afrikamera & Caribbean Tales: Entries Now",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbnljVzJZYVB5MU82bEZycTFzelBld0JBZDlWTnp0YVFYdkJtbTlCdTNfTTJoMmFoU3IwdmpQXzJzX2RlYzFZaDRvc201SmZNR1NWaEZWWjN1MlF6aUEtR2VyRnQ5UGcweEo2YWpMVlRYVHN3YkJvd3k4U0xqMDNCSVNOSVZTZ3BtMDZZNUEzTmN3cjQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BusinessGhana",
-   "region": "GH",
-   "date": "2026-12-18T14:22:20+00:00",
+   "date": "2026-12-19T08:48:26+00:00",
    "coverage": 1,
    "location": {
     "country": "Ghana",
