@@ -12,14 +12,6 @@
    "first": "2026-11-14T11:52:46.868447+00:00",
    "last": "2026-12-01T06:01:11"
   },
-  "elephant protection": {
-   "name": "Elephant protection",
-   "stories": {
-    "18ccc76ffe": "2026-11-20T23:45:46"
-   },
-   "first": "2026-11-21T00:15:27.047325+00:00",
-   "last": "2026-11-20T23:45:46"
-  },
   "russia ukraine conflict": {
    "name": "Russia-Ukraine conflict",
    "stories": {
@@ -35,14 +27,6 @@
    },
    "first": "2026-11-21T02:45:26.202868+00:00",
    "last": "2026-11-21T01:58:08"
-  },
-  "2028 election": {
-   "name": "2028 Election",
-   "stories": {
-    "d9d55b2a7c": "2026-11-21T00:16:26"
-   },
-   "first": "2026-11-21T02:45:26.202868+00:00",
-   "last": "2026-11-21T00:16:26"
   },
   "byd ti7": {
    "name": "BYD Ti7",
@@ -805,6 +789,38 @@
    },
    "first": "2026-12-20T06:55:18.158619+00:00",
    "last": "2026-12-20T06:03:00"
+  },
+  "weather warning": {
+   "name": "Weather Warning",
+   "stories": {
+    "6854477874": "2026-12-21T00:02:15"
+   },
+   "first": "2026-12-21T00:29:05.535402+00:00",
+   "last": "2026-12-21T00:02:15"
+  },
+  "coal imports inquiry": {
+   "name": "Coal imports inquiry",
+   "stories": {
+    "ec46131f77": "2026-12-21T00:04:21"
+   },
+   "first": "2026-12-21T00:29:05.535402+00:00",
+   "last": "2026-12-21T00:04:21"
+  },
+  "economic indicators": {
+   "name": "Economic Indicators",
+   "stories": {
+    "2ab6395e91": "2026-12-21T00:01:17"
+   },
+   "first": "2026-12-21T00:29:05.535402+00:00",
+   "last": "2026-12-21T00:01:17"
+  },
+  "sinhala literature": {
+   "name": "Sinhala literature",
+   "stories": {
+    "cf149a4de3": "2026-12-20T23:55:41"
+   },
+   "first": "2026-12-21T00:29:05.535402+00:00",
+   "last": "2026-12-20T23:55:41"
   }
  },
  "log": [],
