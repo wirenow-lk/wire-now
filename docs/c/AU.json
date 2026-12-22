@@ -1,17 +1,34 @@
 {
- "updated": "2026-12-21T22:43:18.351440+00:00",
+ "updated": "2026-12-22T22:49:48.824645+00:00",
  "code": "AU",
  "name": "Australia",
  "stories": [
   {
-   "id": "18fb4552f9",
-   "title": "Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5",
+   "id": "e080221cf2",
+   "title": "Cyberattacks increase threat to vital subsea cables, which relay most internet traffic",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXh5Q0ZjbWpub1E4RFFTaEx5Q0F1NDJVRmt5eG0weWhTSHdVeV9YSThFRzFxbkphdldsU3NBRnpPTnF6elhuN2xyaGNYQmFFSlN0ejdNZklxR2RYdU8tVkJ4ak5mTW45UWt5dG01dmJZNGtJWl92Y0JCSmNja2hDRERoelhKaTlyakpOMkhGLUJwQkRUNmJtWmhRVzlGMlU?oc=5",
    "summary": "",
    "image": "",
-   "source": "News-Medical",
+   "source": "AFR",
    "region": "AU",
-   "date": "2026-12-21T22:32:00+00:00",
+   "date": "2026-12-22T22:46:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "8fe7fe8413",
+   "title": "Wilson govt urged to re-probe Labor ‘red shirts’ scandal after new bombshell claims",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQb3R1NnhENEZyVUIwdFdfbGhiN1Y3LVo5WWhDXzQ2TF9lOHBTN3BFclgxZjh3U05RNktfQnl6UkVMZ015TlVyWEcwX3N5ZVlHSUcxcWNIcER0S0VnZGxfdWpxU2R6ZVY2WF9PXzlYVDJ2UDd2bDV6QktWc05ZSG1JMG5XUFZsdDdXa0syTDB5SUdfd18zNWVFTDBnWjRGV05maFNuOElYNmpIWm1vVm1BTXo5QnlKU1ZBLWpZaGhBOThlUDBnQ1NFWnhlSnE0UDBCWS1lTFQ2VE9aeUMxTVlTTUlHYUFGVGJFazd6RWE1Si1VUU53VGItbTA2ejlzNmJzamc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Herald Sun",
+   "region": "AU",
+   "date": "2026-12-22T22:34:27+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -21,116 +38,48 @@
    "topic": "Society"
   },
   {
-   "id": "cc027161c8",
-   "title": "What CEOs say is the quickest fix for the economy",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPREtERmRLNnNyWm1aZVctVGlBOUo3WWRYTWZEb2xaRXdSTGpZdUpFMEJfVFJkb1A5dUprQ2dPZzE2OTZ6NzVzWE1LbDZGNzNRQnRrNFlRWWFLelRZaWpqcXdZenVaQ0h4ZTEwUFp3dUc1OUdpSEhpcW9ZY0FsV2Y2ektvclZ6TmxwRkxJRUtnWHNfTkZIZlJPY2VnWWU2UGlsbmx3Z1cxVHI0WEJfcDRDWHJhOEFlREh5azVCcnRYb29rRjQ1YU5ReXE4WkozdW9ZdHlBalJiZndhdU5adUlWTjNMeUdLb2dfYV9pQjFFRnNlTjFxbFktSzdMdTFzaUpuTkthR1dn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Australian",
-   "region": "AU",
-   "date": "2026-12-21T22:00:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Economy"
-  },
-  {
-   "id": "d3393e62d0",
-   "title": "Breaking: UN recommends Catherine Pollard as interim secretary-general",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWHM3OXplZGZaMHJULWRkcEhGbU9OV3NUWXE2ZUVJa21mVFVpZElqcURFYkQyOVRRZUNLT1ZaU09jWmFsS2ZoMC1tM1JiUlhBck5qNFBHRWRlTThPYU9YaDRpNks4UnJiWktCT3UwR09YS1pXeXlhaVZRM1M4ZXZjbUhPbjlOTEUxNWtHUnlxa2d0Qktud1hHSXBXbw?oc=5",
+   "id": "73f9732a19",
+   "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmNoSG11R1JvQjJyMVdGRGI5dzVMTHJDQmc1Y2xmYWZ4WXd3eUFYWkd5VGtxQUZpMXJzQWx6Y1Vlb1ZmNmV6Z190SjJhZ3dadndrNDJicTRFandVVlpWUkxCUWc0Q3BQMWI3ZHpTTXA5bTBGZmVlQ0F3NUtpU1NVUkEyV3k1WkZ0c2o1WlhUWWo5bWh3ajdzNQ?oc=5",
    "summary": "",
    "image": "",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "date": "2026-12-21T21:44:22+00:00",
+   "date": "2026-12-22T22:05:16+00:00",
    "coverage": 1,
    "location": {
-    "country": "Australia",
+    "country": "United States",
     "place": "",
-    "flag": "🇦🇺"
+    "flag": "🇺🇸"
    },
    "topic": "Society"
   },
   {
-   "id": "cb6b022b04",
-   "title": "NASA's Moon Joy Exhibit Brings Artemis II to Orlando Airport",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNckdrQWRSX0UzOFdWT0hjakhVMjBzQlcxSktxbUFaLW1KUkdic1hUci1Qajd4OTFOblhKMkx5YXM1a096OVpONy1BdkhCc2RIRU4zZGVVMzlwUUNlaDlybDdmVWtuRU9LMjR4NUVZclVib0doX0dkSU55MElSUmFBUThTNWdNUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Mirage News",
-   "region": "AU",
-   "date": "2026-12-21T21:38:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1ad535ba26",
-   "title": "NASA Looks Ahead To Moon Base Mission Control",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmhySXMyblJSelpRanJDNzVYQTFUeWxZTW04UnNEV3RvaUVjcnFmOUI4S3gwclVITlRfaDJndDBmVndmS2pDcS1hN0YzLXVsSEFmSGUxZEtKaklfbmUwN1hEOS11M2NJNlJGcW5sMUQxdlRqN3hlelZiT1lrMmEtdkk3QkVtWF84?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Mirage News",
-   "region": "AU",
-   "date": "2026-12-21T21:32:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2cca8adcbd",
-   "title": "Victorian heat December 2026 live updates: The message for Victorians facing extreme fire danger",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbTZnUVZ1bDhfNVY1anNwUjRnMGZ1ajZZRUMyaEhBNVFRUDNqaEJhczRwVE9Tak91VWJSRmpZNUNhbm5FSW9oUG5haTRieEtKdFUxZWhqUHMxQjFPN0RwZG9jejloWEdGZWNqek9qSEVKWTl1elVWVjhTT0hKbjM2M0VKZWRFOXJnclM3amtlLUlPQUtQVnNVbnlkb2dWZkdLcHcxX1dqZFl0ci1xczJ4dXM5YS1IWW04M3lmLUtaYm5nNXZkamJTVlFsQkg4ZG5qbXhGS2FOamxrVUZmTWl0VGVyOXNBVjczZjdmWnZtWDQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Age",
-   "region": "AU",
-   "date": "2026-12-21T21:22:55+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "850e6085b0",
-   "title": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFZycUJKUFpnOUhIRkNzZ2tkUnhKamtaOWZCQTlYem90cFFteEtQdTFueTV5b0NVU3NpVXNjRjVMQ29oaGVaODV4UFVlUV8xV3BjbWRRMnY4YTVpNnVXR01ScVdWWU00TmZFZTlzSkFGWWw4cFZhb1ZiTkhxaDJDZ3l4RDVvdWV1ZnVfR1VRbjJiRUxsVzhkYkRaUlZ2OUtUU3ZYRlU5MTBvU010M2QwQ1lmRQ?oc=5",
+   "id": "d51a1fa81d",
+   "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDBCQVhaQURmWHRMc1lNOF9pTU43WTdKcFIyeTFNYmhSS1VDenc3NndUT0hSS3Z1ay1XMXM0bkVvQXAxOWFWQXpoNnBMakNMZi1pb2VBQU1TQlZjRUZXLXczM0k3UmQ1d1BnTk8zVC1LWVUycnoxeHpWelhoc2NXcmFWVWFOU1RsbEJDaWpEcEtlaWRZaUpnU2RZNA?oc=5",
    "summary": "",
    "image": "",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "date": "2026-12-21T20:58:52+00:00",
+   "date": "2026-12-22T21:06:54+00:00",
    "coverage": 1,
    "location": {
-    "country": "Australia",
+    "country": "Lebanon",
     "place": "",
-    "flag": "🇦🇺"
+    "flag": "🇱🇧"
    },
-   "topic": "Entertainment"
+   "topic": "Politics"
   },
   {
-   "id": "3a99275e32",
-   "title": "NASA Learns to Fly Spacecraft for Decades on One Tank of Fuel",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEwzdFRWNWhqZXhBazBLZWVsNXdQRkhFQzQ4NmRLRXlmYTRubGFJNnZyZElNcmtLeHg1U3lwcU1jSjR6TExyVERNYUVqX1FWS0R6Yll0Wm5mU0lFN1Y0aEs3VHNZWmJtaE5NQnZ4cEdsNU11QkNwMWxFUGFCdUhCblRjN0hTOEU?oc=5",
+   "id": "e6b64def53",
+   "title": "HSC students receive university offers: Search our database for cut-off scores",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX0tCdkNmRXN4YUxRdjQwYjV0eTNOTU1aV3ZwOTBaWFdkUjMwaTlSbC00WU5lM0NaZGxZekRLbl94TTg2WUNPYUlGdkM2MWxuV3d5dTU2YVRSUlBOUnFBUHBjZmVkZDhGZmoyZHBZYmZVU040ajNHeUw1ZFFzSXdId3hHZ2RORkhISENUNndXTUVHekRJV25Yd2Juclp5bXd4M0FDMmlBeVZhTFZVZ2M0YmJfYlFyQ0MteEwtVk12czB4eFRnNTI4RkY2SDRIeEk?oc=5",
    "summary": "",
    "image": "",
-   "source": "Mirage News",
+   "source": "SMH.com.au",
    "region": "AU",
-   "date": "2026-12-21T20:56:00+00:00",
+   "date": "2026-12-22T20:30:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -140,48 +89,14 @@
    "topic": "Society"
   },
   {
-   "id": "8c9873aaae",
-   "title": "Photo of A-list actor crosses ‘red line’",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUlBvdFNDYTg2VmMxOFlnUGxKZ2h6dzYyb0N4dVh6dlhtNFlZZDlXNHpWVzRnOEg4bHNSOFEyOHp0YThpN3h0aC00ekRwWnNRWnZWd0k5TjRuTUFmRXgteU5aVlZBM0tlZVdLbjRVbnpMVGJsaXA1c01kWThEcjVYMXFYRUpveWs4ZWhfc1lYN2RiNkUxOVNQcWRJWnVqNXE4MGtrQ1VPdGRKVF92cG9udlVLTmlpLVJDZ3Y4cG9rZ0pDUjd2SDdNUHYtV25jVXNpY0VwUlVOWHVvYzZhbVdmdWNva0c0Wmo5MUlkNUpUM0tIT3YxMlhvejR5dw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "News.com.au",
-   "region": "AU",
-   "date": "2026-12-21T20:51:05+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "ae675e5a7d",
-   "title": "New online tool traces tiny cell particles to source",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2RhMU1vdEM3bFVCMEczYzNUQWFOUGljZjhSeUJwLTk1SkVnX203UGZRT0Y4WU5WTllERkxiMzBTanVtbHBkRkNnenlFSXY1RGZpR1c5NTJmY0pmQWVaOHM1cndibVczU19nMzhtcS1URlpxbFo5a3Y3WWM3cm5qMg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Medical Xpress",
-   "region": "AU",
-   "date": "2026-12-21T20:20:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4f2f65bcf5",
-   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNVc4Z0VsYThTdkFjWnpKLTY0TngzVkt1U0oycXVsV0Z1NEdxZU9pTWJEZGVCM0MwemRGRjVBdllNTUxMV1A1enp1bFpodWduSXlUYnlsZTZKR1RPSTRxbkZZTkJwSEdOQWU1Q3RWOWNRaGRiT190UzB4QU4tSGt5SDBxcjNNUjFMWWRiM3U1UngxTHpZdGM3OGlHa0hEU0gwekRXdTFFTnhLVFFQOU5sVEpjckN1MDRseW1KTWxBQQ?oc=5",
+   "id": "c33f00e7ef",
+   "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEYxQTNjbEFoU05URDNReG41ckh2QUUwLWR4bFFZSXlsbmFQN1RoSENrSjB6SWV0OGVYeGZTVXRTWDRHZVMzMnU3aFBSdzFjSERLVERsa2NrSm1QYUMzZXpmaU42UUxRSWFnNzlKZUdtRmgzRy1GekhvLS1aS2poNkNhODRXV3d3ZkJWb1pQYXYwNGJrNjFjZ1dzN1RaM2FyM2lwV1dtYUVBamVYUmU5cQ?oc=5",
    "summary": "",
    "image": "",
    "source": "The Guardian",
    "region": "AU",
-   "date": "2026-12-21T20:00:00+00:00",
+   "date": "2026-12-22T20:21:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -191,14 +106,48 @@
    "topic": "Society"
   },
   {
-   "id": "73fd4ce6f5",
-   "title": "Woman charged with murder after son dies from head injury",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVVCQ1hIS0FuUWdEZXdKRktuT3B6OVVXWF9lRkdXQzg4ZTRES3JGSmdzaE9KaXNzM0NickcydndyaWtuM1VyckJPcnBqSnpmUjQwdWMySHdKN01pc05SV2pmQU1RV2hGN29oZHNjSTY1QXAxd2NTRFhRRTN4ZnRqM3VwYTZVRDI4LXZuM21fTQ?oc=5",
+   "id": "d2432f6821",
+   "title": "Apple users warned after ‘extremely sophisticated attack’; Woolies bargain trick revealed",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNR214WXRSX3Zoby1hdmFzWGVTdlhtS3h3TjFUWlJZVkhzNjJDVE81ckptaHo4c0JNU0Rvb1FPMkc2VDNhSGQ4ZXdrNTd0a011QzVMMEhqYWlyNE1OaXZYUWIyOEQ0d2JaS0JfOURiaEhoY0ZCRW1ISWQ4TnNYVUE1RWY0cnNVSUFQLXZUM0RvdmZncUZ0WXRERFktV0ZEZTNPMmtSQlhrMEF6OTVNclNDdElUMlhNQ1J4N0swU1pxa3Nzc01CYm9IQkg0ZW1KazVFY1FQMmRfa2J1NmpnN0lLdEk1VlpvUGViTW1WYTRwaU9FS2R3MHpHOU9LSG55bnN6dG8yX3lSTV9mN2QxVzY0ZjBhSjhxakpsYUUtSlI1eldoUjBDQXh5MHpOSHhVd0hwbVVwMVBVelBrdUt5TV90cEhHdE00ZGJIVUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Daily Telegraph",
+   "region": "AU",
+   "date": "2026-12-22T20:03:30+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "7770d8f99f",
+   "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "AU",
+   "date": "2026-12-22T19:59:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Weather"
+  },
+  {
+   "id": "b84920a1b9",
+   "title": "Threat downgraded for fires near Ballarat",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHBNR3F2aEl0dC15VllYeWszc2Y3Q0Uwc3Y0WEtGVTdWUGxJeDF6MklHUlBtc2YwSWxIbVJWS1BMcVRVZzBHcjZlR3lnc3d5TUVvNGFBdjV1UVluRWcwTV8zYlNqZTBka2lfNnFZdnJnZFpWM3ZpbWlXMHg4QXdfMGVnRklobU5raG1J?oc=5",
    "summary": "",
    "image": "",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "date": "2026-12-21T19:31:43+00:00",
+   "date": "2026-12-22T19:49:08+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -208,14 +157,184 @@
    "topic": "Society"
   },
   {
-   "id": "dfa353ce74",
-   "title": "Greens leader oozes wilful ignorance over antisemitism",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQajB0VDJ5NmNmWXRTVUxNUkdYaFEwaHZDWTlKYndyNmJrbEdKejk4cUVuV1BxdXRlWkxwcklHd2ttdk5QOGxWVGR4aDh4VTNOcmdMQzg0VVhXbldNUlpUemFEbXVaemxpNTA0TkFsMGdqMTN5NVZNOTROOTBpd3ZidzVmY3ZDWWZkTU41Q29YQWI5ZTNjTFZJajZZamZIbUYwMmlfeU9vVW1WMXhhenpTVG1NTlBLN01tNmlBVFRaSURlaEw2LWZpYWFKWUhzVVRoTnBIYnE1dDF0Yjd3R196U3k3SzlCZndXdV9Ga2llZW5ld29hQW9Z?oc=5",
+   "id": "6cebf0371d",
+   "title": "Dr Chris Brown’s heartbreaking family loss",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkh4LUE2LVJjTTVXeTRCTF8tR2ZJdVBEQzFIOWtEaEpEa2dXWk1EeVFidS0xRXVtbzNpYXBfNHVMdmNCcENXRWlIaXkyN3pSYUh5WGJTRlJudVZJUkNOOVY4RHdmZ2FpYm9ydmVmMzNKaU8tT1pHYzR5aDVMQ0tIMzZwVndnZTBVMFloX29IZi1TQTAyQzRmaVAzTkl3aHZ2S2tnT1B4QzB1a1FTTHJNRjR6d1c5REJwYTVF?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Nine.com.au",
+   "region": "AU",
+   "date": "2026-12-22T19:47:28+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0f7af6adb2",
+   "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGY3ZHZULXEwWlc3ZFVVT1RMenFya3lRMWdiQkJ4RXBKd2padXpFcGktQ3FaMXBGR0xxMGpVUG5tMmJPTmNEUW9DUUtGaTFpb3Z4WktkWFd1NGgxMjM1QUdRVmZFTC1wMVVwWGM3cFJ0QzAyTDhvcFJOeHpHTER5UjhCckUxaWQwTXczZlFjWkVseXBnNi01UW1LanVMZlV0OENfMGw3cWZfZ29hVDB0RDNuTlRkLVRaeHJncWdCdnE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "AU",
+   "date": "2026-12-22T19:40:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "bc3890160f",
+   "title": "Five common holiday habits that quietly harm mental health",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRE5vS1NTWUF3S3FkcURaZzc0MFBvZWRpWDRONmt2YndZdFM3elctV1FYUC1jMnhpU0lXS2pJLUFDWGZvNnVVT3F6NXo3dng1cEo0M2paazVLblgzeFNZcVVDUmZ4cVRlSHFYT0JOY3FpekIySGFuQnJmVWNObmdjdkpiQ3RCTWhxdV9RY0JDQi05cF9sSFNzQ1Y2aGJLWHdQOTByMGdxcFItUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "News-Medical",
+   "region": "AU",
+   "date": "2026-12-22T19:33:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "feb5a6bd52",
+   "title": "How one Aussie turned a video game obsession into a million-dollar empire",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdkE5RU8yb01aNDBGbl83UDJvTUtuaGROd2xVR21oaFR4QjZTbG5IcXBkdXFtek4yd0ZyZWp5Y0RESVBsTW41UTdHM2dUT1gxcm9PaXJzX1Z0bGZWUGpOOFlUOG9JZlllUnBUVXVIMWtSeHFpcjg0V1BmQl8xWmtMZWx6Z3JKU1F1c3ZBTHpOQnZIU2pQSHliS2toeTc4Y0NlVVppeWh0aw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Nine.com.au",
+   "region": "AU",
+   "date": "2026-12-22T19:17:25+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6e949659da",
+   "title": "Dire scenario team can't afford; big question in spending spree: Every NRL team's Xmas wish",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSW96bF9hZGNKWVJpMHZpaWdZX2tKaGhmT3JqNjBDZFY5bkJ5M184VjZVbnNadGxmdGxYSzZKNUxCTllQN0lva0ZxV08wdXI1UHJkSkRfanBtM21XZVVnSHJrbFg1QU9CTVZJYUw2czY1ZnBZUjNZRnFmOExZYUFTdFlVTk0ydTVmMWZOb0cyMHJrMTFVbVctQUNKNmdPNHg3bi1yZnZlZVV5R0ViaUlsd25tU3N6ZUpuSEVyNjVkeWFPQl80T2FoOGcxRURDQzFqdDZ0b1JnZHRwZENTUmc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Fox Sports",
+   "region": "AU",
+   "date": "2026-12-22T19:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5fdb1ee2aa",
+   "title": "Antisemitism envoy backs review into ABC, SBS after royal commission",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTDNtNU9mSFN4R2t4VVlDV09vQlNEVHV2bkxQanhGVWt5ZVUzdFV4a3h6YlZ0VHJDdTlBSk9KYTJZMFlKbEdZVE51Zm4yVkpBUVBjbDZTTF9ZQUswVDA5QjJudnlkZWlwZFo4SGs5aEdJdUFPMlBJdnRFbmRqMXNTRzhOdktSNWFNdGpYYzFnOWFOLWtrUTVtU1R1WVJjQlNPYnJjYTh2SE5HUW8?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "region": "AU",
+   "date": "2026-12-22T18:37:20+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "dbceef7134",
+   "title": "LUX-ZEPLIN detector in the US recorded a 248 keV signal — ScienceAlert",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWXhtOFhoTFhDNjk4cGx5R29pNjUwQ3g5bGtuUi11MEFtYldXdy0zZHZ0dHJ4a21SeVdId0g2NHhmNkRWc08xLVJ0TV9MWDZmZkJ3ZXhac09kWkFkTWZvWDNNR2RSVWxPODlHX1BIVHl1RzlUR0U0WkI2N0VZUThSSWVVVW9lYzNlYkxOTFpnN3BiTVgwem8zZW1aUmRhX1dwNHJ0QzEyMDE0SUJLdFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "UA.NEWS",
+   "region": "AU",
+   "date": "2026-12-22T18:35:17+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1f312e8677",
+   "title": "The $5.3b mental health levy was meant to fund major reforms. It’s hard to trace where the money went",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORXQ1em4yNmlhb1ktdUlBS255REtBTnl5OFYtZDQ5eDY0ZllKV0JlZEV0bDRudWVYMmNEM1Z5NTR6eDhHWklQMVkycXBBWS1nR0t6bDZaOTFlbUM5bnZWbllEYnpnSkRwUEpsNC1WcG9HNmtnbEQ4dTY1T3RGV242blJKREt4ZjkzQm9zV1ZFUVJyUDZlUVlBZ1RSUXgtYWp0cEFmY2I2RWM2LXNmWnRLVmV3d1pWa0JjaEktd0Z5Y3JYb1NqWDk1RXRsS2lxa1RvaWpzNDBtTlB0U3dwejBGMXhCX3J4TUtmSWlTRUNXdTR4NGFyTi1n?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Age",
+   "region": "AU",
+   "date": "2026-12-22T18:30:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "d07bc388e0",
+   "title": "The Year That Changed Me: Chanel Contos on starting a national movement about consent",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUlGa01DR3lfSG5RWVgwdVRCdVhHVGRCUG5lM2hQbjAzS1RRQnRRQXpmV0FCNnlBNG1Xclk1bmJJeFlHVjlya2ZYTlZaZEo2UjhuSzVzWUcwaHcwX0dRQkpaX0pHSllpV21HTEJ5bndyLVFCeElBbVNJSUVpRFYyWlM2U1U5b1R5d1MwWWxfdFpqVkk5MmpjOG1Yby0zcC1yR1JuTEtvaEZuUmtsTzNUUw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "region": "AU",
+   "date": "2026-12-22T18:30:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "11f5536c0e",
+   "title": "ASX set to edge up, Wall Street stutters as chip stocks fall",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQam9KNWltMTVvVDRWaFdab0puZTBtT1pyQXV1eDVsZ0RnSEEtX0NpcVN1LUhBdVVHeG5zVjdKOHJsMGNnSW9INkNRVGVwT3ZiN0F5UzVPdkljaS1aZXFBOWpsYUdJQmttR2VPRmloX1F0ZVZ0aGVZRmw0OTB5MlVJVFgzak05M1hMd0plVkFOSlFwLXgtclI1R1RBbmpBeFV4MVVKVEVFVXRJSEhjc2doeXl0aElGR1RJMG85eHZMSGk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "SMH.com.au",
+   "region": "AU",
+   "date": "2026-12-22T18:13:21+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5fa435b46e",
+   "title": "‘Nation-building project’ Snowy 2.0 to become $50bn battery for Sydney after Victoria pulls out",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPaldydXpncDYySlZ3U0lkWW53dkc4bUROVnkxcnZaV2xUc0FjWTNGelhzLVJEa0g1ZjBaLV95c3N5clpmWlprazM0NVU5N3oyWlRpSUtLVDRnSjZ2eEw4a3lpdU42Zy12SjJVdVVaeVliZlFodGVOczkwcDJ1M3NHWGQ5Ri0wUlhpYjIwT2RPVFhCTFVfVmhNclpmM2FhRnpnVW41VnJJUDNCZzJzY1paaGdVcV9yNE1peW5zdl9kMVIwdDE4R3JKYmxYTlA3dmJiLUtxN0R6MEtVRDNadGEtVFdpcUVvSHBGc1c2MXBFS2RoSExheXlpQjRPWG5nVE5QdFpIaVYwbjBuejQ?oc=5",
    "summary": "",
    "image": "",
    "source": "The Australian",
    "region": "AU",
-   "date": "2026-12-21T18:34:35+00:00",
+   "date": "2026-12-22T18:04:51+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -225,82 +344,14 @@
    "topic": "Society"
   },
   {
-   "id": "fd9da3e5ac",
-   "title": "Meta Is Finally Rolling Out Muse on Its Smart Glasses",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WX3gxRjE1QVVBSllKb1dnLTI1Z0NXTjdiRUlkYS1lQmJYTTNVZklsWm1iV1lUUFc2VDJ1eXdVcUl6ZnhJdFVGMDVLcEk3cHJnTVpvQnFaSWlYVXFySTdYVmFld19mZ2I1?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Gizmodo",
-   "region": "AU",
-   "date": "2026-12-21T18:33:01+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "bf4bc2add4",
-   "title": "ASX set to rise, Wall Street extends winning streak; ‘I’ve learned hard lessons’: Nvidia CEO’s letter to staff",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcElhSExNYVd5M2hEbWtualNzNGNaMnMwRFZUbFM3MmJXdjJyeGNRZkpNSlBPdlI3MTNhb1dJNnkzc0dJeXVCc3pPYm82NkFRQ1BzazlQSEUtVHloN1N4Q0d0MHVYcmFRb1AtQ0tvcmxNcTZ4TXREM1VSX1NDWmtYSWx0RDVqUFRnbXQ3WTRzM3FuMXJER2J4MkVMZmZ5alA4ODhUWXAtYWVoQjNncmEwazRKZjN4Q29RLWFTUzZWaC1BeVk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "SMH.com.au",
-   "region": "AU",
-   "date": "2026-12-21T18:15:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "2b31bc6f44",
-   "title": "Free speech or collective blame? The Bondi inquiry’s hardest test for Australia",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUREWDBoZ09QV0U5WXZRTHIyTGY2MEF3a2xaejExVy1va3pObFktektXaGF6T2p0bW13WkU1MTZTbnA2dUxJN2dxOHRLRDZjWXJtWC1UYmRDdjZSbGpaeDR4WVVCRXBFWlR2ekV3MnRuSkZPTzhIX1lUdlRDZHBhTkkzUFlyb3AyM3JCUnljZmFDMlhuRWhmd3h1ZEFOMFQ2OHpwNVBfdldtNnFIRlJNYzg1VFktT0tVVVVnSHRnWVZvN2R3WWItQlV4OTUxaWM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Age",
-   "region": "AU",
-   "date": "2026-12-21T18:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7dbbbdf92b",
-   "title": "Two mums, two men, a murder and 100 pregnant camels",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeGN3czhqanZkbXUxWXY5YWZMeEgxX0dXWmNBakJIdUttYU91NkNOYkFVcF93UjF2MFZraVp4R0VEeUtKX21Ta3NkWG5MLUxyTjJlX2tjbktRRWNza0lPeG9hWG9sNFhlaWJCR3pIVDBBZ1k4WW56MFM2R2hjNXAtMmFvUTI4TWNTdW9la1U3eDRsUHVRQVZBSmg1bDZYV1FyWk9Pb204VXNBSnNHdVcwYmw2VnU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Age",
-   "region": "AU",
-   "date": "2026-12-21T18:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7233a945a2",
-   "title": "Aussie teen tennis star following in the footsteps of Jelena Dokic and Ash Barty",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWIzOHBSaV93ZjVqOGhjUVphNnNnX0gyeEtwckxmYmdDNUNwakwxQ1ZRN3pISHJndFRVZjNVNXFJQ2pEdzBjRnJ2TWt6eVladTdBY2xkaGZNVWpVdEVkLWZoSVlIbUtDbkxqYXMzTV96M21vQVplR2xvdjhYY0NYV2RXQ2hyaDZFdngyRTJuX21JYmQ0TXhqNw?oc=5",
+   "id": "39f318f211",
+   "title": "'Kill the customers': How a scammer turned undercover informant",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3laNzhReXY2VWFBcS1TVG9mSmZHR1ptUmVybDRJSTZ2QklMTjZzb0FFTDZvaFkyeC1GdHp4NDVtcGlieERGU1pabDFQM1V4UTdRN1dIeDJENlNyN1h5b0RBQ2ZRYk5rLWZ1VDNweTdBOHNCWE15R0RaSzdRRVhBZkFnZDFtLXU1UnA2V0dJX1Qyc2Z4ZE4xUVRn?oc=5",
    "summary": "",
    "image": "",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "date": "2026-12-21T18:00:00+00:00",
+   "date": "2026-12-22T18:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -310,14 +361,48 @@
    "topic": "Society"
   },
   {
-   "id": "94b69b712b",
-   "title": "Labor warned repeatedly over its own cyber failings as attacks engulf corporate Australia",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDdHdzhBTVNJRHVOZDZMam1ueTZLeEJ3dEFiS0lBS0prODAwV0FSOC1ETmR6VlFZdTB1ZFVVYWVyQTdETHF2TjdrZW1SRmJFUjNJemxxdDhGNUV4RXJ0c1BUMWNNYTR4bEUyUlZISzZwR0ZKRnJxZzJkUE5IOWJINE5BOWgwb2ItdlAyNmtubXZlSFgtbXd3LWo0aWpjVnNYbHpRY0VNZUw2VU1RM2U5SVg5Q0FRYjFjOEhIdnlHVUdMclRUY0UxTkxWX1RVaDZYQTcyd3kzQ0JvWE1zMDhwRWVUOVg?oc=5",
+   "id": "5170d3f10a",
+   "title": "Let's stop the hyperbole about falling property prices",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOU9vc0pZQmhlTW04YkxlNHRmY1ZFWkpYVEItc3RUUUJIQ2RNOWFuTFl4Y3NJd2FNZVBHRXg3Q1p4ZHljWmZIdkZsNm1DeU80ZDc5Sl96ZGQxeWpjT0FUN0xtRi1hR0hEYWVTZnBhQ091eXhCT1pHNndBbXM5clAzQkNnMk1IT29vWF9XM1RLTVFadzhHMWdzb05SdHY5VllrSW9r?oc=5",
    "summary": "",
    "image": "",
-   "source": "SMH.com.au",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "region": "AU",
-   "date": "2026-12-21T17:00:00+00:00",
+   "date": "2026-12-22T18:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e60b801c23",
+   "title": "‘ALL CONVICTED’: Three jailed in football legend’s homicide trial",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWS1hdGstNHRZTW5scElrMWN1WEg4S2tsUzdXa1djYV9vTFE2NU44SmRqVUR1RC1hbHRya1RPay03UXdKM0NlU0ZXeENDamdVSzNfakxSdlFNNEZ0YTFWZjE1NF95WWttTThfQzdrSzlpa19iU3U3eUFGN0hLQlFkTVk3MGN2aDZSOUljX2NPQ2VBYWh3SEN3SngzWG14Wm1RRzFMVkcxMnBBYXc0cWxGb2dqMFNrZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Weekly Times",
+   "region": "AU",
+   "date": "2026-12-22T17:26:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "28e3f2ffbd",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QTVAwLVZNT0wxQjRTWWRRclNxWFJySlg2SVdtdTdsZF9GaW85SHhoZnZLakt5QnlJc0o5V1RqUUtVVEI4ZFJoRGtGNVdaNTRiS2VZcWR4MjRxXzhKYkJmVVpVZU41cFIySk8tS2RrN2I1bFdWb2xYd0l4aw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo News Australia",
+   "region": "AU",
+   "date": "2026-12-22T17:21:32+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -325,6 +410,159 @@
     "flag": "🇦🇺"
    },
    "topic": "Tech"
+  },
+  {
+   "id": "4876e0555b",
+   "title": "Man found guilty of threatening former prince Andrew Mountbatten-Windsor",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTM2bTJubmhvT1M4SHFRYjNEMllYRk5sdDJweGFWWnFUZ3lMaURValB6dmw5SE9IUmVkaUo3ZE5mUFliaWRjTG15T1NjX1VZbXVIOU5TOFZpRkNwRHhvRHZhVjdpdzhNVHlxelVzYlgxYWRvVENuMExCME12d0h0SzZNbnB6blRWbkROamdOcXJHWlVEMDlqREJB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "region": "AU",
+   "date": "2026-12-22T17:03:17+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1c4e3be550",
+   "title": "UC San Diego Researchers Find How Immune Cells Quiet Harmful Bacteria",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUU4Z1BHVlYzTlI5Y2lOVUFESEUwSUl6QlI0QktxcEpfNXJGSHJpbjNEek1BTTQ5Z2R5TnBQeUtFUjRTczMybjJTeTVOcUdxd2ZXeW1wNzNvNVpIMDdQaDFJeHhZNGU3eVBWLXk1MS1WY3dUVUY0NWZDbU03Q3kwTEtYb0RZUF9ZeEE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Mirage News",
+   "region": "AU",
+   "date": "2026-12-22T14:24:00+00:00",
+   "coverage": 2,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e83a347e19",
+   "title": "Is this Jess Wilson’s ‘Iron Lady’ moment?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVDRJZFRKcWMwckhtYmhKN3VFSkVudXAwQWhUU2hMdV84QWlNS3dFbFhrQUFYUVNJbXBJYmtlclhPdjRDWnc0Tl9hdGdid1l2STR2aFhSbmlkUTJLZjk4c1lubTlNRkZ1TThCc2JyWGJocmZDNUFOR2hXeHU0aWI0UDdkOXlFZ3JDU29MS09PbWtoTTZncE1VVVB4VmJuSDdONkFUa3ZB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Age",
+   "region": "AU",
+   "date": "2026-12-22T09:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a0b8047636",
+   "title": "Smith takes a stand, just not where it matters",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSEprV0dNSVF2MndNd2Q5LWJ6dXBoTG1BQ1A3VE9acjlWRFl6SHRsV1pSemhJanJEaWppeXF5M3VUT2R6cjhBc0RFc3ZtN2JUb3g1NGxZUU5acDVTRzNCc3gtckRhWFpMb2ZETGVPMkIwVGlZNTlraW1kTTZEWC1SS3VmWVNwS244bHZTUTVWcXJWc3FiYkdGQmc4dEg2S3N3aWN0MHpaTkNjRFlDZWVobVQ4ZjFVNzlZUktTbDFBT2NYdW9Vb0JJSWlpeDZZcTMzczlXOWprcGxWT1h2eC1aLUJ3dGE0cGVIZVdzRE5MYjVGTk1lMzdRbWItUm5ZeUdyZVRVdkhQWklTNWpINFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Australian",
+   "region": "AU",
+   "date": "2026-12-22T08:47:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f295e1c1c8",
+   "title": "Moon-umental: Sydney set for brightest yuletide orb in 239 years",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbWF1SGwySnBLTXpyREFWWXl4SmxkUjFrd0NFQV9BcmlXTkt5OHV4UjRoeWhyN01LWWRZMmdtQXpzdERsMDhCRFg3eVNsa0drWkc5S3h3eG1XTUxIQU5QSm5hVWpyVE5nU0lXLUNMZTBCeFFBS3I0cEtDRmpEekVsR19lVkZ1TFdsbklkNzNoMWNDSFhyTmxYbUJqM1JOOVRsZFZSZElrVzM1UVV6ZHJ6dmozeUZSOWdlaXhF?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Age",
+   "region": "AU",
+   "date": "2026-12-22T08:30:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "10129bf9f3",
+   "title": "The Legend Of Zelda Nintendo Direct Is Happening Tonight And Here's All The Aussie Times",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN2Y0SmFZZWJjSS1vZzRLUDlFcENYYTdldHZBZWpGQ042TEJZVjV2VVJucDZaU05jRVo4QUQ2VjQxcDdNR3lpWmhvMDAzNWxJdElueXZzR0o1ZFVZenZnVkFnZVFfV2dQLXBMeGdQdmlaeXBIcEFpemQtaG1NOTIxQ0h4TDNDbzIwNEhwd0RoMENLbFQ0Qk5fWU5jdFMzNlY2Ymh6Nl9FMm5OaGR1a292d0ZkX180aV9iREtFb2liV0Vrdml5SzFNcVJ4QUpPNS1fRXRYRXE4QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Press Start Australia",
+   "region": "AU",
+   "date": "2026-12-22T05:21:12+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9c489c84e1",
+   "title": "The fight for Oz! Meghan left 'fuming' as Kate's Australian trip eclipses her big plans Down Under",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXpYTjlDTEZPUTAyZmtvSEx6XzFJd1o2SHZfSFhxLVJjU2xUOTZxZWxaSGRGNU04Z19CQ19VbXkyUTlmSklrZ2xtbnZVWEI0NWJqSEpDYnlPRVM4N01fbTlHTjhHRkppVWpPdW51cHgtOVJ3eHcwSXlOTG1nNlNqQ3QyeDc0bmtkaW5qSERvZU50LXVtemNiRw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Now To Love",
+   "region": "AU",
+   "date": "2026-12-22T05:00:58+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "cd925ed2b1",
+   "title": "$5M NHMRC Grant to Tackle Sepsis-Related Organ Failure",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHBrUGIwU3RVNkF2NFlRcXJHNHhwN0hzdzBwX3ZDN1p3RzJTenpNQ1FzZFB5eGtoT2hUdTN3Z2hwamdGbDIzWmlQUjV2NWxyUEVPSXlTNF9qYUV5Y21LRXJNQzFWbHZMYjBGbnhoUENaLUZzWEp4bDFRZHk4dTB2NnlnTWFxX1NM?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Mirage News",
+   "region": "AU",
+   "date": "2026-12-22T02:34:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ec7b164f9a",
+   "title": "AFL 2026 Christmas wishlist: Three things every club needs",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zRnE5NW5rRmxGTjJTVWZuczJXUWN3dWlBREJhV1psR1ZkTkRDeElKNXZ2d1pEMFhVVmR3LXdHamw1aFg4cmx2NUszbFpWS3NMMHhEdmo2M0ZmeEhjYVVnVy1sVUNEdnppSUtZai1jakZQMXh5QjlZZGVRQl91MG8?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Zero Hanger",
+   "region": "AU",
+   "date": "2026-12-21T19:02:12+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
   },
   {
    "id": "063b32b8df",
@@ -344,31 +582,14 @@
    "topic": "Society"
   },
   {
-   "id": "0f75b6df4f",
-   "title": "War Raises Disease Outbreak Risk, Makes Outbreaks Harder to Spot",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4dzRtMDJZV1lDTHJZQUd6SlpmRFlwTVRQb3F4b3hJa0dxV2FCNE9oWlJacE1mN196dER6ZkFhbzBuUW5CS2hvV3NnTE50UXpDMWpMdnp5X2VjSmtqdnVOOFpsSWYzSWs1aFBKbWRTbzJKRi12NlN5ckxPVDlkdTA?oc=5",
+   "id": "2bcfbe8474",
+   "title": "Radio Survey Reveals Never-Before-Seen Parts of Universe",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGl2eWlSNGZSRDRfampHMXc3VTA0Q3dRamtQbzAxaGRWYUhDUTRLdU9iWUhmNGhNcVEzMFJhYVluTlI3YjdkMGpTclRLMU9OUWZaR3NCLU1BTFFRX2ZjZWwza3JGdmRja1k5aUZ0TGc1emlFTHY0WmpBZnVObmVYNEhlLW9GSXA0YzVR?oc=5",
    "summary": "",
    "image": "",
    "source": "Mirage News",
    "region": "AU",
-   "date": "2026-12-21T15:40:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "7c9fad21c8",
-   "title": "Joanne Young praised as 'hero' as 'chemical rapist' ex-husband jailed for life",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjdUTHhrZklQMEFIMDVHYWM3LXJkY0N6OGp3YnpqSGpTeFRuVlNKbE44eUxEaldZREVqenktbzUwOEpYLURscEF1TkI3ZGR4Qm1ITjczS1B6bE1rZHEyVXRZRW1LdEcyVWJsWXdzMVRqeUV2bUdEV0YtS1IzNjRrZUF0Yzd1QndXb1F3TXlYc1F5Zw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "date": "2026-12-21T14:53:34+00:00",
+   "date": "2026-12-21T13:46:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -376,261 +597,6 @@
     "flag": "🇦🇺"
    },
    "topic": "Society"
-  },
-  {
-   "id": "aa38d3d3ee",
-   "title": "Jersey Boy Frankie Valli, the king of falsetto harmony, signs off",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdGxWRG5oMDFqOW01U09KQzBBQlpuNTFORDNJZHk4LXh1bTRLYWhlblhFdW9ZX0wySDNid0V0SWJtSWp5WnptZGJGYk40TWZaZTNhQ3ZDdDhZamZKRE40SFBaR2dkalpiWlZNVUYtSWdELXJmQWx5d09oUFZ1WV9LSnFhWnNJVGkyVDN6Mm00dVhrYjlWRmpyV19wNW44dk55emgxQ0FFa0llZWxVX01aemx6UEJOVGFOX29saVlqdWxsLUlQWGRRZ093Y3ZzOXYwVWFIZnlJbVpMcVRkMEtVZGUxX1dwR3hSc1B3OU1QZDBFeGZfWFFIM0VSNFVmTVNIeWoydFoyaWw5T1ZWazFHS1dCRWRwYm8?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Australian",
-   "region": "AU",
-   "date": "2026-12-21T14:37:53+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1c7e828d4c",
-   "title": "Altered RNA Regulation Timing May Contribute to Fragile X Syndrome",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekxJM1hkYXc0RW9xV1NpbkRYU0x3azMzZ21ZMFJ2dGlLR01rZUZqRzJKdDF2U1BYWlJOdDlSSDdJMGZEcTFCZmRlYjJabWVoVW1SRS1iM3dBZV9xYkJ1ejVLRWFrNVF3aFAwUVF2VHBaeE5Sem9fVzlGcDFJcEtJMk9TcDFoS3ZNVThz?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Mirage News",
-   "region": "AU",
-   "date": "2026-12-21T14:20:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "32ed618abe",
-   "title": "SpaceX (SPCX) confirms docking",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04d2NwYmliLXE1WWRIa2dObGJpb1doUmVHWVpCbW82eFRjX3FEZDV6dEltUUFBdHZKM2J0TG9udnA0b0pXT1pwMzVKbVAtd09kT29LOHZjU1QwSzg1VFBCWlJFak5zeVBWclRCM1doYnBYUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Newsquawk",
-   "region": "AU",
-   "date": "2026-12-21T12:31:05+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1f9a8014de",
-   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRoS2J5Z1RfOTM3RzNrNGUyUVRrSzZyZWgzR3JnNzRLQy16OTFlNGJyMmxnYS1FSkVESHJzS2NIV2lYX3FpbmQwUTZvdHdJYnptMnIzb3lhUTFDVE1ibFRhVm13SkFWMGktOU12Wm9iS1V3NDZFTUx2R3VzcW9oRWtrTnN0bjhOQ01Ia1pLcU1XVnNmWDFJb1pNZHNDdEZoSUN0bVNfaVJ2OWw3TEVDOWd2SdIBuAFBVV95cUxQSVh5VEMwUl8wWHFzcmNOV01KTUhrZTlaRk5Qc0tFZFBtbkJ4bWNBRU1qUlU4Tk91VWtBQXRJSEFGalZKS3c3SHRldTNnYmFhR3JSVWh0R3JqX29xTWRRZGowT3pjRmRqbkhZa0ljOG4wUTJXV05KQTNmZkFoRlRBNHBaQ2VETXp4R25xOXFPR0J3bDRHdmdTUlNPVjBEc0JaS0VjQV9hb1oxRDl4bHp5YllocTktVWV0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "AU",
-   "date": "2026-12-21T12:07:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "96ff792ba1",
-   "title": "'Political crisis' hits Malaysia as governing coalition quits",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2dpRl9rYmxZX3hCWkxwdENoOTJHejBMdzNTYTRIMVVpVUZSWEVJZUprYllDcU9NSlF0S0Z5NWc5OUcxRkZTc3ZPX3lPY3ZjZF84LTlIZ2sxczRQUUliZ25ISkctM0lTZ3lRSXRvT3NNN3BxV2VDY3BBR1J4WGJKSURvRV9aUmRQekF1NkJsQmRleTZmbGs4RTlwWTdBUGhzT3BjNXByRUMzTjRrUWc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "date": "2026-12-21T11:50:48+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Malaysia",
-    "place": "",
-    "flag": "🇲🇾"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8ad83feab6",
-   "title": "Green runs path for Kiwi triumph",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUkY3aDRoLUhXblJ4aFNjc21wSU1IMEROa1hRRF9BN2ZDb3h6MUNDY3l5RTROWlZmbU9YYVd3dC1UNnEwbXhqeEdkWXBQMFZHWmNVdEpCNGlQU2MwTGlYejRvb1JmeElNXzlHWGhLZDVJelk0MUF4RVlzM0lYNmJXempuQU00dEFDQUdUWWVsNnRmdXZtU0xqUFlJRmdMVk5EbXloTlVQNDNWOHNIYVdTc0QzcVNwSHFsaExHb1dtNk5XYWVSdHFQeGRoN19yck5xVTJ3eUJDODJoR21LZUhzX2lVaGNUdFJM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "News24",
-   "region": "AU",
-   "date": "2026-12-21T10:10:35+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7218e5e59d",
-   "title": "New Zealand's Adelaide Test triumph just reward for indomitable spirit",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ01PYnBqOHJucUhhTDI3Qjh0V2xBUDN6dGtRMXY0ZWlYX2UtX0pLbVBLOWExMlVIWDd0STBmT3FwX1lMOG5Ha3ByRFQ5TWFyQUlKVGVjNnRjTlAtTHNQeFE5cUlYdTNGN29ySHdxbFJMMnRUQ3RndzF3OXpnODlhTkUtR01uZzQ3UGZFNWphVVk0VmJrYXZzaUhlZTFBT3ZGSGc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "date": "2026-12-21T09:19:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "New Zealand",
-    "place": "",
-    "flag": "🇳🇿"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "bbaf5d3b0a",
-   "title": "'Exciting moment for our club': Titans unveil Harry Grant on four-year deal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDFBeExNUU5ZQjZXaXg5TXJRWGxFSUl0WHRKblRDcTJIY1drN1ZMZG02aXJranFieFQtWlo5QVl1Yk5Ka3FXR1A3d2EyMjZzdFowRmZBTWRtZ3hwNlpEVk9KOU9jdEFpLWE4NUFULVg0QnFxLU8wX2UxWHFycGVZRmdueVR6M3RxVzhoeg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN",
-   "region": "AU",
-   "date": "2026-12-21T08:44:14+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1247a37d91",
-   "title": "LISTEN: Court releases acquitted councillor’s frantic triple-0 call as police lawsuit looms",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWnJtVkZ6LWpwMjhrLXRSV2hXbEthTm5Edk5uWkQzYkpONW41U0NZa09JS0w0QnQtZ2xyZlNNbTdQSlR5YzN2YkZic2FaLV9iMEswZndROU10eVFoZElvOVU4eENDbjAyaG9ONU1xNUgxZ1c0aTU0MURaeHdpVXJqMFE4SjhkZS1WdW4wYmFYZUdfV3VqLUxNVGt6UUZmMHZsczVMVlBTYjJOdGIyc1RsbHJITHhLU0ptRHdwNUZzYktYWjd3NjcwYVZRVnpMVEQ4N0VLNnJWY3hFeTdjMV9VNmRqV1hQVDdHend0WUhIcE9OOGdabmxOWkVLQldDUFlManhMUWFveThUbFpjMURWazZhOVVua21MQWdGUXZjdDNkVTk4OHdJU1N3NnA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Courier Mail",
-   "region": "AU",
-   "date": "2026-12-21T08:07:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "1daf617115",
-   "title": "China confirms three MERS cases to WHO",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQREFXRUNTcURvR3phS0lLb0JHWTZXSmp5UUwxNlBXQTMwTk5zTWhWVTVPSXl6aTlSUWhBcjRUa2FSd0owWVBVOWtzZ2JxalhkMVdGVV9vbFYxTXpsSVpNTExtSzNLMGFIbmFwTjAtWkZPYU1MNGJLVmZ1T3Zvenp6bFc0Qm9ETDjSAYwBQVVfeXFMT0o3VlBoQTM2NnRUZERwUEVoZDg0U0NWeGRsN1BYc1RDMmgzZHluZEpqaS1kQ2Q3NWJMcmc1Zk1EZEpRVjlfYjFvU3A5eWEtejJpYnVyRGhoSWJSeWg1eUFwNjhlTUM1WTd3SkJSQkJONWdyRXRLUGJFMzJRRmpKcHBZZ1doNEdjQXY2cjk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "AU",
-   "date": "2026-12-21T08:05:53+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "China",
-    "place": "",
-    "flag": "🇨🇳"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4d3edc2c2c",
-   "title": "Giant white dome built at Kanye West’s $54m mansion",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1VEeDRoUVdYWDA3S2JxODh5QkIwMXhNMmRaTk9PWlBDZFRIMFl1cTN3bEt5NUt3UnA2NjlCTGpVcHdwOUxkYzhVQVpScUVoM1NpNnVEMjZsZDhHNjMxNVprUUktdHFaQVQyejZsUjdqSDVaSGx2eWhsYkh0anNXLTQ1Z3ZMWlIydVE5Uzd3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Real Estate",
-   "region": "AU",
-   "date": "2026-12-21T03:51:34+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9c8f05ad85",
-   "title": "UQ Research to Improve Veteran Health, Infection Therapies",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2dPcHF3dHFmSnZXR1hxYnpjVlUwa0lJT1JfdHg0YW9GYVVMOFh5TWRiTU8xQlZPdHUyYW8yUVltU1pQQ2xkRkpxQ0JDLVVVdFJlY1lSUV9UMU1vMHZJRmYxZ1hEZjIzXzRCUlJjNmNGei1tY2tIVkhCdWFydXlueDFqdFpMR2pzNmJr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Mirage News",
-   "region": "AU",
-   "date": "2026-12-21T03:10:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "38422b3c99",
-   "title": "How to lock down your money in preparation for a cyber attack",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzlNNHJmUWw3aElhZzd2WXZTemRQaXZ6UzhWemNYM2FXVklyNnppY19RbkpYalh1YlJQM05XWFR4SHlQUjRERVdndzNwNFIzZ1EyVjlkOVZoZjdpRU1RRG1KbjVOZ3JmQUtzR2JDVUZBRTYzSmRMcVJiUDJhaXQ0VnVHU1Foc2N4R2Y5dzU5UnozYnpubDQxTlBSUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "date": "2026-12-21T02:03:09+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "e963c162a6",
-   "title": "‘I have concluded that William Tyrrell is dead’: coroner delivers findings after 12-year search",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX053N1RLZnR1Nl8zX2N3LWd3aFdUcnYwYjVsdkhjbzN4RFpCVVVJa25oNlJkcWRlQkxYRTNYNzZtOEpaT2lXeVpKR18tMmF3NEJIUF9NdGYwbDBVb24wMkNHVkZuYUdOWXRsUi15cWUzQmppXzVjVjhRTlBsVFZzRDI3M1NEMWh1TE1uZjRPc2Rab2RjTFV5cUw4N2I3cnl2REVWNS1SSFJJUVc3eGgwWjZmYUVqN3VxVUlMSXpOZjlaU0wzUGxZN21XUUZHbkw1d0dMLXhvckNyTEFvSDhidFN5YVFaQ0FjNnlMb2dfUDZCWHZUY18zanFkTHE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Australian",
-   "region": "AU",
-   "date": "2026-12-21T01:13:45+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Australia",
-    "place": "",
-    "flag": "🇦🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "fa24b0d768",
-   "title": "New Israeli prime minister condemns violent pro-Netanyahu protests",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmt1U1REYnVDVDJWSHhsbFcxODVoU1JseWd0RGZSMnI1YnFnTnhOeXBqS3B4Q096Nkt0ZDRZRXpheDZMQklTZ2dIN05fSGlKSzdqUG5UMzI1cEc2STRXa212MU5ZckxmYmtxOHBYdGdyZ0hJSlFuU3FXUkxncE53V3ZfR3dUeWpHVHBpZE52empUa3lTUG1hd1p3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "region": "AU",
-   "date": "2026-12-20T20:01:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Israel",
-    "place": "",
-    "flag": "🇮🇱"
-   },
-   "topic": "Politics"
   }
  ]
 }
