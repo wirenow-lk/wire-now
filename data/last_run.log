@@ -1,73 +1,69 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 81 stories
+OK   Ada Derana: 83 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 16 stories
-OK   Daily Mirror: 97 stories
-FAIL Hiru News: HTTP Error 429: Too Many Requests
-OK   Newsfirst: 36 stories
-OK   Daily News: 71 stories
-OK   Sunday Times: 2 stories
+OK   EconomyNext: 26 stories
+OK   Daily Mirror: 95 stories
+OK   Hiru News: 100 stories
+OK   Newsfirst: 31 stories
+OK   Daily News: 74 stories
+OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 6 stories
+OK   Google Warnings LK: 5 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 37 stories
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 93 stories
+OK   AP News: 99 stories
 
-Biggest stories right now: Frankie Valli, Four Seasons leader with endur (7 outlets) | Security Council recommends Catherine Pollard (6 outlets) | Ministerial powers, secret deals: TISL challe (5 outlets) | Vijitha Herath Meets Rwanda Development Board (4 outlets) | Showers expected in several provinces as low- (4 outlets)
+Biggest stories right now: What US chip export controls will mean for Nv (7 outlets) | Security Council recommends Catherine Pollard (7 outlets) | 184,148 candidates qualify for university adm (5 outlets) | Large mosaic unearthed at school where Aristo (5 outlets) | Vijitha Herath Meets Rwanda Development Board (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: 21-year-old arrested for aiding and abetting youth's murder in Achchuv
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [1 outlets]: Two arrested with over 45kg of Kerala cannabis in Mannar
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* NBC Sports [2 outlets]: Report: Mason Rudolph has "extensive" hamstring injury, could miss res
+* Ada Derana [2 outlets]: Former Warakapola PS Chairman arrested over corruption allegation
     important (also on AP News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newsfirst [3 outlets]: 184,148 A/L Candidates Qualify For University Admission
-    important (also on Ada Derana, Daily Mirror) - researching
+* Newswire [2 outlets]: Govt says NO to Catholic Church’s call for Deputy Defence Minister to 
+    important (also on The Island) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [6 outlets]: Security Council recommends Catherine Pollard as Caretaker UN Secretar
-    important (also on AP News, Al Jazeera, Reuters, The Guardian, UN News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, The Guardian
-    attempt 1 rejected: Claims the General Assembly must 'ratify' the recommendation, but the article says it must 'approve' it.; States Pollard must 'take office', while the article says she will 'serve' from January 1.; Sa
-    attempt 2 rejected: the name/word 'York' is not in the article
+    read 2 articles: Newswire, The Island
+    attempt 1 rejected: the name/word 'Lankan' is not in the article
+    attempt 2 rejected: the name/word 'Lankan' is not in the article
     -> no cards; posting with the site's own summary
-* Ada Derana [3 outlets]: Large mosaic unearthed at school where Aristotle taught Alexander the 
+* Newswire [3 outlets]: Dengue cases pass 121,000, deaths reach 87 so far in 2026
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the number 121,000 is not in the article
+    cards OK (attempt 2, written by gemini)
+* Newswire [3 outlets]: Dickoya Hospital employee arrested over alleged sexual abuse of 15-yea
+    important (also on Daily Mirror, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Mother reported to 'Norwood and Hatton police' – article states she lodged complaint with Norwood Police, which referred the case to the Women’s Bureau of the Hatton Police; not that she reported to H
+    attempt 2 rejected: Detail 2: 'where she supplied her with alcohol' changes the article's 'where he had provided her with alcohol', altering the gender of the person who supplied alcohol.
+    -> no cards; posting with the site's own summary
+* Hiru News [3 outlets]: Sathosa Motors opens 11th Isuzu spare parts branch in Jaffna
     no AI summary: saving the rest of today for important news
-* BBC World [3 outlets]: Israeli strikes in Gaza kill seven, health officials say, after Eisenk
+* Newswire [3 outlets]: Sri Lanka to gazette Transport Safety Commission Bills
     no AI summary: saving the rest of today for important news
-* BBC World [3 outlets]: US Congress passes AI chip export restrictions in wake of Nvidia scand
+* Reuters [4 outlets]: Nike ends lifetime contract with NBA star Kevin Durant
+    no AI summary: saving the rest of today for important news
+* The Guardian [4 outlets]: New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tu
     no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
@@ -75,18 +71,6 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-
-Top 10: 1 fully explained (1 new this run)
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 2 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 9 facts and 1 people saved
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 108 story pages for Google)
-
-Countries: IN 36, PK 33, BD 37, US 37, GB 38, IE 35, CA 38, AU 0 (FAIL), NZ 33, SG 37, MY 36, PH 33, AE 37, IL 36, NG 34, KE 29, ZA 32, GH 30, FR 33, DE 34, JP 10, IT 33, ES 34, BR 34
+    attempt 1 rejected: the name/word 'Representatives' is not in the article
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (The read operation timed out)
