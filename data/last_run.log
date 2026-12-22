@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 83 stories
+OK   Ada Derana: 80 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 26 stories
-OK   Daily Mirror: 95 stories
+OK   EconomyNext: 30 stories
+OK   Daily Mirror: 96 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 31 stories
-OK   Daily News: 74 stories
-OK   Sunday Times: 4 stories
+OK   Newsfirst: 27 stories
+OK   Daily News: 78 stories
+OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 5 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Warnings LK: 7 stories
+OK   Google Top Stories World: 64 stories
 OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,54 +23,32 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 99 stories
 
-Biggest stories right now: What US chip export controls will mean for Nv (7 outlets) | Security Council recommends Catherine Pollard (7 outlets) | 184,148 candidates qualify for university adm (5 outlets) | Large mosaic unearthed at school where Aristo (5 outlets) | Vijitha Herath Meets Rwanda Development Board (5 outlets)
+Biggest stories right now: Trump, Israel's Eisenkot to meet for first ti (7 outlets) | Archaeologists in Greece uncover ancient mosa (6 outlets) | Six members of Diego Maradona’s medical team  (5 outlets) | 184,148 candidates qualify for university adm (5 outlets) | Security Council recommends Catherine Pollard (5 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [2 outlets]: Former Warakapola PS Chairman arrested over corruption allegation
-    important (also on AP News) - researching
+* Newswire [2 outlets]: Maradona’s doctor sentenced to 10 years in prison over football legend
+    important (also on Al Jazeera) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: Govt says NO to Catholic Church’s call for Deputy Defence Minister to 
-    important (also on The Island) - researching
-    news search: 0 results, 0 about this story
-    read 2 articles: Newswire, The Island
-    attempt 1 rejected: the name/word 'Lankan' is not in the article
-    attempt 2 rejected: the name/word 'Lankan' is not in the article
-    -> no cards; posting with the site's own summary
-* Newswire [3 outlets]: Dengue cases pass 121,000, deaths reach 87 so far in 2026
-    important (also on Ada Derana, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the number 121,000 is not in the article
+    read 2 articles: Newswire, Al Jazeera
+    attempt 1 rejected: the name/word 'Cup-winning' is not in the article
     cards OK (attempt 2, written by gemini)
-* Newswire [3 outlets]: Dickoya Hospital employee arrested over alleged sexual abuse of 15-yea
-    important (also on Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Mother reported to 'Norwood and Hatton police' – article states she lodged complaint with Norwood Police, which referred the case to the Women’s Bureau of the Hatton Police; not that she reported to H
-    attempt 2 rejected: Detail 2: 'where she supplied her with alcohol' changes the article's 'where he had provided her with alcohol', altering the gender of the person who supplied alcohol.
-    -> no cards; posting with the site's own summary
-* Hiru News [3 outlets]: Sathosa Motors opens 11th Isuzu spare parts branch in Jaffna
+* Ada Derana [4 outlets]: Six members of Maradona's medical team guilty of contributing to his d
     no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Sri Lanka to gazette Transport Safety Commission Bills
+* Newswire [4 outlets]: Father killed, mother and two children injured in grenade explosion in
     no AI summary: saving the rest of today for important news
-* Reuters [4 outlets]: Nike ends lifetime contract with NBA star Kevin Durant
+* Newswire [4 outlets]: Arindam Bagchi appointed India’s new High Commissioner to Sri Lanka
     no AI summary: saving the rest of today for important news
-* The Guardian [4 outlets]: New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tu
+* CNBC [3 outlets]: Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NB
+    no AI summary: saving the rest of today for important news
+* BBC World [4 outlets]: New Israeli PM Eisenkot to meet Trump for first time, with Iran high o
+    no AI summary: saving the rest of today for important news
+* BBC World [4 outlets]: Trump announces deal to sell Red Cross building to his library foundat
     no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Representatives' is not in the article
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (The read operation timed out)
