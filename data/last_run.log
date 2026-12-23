@@ -1,71 +1,46 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 86 stories
+OK   Ada Derana: 66 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 29 stories
-OK   Daily Mirror: 84 stories
+OK   EconomyNext: 26 stories
+OK   Daily Mirror: 92 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 26 stories
-OK   Daily News: 75 stories
-OK   Sunday Times: 3 stories
+OK   Newsfirst: 29 stories
+OK   Daily News: 74 stories
+OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 8 stories
-OK   Google Top Stories World: 64 stories
-OK   BBC World: 37 stories
+OK   Google Warnings LK: 9 stories
+OK   Google Top Stories World: 70 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 90 stories
+OK   AP News: 86 stories
 
-Biggest stories right now: Hollywood legend Clint Eastwood dies at 96 (9 outlets) | Did Trump and Eisenkot strike a chord on Iran (9 outlets) | Oil prices fall after Trump says no immediate (8 outlets) | Six medical professionals convicted over Dieg (6 outlets) | Trump says his library foundation is buying R (6 outlets)
+Biggest stories right now: Reactions to the death of Hollywood great Cli (8 outlets) | Clint Eastwood, famed tough guy actor and Osc (7 outlets) | Russian missile attacks on Ukraine kill at le (7 outlets) | No immediate plan for further military action (6 outlets) | Bangladesh Ex-PM Hasina to Return Home Saturd (5 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [9 outlets]: Hollywood legend Clint Eastwood dies at 96
-    important (also on AP News, Ada Derana, Al Jazeera, Daily Mirror, Hiru News, Newsfirst, Reuters, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 3 articles: Newswire, Al Jazeera, The Guardian
-    attempt 1 rejected: the number 1980 is not in the article
-    attempt 2 rejected: the name/word 'Award-winning' is not in the article
-    -> no cards; posting with the site's own summary
-* Ada Derana [1 outlets]: Man arrested with 421 forged rubber stamps, fake passports and over 1,
+* Ada Derana [1 outlets]: Temporary flood protection measures based on engineers’ advice – Cabin
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [4 outlets]: Arnold Schwarzenegger, Hilary Swank, Steven Spielberg and more pay tri
-    important (also on AP News, Ada Derana, Reuters) - researching
+* www.mltzm.com [1 outlets]: Christmas storm forecast: flood watch and flash flood warning tracker 
+    important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Ada Derana [4 outlets]: Apple says security flaw exploited in 'extremely sophisticated attack'
-    important (also on Benzinga, Hiru News, Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Hiru News [4 outlets]: Sri Pada pilgrimage season officially opens on Unduvap Poya Day
-    important (also on Ada Derana, Daily Mirror, Newsfirst) - researching
+* Newsfirst [4 outlets]: 2,000 Traders Face Legal Action Over Festive Season Violations
+    important (also on Ada Derana, Daily Mirror, Daily News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -73,42 +48,24 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [4 outlets]: Rooftop solar power plants to be temporarily disconnected until Dec. 2
-    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+* Newswire [3 outlets]: Sri Lanka set for rare Supermoon tonight
+    important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Reuters [5 outlets]: Ukraine claims first successful FP-7 ballistic missile strike
-    important (also on AP News, BBC World, POLITICO.eu, The Guardian) - researching
+    attempt 1 rejected: The detail "The Arthur C. Clarke Centre announced that a rare Supermoon is appearing..." is not clearly stated; the article says the information is "according to" the centre, not that it was announced
+    cards OK (attempt 2, written by gemini)
+* Newswire [3 outlets]: Easter attacks probe: Police seize 15 phones from arrested Lt Colonel’
+    important (also on Ada Derana, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Al Jazeera [9 outlets]: Did Trump and Eisenkot strike a chord on Iran war in first meeting?
-    important (also on AP News, Ada Derana, Axios, BBC World, Daily Mirror, Hiru News, Newsfirst, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 3 articles: Al Jazeera, BBC World, The Guardian
-    cards OK (attempt 1, written by gemini)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'DHS' is not in the article; the name/word 'US-Israel' is not in the article
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: Number 'fifteen' in spoken changed to article's '15'.; Year 'twenty nine' in spoken changed to article's '2019'.; Number 'ninety day' in spoken changed to article's '90-day'.; Claim 'helping criminal 
+    cards OK (attempt 2, written by gemini)
+* Reuters [6 outlets]: Oil prices fall after Trump rules out immediate military action agains
+    no AI summary: saving the rest of today for important news
+* The Guardian [6 outlets]: Russian attacks on Ukraine kill at least 19 people before Christmas tr
+    no AI summary: saving the rest of today for important news
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
@@ -116,18 +73,28 @@ What people are saying: looked up 1, 0 stories with Reddit discussions
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Argentine' is not in the article
-    attempt 2 failed: AI did not reply with JSON: ''
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'Westerns' is not in the article
+    attempt 2 rejected: Card says tributes came from 'politicians' plural, but the article names only one politician, US President Donald Trump.; Blurb says tributes came from 'leaders across the globe,' but the article only
 
-Top 10: 2 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
   photos: 7 too small to look sharp, using the clean cover
-numbers: weather unavailable (HTTP Error 429: Too Many Requests)
 What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (The read operation timed out)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
+  Fact Base: 16 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 105 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 107 story pages for Google)
 
-Countries: IN 36, PK 34, BD 36, US 36, GB 37, IE 34, CA 38, AU 38, NZ 35, SG 36, MY 0 (FAIL), PH 34, AE 36, IL 37, NG 34, KE 34, ZA 33, GH 33, FR 33, DE 34, JP 6, IT 33, ES 34, BR 34
+Countries: IN 36, PK 38, BD 37, US 37, GB 38, IE 36, CA 38, AU 38, NZ 33, SG 36, MY 37, PH 34, AE 37, IL 37, NG 37, KE 34, ZA 35, GH 37, FR 34, DE 33, JP 10, IT 34, ES 34, BR 34
+
+Posted today's Top 10 round-up
+
+World Pulse sent to the owner (gemini:gemini-flash-lite-latest)
