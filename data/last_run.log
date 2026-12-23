@@ -1,68 +1,84 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 77 stories
+OK   Ada Derana: 76 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 OK   EconomyNext: 30 stories
 OK   Daily Mirror: 95 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 27 stories
-OK   Daily News: 78 stories
+OK   Newsfirst: 29 stories
+OK   Daily News: 77 stories
 OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 8 stories
-OK   Google Top Stories World: 48 stories
+OK   Google Warnings LK: 9 stories
+OK   Google Top Stories World: 56 stories
 OK   BBC World: 30 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 92 stories
+OK   AP News: 87 stories
 
-Biggest stories right now: Maradona’s medical team sentenced over footba (6 outlets) | Archaeologists in Greece uncover ancient mosa (6 outlets) | Argentine court convicts members of Maradona' (5 outlets) | 184,148 candidates qualify for university adm (5 outlets) | Trump confirms deal to sell historic building (4 outlets)
+Biggest stories right now: Hollywood Legend Clint Eastwood Dies At 96 (7 outlets) | Maradona’s medical team sentenced over footba (7 outlets) | Trump meets Israel’s Eisenkot, says he has ‘n (6 outlets) | Trump says government signed deal to sell Red (6 outlets) | Argentine court convicts members of Maradona' (5 outlets)
 
-5 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [3 outlets]: Cabinet approves construction of a 15-storey building for the Criminal
-    important (also on Daily Mirror, Hiru News) - researching
+* Newsfirst [7 outlets]: Hollywood Legend Clint Eastwood Dies At 96
+    important (also on AP News, Ada Derana, BBC, Hiru News, Reuters, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'CID' is not in the article; the name/word 'USD' is not in the article; the number 201 is not in the article
-    cards OK (attempt 2, written by gemini)
-* Newswire [4 outlets]: Arindam Bagchi appointed India’s new High Commissioner to Sri Lanka
-    important (also on Ada Derana, Daily Mirror, Newsfirst) - researching
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Hiru News [2 outlets]: Apple says security flaw exploited in 'extremely sophisticated attack'
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [2 outlets]: Government backs Deputy Defence Minister amid Church calls for resigna
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: named should be appointed; took office should be assumed duties; works should be serves; for should be of in 'spokesperson for'; managed should be handling; like should be including; covering should b
-    attempt 2 rejected: Place 'Colombo' is not stated as the location of the appointment; the article only references Colombo as a previous posting location.; Subject 'Diplomatic Appointments' is not mentioned in the article
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily News [3 outlets]: SL CERT warns of online scams during festive season
+    important (also on Ada Derana, Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'AI-driven' is not in the article
+    attempt 2 rejected: the name/word 'AI-generated' is not in the article
     -> no cards; posting with the site's own summary
-* Daily Mirror [6 outlets]: Six members of Maradona’s medical team guilty of contributing to his d
-    no AI summary: saving the rest of today for important news
-* BBC World [4 outlets]: Trump confirms deal to sell historic building near White House to his 
-    no AI summary: saving the rest of today for important news
-* The Guardian [3 outlets]: Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-La
-    no AI summary: saving the rest of today for important news
-
-Top 10: 0 fully explained
-  reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 10 too small to look sharp, using the clean cover
-What people are saying: looked up 0, 0 stories with Reddit discussions
-  translated 30 headlines (gemini:gemini-flash-latest)
-  Fact Base: 8 facts and 0 people saved
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 108 story pages for Google)
-
-Countries: IN 38, PK 37, BD 37, US 37, GB 37, IE 36, CA 38, AU 35, NZ 36, SG 37, MY 37, PH 33, AE 37, IL 38, NG 35, KE 34, ZA 34, GH 34, FR 34, DE 34, JP 6, IT 34, ES 32, BR 34
+* AP News [3 outlets]: SpaceX scores its first double catch of Starship in Elon Musk’s drive 
+    important (also on Al Jazeera, BBC World) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (503)
+    read 2 articles: Al Jazeera, BBC World
+    attempt 1 rejected: The spoken field claims 'Elon Musk's drive for fully reusable rockets,' but the article does not mention Elon Musk; it only references 'the company’s push for fully reusable rockets.'
+    attempt 2 rejected: Spoken statement claims SpaceX previously caught both stages together on past launches, which contradicts the article stating they never caught both stages from the same launch.
+    -> no cards; posting with the site's own summary
+* Newsfirst [3 outlets]: Unduvap Poya Day: Sri Pada Pilgrimage Season Begins
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [3 outlets]: Trump says ‘no immediate plan’ for Iran action after first meeting wit
+    important (also on Al Jazeera, The New York Times) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, Al Jazeera
+    attempt 1 rejected: Key_facts incorrectly states Eisenkot focused on seizing 440kg of enriched uranium; the article says they were negotiating the seizure.
