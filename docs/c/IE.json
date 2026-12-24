@@ -1,8 +1,402 @@
 {
- "updated": "2026-12-24T09:26:19.658893+00:00",
+ "updated": "2026-12-24T16:45:30.824935+00:00",
  "code": "IE",
  "name": "Ireland",
  "stories": [
+  {
+   "id": "c01e36b7f2",
+   "title": "Ukraine and Russia trade accusations over truce violations",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCaGlkNkNxTHRjajBiVHZSVi1kUzdveUs3LTVCdDRITzRHWm83ZUZKMDVjbXMzaUNBU1NuYjVSQTNiZkRWLV9MWERGVWt5bjk0dWItekZmTEMwNXY5LXc2ZDl2WnpKZGswZGZ6NkpseF9JZGs?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T16:41:10+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ukraine",
+    "place": "",
+    "flag": "🇺🇦 🇷🇺",
+    "also": [
+     "Russia"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "01034311aa",
+   "title": "Man charged after cannabis worth €1.6m seized in Dublin",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02VXpuUlRWVUJiWG9GSVBEVy1Lb251TFlvWWxPbVpTR3UwRWx1YzJncHBIUUpyZEdQSU1heEdwMGpEbHlDb3RBWE9QTkgzbjZuNnBWVDBtRUZKd1FWek5zQmhKbDR3OFJQbWxLRVB2UmQzcHFWeDhhdQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T16:05:39+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f06e65a2c9",
+   "title": "'Dig deep' - musicians on Christmas busk without Hansard",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUFhLMVhndDFfb2xMd3ZPOWFxanJzT0Z1dW5BbzlfOGJuUDJLWGd0dVUxaEEzTkdwU19RX3JTaTNaS2NRZl9OR3FYR3dHWmNXQjJvT28tUlZ1Z2hsVjhPQnNUUmJMTmd0Y1dnVWJac0JwTG9IVHZqUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T16:05:07+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "83f6d2375f",
+   "title": "Happy Christmas from MFT",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4dENubUZLdE5Xb3N4Z0pvVUxLZXd4TVB4WjF4SHRHb2YzNVZJRHZOQjkxcjVBZ2M2M21TbEg5Ri0xN2NjczJtWjRpaEs0d0xEWmNFX0YzWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Mayo Football Talk",
+   "region": "IE",
+   "date": "2026-12-24T16:02:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "195f8bf62e",
+   "title": "BREAKING Investigation launched into Inishowen horticultural centre",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTldGd3NNdXZaa1ZKa0tnRzAxYWxqZ3pFV1RBdWE0N0VYMUE1bmJNbDFYYlRrbVl0OE40TVJEOXFaMUtGQUsxM3p3UFBqbGlrWWxyVDBUdTVFWnVxWWp1MThjSDZPSkFjQjZteXdRWmVtREVQR2M1bDBURjdsTDhWLUhaWksxanFVOEx1UE95bTZnXzVPRl8zY0UwTjFRcTNKRUlXLTlqbnNxRk0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Donegal Daily",
+   "region": "IE",
+   "date": "2026-12-24T15:14:04+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "3aaf6010b9",
+   "title": "HSE shares '90-minute rule' you need to follow tomorrow to avoid ruining Christmas Day",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXFhT00xcXdRakdoZFM2aktsWXNfTUktRkxVbXN5cGJLQVZ2VTdhQy1NUzR3VXJ2MlcxQks2aUs0U2tQaS1VTDVQX1ZXM3Z3QWo5aWF1UXJsYUpRR0dEbHNBeG83WEJONktncG4wTmxfSHJxVVQ1RlQyY0lBUnZCUVZVZW9acXhzYmZOeXluMEFwUmc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Mirror",
+   "region": "IE",
+   "date": "2026-12-24T15:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Business"
+  },
+  {
+   "id": "ea4347b065",
+   "title": "LOI transfers: McHale joins Waterford on loan",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEZBODJRb1M0Q1ZzeXl0X2JCYnE0ZjFWT0N3dVo2R01qM2FjNGgwRUhiWnh6a2ZNbEQxQTd3LTJYb0s4SnBqWTJvV3AxNzlCRDY5eUFqSGVXQVVtcFVhcmpmRDVGWFNJc0RCdF94dEpyVmxFWjZnbHVsSXk5V0txaUZpSXpFRlV2eDdLTmY3cE42ZmwtM2w4NkdsMA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T14:35:58+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "4c64e52733",
+   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DNzB0dnk0cWV3Tldncm9ZSmI2UURvd0hiOGNpZHFkRjFTZEZiRlRfcUpMRklfdENiMDBfZWoyaWJSUTBwWllGb1VmM2JOXzVmWER1Q0JpSXhFTVk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "IE",
+   "date": "2026-12-24T14:22:48+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Business"
+  },
+  {
+   "id": "77f829f682",
+   "title": "Man charged in connection with Waterford investigation",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUtnLWcxZXVfZVdWdnF2SkhOdHpUR3M1SjM4b3lWRVV6RUlOQ3VRSnV4WlhCcWlVOExQQms2dzRTd0pyd0Npai04cUdiX3R1N2xDb05sZ3hJUGpUd1Z2MWc5Z21RR05jVUU0VHhRUGVQVXdycjV2TnY3UnBNSGZrR2lEdzhSOEk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T14:01:38+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ae17a587e9",
+   "title": "Pochettino wants 'warriors' as Utd formulate plans",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObWNTOU9JcjFlS0wzM0tnTE5wWHFqSUFHUTluZGVTdXU1WDBVVXowQWF2NHlnVGo0Y3Y4LUNGLVFLWkVnMDlubElWamw2TTcxaTgwUXEwZ0l6R3g0ZHR4M2J5ZloyaWw0c1hoV01zT2s5eWtYc2JpN3JqaTFOVkdzX2hldU5CU1ZJNkUzaUdjalRib2ZtS1pRanFtcGJELXRz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T14:00:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "05d5438970",
+   "title": "Santa tracker 2026 live: Watch his progress as he delivers Christmas presents across the globe",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb1dQemZ2emhMUkptOGpHV0I0RkZkUHZSa0VYVzZ4TzY4WVpaU3hUcWtHak52UU5OY0dEWGFXZGJmbVM1OXhUem01Q3VKcUNQeFNBWEpDLXlyUGpVSzhUMUxQZUlBTmN6OTdiQ0RpbnRlbjdyZHJpdW5fT2QwVHpOblJZdTV6VlpMM1dTaXZuc0RzRFVnLXhRVVFRako3THVCTjZnQUc2YUVRbTNsX2w2aDJVZ0txN0c1bmdxRnZfRDMyc3djck5ySmdWTzNPU2hHUGc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Irish Times",
+   "region": "IE",
+   "date": "2026-12-24T13:26:33+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "fe57e177fd",
+   "title": "Flu and Covid-19 cases fall slightly in lead-up to Christmas but RSV on the rise",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdllyUDYzMHBOWW52UFQ2SXBsMHpOM1FrRmZGYTR6dmFRWnZqbWN2dGZxMExrVE82Z3l2eE1qUDU0Xy1GbTJzdDlPMkNtYjlXeDVVcnA0QnVaU25kRDRFWncxQU96d3Q1d2s0VkpDdlBsdmk3cHc1aDFEcnctUkI4ZGdMWUw0eDlFTVY2WHFRY2JGc0NHTXIzRU1EV2I4NHAyejh3STB1aERlMjZiTnVmMjd4bGU1NTJ4SmFOVlQ1N3Y3elg4?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Irish Times",
+   "region": "IE",
+   "date": "2026-12-24T13:06:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5dbcde7fe8",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUzRsbXhfTWdqTG5WMmdtdFVPYjhEX2VjWjRuclVtckZNclNiREJXT0tsd2xWZkw3UEtOdnE4SmxZcmRiMGE1UkhHQmozT05HREVoZUVRa3g0MVdkMmt5Q25uSlVyeC1R?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T12:38:27+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Netherlands",
+    "place": "",
+    "flag": "🇳🇱"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "eb5f207263",
+   "title": "Couple who ordered toys to five-star Dublin hotel have cash and watches seized by CAB",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb3B1V19DNm56eGZCYW13Q2VMYVduYXpqSDZaaktidTV1MnRHM0JNUUhqUndoLXRiQTAxS1J3QlE4Q05XeWRCUUNGcllzYmxaRGtZN1pLVjJPYnUzRmFPMFNTVVR5YnRmSUJvcFNoNnRHeE9TTV9Vdks1QUNKN3lSR3dvS3YzcDhRUUszZjNDNXNoQU9uWEU0WDc1ejhCd0haTS1BMDZEZDdrVkFGYUdUNjdMM3E3QVNfc044RGJOLWNrN2JoUHFMMjg3WFZGQzVsV2pR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sunday World",
+   "region": "IE",
+   "date": "2026-12-24T12:11:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7c12c9f8f5",
+   "title": "Cork motorist who thought Northern Ireland driving ban did not apply avoids jail",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdnA4OGNQZG9mQ0VrVDNRUExfd0RsMHVGQWRiOTFNWXl2dnU3cG9fSUs1bW5SOXc1Tk5LelBjdDJjczhNQ29FaWNTS2RFTXhBdjlZVUx6cFJGbDJ6SFhvd05xUTAzaUdoX2hXYkJYSlYyNXhSUmc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Examiner",
+   "region": "IE",
+   "date": "2026-12-24T12:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e886f51bd3",
+   "title": "From biscuit tins to Christmas Mass - Roscommon woman captures 70 uniquely Irish festive traditions",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZzZselRHR2tiSDA0MGxoUXlNZ0pKMVdWZmc2d2Y0ZGJoS0VrLWs1R1V6dktxaDV0dlZ6U2pzdkg4emYyY1VXZWV5M1hRU3NBdTZPdEV3anY3UEZIOGstSTBxaTR1RDVBVnpSZHdMZGIzMEFrR25KUkFWZWctMWxKZG1oSENiYkNYaGFmcmlmR1c0Rk9UcGdvUzR6Z21kQzlKV0h1Q1pVQjI0aV93NW93NFhLSzRoTWgwTDZVNVNqU3BXWTVTT1JsS09aRmJSWk04dmJfSDJsc3g3Nmo0aEVjQ0d5QWpxbDRfVnh3c0ZiSQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Independent",
+   "region": "IE",
+   "date": "2026-12-24T12:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "75116f11a1",
+   "title": "PSNI issue missing person appeal",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFTUNOeUtWUmoxRVZPdUpmbnhYeGxWUVNPT1AxVzFjb2JwMTRGTWo0MTB2QUI3LWlnZ1ZsVlRuc0VZNWNFYkhWbmxfUkx1bkJpTXBodXk2bU9ER1A3T0dXYUpOVUlvWDNPNmNicUV2aTR6V3Fib3dpQXR3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Highland Radio",
+   "region": "IE",
+   "date": "2026-12-24T11:56:24+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1cb57aae7c",
+   "title": "Iarla Mongey",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OZkxEZ2J4czJ1RE9NRDRFUTNpSXJmeGpUaVg4cWhhajZNSTRGRFJfVlRudWFla1hxNWdtT2l0ZjNlTklVank4WUF4RkVPaUNaTl9lQ0FtQWlHRW45d0FuT0pn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Midwest Radio",
+   "region": "IE",
+   "date": "2026-12-24T11:55:55+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "06ad7ac492",
+   "title": "Nursery retailer Tony Kealys hit by customer data theft",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnh1YXVIcXdwZXBOTG9uSklrMzFpRGhJUHRIS3VBQUlFVzFWWG1OWXJrbWlVSnpkQTNsME5UeVJkWjdWbENoRE12TUR2SERDV1Q3ajMwRG00RW9HUHZ2ZE5Ldmh1QnJkaTJsSWFjM3Y3XzljNXFBUFZfbDZTRzVQLQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTE.ie",
+   "region": "IE",
+   "date": "2026-12-24T11:52:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2e9eabed06",
+   "title": "Driver clocked at 102kmh in 60kmh zone on Dublin’s Navan Road during Christmas speed checks",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQUlQRlV0TjQ1SDlYRDcyel9NQ3BvRG1XNFV2YnJpNFBsNTcyaVNxNjdISkxEZW4yajk5SDFvcFJTWkxFVlJEN2w2cVU3Sms2cVZyZy10RDlhSm4wTmtsMGFiQ0FiVEVFUDV2UUl2R180YW84ejVXZ2d6djgta1MtTUVPTGZFY3FHSS1IZll2d3F5R1IwUFdxWFdUTVRMT3F5N1pkeUhpejJraWJ2VFpUeWxoaXZzM3o1Z0JmTEkzNGc4UEZ6RkNtWXBuNm0yVlcxYlhqRlJ5WjEtVkZOOVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Independent",
+   "region": "IE",
+   "date": "2026-12-24T11:30:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "12782b0726",
+   "title": "One of Ireland’s leading photo agencies closes its doors after over 30 years",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90R0w0WG1PQmdDSWhmMDh2QS1LT042bkxzRHpITGZRdW0yQUZDeXV1ZTZlREpESEM1RmtUb01WUW1Xb0FZelFibHNRTE9XQjVkWW9rZDdyWHhyQlVyUmExYS1MNTNJb2ItTW5Qcm1UT3QwZlRlX1E?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Journal",
+   "region": "IE",
+   "date": "2026-12-24T10:59:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b23f807c80",
+   "title": "Mum, 37, dies in Dublin hospital after giving birth days before Christmas",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLWcwSmdPQWVScVdJVXQ4Um92UkhBbVVYVEs0emstdUhFakg0VFlfTG5JemRaWnozZV9JZXFWM2tsaEN3UWJNMlRvZlhuTXNRTVFyelF0MjRIeElkNGJyS1d5LXNZM29lSGRPRDNibE10MVp4ejlaVUE2Q1d1Ri1yMlAzZGlJd9IBiwFBVV95cUxQVlVPVGc0VHgyUHFMZjMtX3RRR29jTnFXRzFOSklmWXh0RGZEQl9tTUtaTU1nWHNQOWJ0cmRQVVFjLVVRZWdGWXBzZ01DYVNWVnY0c1VSU1pFM0pIQ3cyTmhZR2xwWFUwZWduenZTNTc3Zjk5TDN2RHFaMm9Xa0Y4THhMdEtucUllUXpN?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Irish Mirror",
+   "region": "IE",
+   "date": "2026-12-24T10:03:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "4f659bcf42",
+   "title": "What is your favourite Clint Eastwood film?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fdUxoYkdaeXB1Uld2LW5kNXB1T2lvT2NmMFQ0ZHlDNXJfV2RXclkxUDRyNk50QkJnQ093NkFMWmhNd2ZsYUV2NEF2a1MxWHM0WFpLUEFqR0h2dkp6VWNGZGdUNlJtN2tPdXhQMElNTQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Journal",
+   "region": "IE",
+   "date": "2026-12-24T09:42:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Entertainment"
+  },
   {
    "id": "2d5cc3f6b6",
    "title": "Insurance policy cancelled ‘by mistake’, Carlow court heard",
@@ -21,31 +415,14 @@
    "topic": "Politics"
   },
   {
-   "id": "c01e36b7f2",
-   "title": "Zelensky in call to extend Christmas truce for two weeks",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCaGlkNkNxTHRjajBiVHZSVi1kUzdveUs3LTVCdDRITzRHWm83ZUZKMDVjbXMzaUNBU1NuYjVSQTNiZkRWLV9MWERGVWt5bjk0dWItekZmTEMwNXY5LXc2ZDl2WnpKZGswZGZ6NkpseF9JZGs?oc=5",
+   "id": "79c83e82c0",
+   "title": "Extra staff on duty for SouthDoc over Christmas amid rise in ‘flu cases and concerns over measles",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFkwd1piUG1FU0g4UXVnYlBYTWdJanpMMUhIdVM0c2dfQk91QVE0dU1JakdETGNpalRidlJKanJZNTM0TjN5Q0pncGNuTVZrSTlaYVlUY2xiWWVyWHNtc2IwTGFkNGZ1VG44eDVqbnI5Vk9qQ0NpQ2ZKcjZ6czN4WFdsM0ItYTBaTXNmMnZGcDl3SEM2UnVyN0Uyb1pCQlJlbmtYOGJMUl8xV2NQb0VpQ0pYdWFrT0gyeGZSODB2YVNlTjYtZFoyRmZtdHVJSGs?oc=5",
    "summary": "",
    "image": "",
-   "source": "RTE.ie",
+   "source": "Radio Kerry",
    "region": "IE",
-   "date": "2026-12-24T08:56:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ukraine",
-    "place": "",
-    "flag": "🇺🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "290698653d",
-   "title": "Charlie Smyth facing kicking competition with the Saints",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjNEbHhfRlRxMmdBSTU5MTJORU9OZTRYSGtpcEZUcnNuRUczOWZ1WXJRSEw4dENkcE0zMVJ2WU42OEQwUWVvZjYwNF96TXJ4SV9GUHcxN3hzMThRT0k5Si01UFc2Z0hxZjZXRzduNUFldE5iQUZEMGNPOE9DdThQd2R2RHpIN3dzYVZUWmZXNHFSUTVrM1hSMFpnTHQ4RFgwSDVn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-24T08:18:38+00:00",
+   "date": "2026-12-24T08:14:10+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -72,14 +449,14 @@
    "topic": "Society"
   },
   {
-   "id": "2797957c6f",
-   "title": "Tom Farrell hungry to help Munster maintain momentum",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm1sOWljdDFzNWpYQkRUSmM1czBlZkJ3eEZISUQ1a2FtbFBrMVlybEUzRDdSdVQ0LXo2TGRzUkxBRHhFOFp4RnBKWWVZWUdpak9pVTVDWS13Vl9jTVpuLUNkSFMtMlkwUDRYdVBSNDFCbU9TRDBtaTNFaFlsRk00eTQ1cDU2QWpibHVFUmJhdTV6V19FQ3ZIeUNXTG1fWm8?oc=5",
+   "id": "6f25d7c445",
+   "title": "Man, 60s, dies following one-vehicle crash in Co Antrim",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96aGNFaVo2UmxGVHRyY3lsdVhUdFhZX25ITmMtTkIycGdua2pmX3IzLXc4ajdxdW93UHd2dlVZVHhCaGFYT2Zzck9tTTF4M3V1VVJTMmNsazhEZ1I5TFJLbnV3eVpTMlVlOUlqcjJscFhHQQ?oc=5",
    "summary": "",
    "image": "",
    "source": "RTE.ie",
    "region": "IE",
-   "date": "2026-12-24T07:44:41+00:00",
+   "date": "2026-12-24T07:08:07+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -87,111 +464,6 @@
     "flag": "🇮🇪"
    },
    "topic": "Society"
-  },
-  {
-   "id": "3ca6e2f74e",
-   "title": "OpenAI resuming use of AI model that planned wedding",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rZnRfTm5KaGJFQjNlZThWeXVYSkxzbkNZdXRhLWxLbVo0VzlaWTRtcDBMb3JoOTEyNFhGU3RZNnViN08xZV9yajVNaGNLbDNoVHVKdmtlcTVYd1RTeEoxVlJhZWJMS1lM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-24T07:14:09+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "6e4114d4c6",
-   "title": "Community helps Kildare man get back on kidney transplant list",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeXlJelA3ZF9FU2dnQ3FEaV9OaEl4b1ZKVlFZcTlZRXFDZFd4aW5NaHljNDlBVHU2UGE2cGNYTjRFeXdlaXg5b1ZvbkwwdGctcmRvMndHLW9zOE92QXlNTWRPaHg5ZFVoelFHNGc2S1FkZllWb2ZBSXkzUWZ5WXdjbU1YNVJUQU8yMllHcGc3em1RbVRpLVdUbnpDWVVOM0gyT2d4cHRhZm84cThjNDlRWFJ6X3Y0VzZlX0JOb1M0eVY2YVA5bDk1dkpBZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "kildare-nationalist.ie",
-   "region": "IE",
-   "date": "2026-12-24T07:13:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d519bcaef0",
-   "title": "Conditions at Gaza hospital worse than anticipated, says Irish physio",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HWmxBb3FIYlMwMm1Fc0hTUWJ2MEV1dWRNWjRwSldJbjBkVXhKblF6S2hOTzdIMDRSY2hjQ181eDZDaWE4NzRLUnV3ZjYtYURxaExWTEVhSDNtRndfVk93dnR1X29NRDM4Y0pLWlFpRnZ5RVl0X3lBeTJCWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-24T07:12:38+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Palestine",
-    "place": "",
-    "flag": "🇵🇸 🇮🇪",
-    "also": [
-     "Ireland"
-    ]
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "d5e3fc58d8",
-   "title": "‘We will miss him dearly’ - Galway school bids farewell to caretaker after 40 years of service",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMEVLVzBQcGVpWFhjcUhFUmVrVzN2TlBaZkpZLTJQbEVZWk9iMDFDX290TkdmajZISy1ZY3B3SE14Vm5VdU92T2VlT3VPQkwwLXZGS0RTNEhtOGc0bzZvTExpSG1GamxhcGtOeG1yeFVMdzRPN1R4SlNqLUxYTDFtSjQ5RDViSXFYSTRLVzZETGRVOEM4NllYalZWZnR3VlVnM1pMOWJUcjJnaE5JV1dGb1c4V05kSkEwTzdkY1NJZS1XSnhqdDY2d3NDMlZzSXBiazdMSnFmQk5ZX1ZOQm9YVmVR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Independent",
-   "region": "IE",
-   "date": "2026-12-24T06:40:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4a5c6a7849",
-   "title": "Kilkenny mother shares son’s tragic story to help save others and raise awareness",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUxsUHpiR1BNLUl6dEhONVlSdWl1VEFNYWwzWWltTUl4clVuS3REZU1aSENBUlFZRnVocTgxUnVjckxIMW1xLXVwbUpRLUhCeFZmX3ZIcnItTjFDcDBsSWFTRUtIQ2pCRHQ1MkdnbUxlWFY0NEhxaEZ6bVVISmxDMDZuWTE0c0hBRHlqVmFGMUNOdEdRaHA3OWloTzF2U1ZRWU5NQjRUTTJEcGlxN3hzSXRKUFNORlhCRU1KX2VHd3g?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Kilkenny Live",
-   "region": "IE",
-   "date": "2026-12-24T06:40:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Business"
-  },
-  {
-   "id": "77f829f682",
-   "title": "Man due in court over Waterford arson investigation",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUtnLWcxZXVfZVdWdnF2SkhOdHpUR3M1SjM4b3lWRVV6RUlOQ3VRSnV4WlhCcWlVOExQQms2dzRTd0pyd0Npai04cUdiX3R1N2xDb05sZ3hJUGpUd1Z2MWc5Z21RR05jVUU0VHhRUGVQVXdycjV2TnY3UnBNSGZrR2lEdzhSOEk?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-24T06:35:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Politics"
   },
   {
    "id": "512ea64ab4",
@@ -211,65 +483,14 @@
    "topic": "Society"
   },
   {
-   "id": "32086abf5a",
-   "title": "Man, 80s, dies after being struck by car in Co Longford",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jS2ExVEp1ck1BRC1rZFIxZjFPUVZOcF9sSXhFeDdOYTlKMG5raTgxdUdVeW55TGRjb3NSN19tTmwtWlhTRjJLXzFSangyNG95cG5VSkhIYVlKMkNEUFc1cHVXM1U2Zld2TkRma3FxVmtheWkzWjNz?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-24T06:23:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "45b92af11f",
-   "title": "Two men accused of demanding money from Wicklow woman over son’s alleged drug debt have been granted bail",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQclRTYmY5UGFZRlp5N3QzZ3Y0SkJwUTZoY3dBSkM4VjhVZlVzeDgtWS1ESVRERzhXSlUtd2hRNDJDbHBSWjVCNEkxOEtDNjFhaG01SC14RFVfTjhCR0FXSWR0LXlIX1o5OVZadEY3YjFKWkpic3hhd3NmX0plZnhnTnVNclJodS1rbFlKMmlRdFA3TzczTFE3YzlKSTg0VXdpV1NiWUJqcEtjS3hLYUJWR0F0M2tsMFNrRU1PNmRHNmlzejFLcXJaRTBfQ2JwQmQ5al9oTFpwREdYc1ZnYy1qTjRSRTFwaUFfR01LUTVDS0FFRktRN2c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Independent",
-   "region": "IE",
-   "date": "2026-12-24T06:20:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Economy"
-  },
-  {
-   "id": "396cb27ecb",
-   "title": "Man escaped from Macroom courthouse through toilet window after Kinsale hotel theft",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3ak9TZ3BDdGRXbE05VHE1OVZMTVg3RF9tR0RDSEhUUm83LUJpeFhIcVVNRE1xZ0FaNzdneExwV3FQdU5ZbUluWVpQT2dVTW9QYzZFZWxYRHc2V203XzRGUld1ck1NZmMtaDM0YXIxN0RZS2ZfNHc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Examiner",
-   "region": "IE",
-   "date": "2026-12-24T06:12:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "aed6189a8b",
-   "title": "‘Dinosaurs didn’t last forever’: Head of Christian Brothers in Ireland says order nearing its end",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWHhIRFNrT3JDWmlsRGNITm9jaFdPVHRDWlpwT241dVNQcUR5ZnhXLTJKUlFUcTk1MWlVbTFmZWZfbThYOG1HZThIVUREck5HZFBhZTVpenpCYV90NXNIRWZlSl9LLU9hdlBYQ3dsZ0dNckluUE5IaUdsS2pNV2oyTC1ORWpwMGdYaGVfN0Q1bmVOQUZwZmVjUkpyVnR1X0pLWmtSbEVuU2tOLXF3cUs3aGJ2YTZ6T3JUN0d4LXVQUjBDMjQtaEpKMDVXRHBSUVBaWXZzN2lYbFR3RUFyRFFYLWttMmc0WWM?oc=5",
+   "id": "d63e612e9d",
+   "title": "‘Always a proper game’: Leinster’s Scott Penny expects ‘gritty battle’ at Munster",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFQxdW9wMXpZa0ZZUEVLQ1A1Z1h0U3hiaTFmeUJXc25NbXl1dnZwTG1PN0poeTczcUplVk52WlNSdUswYm9KM1FMU1RkSk1qU0RwdlRLX0p1MG9vUUR6YUNfVjV6akpkU1dGWXhrbTV0amh0WndmZGVLRnA3YTc5VGptNFNBQ3BmSGNRX2RuaDNSS0NQT0NsRTFOcWJMcFFSMWpqYUhlcWN1U2lwSDFKcFlST0N4ckJvcTRSbi1KMmFteXpj?oc=5",
    "summary": "",
    "image": "",
    "source": "The Irish Times",
    "region": "IE",
-   "date": "2026-12-24T06:05:15+00:00",
+   "date": "2026-12-24T06:03:27+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -296,43 +517,6 @@
    "topic": "Society"
   },
   {
-   "id": "b9dc822b91",
-   "title": "Man who fled to Ireland after hit-and-run in US 12 years ago gets plea deal",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMGc0VDV2X190WGxyT1lzbjBMV21UMUpvUUNwcUQ3d0hOb0YzOWphbmlBU0JZOEhlMk5pS3EzMHVCOUlUNl9GN3FMR0MzaFQ1c2lFMlFiQlotLWt4cUQyRVdSQ2prZGdZMjF4dDFHbkEzR1ZYUVZhR1oxZS1EMnpMcVJXYlVZUl83RFBjYkN0cEd6RmhMNUl1NkNNWHBncGdxMWt3WVA3NFYzYS1jX3ZSa3dKWDhvQ3VDX1hRNkxsWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Irish Times",
-   "region": "IE",
-   "date": "2026-12-24T06:01:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪 🇺🇸",
-    "also": [
-     "United States"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "34c0fb9489",
-   "title": "Emer McLysaght: ’Twas the night before Christmas, when all across Ireland ...",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcy1DUTJlY01FSzJ5WmZOUndSLXk3WmZyb3FqNU9TVkZxNGgwaWVTNDVqUml2ZDRBNmRzV3ZIY3V6Q0o5TWYtZHpLN0dRdjFnWkVRdUphWGE5T3FhdjRua25oQkEzZEY4ZUJKWDJjcU5PUmI1MGtNSEdsUkVIbVduU1hUY3J1clBrejNuN0FkaVliVGE5aGlTRmxkVzJhNm5qMmY4TTRR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Irish Times",
-   "region": "IE",
-   "date": "2026-12-24T06:01:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "e4efde5e49",
    "title": "Last Christmas became known as Picklegate after I made the ultimate Chrisdemeanour",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORU14S3lfcmxkQTE1ODJ2OEpkMDZLMWR3bWxyZW1ybERyYlNmemZhRnJXMUNfTjhleWhkQkYwT0RKQTkyV1YzQko3UV9sWmJ0aUJsQmFNZHB1d3ZiWFc4cWIwd2M2WUdGZ2l5MGV1Z0JhMFlueXoxaFpKTVV3d2N4a0xTSFNfdTEzUGpObng0VUdPdWVnRVFUTlRjSDNySERtek1Pcl9BUVk4T3RfekdnQ2xXSnYxRWVVVm1VRmYxM1FUYkFCbGlmMzlEclhsVTA4T0VPajBB?oc=5",
@@ -341,23 +525,6 @@
    "source": "The Irish Times",
    "region": "IE",
    "date": "2026-12-24T06:01:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "67e6ba5303",
-   "title": "Forget the 12 pubs… 12 other fun, alcohol-free ways to socialise over the festive period",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcTNLVDllYnE3bmRHU043b1hTSC1CV19Gd1NfbUQ4bUtQc2U4cGpPU0Q0d3ZUY0RRdUdQWnZ1ZWoyQ0dqbVFnYnIzeU1Ka0dsLUxUM1FnSzdsdndJdm84OUktaFJBRGN3cDlzOGhVZTVDM1RyVW1xcnZ4QWZFNENCSGZ6cE5FYVRhY0lLQnE0Q3FOcFRJWXRWVXZralpXcFRyU0FzN1NreDFYSDQ1ajl6NVNmTUk0STFOMWVHNmg3a0tqNzdrdXN3OC1RSWFocTY4cVVtNnVFWWJkTjhmWnZj?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Irish Times",
-   "region": "IE",
-   "date": "2026-12-24T06:00:25+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
@@ -384,57 +551,6 @@
    "topic": "Society"
   },
   {
-   "id": "cf172aec96",
-   "title": "Newstalk’s ‘Cash Machine’ entrants warned to be alert for suspicious calls, texts and emails claiming they have won a prize",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOa0hQS3MwODJRMkEzV0hOb1ZJc3QtVDlIYURGbENZeEJ4alNDNWJpSkJiaHM5dUlPTjNvcnVaMzkwblhmVXoxcU9HZkNLbzVZWE1sTTd1ZTEzSVJqamdwOTJOb1paYlZkazNRdEYzX19Iclp5UXNHbml3OGRYN1JNMGdZYjE4RlFPTTNpeTZEUjBNVjV1RXEyamdGY1IwR3R6VGdLVnZsYVV6TVhYRG0wUXdRV2hIM3ZTNlpSYmlQUnVCNmJHOUZZMWJVaExWMDBSc09ERXFKalhzRWM1OGR5TGt1a0k0QkRvVzFsRHpZcGs4S1h0MExHc2xUN3JQVjhHZVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Independent",
-   "region": "IE",
-   "date": "2026-12-24T05:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b8151a1795",
-   "title": "‘You’ve got to make difficult decisions if you want to be Olympic champion’ — Kate O’Connor on Rhasidat Adeleke’s LA move and her hopes for 2027",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQzk0c1ZYd2phbXU0V2kxLTdVektUUy1US1lzVFpxenJvSDdNcmVpMmhnV19qdUxUcEV2NlJHSTZ6bl95ZUtJMUticmEwWjhCdFJyRzAtVkFldHRIa08tbWUxMzNWaGVPbDlEbzZPaGRjLXpNeXMwOC10OVJpM05zNjY0ZFhXU2t0a1dMd3k2WFhZb0RKVy15QnpMZ1hTUXJIYzZDUkZMWFRJdjdqWjRSTVQ1YlU3ZHJZLXJKY3I0cDJ6OGVTMHpNaXFtVU5ENUVja3BjSUo2REd6d0szbFc0TkhjVXFOakxYbFRGOXpvdWRjaGNiUVF1SW16cXdZV2s0TzB3eFk0TU1wRl9ZM1hqdnlNemRRSGV1NTM1SmRJOFVZQ1RwUFllSThGVURSREpVUUhzVw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Independent",
-   "region": "IE",
-   "date": "2026-12-24T05:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Sports"
-  },
-  {
-   "id": "f5fdf46996",
-   "title": "Jack Anderson: Dodgy boxes sporting pirates are about to feel the cutlass",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8teFpjNzZLTlRuNFhOT0JLZFpmQ1NtSWlhMVpmbFVzaTl3R3NmbE0wczFzX0N6WTc4YlA0UHVXeF9iNG9YUE84Qk9mOUV4Y2Q5dC0yeHFoZGhhNHNUakFpWjZpSGxxZndjV1hDMXZrUTZSUWs?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Irish Examiner",
-   "region": "IE",
-   "date": "2026-12-24T03:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "ba401d3e31",
    "title": "Sally Foran: My guide to the St. Stephen’s Day sales",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83MDVqeVRpTnh0V3pOX19YZ1plcmRld1E0LVo1d1RldldocVZvdnB4VmlzXzBucFRzSklrNVI2bWh6bmNlVHN6RGpzUlY4U0JNSDRMUEtKRTRnbkVzZ0V6bWhoclVURUZscEJoU2x3eldfbk5DU0tKNg?oc=5",
@@ -452,121 +568,39 @@
    "topic": "Society"
   },
   {
-   "id": "f06e65a2c9",
-   "title": "Annual Christmas Eve busk set to remember Glen Hansard",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUFhLMVhndDFfb2xMd3ZPOWFxanJzT0Z1dW5BbzlfOGJuUDJLWGd0dVUxaEEzTkdwU19RX3JTaTNaS2NRZl9OR3FYR3dHWmNXQjJvT28tUlZ1Z2hsVjhPQnNUUmJMTmd0Y1dnVWJac0JwTG9IVHZqUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-24T00:01:32+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3fa1b156e0",
-   "title": "Barry makes exit as Van Gerwen sets sights on final",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFRJUEh5akJvemFZY3hiMUlBaXRpZWloNzd0eGdHajZEYzVTS2NBTGlWRXE2TlIyT2JYSHhRWXFXcnBEbXZpYzBhSFJZdF9VeTM0Q3dUZjIzOEhURjREZGJuOEhNZG5wRi1pTVZmY2hVaGJYN19DZ0wtRUV5Z0h2Q1ZvVEk2V1FpUUdTNEc2ZFJWMHlkQ1JhZlJKS0otWXA1VmpF?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-23T22:57:37+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9b2dd9dd48",
-   "title": "Catherine Pollard sworn in as UN interim leader",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCZU5IZnYxQTl0UXJHc1lORnRHLS1CU1dxR1Jmem5yZnV6dVM2enpfWFU0QWQ1MkpUQXpUNUo3S0lKbV82dWNOUUcwNU5GYjNIQWdsaDd0SnJUdkg0X09aampQY05sUXliRjdfUGFSLVY?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-23T21:07:49+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f2bfab3a78",
-   "title": "HSE issues alert for measles after further case confirmed in Cork",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RYVUE4V1hFNEY2eWwxeDA3UnVDSFlDeFl5ckgwQkQ5XzJEbTVpd3hDd2lyQTB2Rkd3V0tUWjkzRjNWU1IyY2RHTkU1Q29YSWNtWVQzU2JwNXpsc2FjTl8xdTFZUkl4aWpUbmdFZlpnNUVpbUloZmtLZXNXRHBKVEVNRFgyRTExeDJGcjJpanpNcVFQY3VJcjhuMkhCblRrTzdyTXNn?oc=5",
+   "id": "fff439eb48",
+   "title": "Irish citizen sentenced to six years in Russian penal colony for ‘justifying terrorism’",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2dhNmFYcnh4SC1iSkc4NnVkNDVUQS1pem5hUDhjS3pzVWRsRmlpQ2NpWkRhdlp0SUl2akY3a05WWS1hMnV0aGloNWZKMUxhNHl4YnU1bThlT3NJSHRSVFp0TmdsLURkbFByNlpGZ294X2hPb0gzQUVpOGVwRUVEZDdOdUVmVnR4dE5CMDBrQ0pHQWVTSUdlaGhiOGVnWW9LdzcteHduR3NQaHNNQV9xZFB1YkphUl9XbHdHUl96WFJBQ3AxZFNLRDNfRkI?oc=5",
    "summary": "",
    "image": "",
    "source": "The Irish Times",
    "region": "IE",
-   "date": "2026-12-23T20:10:20+00:00",
+   "date": "2026-12-23T20:50:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪 🇷🇺",
+    "also": [
+     "Russia"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9953faac63",
+   "title": "Six more sick drug rape network probes after Joanne Young, CPS reveals",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUtPNFU3aU4xQVFZUjZ4UjJ4NXhDSGw3aTBmMTZSdUJXNHFsTTJRbXpEaFdWaGs0d04tSldERWlyWm9vUXBYaS01dTJhS0U2RjkyWE9PeG5sQjU1VGlxZXVVMDY3TEY5Q054U2tYNVBTeGd6cXU0LXFldVl1TmdxU2N6cE1mUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Irish Sun",
+   "region": "IE",
+   "date": "2026-12-23T18:46:31+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
     "place": "",
     "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "702d1505c8",
-   "title": "Clint Eastwood's Irish roots and grá remembered following his death aged 96",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTndRMTUtQlpSOEtkTkFZQm5fbjNnOTZqNnh3aC0xUHRsZHBXeE9qaUFJbVV6eXFzT2lFYktOaHdaeGlzRmdqUlFDU0w2RlFUbXl6QW9sS1pyYXRVSWJuVHJlVTZfMHhFbnZnQWlyQjRKTU4zNEo3OUNESGVUZU5zbl9OYm5zSEU2YVpQRHkwNlY3b3hMa2ZwMGxVMnhpaW1xbF95UHhnRzBVZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-23T16:40:11+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a7d84f0936",
-   "title": "Coughlan dealt big blow as Fleetwood recall Noah Mawene from Waterford",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZHlZZnRhbWtZYUlFajF4TnJ4YnFJSHZhTVBrQ2tLX3VBdlBSQlJVcndtX2p5a05YT2VSSFdiYjJJX0ZzdlV2bGtlVGJmRUcwOU5JeTBRWWh3X3RJYjRXc3FTZ042WDJTQ0M2RXNaN3kxeC0yXzNuTUtSVHA3LWtjRGN5T21tZ2hrWWthdk9Ib2htT3dDQU9idGVGZWstSlgwWF9JOUd6N2dXWi1ZLTNSTURmYWlZZHAxZmFhcVhsOVRuQnZBU1VtSXlxTm0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "waterford-news.ie",
-   "region": "IE",
-   "date": "2026-12-23T16:00:48+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ireland",
-    "place": "",
-    "flag": "🇮🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "386ab72acc",
-   "title": "Altria, Japan Tobacco launch last bid for Imperial Brands",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXE0VmFzNXJTSnVIb0F5YUFMZ0puWDRNYU1GbUdrMWxiSElmTnVlNlZZV1A4cWpjZTZEVDlZTUN0THhpU3ZuMDVCdGZKT2EyOEJBWjV1YVF0bV9iZGR2bFp5YXlUUkJrSmQtTkJXSktrbmdwNnFNVENRZWd4ajdXdTdKOFZCVm1BZjFOSlV2M1BjUG03TWFNdWFzM2lnZzdDcTFqS1B0UmN5cjE5?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-23T14:55:38+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Japan",
-    "place": "",
-    "flag": "🇯🇵"
    },
    "topic": "Society"
   },
@@ -588,26 +622,6 @@
    "topic": "Politics"
   },
   {
-   "id": "03d8c0e9cf",
-   "title": "Russian attacks kill 19 in Ukraine before Christmas truce",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xeEpBMmVrNlF2UnFpdEdFRG9tOHJ5Y0dDT2Z1SFlldER2SGwzbE5BU1RGN0JoMEVJRVZtX2FZQ1U4d1o0MEt5OE5UcHplbTQ2cTh0aExGcjdBVE9Qa1hJdzI2NmFfQ1ZKUXVQb2xBWXV3MU83bUFGZWlKRQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTE.ie",
-   "region": "IE",
-   "date": "2026-12-23T12:23:20+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺 🇺🇦",
-    "also": [
-     "Ukraine"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
    "id": "2078156730",
    "title": "Beyond EPICA's award for reaching at least 1.2 million years of climate history",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamtreVVVNTVZVGxLZ1ZTY2xsbEp0YnFzQnNUdVVSNkdodXJtTEk1dWFkSEp0d3JDWnFLT1hlT1B0SmRaZ3JZb0p3SmVNV1MyRWo5ZmdjVzh6TG1mQjZsb1pDTWdRR3ZfNGQ2UUptd1lrZFVhSnVnY2hlZ1pYTm93eUw3OEd1RmZ2TERJS2xyQi13ZmR2LW41RGQ4NWJTMDNGTUJFOFJVN2Jna0xZWjFEN1U0UmZ2MEEybXhsQzlB?oc=5",
@@ -616,6 +630,23 @@
    "source": "Engineers Ireland",
    "region": "IE",
    "date": "2026-12-23T11:06:17+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ireland",
+    "place": "",
+    "flag": "🇮🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "60af9c0dd8",
+   "title": "Secret Principal: ‘I took off my blood red, stiletto-heeled ankle boot and put it on the table’",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOVpmS1RtS2dMSmU2SzZuUndKd2gtcnBuNDdyX1JQV2lGVjZzaERkRU9aM2pFYkFyQWN3dTJnX2drRGoya0FGeUVoWXcxaGg4dmlTT3oyQS01dGFOa3phc2QzbUU4RTFtc0JtZV9zSnNvWWJPLU9hbFMzaktVNm53ZzhoRGx6Qm5BZVBUZDYwN2NWZ1l3Q240cF9DekwtRXBqSmsyTTh1WjFjWHhGeWpRekRWWnB2QnhpQ05NSDU4N24yWDQ3NE5WdDhDUUt1b2xuRk5KbHdObG9GNXB6SEFlcEZn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Irish Times",
+   "region": "IE",
+   "date": "2026-12-23T06:06:56+00:00",
    "coverage": 1,
    "location": {
     "country": "Ireland",
