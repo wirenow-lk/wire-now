@@ -1,83 +1,60 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 72 stories
+OK   Ada Derana: 69 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-FAIL EconomyNext: HTTP Error 429: Too Many Requests
-OK   Daily Mirror: 93 stories
+OK   EconomyNext: 18 stories
+OK   Daily Mirror: 61 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 30 stories
-OK   Daily News: 76 stories
-OK   Sunday Times: 4 stories
+OK   Daily News: 78 stories
+OK   Sunday Times: 3 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 9 stories
+OK   Google Warnings LK: 10 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 28 stories
+OK   BBC World: 29 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 429: Too Many Requests
+OK   Reuters: 100 stories
 OK   AP News: 86 stories
 
-Biggest stories right now: Russian strikes kill at least 20 across Ukrai (7 outlets) | Hollywood legend Clint Eastwood dies at 96 (7 outlets) | US says China trade truce extended until Jul  (6 outlets) | What to know about the meeting between Trump  (6 outlets) | Why Sheikh Hasina's vow to return is dividing (5 outlets)
+Biggest stories right now: Two-Day Christmas Ceasefire Between Ukraine a (10 outlets) | US, China agree to extend trade truce for six (8 outlets) | US, China trade truce lends Christmas lift to (7 outlets) | SpaceX says it slowed Starlink in Ukraine ove (7 outlets) | Bangladesh Ex-PM Hasina to Return Home Saturd (6 outlets)
 
 6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily Mirror [2 outlets]: Man stabbed to death inside Borella warehouse
-    important (also on Ada Derana) - researching
+* Newswire [2 outlets]: Another section of historic Deegawapiya Stupa collapses
+    important (also on Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Litro Gas to release 90,000 domestic gas cylinders daily amid market s
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Every Child should have equal Opportunities to participate in Sports
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [2 outlets]: Reconciling Fiscal Discipline with Human Capital Development
-    important (also on Lanka Business Online) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The spoken field includes 'human expenditure efficiency' which is not stated in the article; the article references 'human-capital development' and 'efficiency and productivity in public expenditure'.
-    cards OK (attempt 2, written by gemini)
-* BBC World [6 outlets]: US and China agree to extend trade truce by six months
-    important (also on AP News, Ada Derana, Al Jazeera, The Guardian, Yahoo Finance) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 3 articles: BBC World, Al Jazeera, The Guardian
-    attempt 1 failed: AI did not reply with JSON: ''
-    cards OK (attempt 2, written by gemini)
-* Al Jazeera [4 outlets]: SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use
+    attempt 1 rejected: The claim that the collapsed section was on the northern side is not explicitly mentioned in the article.
+    attempt 2 rejected: "more" should be "further" in details item1; "must" added in details item2; "rebuilding" instead of "reconstruction" in details item2; "immediately" added in details item2; "ongoing" added in details 
+    -> no cards; posting with the site's own summary
+* Newswire [4 outlets]: Festive season : Special traffic plan announced for Colombo from today
+    no AI summary: saving the rest of today for important news
+* Newswire [4 outlets]: Three-wheeler driver injured in Kohuwala shooting dies
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: Sri Lanka-bound cocaine worth INR 100 crore seized in Tamil Nadu, one 
+    no AI summary: saving the rest of today for important news
+* The Guardian [5 outlets]: Singapore police fatally shoot bus driver after expressway rampage inj
+    no AI summary: saving the rest of today for important news
+* BBC World [8 outlets]: Two-day Christmas ceasefire between Ukraine and Russia in force after 
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 9 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
-  summary translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-  Fact Base: 17 facts and 2 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 6 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 108 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 105 story pages for Google)
 
-Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 34, CA 36, AU 38, NZ 34, SG 37, MY 35, PH 34, AE 38, IL 36, NG 35, KE 31, ZA 32, GH 36, FR 34, DE 33, JP 10, IT 32, ES 34, BR 34
+Countries: IN 38, PK 36, BD 38, US 38, GB 37, IE 36, CA 37, AU 35, NZ 35, SG 35, MY 34, PH 37, AE 38, IL 38, NG 36, KE 32, ZA 33, GH 32, FR 34, DE 32, JP 10, IT 33, ES 34, BR 33
