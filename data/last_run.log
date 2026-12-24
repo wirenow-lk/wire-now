@@ -1,85 +1,83 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 76 stories
+OK   Ada Derana: 72 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 18 stories
+FAIL EconomyNext: HTTP Error 429: Too Many Requests
 OK   Daily Mirror: 93 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 29 stories
-OK   Daily News: 75 stories
+OK   Newsfirst: 30 stories
+OK   Daily News: 76 stories
 OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 0 stories
+OK   Ceylon Today: 1 stories
 OK   Google Warnings LK: 9 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 27 stories
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
 OK   AP News: 86 stories
 
-Biggest stories right now: Reactions to the death of Hollywood great Cli (9 outlets) | Clint Eastwood dies at 96 (8 outlets) | Russian missile attacks on Ukraine kill at le (7 outlets) | No immediate plan for further military action (6 outlets) | Rooftop solar plants to be disconnected upto  (5 outlets)
+Biggest stories right now: Russian strikes kill at least 20 across Ukrai (7 outlets) | Hollywood legend Clint Eastwood dies at 96 (7 outlets) | US says China trade truce extended until Jul  (6 outlets) | What to know about the meeting between Trump  (6 outlets) | Why Sheikh Hasina's vow to return is dividing (5 outlets)
 
-7 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Des Moines Register [1 outlets]: Iowa winter storm live updates: Blizzard warnings, interstates closed
-    important (serious news) - researching
+* Daily Mirror [2 outlets]: Man stabbed to death inside Borella warehouse
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* KarloBag.eu [1 outlets]: Sri Lanka travel alert: floods, landslides and advice
-    important (serious news) - researching
+* Ada Derana [2 outlets]: Litro Gas to release 90,000 domestic gas cylinders daily amid market s
+    important (also on Daily Mirror) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Daily News [4 outlets]: Somawathiya Sungavila road reopens to all vehicles
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [4 outlets]: Rs.72,000 million in Samurdhi microfinance loans planned for 2027
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+* Daily News [2 outlets]: Every Child should have equal Opportunities to participate in Sports
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily News [4 outlets]: Sri Lankan leopard cubs in Kent becoming ‘a lot more active’
-    important (also on Daily Mirror, Hiru News, Newswire) - researching
+* Daily News [2 outlets]: Reconciling Fiscal Discipline with Human Capital Development
+    important (also on Lanka Business Online) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The spoken field includes 'human expenditure efficiency' which is not stated in the article; the article references 'human-capital development' and 'efficiency and productivity in public expenditure'.
+    cards OK (attempt 2, written by gemini)
+* BBC World [6 outlets]: US and China agree to extend trade truce by six months
+    important (also on AP News, Ada Derana, Al Jazeera, The Guardian, Yahoo Finance) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    read 3 articles: BBC World, Al Jazeera, The Guardian
     attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: what_happened: 'as they prepare for their first outdoor appearance' is not supported; article says 'ahead of their expected first outdoor appearance'; details[1]: 'is proving to be a really nurturing 
-    -> no cards; posting with the site's own summary
-* Reuters [5 outlets]: Bangladesh ex-PM Hasina to return home after two years in exile, AFP r
-    no AI summary: saving the rest of today for important news
-* AP News [5 outlets]: An hourslong Russian barrage on the eve of a Christmas ceasefire kills
+    cards OK (attempt 2, written by gemini)
+* Al Jazeera [4 outlets]: SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
+  photos: looked up 24, found 1
   photos: 9 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  summary translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
+  Fact Base: 17 facts and 2 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 6 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 107 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 108 story pages for Google)
 
-Countries: IN 37, PK 35, BD 38, US 38, GB 38, IE 35, CA 38, AU 38, NZ 33, SG 37, MY 36, PH 35, AE 38, IL 36, NG 35, KE 32, ZA 33, GH 37, FR 33, DE 33, JP 7, IT 33, ES 34, BR 34
+Countries: IN 38, PK 37, BD 38, US 38, GB 37, IE 34, CA 36, AU 38, NZ 34, SG 37, MY 35, PH 34, AE 38, IL 36, NG 35, KE 31, ZA 32, GH 36, FR 34, DE 33, JP 10, IT 32, ES 34, BR 34
