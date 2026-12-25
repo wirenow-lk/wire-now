@@ -1,66 +1,94 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 39 stories
+OK   Ada Derana: 36 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 29 stories
-OK   Daily Mirror: 60 stories
+OK   EconomyNext: 28 stories
+OK   Daily Mirror: 48 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 17 stories
-FAIL Daily News: HTTP Error 429: Too Many Requests
-FAIL Sunday Times: HTTP Error 429: Too Many Requests
+OK   Daily News: 57 stories
+OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 19 stories
+OK   Google Warnings LK: 23 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 26 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 61 stories
+OK   AP News: 57 stories
 
-Biggest stories right now: Trump welcomes Russia-Ukraine Christmas cease (8 outlets) | Bomb kills at least 27 people at funeral cere (8 outlets) | Pope Leo XIV calls for peace around the world (5 outlets) | Police remove disputed fence in Arisimale fol (5 outlets) | Sale of Meta smart glasses banned in Netherla (5 outlets)
+Biggest stories right now: Sheikh Hasina to return to Bangladesh on Dece (9 outlets) | Russia and Ukraine swap accusations over Chri (8 outlets) | Pope Leo XIV calls for peace around the world (5 outlets) | Trump says he will sign a bill curbing China’ (5 outlets) | US storms leave over 200,000 without power an (4 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [2 outlets]: Sri Lanka to mark 22nd anniversary of 2004 tsunami with National Safet
-    important (also on Ada Derana) - researching
+* Hiru News [1 outlets]: Heavy rain warning for Eastern Province and three districts
+    normal news - one-paragraph summary
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [1 outlets]: UNESCO warns that a Mediterranean tsunami is inevitable
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Hiru News [3 outlets]: NBRI issues landslide alerts for seven areas across three districts
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [4 outlets]: Traffic cleared on Colombo–Kandy Road following head-on collision
-    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+* Daily Mirror [3 outlets]: Pakistan PM Shehbaz Sharif calls for enhanced bilateral security ties 
+    important (also on Daily News, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: place is changed from 'Bogamuwa area of Yakkala' to 'Bogamuwa, Yakkala'; what_happened says 'this morning (25)' after 'moving normally again' but article ties (25) to the accident; what_happened says 
-    cards OK (attempt 2, written by gemini)
-* Newswire [5 outlets]: Arisimale land dispute: Fence removed following court intervention
-    no AI summary: saving the rest of today for important news
-* Ada Derana [3 outlets]: Cedric Doumbe hands Jake Paul another devastating knockout loss
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Peru landslide death toll climbs to 64 as rescue operations continue
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [5 outlets]: Pope Leo XIV calls for peace around the world at Christmas mass
+    article too short for cards
+* Newswire [3 outlets]: Presidential pardon granted to 85 inmates for Christmas
+    important (also on Ada Derana, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Newswire [2 outlets]: Cardinal Ranjith condemns calls to legalise abortion in Sri Lanka
+    important (also on Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* BBC World [4 outlets]: Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas bl
+    important (also on AP News, Al Jazeera, Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: BBC World, Al Jazeera
+    attempt 1 rejected: the name/word 'Orbi'' is not in the article; the name/word 'Russia-Ukraine' is not in the article
+    attempt 2 rejected: act with compassion should be act with humanity; awaken its conscience not stated; article says awakening of our conscience; technological changes should be technological advances; rather than communi
+    -> no cards; posting with the site's own summary
+* BBC World [4 outlets]: US storms leave over 200,000 without power and travel disrupted on Chr
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 7 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 9 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 8 facts and 0 people saved
+  Fact Base: 11 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 108 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 108 story pages for Google)
 
-Countries: IN 37, PK 37, BD 38, US 38, GB 36, IE 35, CA 36, AU 36, NZ 33, SG 31, MY 34, PH 33, AE 38, IL 37, NG 33, KE 30, ZA 35, GH 30, FR 34, DE 33, JP 8, IT 31, ES 34, BR 34
+Countries: IN 38, PK 35, BD 38, US 38, GB 35, IE 35, CA 34, AU 38, NZ 32, SG 33, MY 35, PH 35, AE 38, IL 34, NG 36, KE 30, ZA 32, GH 34, FR 33, DE 33, JP 11, IT 34, ES 33, BR 33
+
+Posted today's Top 10 round-up
