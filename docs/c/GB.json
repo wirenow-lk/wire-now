@@ -1,8 +1,269 @@
 {
- "updated": "2026-12-24T16:45:30.824935+00:00",
+ "updated": "2026-12-25T02:14:26.119697+00:00",
  "code": "GB",
  "name": "United Kingdom",
  "stories": [
+  {
+   "id": "f0b67c2980",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-12-25T01:21:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Weather"
+  },
+  {
+   "id": "5d367fc4af",
+   "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHRxak5pWmJOWEFLZE9rcEtJM215RTJ5bkFWaFZWN3ZGOS1KeW1mODNMeVVqR2JFX2xKVVlMWmFxTVFfTHZtZlExT2xHMjlCQ0FkeEFabUdjc3p1b1M2U3lnYUJMYWpWZUdnVG1SSGtOMjlXaC1Nbmc2dlBERWs3eEgwUGNLeGE1Yi1ITkJQQW02VFdMWVF6dHdBcGkyd29tM2wyaw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-12-25T00:28:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "eceae7a30b",
+   "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1lVeC1NUzRhdmQ0VXFubTJjSjliT3NwTXNGUmtHcFpWc0NNam5GcDhQdGE3SnQ2V3lMVVJoTmp0bERzRV9WQV96NkRzZXlhTWZJbXE3dHZWT0g1STRUVHUwRXRPRTFxakptcjRJUHkyMzBxdlQwZ2JhVDdBLWlfZ2ktSjI3UFo3RTlDUXhIZHktS0piQnc2NHdDUzFNdTFkQmNENGJ4NmJNMlVI?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sky News",
+   "region": "GB",
+   "date": "2026-12-24T22:39:02+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Russia",
+    "place": "",
+    "flag": "🇷🇺 🇺🇦",
+    "also": [
+     "Ukraine"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "70c9259066",
+   "title": "Teenage pedestrian killed after collision with police car in south London",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXlrUUFEcm9zeGkyX0dLSlVTX2pNMWhUMGlUcGM3V3JJbHFSZjNVbDRlaHpTUmthYjVrcExUTndsYkhLeC1JWWtoSTktRzhkVjZUQU9SMmFGOGs4VGhWeVEyb2xGMlQ4N1Y0b2djRGtFOU5PNDAtTFJOQThGellmZTZYS0hUYkx2cVBiSjZSSnpYZ1lkVUxWV0hwWkNrUE5rVGVIWWNyN2pXQUs5ZzlKOEhBNTk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "London Evening Standard",
+   "region": "GB",
+   "date": "2026-12-24T21:50:14+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "b51d906d0a",
+   "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKMzVBRk5yY0lrU1VmSFZzZ2xqYUhyTTJpTXF5NkZ3QU4tMmxzV3RXSkdWMENVQnBpalpjbWpLdTNJY016RHB2WHZQYUFaUTd3R3JkVXBVX08?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-12-24T21:34:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "481f750f95",
+   "title": "Fuming Royal Carols viewers issue same complaint over Princess Kate concert",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdE94ckdjZks4aHpVU1BSUDVyaVNROFYxdGFreFozb0xlSThsY3JUcDVOSnNSU3FnZWpNX1hXZHVkUGNiZElHQjRMNHFNVURUalNJTEEwX2lyWGJsbkFESWowODVxV0xhN0xmR09vWkpWWFFCcHN3RXQwQ3NVQnJ5TDVBNjhvRjRFZFHSAY8BQVVfeXFMT0hNclZncEF6a1NqMHdxTkxtdjRlam5LNVlNbDdOMUM2c3htWmNmbTJiUFV5WkJKQWdMa29HdHFTM2w1SkxsYW1XUGh3REJObjZFdHp3cjgyTy1vYUlmbU9tcjE1WGJicVBFeGVFSmtsRnhCSXphOGNSeWV2NjRlSUpYUEV5enM1TFZZUVUtTWs?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Daily Express",
+   "region": "GB",
+   "date": "2026-12-24T20:52:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "450e0b1f52",
+   "title": "Coronation Street star caught in Christmas Eve hospital dash as she shares picture from A&E",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0dXNG05dkxzY2pKSk1meGJieVA2dGlTcTJ3dS1FUjZNYkRKcUktY2w3dDhZWDFCQ2lUR29YSktETklPN0JISHNqOGpTYndPblJEWGZDOHhONEZVVmdISTlaU2xWM3NDVkpySU10MGZuOUhOUjFvY3F2OWVTQWFVc2tjd3dsV3JXODBvdVMzd016endrV1VZaDBabkF1QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Sun",
+   "region": "GB",
+   "date": "2026-12-24T20:08:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "fd087138fc",
+   "title": "Burnham puts homelessness pledge at heart of first Christmas message",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalZLbGpWLU9JaHJESDdIS0Fza3FoRG41ek95clFrTnlVWTVNaldPb2d5Nm5aaGN0VGZOZVMzbXk2cnJIZTNMa1lxQXpTQjNCdFdlRWwwUk4wZUs4YTZHcG5FSTBlLXQta3FCZFZzenB4VTYwSFc1OHBZQTRhRDVzYlBZQmYya0E0R2hWRzlNb3V5UXptNVRlcHgyeG03djkz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-12-24T19:48:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "317a8ad982",
+   "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-12-24T19:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "d65251d84c",
+   "title": "Watch part 2 of Astartes II right now",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Warhammer Community",
+   "region": "GB",
+   "date": "2026-12-24T18:56:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9feca6e137",
+   "title": "Burnham says Falklands ‘will remain British’ in swipe at Milei",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWRNU0NwazZqNlcyU1ctZHpOeWRwSTAzTENFLU5yT25NVm5lNnBNNXVJT3VvNWFibWlxSnpoajhMNHpCR3pjSzdYSnJPaWhXVGFfRHY2ZC1MZ2RwME1aY1lFNDNkdWV0Sjc5cFlmMlhKb2UxYnUyQ0N1R3BlVDJPb1QtYjdQVWxZeHlaTW9mZmhrLUg4MlllWFJweE5tNzBUaXlZWmI2UQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Telegraph",
+   "region": "GB",
+   "date": "2026-12-24T18:21:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "57e94859fc",
+   "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmpZQW91WjRUN0U3UUVncFBVTDhaOXoxRi1WbmpVUEgyUEltSllfenVRVGQ1YXVrM2EydEdTdmlHX0pQSW5Qb0ZGODd4OHlhSjJuV0ZSeTAxU3VXRTRBTVo5RlpoUm5nUEp2Y0UzX2FVcndSczN2QjFPMzc5OHA3T3RmOWVhM1FZcTNEVS1YdE9lQlN2QkxZNi1tbWJqT3UwZ0JmdTZGU05KdjFC?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-12-24T17:10:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "af6329dff0",
+   "title": "Democrats say they will oppose any US military action in Cuba",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazd4eEU4SG9NcTRBOHFKNExWSVoyUkNRZ3ZXekRLdDdreTdlMFlCNTVfeXJLekw3aWlQYklwRVNvQzNqOVFVV18wSjQ4Y2V3Qm5EQ3AtTnp1bHVCcExqc29zdnlOWklweHd6cm9YTkE2MnloMzZ6UGdvbGRvcm9TSFhZRXI?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Financial Times",
+   "region": "GB",
+   "date": "2026-12-24T16:33:57+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸 🇨🇺",
+    "also": [
+     "Cuba"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5b57d1da62",
+   "title": "Trump’s official Christmas portrait with gold-suited Melania sparks photoshop claims",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUN5UENkTVBNTWNHODZWMzNSQXNMT0lhaUpqcFljRGVlOTVfOWFCNEJCc09OeUR0UFVBN2ZOdXIwb2JwaFJWTFh4QkR0bjFHNUpOWVg4Yms1Qm1KbkFVOFZFa3dpV19SbWVUeEhjVEUzV2twM0JkT3Ryb201RU5QdEhIQjRRX09QWXZoVkdxNTl6NU50MUtfbHIyUjNMNk10NDljdlNNYjZ0R1p5NDJmaGdGcTNBVHFfVDFyeA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Independent",
+   "region": "GB",
+   "date": "2026-12-24T16:30:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "33c84eb178",
+   "title": "Man arrested over teenager's stab death in Eltham",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52eGNMU2FUQTFONGxVb3Y5OC1wUWJBQzl5cFNDR3dnMkNtZUxuczZsVWVwZkVEazRzaWJRbGNHVVY4V01sSzBZbWdjVEljdDJpSnl4WlAyek02Z0k?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "GB",
+   "date": "2026-12-24T16:28:41+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
   {
    "id": "07d703e7f4",
    "title": "Stunning supermoon lights up Christmas Eve sky",
@@ -21,21 +282,38 @@
    "topic": "Society"
   },
   {
-   "id": "42a082e24f",
-   "title": "Flood warnings and strong winds in US as passengers prepare for more travel disruption",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkeWxFZHdGSWhfT0kzSkV2d1RzSXBxYjdWMXFHcmFtUE9aUnBuUTZXOGZybFpaRVljSHNqU29aMDhWdnhWbmhrVGdyaC1RTzdaSkZPcGdidW4?oc=5",
+   "id": "5103c770fa",
+   "title": "Fiennes given ‘best Christmas present’ in reunion with loved ones",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXg0ZjQ2MzloRGoxSDlJeXZZMFpfdDFEb2NxWmNzeDlRZmhuZnRzaUtuMHEzTmh1WTZJSEtlNVNWd1ByWW1aY09iSmhlNnBHcUY4ZEJfY3MzUFNfNkVUWjVublhyRml6TWNaVDZ0V3VRekh4QVhVNnRMUk1Ra0tNaEYteW92WU5GVHltWml4TVZrVjZyN2dhb0pXd2ZSdy03WWpMcGdR?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
+   "source": "The Telegraph",
    "region": "GB",
-   "date": "2026-12-24T15:54:28+00:00",
+   "date": "2026-12-24T16:00:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "United Kingdom",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇬🇧"
    },
-   "topic": "Weather"
+   "topic": "Society"
+  },
+  {
+   "id": "ad978858f0",
+   "title": "Angie Best, 74, reveals her cancer has returned in emotional health update",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0VpcDkwMV9OOHQwMWpyRFdxeGlRa3E2ZTU4aVlZNFJKX0ZrVzhwUkdkZjl5aTc3QmdyelRVWGhqVjc0bHJKdHdrTmtTam5CYXo4N05Ld1FtNXJnMHRPYWZGMVhidFVNRm1xUUxRQnp1TU9ZYWVqbWVDMFNtSmxicmF5UlQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "LBC",
+   "region": "GB",
+   "date": "2026-12-24T15:01:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Health"
   },
   {
    "id": "08ab9ff287",
@@ -55,24 +333,24 @@
    "topic": "Society"
   },
   {
-   "id": "80c8c163cb",
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+   "id": "7db0d3bd82",
+   "title": "South Africa vs England cricket: Asa Tribe a doubt for second Test at Centurion from Boxing Day due to illness",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYW9xUEh2TWY4LUphb1NMY205R2hieWtrOTR4TGZtU2JybUJJanFSQkZRM0xya1pDYnpaZ045eW1yaENfb3pmMGUtUHg1MjdNSVR6RTJ6M2ZBdi0yRm5QZWVTYTNpNGRabkw1U3dxY1JQWGVTYTJrTmN6TjNZS0ZpUFVhMkJBRFJDR0ZXdXFHWHd1VFNRRkNncVFjSkdnVV9iQmdqQXpEekxTR19oMFMyc0MyanA0MVVMVFlxY0FjZGJLRi1ZNThWeDdYTzdpSndxZGpyR0hnQkVFOTR3RHJ5T1VXNmlwc0RNVERjai1n?oc=5",
    "summary": "",
    "image": "",
-   "source": "BBC",
+   "source": "Sky Sports",
    "region": "GB",
-   "date": "2026-12-24T14:25:11+00:00",
+   "date": "2026-12-24T14:29:51+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "South Africa",
     "place": "",
-    "flag": "🇺🇸 🇨🇳",
+    "flag": "🇿🇦 🇬🇧",
     "also": [
-     "China"
+     "United Kingdom"
     ]
    },
-   "topic": "Society"
+   "topic": "Sports"
   },
   {
    "id": "4c64e52733",
@@ -92,14 +370,14 @@
    "topic": "Business"
   },
   {
-   "id": "0ccb9af0c7",
-   "title": "Flu and COVID rates falling but much higher than Christmas last year",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmgwN1Z6RkpQaEo0SkxVaXJKamxIbjdIVl8wOTZXUl9pQUdKRzN1X2hRa1VNRHZ0R1dzNlFQNzdmS0UwVTVsZzNNSDItNDJyRWpQT3FVTXVZRE03ZWs0VGZUMzR3YmxrLU1NY2s4MC13bE94Z0FBeEpWdHJWSE41VlJ2X3hUOURRRmVXQWkya3hVZjRqOVY3R1dmRzlDRWEzQ0tYemE4cw?oc=5",
+   "id": "fdc88c4b3c",
+   "title": "FTSE 100 ends two-week losing streak on financials boost",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5",
    "summary": "",
    "image": "",
-   "source": "Sky News",
+   "source": "Reuters",
    "region": "GB",
-   "date": "2026-12-24T13:47:58+00:00",
+   "date": "2026-12-24T13:26:21+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -109,153 +387,31 @@
    "topic": "Society"
   },
   {
-   "id": "eea9a2fe95",
-   "title": "Abuser jailed as brave survivor uses TikTok hand signal to alert stranger in Currys",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQm92d1czYjQwM25FSU50UE1Sd09RekJST2JzSzVTdWtpbHFDYVRDa2FxcVMxUk5tU1lDV090YzFBc0tsdWkxc2dmYXJqWnFzTkF3eTMxamhxbGlObTdOM1lYMUtwd0QtU0lRdlkxVTVHa2NqTEdfcFlNbmczUFB3NGF5RXp0LTjSAYwBQVVfeXFMTmExOGc5aG1vaVBVakRETDdwTVlzM0dzMDl5c2VtRzhQOWdXVFN3ZS1ncEU5Sy1VT2JuM0FBVzRCV0o2VktjS3hmNlAyb2RFSFhocXVpMlo2LU55NWtNVllIdWRwVm00THpJbHhrMDZWUHhUV1BjYkhZRjJNMzNyQnkzSVQ1TUFnZ003ajM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Mirror",
-   "region": "GB",
-   "date": "2026-12-24T13:46:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e0cc2bfa79",
-   "title": "Man Utd bottom of the Premier League at Christmas: A reverse Leicester where bad decisions made the impossible possible",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSHFra21rLTBrY0xLc01RLTh6TkhES3N3b1c0bU5TaGxFTl9jWTY5WndMdzB5c2NHeFNyNUlCYVF4eTlsUHhOUmptSXI5VGpuN0EtQnotYjR2Z3RtdTRnUVhKX3lnclA3SWFTR3pQRkVpMWhQckUtVmpCeDJXSTZUSExIZFc2S3JYZWhHeDhBaGwzNnF4QS16N0hWb0hVOVRKbkxGdUpycnlpcGp1S2tzX24yUERZdXJ3ZFUyNnJBTVY2WjlZczNOMTVQaUNDUWxxdXR1dTF1VGxpUUhsUkN5Y3F4VUM0VWRLcm01REh4bnRUSVZRaE1jcEtWQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sky Sports",
-   "region": "GB",
-   "date": "2026-12-24T13:32:24+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0e32742811",
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BMFZCVEZXVmlWWVRlMWNLOS1oUFZxTldvUEoza1JQODhzc3Q4bVg2VUhvOFRncUg5TDlHZ0Z6ZTAwSFdEXzVnMkZUdlVkMjhETjlOcVEtRHVBMjQ?oc=5",
+   "id": "39f9b548bf",
+   "title": "UK weather: Exceptionally mild Christmas could break temperature records",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFSFJCX3BwTkVpUGx2UmV0Tl9wcGxhZU1JVEdQRTU0cnZySlBsbXlhWFhXN29rVWJZN2k3bzVvckhTQXFoQi1CclhJSW8wa3M5R1pkdm5xNVkxZ2ZybmU0?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "GB",
-   "date": "2026-12-24T13:27:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ukraine",
-    "place": "",
-    "flag": "🇺🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1bce3cfce2",
-   "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmcybTltdHBoMHU0SE9QR0lubGpLWTFXNmN3UUpNakNMYl9na0VaVExGQnFkZXhuOWF0NlZTQlVaTVdUSXc0OEJ6dDRnTTRYWm0xbm1CeEdFRzBZMk80OVE3MC11MUM1YjgyUzNDX3B3VTFNc19DRVZIeXNkRmpTM1I0VXJiTURLelY0WHRjMWxfNnBvZzhmWW1HWC1BNEJUU0FJTTQ4OUhaNDBsYVZLWTk5ZzJ5bUVValctcQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Guardian",
-   "region": "GB",
-   "date": "2026-12-24T13:04:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Russia",
-    "place": "",
-    "flag": "🇷🇺 🇬🇧",
-    "also": [
-     "United Kingdom"
-    ]
-   },
-   "topic": "Politics"
-  },
-  {
-   "id": "62483cafd2",
-   "title": "Woman, 32, killed in hit-and-run is pictured as CCTV issued in hunt for man",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHNrZ1c0TVRHQUlxWFg4R0pHckhqeTM0LU9EUDVmSXdWbjBfUU0zTFdlbFR0UmNYNHA1cXBPMkl0UHJyOVlwM1puZnp2LWlYcUtZQnpIQ1Y0ZmRRZmgxSkJCR3hRUUFrTkJrbkJxMl9Jck9vZEJLZ2lYeGVGd0JreDJZV00?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Sun",
-   "region": "GB",
-   "date": "2026-12-24T12:52:00+00:00",
+   "date": "2026-12-24T13:22:02+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
     "place": "",
     "flag": "🇬🇧"
    },
-   "topic": "Society"
+   "topic": "Weather"
   },
   {
-   "id": "73d2ef450f",
-   "title": "‘Bad faith’ Tube strike on New Year’s Eve blasted by London Underground chiefs",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNelJoV1pyLVJTME5WMUQ3WnZIYVVjVjdFa2hNbkVreF9fMmpjbEhNdHd0YTdXSmFJZ0NheE12Mll5SmRyN2t5dmVLemVtakl6dmJOM3VmX3BQRllmT19MYzlfbF85Y2NTN0RjaFB1QzJUbjFuOG5ORXVkQkRPUHJiYkhLeTk1ODNVbnpuZVY3SV9ONXY2ay1Mc1BaZHBrdDNWVXpfNnhR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "London Evening Standard",
-   "region": "GB",
-   "date": "2026-12-24T12:50:41+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a51918e0b1",
-   "title": "Billy Moore trial dropped after 'fight' in David Lloyd gym with Paul Carragher",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWNuSTduOGFnMzFlM1JETUI1R1J0VGtWR1AxNjhXTmtwUW9oZDhJTHBpd0RsV0ZLZk03Y0p3SVJOX1FtWFF1bTlEZGNfM29MM1pTX2ZmRFZNaURtb254WDRETDNIVWdzaGZfY1hydjhXV1NBQ1dJcWo3cTNWenB6VnFZMk9veFhGMGFaajFfeF9kdEpUcmtF0gGcAUFVX3lxTE91WjYyQVRIQjRLYm5yVFc2VWphZGZPX25NUmJQZnVqRlZKSDV3dmVtSmxMaFZoTGtXbm01SDJTT2tZQlExaWJVd0NZTTZpUFNwUmtIVGxUVi1kQTh0LUt0QWtveFJ0UTREUDhoRDd4dVpVTkt0THQ4S3JOS1JwZmg3cjRoUlpwdGdZMjZrVnNaWmJ5TktsbmtMNVpOaA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Liverpool Echo",
-   "region": "GB",
-   "date": "2026-12-24T12:34:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "de580c7704",
-   "title": "Liverpool technical director: Reds keen to appoint Manu Fajardo",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JbGMyWWswSV9YSFI0c0Ita19SeWExaHktVWpWOExkSEFuWG1NR2tqc2FGeHhFRUs0M2xaMXRMenIwelYyT0NNMzhRaFhiX1lsX3lwR1dMTER4VUFEd1BGSWRURlBGYWZv?oc=5",
+   "id": "e750bec146",
+   "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKRjFIVFpKZ3NGZEFsMGdZRWFWeDFUTWozeHo4MjBDVlA4a3ZBODkwczNYbGI3RnpMRDNFOTRWc2pGUzVJMHVkTGpIbEdTR0tCRzJUVzJOcTk2YnVrSE90aVNiLV9xbWZr?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "GB",
-   "date": "2026-12-24T12:01:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "d9464c7ce8",
-   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-12-24T11:59:46+00:00",
+   "date": "2026-12-24T13:10:57+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -265,14 +421,14 @@
    "topic": "Society"
   },
   {
-   "id": "711fc0992a",
-   "title": "Two taken to hospital after holiday park caravan fire",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMFRjMlQxdUo4NWdwamlXWThFLW1hNHNvVENTNHJISXR6TFhDdXRKNTNBSkYwdHZqUENZYnZYSDA2Ym9zN2doUDgxUFR4NnNrTzVOTGtPcEN3UDA?oc=5",
+   "id": "062f344cbd",
+   "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXXy1OYlpwUVdZM3VMUzE2RXFHbXF2aDlhdWhyam1DTFE0UWctYzNJdVJEcnRFSGpwYk9aSHpVY2JoQkpzcUVuSjFiWjRxTXUzMXRROFJwc3VORW5nZFE?oc=5",
    "summary": "",
    "image": "",
    "source": "BBC",
    "region": "GB",
-   "date": "2026-12-24T11:13:51+00:00",
+   "date": "2026-12-24T12:08:05+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -282,55 +438,38 @@
    "topic": "Health"
   },
   {
-   "id": "93e2a7859b",
-   "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
+   "id": "9263730e7b",
+   "title": "Man United will win the title if Christmas history repeats",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQkUyd1RfX09URkpzSVdLLThGd1BQcl9FSHFzdUtmbktjQ2N4Qmt0LTZrb29EcE16OXpOVEk1dVc5bTFEY0M0dmVTRFlBT3BwNkUzUnV6RC1LMWlGZnA2Vmw4YS1vQ3ZzdWl4YnlFU2tSdkY2UzgzRVdQc3ZrT0U2amlpU1J4Zy1IM3Bid2tZci1STi1aNDh5ZVQwemZ5cWZfWnNhLWl6VGJveDVi?oc=5",
    "summary": "",
    "image": "",
-   "source": "Al Jazeera",
+   "source": "talkSPORT",
    "region": "GB",
-   "date": "2026-12-24T11:03:01+00:00",
+   "date": "2026-12-24T11:20:37+00:00",
    "coverage": 1,
    "location": {
-    "country": "Pakistan",
+    "country": "United Kingdom",
     "place": "",
-    "flag": "🇵🇰"
+    "flag": "🇬🇧"
    },
    "topic": "Society"
   },
   {
-   "id": "51a82029ad",
-   "title": "Messi ad agency VCCP to land Goldman as investor",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUFxOGF6Zm9tZFNDT0pXVmphWDRuRHZnWkttUFV4VkRRaXRGYnBEN0tyOEtwMmhLcXpGYkZDTjhlY3RsY1pJYmR4OGhydlM2UHNVWXRMX3gxWEdhcEVmWm5hZk5DR2JmM2x6a2pKdkF2UkVZdkJBT1lxT3g3QmVsZHRSejhqZlJXSlRaTg?oc=5",
+   "id": "b185e19502",
+   "title": "Sir Ben Wallace says he was summoned to appear in a Russian court today on terrorism charges",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQXlOS0ZmeFZyY0lOaG12VG4ydlR5Y3Z0cG9JVWxaeVhZTFA3ZUpXVm92Wkd4UnFzOWVrUkFXQ0o2V0FGU1Vua19JTnNoWEFUSUVoQUZjcjM0TzVBd25Jb1VmSnphVkItUFNoNDBlU2QtQm5NQWNMaXBsUmhsMm9jU1J2S0I4U25LU1ZTQmZtNWk3eGZEVjlGZ00tQWwtYW5PeGhhbDNWc1FyYk1ka1JrWEpMeElNZFM2Z1JKc0xaVQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Sky News",
    "region": "GB",
-   "date": "2026-12-24T11:02:57+00:00",
+   "date": "2026-12-24T11:02:30+00:00",
    "coverage": 1,
    "location": {
-    "country": "United Kingdom",
+    "country": "Russia",
     "place": "",
-    "flag": "🇬🇧"
+    "flag": "🇷🇺"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "0613ee3f9d",
-   "title": "Oncologist says these two foods are proven to cause cancer - not sugar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVQ4b1RWRUNEeUc3UEV2NHhSVFRQc3gzNUVJa3luNnhDR3F5OEQ1WVRLOFUxWDY1QnU2eW82UXh5Vk1scU1jMmtNaW5vSHhRYjllNWRKLThQeGs0X2hMbGtoZklkckFVUW9qUy1SWU55YWNBZkl5cWdVQm5LbThfeHU2ZmlfRTFCY090eTRn0gGTAUFVX3lxTFBkTC1oaDJQX0ZtLUpXYjlXcUF0UTV3NDM1RDNDNzFTbTNPMXhNc3YxdzB0TVM2UzV5aGxQZktsMDFKcUg1SlhCNFdnNTNFZy1XOG5sUFJqNW9tNnNZSVNYaFNHU2hZNlJ3VGtJQ3ZhMXkyWjU3SVVmSXFVY3FzOVFlRUFscnloZEFSR0R5eFUyN19KZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Daily Express",
-   "region": "GB",
-   "date": "2026-12-24T10:58:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
+   "topic": "Politics"
   },
   {
    "id": "1086e155a2",
@@ -350,43 +489,6 @@
    "topic": "Tech"
   },
   {
-   "id": "9feca6e137",
-   "title": "Javier Milei: Trump will help Argentina take Falklands",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWRNU0NwazZqNlcyU1ctZHpOeWRwSTAzTENFLU5yT25NVm5lNnBNNXVJT3VvNWFibWlxSnpoajhMNHpCR3pjSzdYSnJPaWhXVGFfRHY2ZC1MZ2RwME1aY1lFNDNkdWV0Sjc5cFlmMlhKb2UxYnUyQ0N1R3BlVDJPb1QtYjdQVWxZeHlaTW9mZmhrLUg4MlllWFJweE5tNzBUaXlZWmI2UQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Telegraph",
-   "region": "GB",
-   "date": "2026-12-24T10:12:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇦🇷",
-    "also": [
-     "Argentina"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2b52155ba3",
-   "title": "Russell Brand's lonely Christmas as he swaps Florida sunshine for cold cell and 90p meal",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1pXQnZsQ1RjNlVFUzFHbEJXcjlmZHN5Vnk4Y25yYnNYeHBiWkdrZUthZ3ByaFFXeU00MS1BNmI2VFBuTWxNaWRMVXd4dk15VVE5VHFRdzFkMHA2SUVwdVBGZTI5bThaQjVzYzUwYjBjbWdCa1hkUHMxazlqaERnUTUxbEpVU2ZvVXNtR2xHVXbSAZYBQVVfeXFMUDZPQTZhSjQ1VkxGLW1LSzRzMUtsVV9rY1NQMUFIYjM2UXd4WnU2VHI0SVExanBJMXhXUy13TVdIbGYyY21mWm9yYVVlaXVSSWtwdGJzRjNkWWtxNmFJbzFmaVZTelFpeHZhSS1HRDhpLWRUV1J0X3JsQ3FZa2l6ajk3aTBna1o2eUZiMUVxdk8zbHhQRm9n?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Mirror",
-   "region": "GB",
-   "date": "2026-12-24T09:54:58+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "005c9fc633",
    "title": "Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWktWUTZIRXp5ZlhoX2xGTjFMbkZwb1dpTUk5MGRHaTdDdVBPMlFUYkdFbmFsUERWM0xEVXVfMW0xSXhjQVIta3JEYVcwVndoWWFNM3l0RUx5aEhRd1UzQUVOU3dweDlVemNVUWp6WEE5UXZOWElzU09JbHB0VDB6MTlwX1BoeFpIZGFXa1NwTUlsZ0VOamhfUU1pUQ?oc=5",
@@ -402,57 +504,6 @@
     "flag": "🇬🇧"
    },
    "topic": "Entertainment"
-  },
-  {
-   "id": "918a5d5cf3",
-   "title": "‘This Christmas is going to feel a little different for us all’: Eamonn Holmes’ family speak of their loss",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY19oUHJUMGdLczFYejQzd3ZmcXlXc29rZEZCSFdoYl90MjFQZm5heFNIS19LSldtQ2h3LVJ3S08zM2E2TzRrdjJMMkZCRG96M2gwbHhieW5KZ2J4NTRaZlFGcE5NUWpIZjRTTDV0bDVrNmJHcHU5ek5RRTJiMl9jb2FLVU1vbEpVM3JDZGdIVWVRN0xrTlNYejNzclk1VjR4TW9Nc08yMnVobFVYQUhvMk50Ry00UkdpY1U1c054R3V4THpZd2NkMW5HUmFZVkJWWWxDTlZuaTl1d3NsejV4cDR1T1c2ZkpWVEppdDUyMDQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Belfast Telegraph",
-   "region": "GB",
-   "date": "2026-12-24T09:24:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7ce2ffb7c3",
-   "title": "Everton & Premier League latest LIVE: Moyes news conference and team news",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UVF9NRExpZ1k4SlB1QUdsRnhWQ3phbUwzbXZqUjFMdlRYTWdFZ0s2Z21KMktld3RWRlg1NEx0aHE3dmFZS0dfTFNTWk5fRTdMS3hVMWMzYWFLSlJhUl94U25vdG55UQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-12-24T09:14:22+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5b5c73ac7c",
-   "title": "Drone restrictions introduced at over 150 UK defence sites",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40X1NpZlU5UmJReEhQT19pWm1SUklreU9YcUhvc2NjcGJEaC1ucS1uZDN2NWNWR2VWT0FBTF9IUzZXb3FuUFNvcHJ6Vl9UWmFGdzBCVmdQdFVXMWM?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "GB",
-   "date": "2026-12-24T09:11:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
   },
   {
    "id": "5c35592467",
@@ -472,65 +523,34 @@
    "topic": "Society"
   },
   {
-   "id": "b900cdac6f",
-   "title": "The 100 best male footballers 2026: what we learned from the data",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXRDclNiZ05WUEVJQUhNcU1tZHM0Nk1NWjhhUk9Za0xqYXMtak1ZLUJGT21lYmlxMTVCZmxEU3BoS3FTbUQtMVZKcUpVY25OU2NsR1o2WkIxTW0xMzg3amdMVzBXcEZ6NXZyTzhUYXBseTJ3aXRHQmliSWwwcXdKY0gtSVVzaTVLbkFrVWdHSFE3eGkxemZPRlpvdDdPYUh5VWJsby1rLTlqeE1mNDl1d0FySQ?oc=5",
+   "id": "b2ccd15f86",
+   "title": "US and China agree to extend trade truce for another six months",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
    "summary": "",
    "image": "",
    "source": "The Guardian",
    "region": "GB",
-   "date": "2026-12-24T08:07:00+00:00",
+   "date": "2026-12-23T22:48:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "United Kingdom",
+    "country": "United States",
     "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Sports"
-  },
-  {
-   "id": "bb97547b68",
-   "title": "Schoolboy’s mum blames hackers for mystery ‘adult’ spending",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLXVDNE4tOS15cTI0bGNHdlpERWVVT2ZwbDQ4T3hPRWFmbnpFbXVGMEtSUVpRbUlTbW1uTnREQW5QcFE5NmNDZ3c0ZExPSWV3Q3lnSWpaYkFTS21uc3RWMEdKZEk0ME8zUmV3eXk5dkxQWW9oLVBaMmlXNDRhbmE4N1pkUldjUDZlVEpZSkszd1BFLTJBRjdwVk56SEg5OFBpdGV3U0RVbjgwYVZ6MUhrcWo1dHFhcnNqbHZqRlNoYW1FdlViQ1Fxbw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Times",
-   "region": "GB",
-   "date": "2026-12-24T06:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
+    "flag": "🇺🇸 🇨🇳",
+    "also": [
+     "China"
+    ]
    },
    "topic": "Society"
   },
   {
-   "id": "bd36e63496",
-   "title": "Mathew Horne: ‘The Gavin & Stacey cast WhatsApp group is still vibrant’",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVi1ZLTB2ZmJGcXRjYkl0TGszX0Vla0h5Z25zVTBOdTNFdm5kX29MUmlKUDFrV3VVbW40UnpTdlMtTldGV0FGWFR2X0JZSm05R1RGbDFNZlpLN0hJVGtxcWF0V1ZlNFFVNE1VTlFfTzFoUkJKaGRIMk5zRU5qX210d2F2SGFSQlduUV9hMXNZOA?oc=5",
+   "id": "1439822b97",
+   "title": "Man throws twin babies from third-floor apartment window in Paris",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0V5eGQ1YVNkRU5naEEybXUzNHBBNlZ1R3ZhV01nRTBqbHhyR0hIUmpFRWpkc3VFM1VNOENOOXNfaVRWVEJ1RHZpckRpa2Z0bnlNeFBtYXdEb2p6d0xtN2J6dzBZUmI2Zm9va01uSTdaTDUzcnktVERkSWozWXBHa2p5QkZyakZKZ1Y5UFROT1gzUWlkc0hnbmJ3WkpMQkUwVm92U9IBqgFBVV95cUxQMlZPNE1DZUhTLTdZVjRSWHJrZWdfeFBrTHhQRE5LcFIwd1NheGZDcTJxWi1ZcEVzb0paQjlqbUJ4dlZVQ1ltemJKTUQyNjlVVmtpYTdGZG5mNTYwekwyRkJiS2lmNnVOZGJjMURCRlVoRm9FTEtickQ3NE41YzhsMUJPZU81VTFtRzBiTmh6TVRydjRHRTdpaWp0OThtMHpjY0lVd0VVZjBaUQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Telegraph",
+   "source": "Vanguard News",
    "region": "GB",
-   "date": "2026-12-24T06:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "28f5710172",
-   "title": "Man throws twin babies from third-floor apartment in Paris suburb",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzg0U2NOZXVnWjVFYUE1MXk1Mm5xUkZLREJkeXp6NDY4VDZOX0Fvd3I4RGVfNE8xRmdIcnFIZDF1NHBiWDNSb3drdElwLTZsaDZadnkyeVRncloyeXVLM2ZJdkpIMG80RlhEakM4ZjNqUFkyOTdsUVhQc2p2RXhxbWQtdXh0M0lxV0J4cHc1Qm5USU9aZlFPYzM0R3psVnoxb2Nr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Euronews.com",
-   "region": "GB",
-   "date": "2026-12-24T05:26:37+00:00",
+   "date": "2026-12-23T22:21:20+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
@@ -540,31 +560,48 @@
    "topic": "Society"
   },
   {
-   "id": "5dfce7f279",
-   "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY09XRG8ydHdCbFhaeEVlNlJZLTh5bzJxbmdxYWE0cldYckJYUTZvdWQzd0pRQU1DRnJPdHRXWVAwVDlIeG9fZ0haSUQ4ZldEY2l2bHljQ0tha09uN3F1QTRTeXhhRHFPSVBpT0tmNHJlMWg0QzYxVDhZRkt4eExlX2VhNU8xNHFPNTd5eVcwOVdteDkwcE1MVnIxa1p0TlA2Z1BITkZR?oc=5",
+   "id": "cc44051820",
+   "title": "BBC licence fee bombshell as ‘mass legal boycott' would threaten to sink Andy Burnham tax",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVktvMlJkWENScnJMMDZHbmMzQUY3SW1ZRENOQUNTZjFpM040S19UejVJUmNmeDNvWmQzQ2ZSWi1VWG83Q0MxUWg3MHdvNGQ3ZEszWXpsT1IyN2Q5OXNjNzEtLXRkZ0MyaFZMOGdidjJWZi1ObmZTb1RGaERubGkzeEFR?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Independent",
+   "source": "AOL.co.uk",
    "region": "GB",
-   "date": "2026-12-24T04:45:00+00:00",
+   "date": "2026-12-23T19:14:19+00:00",
    "coverage": 1,
    "location": {
-    "country": "Ukraine",
+    "country": "United Kingdom",
     "place": "",
-    "flag": "🇺🇦"
+    "flag": "🇬🇧"
+   },
+   "topic": "Economy"
+  },
+  {
+   "id": "52d568ded0",
+   "title": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RhSE9yZnZLT1VEZlp3UzIwbnpQaVNaS01XUC1CMjZwYzgzSy1FOG4wZkVvMVg5d2xPQzBjN25WWG9FcTdCemhybEpTMmVTSF92YlFUeFhkdm1Ea3BOWFdhZDFkc1pKVjYtOUdPak5kUWdEQ2VuSEhyaDVxMVhBRjlaSzdnU2k5NXlUaENpTV8tVEp4cVZj?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "GB",
+   "date": "2026-12-23T15:00:36+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
    },
    "topic": "Society"
   },
   {
-   "id": "b7fb4ba863",
-   "title": "Doctors warn of ‘holiday heart’ threat from Christmas drinking",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0d5U3dhX1NwOHNTUVoyV3E5VG5CS01PcGtOaVFZQTN6QnFkRXNtSHcwVUhVX2w0SHVieW10ZmdZWEVUTDMxR0t5RXBIR0Y3Y2d2TzdxaXNjaHRKRE9VY1RvTXNzZkwzNzFlMU1lT29rekoxdi1SdDlZZ2xqT1U0YlhvVWszaGc1RGNoSEp3bENWUQ?oc=5",
+   "id": "cf55747760",
+   "title": "'Significant' flu risk leads to new hospital mask call in Dumfries and Galloway",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uNFgwaUNrZm9yRDNfMUhmajQ1Y000Y1M3N1ZsYV8zODRIZWdPYktCTm5ZRmJ6NEh4YXVuaXF1TVNVczlSbUpvWG85bUNZZVM5RGtGWVhKMHEyWWc?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Times",
+   "source": "BBC",
    "region": "GB",
-   "date": "2026-12-23T18:06:52+00:00",
+   "date": "2026-12-23T09:30:44+00:00",
    "coverage": 1,
    "location": {
     "country": "United Kingdom",
@@ -572,57 +609,6 @@
     "flag": "🇬🇧"
    },
    "topic": "Health"
-  },
-  {
-   "id": "abca4c09c2",
-   "title": "Here's when Honor plans to launch the Robot Phone 2 - GSMArena.com news",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZURhalEwRTVqbEs1Wm52YTJuS3hOUU5vaFBjNS1ldGVtOThVOE84U1ZNZ2pERjZkcjhpOFA5N3NZT2EzMzhHZWItb25wWmlIVkVCVG9yOXJISVdlWUVLbzg3X0JRSVZ0YVRCY0I0RGJ2MlhWN0lYRGRxMllpWW9IeTZ0QWNYemI5MU5SeGJVNFM0bnpx0gGQAUFVX3lxTFBSRkREWVp2Uzc5dUppS1RJYUNBRzVocE5VR21OekNmQ2hCc3d1QmlrdC1PLUJYUDdmb3RraER2ODRsYjZVNDc1TngyZ05IZHdwdUEtYWdXVmhZZFdEblFXZlVSQjhLdVVNUVZRN1Mybnh4TUtIeTdBSDY0SGxzRGxPWk5OclRJeG1fWEZnUFhHVA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "GSMArena.com",
-   "region": "GB",
-   "date": "2026-12-23T17:02:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "25f0b84444",
-   "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzh3dXhBRjgzNDhQOU1Ma1NwLUJIWmUtXzcyWWt3YWFqdmhUR3NXSzc0LXZQM2V6aUx5UnVVbklVM1k4MzdmYVZZVnJxeUZsVDZkVkQ3VlJYX01MTFB2dUxMNEoxNU1Ncm14X0lNSWg3NzB5cHRELUdJZUZkYlh3aHNvTFRiUzFGTkQ0NHhEZHpzWlBVMmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RockstarINTEL",
-   "region": "GB",
-   "date": "2026-12-23T10:24:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "c445649601",
-   "title": "Schoolgirl, 11, makes astonishing 700,000-year-old discovery on beach",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamZGVzNHYmpLS3RTRl80ZG5xSTdsOUNIbmJrX3BRNWxYQ2ZtSlZpbFZKc3VnRGZLRHNvWGtZbktvaENlc2ZlWGlrbHdwUXY2NVpWOVUwVlNJc3kwYlY3WDdFRUVvSFQ5ZGtWQzVhTGd4czdELVFVdHNzMzNRekJIbW5aa2xEdmxwT09LSjd6TXZtTWx1SGxUOFpR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "EDP24",
-   "region": "GB",
-   "date": "2026-12-23T00:01:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United Kingdom",
-    "place": "",
-    "flag": "🇬🇧"
-   },
-   "topic": "Society"
   }
  ]
 }
