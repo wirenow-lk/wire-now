@@ -13,14 +13,6 @@
    "first": "2026-11-14T11:52:46.868447+00:00",
    "last": "2026-12-23T19:50:51"
   },
-  "cpc overtime fraud": {
-   "name": "CPC overtime fraud",
-   "stories": {
-    "8c9e18e73d": "2026-11-25T07:48:37"
-   },
-   "first": "2026-11-25T08:16:55.002692+00:00",
-   "last": "2026-11-25T07:48:37"
-  },
   "bimstec under 23 athletics championships": {
    "name": "BIMSTEC Under-23 Athletics Championships",
    "stories": {
@@ -768,6 +760,14 @@
    },
    "first": "2026-12-25T02:14:26.119697+00:00",
    "last": "2026-12-24T23:55:36"
+  },
+  "traffic accidents": {
+   "name": "Traffic accidents",
+   "stories": {
+    "37cb24686c": "2026-12-25T03:56:11"
+   },
+   "first": "2026-12-25T09:11:19.738801+00:00",
+   "last": "2026-12-25T03:56:11"
   }
  },
  "log": [],

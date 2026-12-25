@@ -1,78 +1,66 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 51 stories
+OK   Ada Derana: 39 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 24 stories
-OK   Daily Mirror: 84 stories
+OK   EconomyNext: 29 stories
+OK   Daily Mirror: 60 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 19 stories
-OK   Daily News: 58 stories
-OK   Sunday Times: 2 stories
+OK   Newsfirst: 17 stories
+FAIL Daily News: HTTP Error 429: Too Many Requests
+FAIL Sunday Times: HTTP Error 429: Too Many Requests
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 11 stories
+OK   Google Warnings LK: 19 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 25 stories
+OK   BBC World: 26 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 69 stories
+OK   AP News: 61 stories
 
-Biggest stories right now: US, China agree to extend trade truce by six  (8 outlets) | Bombing at funeral in northwest Pakistan kill (7 outlets) | Dutch court orders Meta to halt sales of smar (6 outlets) | No talks with India on proposed land bridge – (6 outlets) | Two-day Christmas ceasefire between Ukraine a (6 outlets)
+Biggest stories right now: Trump welcomes Russia-Ukraine Christmas cease (8 outlets) | Bomb kills at least 27 people at funeral cere (8 outlets) | Pope Leo XIV calls for peace around the world (5 outlets) | Police remove disputed fence in Arisimale fol (5 outlets) | Sale of Meta smart glasses banned in Netherla (5 outlets)
 
-5 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Island [2 outlets]: Once opposed, now under study: Sri Lanka government faces political te
-    important (also on Newswire) - researching
+* Hiru News [2 outlets]: Sri Lanka to mark 22nd anniversary of 2004 tsunami with National Safet
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    attempt 1 rejected: The spoken card says the report was presented to the Lok Sabha 'by Dr. Shashi Tharoor,' but the article says it was presented by the Parliamentary Standing Committee on External Affairs, chaired by Dr
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [4 outlets]: Traffic cleared on Colombo–Kandy Road following head-on collision
+    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: place is changed from 'Bogamuwa area of Yakkala' to 'Bogamuwa, Yakkala'; what_happened says 'this morning (25)' after 'moving normally again' but article ties (25) to the accident; what_happened says 
     cards OK (attempt 2, written by gemini)
-* The Island [3 outlets]: Opposition turns to IPU, CPA over rejection of no-confidence motion ag
-    important (also on Ada Derana, Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The article refers to a 'no-confidence motion' against Speaker Dr. Jagath Wickremaratne, while the Cards use the term 'no-faith motion'. This change/incorrect claim appears in 'what_happened', 'detail
-    cards OK (attempt 2, written by gemini)
-* CBS News [3 outlets]: Christmas Eve spacewalk disrupted by jammed connector in space station
+* Newswire [5 outlets]: Arisimale land dispute: Fence removed following court intervention
     no AI summary: saving the rest of today for important news
-* BBC World [3 outlets]: Nasa shares image of 'Christmas Tree' star cluster on holiday eve
+* Ada Derana [3 outlets]: Cedric Doumbe hands Jake Paul another devastating knockout loss
     no AI summary: saving the rest of today for important news
-* The Guardian [3 outlets]: Judge tosses legal challenge to Trump’s planned Miami presidential lib
+* Al Jazeera [4 outlets]: Peru landslide death toll climbs to 64 as rescue operations continue
     no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the number 2027 is not in the article; the number 2027, is not in the article
-    attempt 2 rejected: The cards state the truce extends 'until July 10' (in what_happened and key_facts), but the article says 'until at least 10 July next year,' dropping the 'at least' qualifier and the year.; The 'why_i
+* Al Jazeera [5 outlets]: Pope Leo XIV calls for peace around the world at Christmas mass
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
-  photos: 11 too small to look sharp, using the clean cover
+  photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (The read operation timed out)
-    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
-  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-  Fact Base: 17 facts and 2 people saved
+  Fact Base: 8 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 9 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
 Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 108 story pages for Google)
 
-Countries: IN 38, PK 38, BD 38, US 38, GB 35, IE 35, CA 37, AU 37, NZ 33, SG 30, MY 32, PH 35, AE 38, IL 38, NG 36, KE 32, ZA 34, GH 29, FR 34, DE 32, JP 7, IT 33, ES 34, BR 34
+Countries: IN 37, PK 37, BD 38, US 38, GB 36, IE 35, CA 36, AU 36, NZ 33, SG 31, MY 34, PH 33, AE 38, IL 37, NG 33, KE 30, ZA 35, GH 30, FR 34, DE 33, JP 8, IT 31, ES 34, BR 34
