@@ -1,53 +1,81 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 1/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 37 stories
+OK   Ada Derana: 36 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 9 stories
-OK   Daily Mirror: 18 stories
+OK   EconomyNext: 16 stories
+OK   Daily Mirror: 20 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 12 stories
+OK   Newsfirst: 11 stories
 OK   Daily News: 13 stories
 OK   Sunday Times: 71 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 36 stories
-OK   Google Top Stories World: 70 stories
+OK   Google Warnings LK: 37 stories
+OK   Google Top Stories World: 65 stories
 OK   BBC World: 30 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 71 stories
+OK   AP News: 68 stories
 
-Biggest stories right now: Why is Sheikh Hasina's planned return to Bang (9 outlets) | At least 14 elderly people killed in retireme (7 outlets) | Navy rescues elephant struggling in sea off K (6 outlets) | Sri Lanka marks 22nd anniversary of tsunami a (6 outlets) | Russia hits Kyiv with missiles after Christma (5 outlets)
+Biggest stories right now: Why is Sheikh Hasina's planned return to Bang (9 outlets) | Brazil retirement home fire kills at least 14 (7 outlets) | Navy rescues elephant struggling in sea off K (6 outlets) | A Boko Haram raid kills 56 Chadian soldiers (6 outlets) | Sri Lanka marks 22nd anniversary of tsunami a (6 outlets)
 
-6 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* The Morning [1 outlets]: Lessons from Ditwah and 2004 tsunami: DMC gears up for future disaster
+* BeritaJejaring.co.id [1 outlets]: Tamils Honor 2004 Tsunami Victims Across Northern Sri Lanka
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Sunday Times [2 outlets]: MSC backs Hambantota’s container expansion
-    important (also on Lanka Business Online) - researching
+* Demokratis.co.id [2 outlets]: Indian Ocean Tsunami Reshapes Coastal Warning Systems
+    important (also on De Último Minuto) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: In 'what_happened', 'facility' is used but the article says 'port'.; In 'what_happened', 'cranes and terminal equipment' is not specific; the article lists ship-to-shore quay cranes, rubber-tyred gant
-    attempt 2 rejected: Name mismatch: card key_facts[1] states 'Hambatota International Port' while the article states 'Hambantota International Port'
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* NBC News [1 outlets]: Nor’easter threatens post-Christmas travel as 62 million face flood al
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Daily Mirror [2 outlets]: Sri Lanka to battle for final Olympic cricket spot at LA 2028
+    important (also on Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: Cardinal highlights the importance of loving and protecting every chil
+    important (also on The Island) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the summary is too short (199 words) for an article of 1031 words: it is missing information. Include EVERY fact the article gives (aim for at least 200 words in what_happened, details and key_facts)
+    attempt 2 rejected: In 'what_happened': 'protect every child' is not stated; article says 'protect human life' and 'cherish every child'.; In 'key_facts' (fourth item): 'love, protect, and cherish every child' is not sta
     -> no cards; posting with the site's own summary
-* Ada Derana [2 outlets]: 17 high-capacity motorcycles seized in Ekala; two suspects remanded
-    no AI summary: saving the rest of today for important news
-* Daily Mirror [2 outlets]: Train derails near Botale Tunnel on main line
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: At least 20 dead as Nigeria suffers second Christmas crush in two days
-    no AI summary: saving the rest of today for important news
-* BBC World [3 outlets]: Hezbollah protests hit airport again after Christmas pause in Beirut
+* IMDb [2 outlets]: J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Euronews [4 outlets]: Boko Haram attack killed 56 Chadian soldiers, wounded 145
+    important (also on AP News, Hiru News, The Guardian) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (The read operation timed out)
+    attempt 1 rejected: key_facts must have 4 to 8 points covering every main point of the article
+    attempt 2 rejected: the name/word 'ISWAP' is not in the article
+    -> no cards; posting with the site's own summary
+* BBC World [3 outlets]: Hezbollah's top military commander targeted in air strike, Israel says
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
@@ -55,9 +83,12 @@ Top 10: 0 fully explained
   photos: looked up 24, found 1
   photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 11 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 3 stories judged by gemini:gemini-flash-lite-latest
 
 Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 105 story pages for Google)
 
-Countries: IN 38, PK 37, BD 35, US 35, GB 32, IE 34, CA 35, AU 37, NZ 29, SG 27, MY 32, PH 37, AE 35, IL 35, NG 32, KE 30, ZA 32, GH 33, FR 32, DE 33, JP 9, IT 34, ES 32, BR 30
+Countries: IN 38, PK 36, BD 35, US 35, GB 34, IE 33, CA 34, AU 36, NZ 30, SG 26, MY 33, PH 37, AE 35, IL 33, NG 34, KE 30, ZA 31, GH 32, FR 34, DE 34, JP 10, IT 32, ES 31, BR 31
