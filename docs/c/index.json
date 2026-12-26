@@ -1,65 +1,69 @@
 {
- "updated": "2026-12-26T08:19:26.665831+00:00",
+ "updated": "2026-12-26T15:06:44.440107+00:00",
  "countries": {
   "IN": {
    "name": "India",
-   "count": 37
+   "count": 38
   },
   "PK": {
    "name": "Pakistan",
-   "count": 36
+   "count": 34
   },
   "BD": {
    "name": "Bangladesh",
-   "count": 37
+   "count": 35
   },
   "US": {
    "name": "United States",
-   "count": 37
+   "count": 35
   },
   "GB": {
    "name": "United Kingdom",
-   "count": 35
+   "count": 33
   },
   "IE": {
    "name": "Ireland",
-   "count": 34
+   "count": 35
   },
   "CA": {
    "name": "Canada",
-   "count": 33
+   "count": 34
   },
   "AU": {
    "name": "Australia",
-   "count": 38
+   "count": 37
   },
   "NZ": {
    "name": "New Zealand",
-   "count": 33
+   "count": 26
   },
   "SG": {
    "name": "Singapore",
-   "count": 32
+   "count": 31
   },
   "MY": {
    "name": "Malaysia",
-   "count": 34
+   "count": 36
   },
   "PH": {
    "name": "Philippines",
-   "count": 36
+   "count": 35
+  },
+  "AE": {
+   "name": "UAE",
+   "count": 35
   },
   "IL": {
    "name": "Israel",
-   "count": 34
+   "count": 35
   },
   "NG": {
    "name": "Nigeria",
-   "count": 32
+   "count": 35
   },
   "KE": {
    "name": "Kenya",
-   "count": 28
+   "count": 32
   },
   "ZA": {
    "name": "South Africa",
@@ -67,27 +71,31 @@
   },
   "GH": {
    "name": "Ghana",
-   "count": 33
+   "count": 36
   },
   "FR": {
    "name": "France",
-   "count": 31
+   "count": 33
   },
   "DE": {
    "name": "Germany",
-   "count": 32
+   "count": 34
+  },
+  "JP": {
+   "name": "Japan",
+   "count": 10
   },
   "IT": {
    "name": "Italy",
-   "count": 33
+   "count": 34
   },
   "ES": {
    "name": "Spain",
-   "count": 33
+   "count": 32
   },
   "BR": {
    "name": "Brazil",
-   "count": 34
+   "count": 32
   }
  }
 }

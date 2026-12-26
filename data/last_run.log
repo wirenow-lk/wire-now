@@ -1,68 +1,67 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 5/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 31 stories
+OK   Ada Derana: 37 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 21 stories
-OK   Daily Mirror: 28 stories
+OK   EconomyNext: 12 stories
+OK   Daily Mirror: 17 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 16 stories
-OK   Daily News: 13 stories
-OK   Sunday Times: 2 stories
+OK   Newsfirst: 12 stories
+OK   Daily News: 15 stories
+OK   Sunday Times: 59 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 28 stories
+OK   Ceylon Today: 0 stories
+OK   Google Warnings LK: 33 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 24 stories
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 69 stories
+OK   AP News: 73 stories
 
-Biggest stories right now: Russian missile attack hits Kyiv after Christ (8 outlets) | Sri Lanka marks 22nd anniversary of tsunami a (7 outlets) | 14 killed, eight injured in fire at Brazil re (6 outlets) | Why is Sheikh Hasina's planned return to Bang (6 outlets) | Ousted Bangladeshi PM Hasina plans to return  (6 outlets)
+Biggest stories right now: Thousands protest in Bangladesh as ousted PM  (8 outlets) | At least 14 elderly people killed in retireme (7 outlets) | Chad says 56 soldiers killed in Boko Haram at (6 outlets) | Sri Lanka marks 22nd anniversary of tsunami a (6 outlets) | Sheikh Hasina says death sentence will not de (5 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [4 outlets]: Landslide warnings extended in several districts until tomorrow
-    important (also on Ada Derana, Daily Mirror, Newswire) - researching
+* The Island [5 outlets]: Boko Haram kills 56 Chad soldiers near Niger border, army says
+    important (also on AP News, Al Jazeera, BBC World, The Guardian) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Use of 'extended' instead of 'issued'; 'high soil water levels' not stated; 'living near' and 'roadside risk zones' instead of 'in' and 'areas along roads in identified risk zones'; 'Hello listeners, 
-    attempt 2 rejected: key_facts[6]: Claim changed from 'have been urged to remain vigilant' to 'must remain vigilant', and omits 'be prepared to move to safer locations if necessary'.; key_facts[7]: Claim changed from 'hav
+    read 4 articles: The Island, Al Jazeera, BBC World, The Guardian
+    attempt 1 rejected: The cards state the army 'retaliated' by killing militants, but the article does not describe the killings as retaliation.; The cards state Niger withdrew 'to focus on its own borders,' but the articl
+    attempt 2 rejected:  'According to Chad is army' in spoken field not found in article; article states 'according to the country's army' or 'Chad's army says'.;  Card claims president claimed Boko Haram had no more sanctu
     -> no cards; posting with the site's own summary
-* Newsfirst [1 outlets]: Tsunami Remembrance Ceremony Held at Peraliya
+* Hiru News [1 outlets]: Missing cat reunited with Welsh owner after eight months in English ho
     no AI summary: saving the rest of today for important news
-* Hiru News [3 outlets]: Strong Winds and Rough Seas Expected Around Sri Lanka, Met Department 
+* Ada Derana [1 outlets]: 278 arrested for drunk driving on Christmas Day - Police
     no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: Sri Lanka observes two-minute silence to mark 22 years since tsunami d
+* Hiru News [3 outlets]: Special train marks Peraliya tsunami disaster anniversary
     no AI summary: saving the rest of today for important news
-* Newswire [3 outlets]: MP Kowsalya Narenthiran postpones appearance before ethics committee f
+* Newswire [3 outlets]: Mano Ganesan says Sri Lanka-India bridge will be built one day
     no AI summary: saving the rest of today for important news
-* Newswire [5 outlets]: Sri Lanka Navy rescues elephant struggling at sea off Kirinda
+* Hiru News [3 outlets]: Rain and thunderstorms expected across several areas of Sri Lanka
     no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28
+* Al Jazeera [4 outlets]: Ebola death toll surpasses 7,000 in DR Congo
     no AI summary: saving the rest of today for important news
-* Al Jazeera [6 outlets]: At least 14 people killed in retirement home fire in southern Brazil
+* Al Jazeera [4 outlets]: South African fitness influencer Sbahle Mpisane found stabbed to death
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 5 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 143 Sri Lanka + 75 world stories (0 with cards, 105 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (0 with cards, 105 story pages for Google)
 
-Countries: IN 37, PK 36, BD 37, US 37, GB 35, IE 34, CA 33, AU 38, NZ 33, SG 32, MY 34, PH 36, AE 0 (FAIL), IL 34, NG 32, KE 28, ZA 30, GH 33, FR 31, DE 32, JP 0 (FAIL), IT 33, ES 33, BR 34
+Countries: IN 38, PK 34, BD 35, US 35, GB 33, IE 35, CA 34, AU 37, NZ 26, SG 31, MY 36, PH 35, AE 35, IL 35, NG 35, KE 32, ZA 30, GH 36, FR 33, DE 34, JP 10, IT 34, ES 32, BR 32
+
+Posted today's Top 10 round-up
