@@ -1,119 +1,340 @@
 {
- "updated": "2026-12-25T21:38:32.162696+00:00",
+ "updated": "2026-12-26T08:19:26.665831+00:00",
  "code": "BR",
  "name": "Brazil",
  "stories": [
   {
-   "id": "5a348d364b",
-   "title": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSjdtRkgzekxfYXBmdVFRckxKSTFhTzhRQUI1UXFGMkVBXy1mT2d2NHZ4c2kzM1lQbWNIY2o1M1JxWXFxWFhIdUZORjRTQzdEeVBDdmk0UVUxRm00Wklkb3JQLUw3VVo3dEVDVDNnaU5DU29pTTh5VExqNV9QV1NyQm9CbUhVRXd2cFdsY0xUSTVkM1U0YUZYNHhIc3luU0hHNmlGajFzM2ZfUjN3VF9aa3NmQVBKY3ZxWHBrc2o1NjBhVi1oZnhTR3dlSnk3TGxRT29qU0huaFJ1OTVEOUxyM1R6NlRteVNUODV2czA0ZUxLQmpZLUdz0gGGAkFVX3lxTE42ak1nbmE3TVVWN1JYVlRCRXIyQnFINFFvUWpjeHp0S2lJVjkxWDVmMGFITlZ4a2VlUkgtaEJCZlJPbGZIdGh2N2N0NzlSS0NxbzUxRnJITUVmRnJNQmdWYTF2d1VaLV96QjFOeFVFU2JYbHQ2ZXZkcm1FT0VuQ2g4REVWcHlnbDVxVEtEUGRGZVF5dTJMcUV6bjAtWmppYVoyVzFSd0xrX19ObHdwdmZURDBHSnJLUmNjcEJKaGtRRmNRVmQ0M3VTR24weHotc25rM0oxTDhpNzhsSWd4X1ZJeFh6Q05lYk8tQ3hMWkxGd3VpcDBwY0xJZnFpM29GeWFxTHJDM3c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "O GLOBO",
-   "region": "BR",
-   "date": "2026-12-25T20:45:46+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b6c7d1111a",
-   "title": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGUwc1EtR0xlQktTXzg5V2kwRmdNd1NTaVlvOXJXRFFZQ3ZSTjN5d3hub3k4Um9NeXQzeGlsMTR4MzdVdmNYelUyRk16eENUWXhzeC1pMTMyVjVTU0cxeDAzamR2dkJuXzZLa2JxWWNPNWVhbnhUWjdWMW5WeG9saXRkcVQtMzRVSzJmZS1KOS1uTE1MS1FVNHMteW5PVDk2RkN1X2g2aDQwQmFITWpUYzB3OEtaLWRrV3BlOXozdlFUTjYzbkM5WUprMlBhb2VZUi03OUZGMkwwOGUyQjB3?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "UOL",
-   "region": "BR",
-   "date": "2026-12-25T19:34:26+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "081c0a01e6",
-   "title": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRYdDNpZ3pNTHo2RHpLWWRlc1ljTm5Qd0tjR2s0bXF6bVlyLUpHVHZCT3dCNVFOeWZpMFFLU0JsdWNrV0JQNlhPZTNDWDRSM2hVZ3B3Tm95QkIzc3ZTY2tSTmtDZTdOckVxek9haWNwU3UwbkJtSXdaUTJfRDZDMDZnTk11WWlFT0xEQWNvaFRtUkVtVFd5clY3OUpyNzN1M3JvTno1SDdqYUJxODUyNGhlSEhBX3Z0c1E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNN Brasil",
-   "region": "BR",
-   "date": "2026-12-25T19:33:39+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "feec8035df",
-   "title": "Astros de 'Two and Half Man': Charlie Sheen faz apelo por reaproximação de Jon Cryer",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0praVNkYzVCbU1aUXVWNzQtdGZ6bjdfdjVHY3RYV0hiRnAyekFCZlhMZDFmSUhMNEl2eTRIQVpKTGx1eHZZX21EOElIOXNvQ2ltLXJKNHhzX0VlV054R0FvTFJ3OThJNzljR3Y5R1RLbGt3UTZtTXZFLVlpek1lOTFzYktMRWlDTElpUE41bWNoQnJnckZQZFdCNmtNeFZ6S3BCRjY3Q0IxdTl3OTdCNg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "UOL",
-   "region": "BR",
-   "date": "2026-12-25T19:06:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f110906f0f",
-   "title": "Quem foi o brasileiro que marcou a vida de George Michael, morto há dez anos no Natal",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDVMdXpIWjZNTl9nTVlIVmliaVFIYXVfOGtBNjZYSWhSOTNwbmhRZnlrTlJpQ0VDeFctbnIwQ1BUekJMTnZ3a3RzVmtrRlJXcTFIVnF3TWRYallxNlQ5ZnpmVDdGZVZ4WHd5YUdhZVVzRms1Y3NDUG5pTW5UMnMwOGZacXBVbjJpcEROZFdoTHZJUWI4SmtncUdzRTY5dmpZOHV2WUJlN2QwRURQSnBSOUJqbXNwRGlkTVNuTGxuenZMVUFVZ0dEdl9jSlNQLXJkUlhXVHRsWG9hd9IB6AFBVV95cUxObGJWLU5tWmFHMXd2UzNZVmxVMkRxZTJ6M1V2ZkVrUEY0OGFTbUk5c2pIX1FETkRyTWpqQlRzNFZWNXR4WE04MzBxYXZEUDgxcDVPUUxlYUlxWHJLNDdsX0NFVlJSN3UwbEd1RGQ4Q0tUdTNraUZGZFkzbHRPSEg0bkpWZ1BlclkwTTE4eUMxZkthSnBKMGZZYTBGRWJwYV9lYUR4enF0UWc2YkhCcXA2VU1uRTgwbGUwY2Y2WndOUm9jWC1iSDFMX185ZFFuZ3NjdGJzcUJHcHZKeHBVQUt3WmFCT1JfRGo1?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "O GLOBO",
-   "region": "BR",
-   "date": "2026-12-25T18:55:49+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8d4a7a368c",
-   "title": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUN4SlI2TEVGS254U1RIcjlzZjBLVW50SzVWQ0NJeWhDZlBRUW1SbUlNcE5PTm9nV0twTGQ2dFlJdzYyYWswUUpNc29xcUJjUWRtLVRjbldGcS05YW4yZ2dWMWhSdWw1eUZyaWR4TDJVa3RSYlVkdXRaRERkdFd1NUZaYnJoUkRpY3RNTG9Dd09mdXdsNXVkdWtidU5WUjNXV0ZJbEY4Ml8xXzlJdXotZVBrc3RqRTTSAcYBQVVfeXFMUFFWVjNLdlJiWjJORWhBR3pCbVgtVnVNOGgteGVzMVkxNVJEMzdHVlc0Wko2UDVwS2JhU2lWZE9qRW55MlJPTnFhaHgwc2FMQl9BVXNuRy00dWxIWmRCRDY4ZnBaS3lOSDhPNkhyOHRUZGxWdmJ1eWtuSUVWRVBWb19UYXVEal9SWTlWX3ZQXzg2SkF2d0xkRkFEVTZXNlk2UUExeDFMS3BYRnJzOGVBWDJLUDh0WWpjdUhJSGpGSGxPNC0ybEdR?oc=5",
+   "id": "c0a2f71567",
+   "title": "'Um verdadeiro herói': vizinho arrisca a própria vida e resgata idosas de incêndio em SC",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFNQSWJwcFRoc0RCQVZ1aC11SloyTzdtMUZjNmh3eTFFZ2NyWTM4X2EwREFLeGMwUElIR0tianNlbmNCWGg1T0JNNzFzNWRvUmJGQ09lVGNVVS0yNHNJdVQxcUhHUEFXUkpyT2ZEanNCNnJXVnItSzcyWWFQbHlLZkEzMXN3QkxiTVVtdEN5YXZuWkItc2s0V09ybDLSAasBQVVfeXFMTWJMclRDbEZScnFlcHpxME9wYXA3MTI5VVpuRF9tMXVrY1pwU1pHS1BGOEw4WlRCVFBJb00xejlPbXZfTU41ckxfb3VKREZ6dUdacUdFQ0cwWWhLTExiaUxnS0ZiS2ZHdlNHS1l3WHVKNzNWci1GRW5ySXRwTjF0SzhZUmMwM2RrN2kyNTQ4S0FuQWw3LWVsS0xsbWVlc0hVR2JGM0YxQU9BT1pz?oc=5",
    "summary": "",
    "image": "",
    "source": "G1",
    "region": "BR",
-   "date": "2026-12-25T18:50:56+00:00",
+   "date": "2026-12-26T06:30:12+00:00",
    "coverage": 1,
    "location": {
-    "country": "Peru",
+    "country": "Brazil",
     "place": "",
-    "flag": "🇵🇪"
+    "flag": "🇧🇷"
    },
    "topic": "Society"
   },
   {
-   "id": "c81752b0fb",
-   "title": "Defesa Civil emite alerta severo de onda de calor para o Ceará até domingo (28)",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnkxZ2ZrSVhtZ0t4b1lWdG1wd2RsVjdoRmk0VVd1MEMyTktpdDZRWVA4Q0dnWGZoMVA0dkUxREdHam5tTUFnMHR6TUxZVWM3czFZZFotT2M3cmJpbDFEcTFfWjFBQjRER0k3Vno5bkVDRmsycVhqRmlqT2dKMmRYWVpSVGpYbV84NlBPT20zbjhncmM2Qll6RTBUcUJhaVNkSEpmTVJ6R1RlVnpzcGNvVGR2MVAtRWxwTkZDdzk3SG05VVhsaEJIcy0wTmR1bDVNWkhN?oc=5",
+   "id": "ae55d463b7",
+   "title": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWRENFhPOU9oNHBHRlVYYUJZWjBTTjNxd04zYWFMdVFwYS1ocDRfMUtIUUlmaXpQd3FVQkV5QURjT2tCbVJzSk4xWHE3bE01R2dGOC1fY25tMTZWaHFQYW5jWmxIRHN5aVU1VnRmU2NzUk95WnM0X3c4OTE4UXRXaFV6UEhkYWpwWFBRR0lUVVhhZFRUT3dpYWlETnNMZTI5Vi1UT2psR01pcjdXamtlUWF0RUVGUQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Diário do Nordeste",
+   "source": "Vatican News",
    "region": "BR",
-   "date": "2026-12-25T16:10:12+00:00",
+   "date": "2026-12-26T01:56:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f49e6a9cc7",
+   "title": "Bills frustram Natal dos Broncos e vencem duelo direto pela liderança da AFC",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeWhTRUFURk8yZ3UyNEszbklOOUxCRko2WGxTcDUzUExkbEltTF9ZYmVTaldmb1g1YzRmTmZreGRzLTBmck90aElSQzFPbEFNWUZ4Uk1QZ0IzQXU1VWFqeUhTQ1hfTnM0eGtDRTFzaEVBclcyZW4xMms2MW43U3cyNGVhdDFXYm9kMXg4N0lmbE9KY1hRc293VGJCeTB3RnZNZ2RaZXNGNWJ2dFRFZmFRdzdMSUtHdjVtUlpnREdJREUxYUtNZEdqWHpiSU9UR290dmc0ekdkOHpuajFX0gHrAUFVX3lxTFBxUm9teThwa2tKREh3NmI0RkhhVWNQYlljY0V5ZWtVVDRrR0doUGN2TTV0Y043aE52ekNVMkozSjV4NHp3ODVGREVkS3EtSUNvOWhtVkNtR3VnYVI5bXBwTjdLNjhNUy0zdml2MHp5Z2RCaFBXRXdLQS1nZ3UzeGdyZmNjaDRoQmtnQXQ5LWoyMmY2aEx4Q1pFVVFLRVlfUlZIR19GU05BNmdscTM4d1gza0g0SDlCSk9oeEVQaEJZTHZKMVpVZHhQeVg5ZGh3b2NIRjhLN2pYMXVwOVBnQVpqY2tWTjU1QWhBUlk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ge",
+   "region": "BR",
+   "date": "2026-12-26T01:24:39+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d1672c5eb7",
+   "title": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0NFdl9TV2RIYmdoVVV4d2lPVWxJTWREa2xKdXN2aVpTM0xkUnNaZzEzdjl4bjVNWlotZ0VzSXdRT3BCaTB6OG5tMkdHbWQ0Sm9aRWh2dG8zMTVfTjRveUoxMlJEbDZkaFZHb2Q3UTJOMFgwNm5hMmdkMWgwVmFVMmpPZmFaMWtseDlZdGNUZEZEcjdxQnphMkxyQlpDbHhHRFZ3QzM2d2RkMHd4VmtTRUJKNTctWTBhMlhyaVZGXy1KcHU0WlB2Ukl1eUd5aVlwNXFWeUh1YzHSAecBQVVfeXFMT0pMN1pWeTZUUTh3Qk1rb0YxVE9zQUVhWHltalNnMnEyYnVzNzZvakxoU3JRYk1zWWhLeGJPMkU4bnQwSjhrVEpId1dQWDFDdVhVSGNjMS1hUGFiQnJpeDVpRmd3VWNNUTlONTdMRnRyd2laeUR3TGIzVWR1OFpWeGdmVko3N0I3X1BENmkyc2xndFdPN0VVNkdhTndpRlpSd2VUaVdIdnkxNElreWNWMWx4d0ZkdjBHXzd4di1XOUJzMzlOazl6eFVic3ptQnBMaG53a1ZnWDk1a1NIWG1mVGoxR1liaEpn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ge",
+   "region": "BR",
+   "date": "2026-12-26T01:16:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "7751639cb5",
+   "title": "Professora morre após ser levada pela força da água em Rosário do Sul",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWZaZk55T0NPLS05U1VBX0dSZTlBYkh3QlZDR3FyTU04VUdLb1lnYzZFYjdaM0diX0daNVRxdFZtN3NHRzNCWmdBQjdGYy11dVRNVklxWFBoUnoybUIySHJRMWVaTkZTVXdnSEFJN05qZHpFb2tsWEM0aWNza2ZIOFQ1dy0yVDdzQy1KWkpkd3E1YmV6c05SWGR5Qk9VMGhDVUtJRVdsZ0JJUmpXVGYwV3NpZWFyc3JhVWVJblo2TkZWN2JGN3RPb1lYVE5reFMyN0djUW5FOEN3N2syeG5EWUpwUVpzT1pPYVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "GZH",
+   "region": "BR",
+   "date": "2026-12-26T01:14:47+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "22853d089c",
+   "title": "Trailer de Avenida Brasil 2 mostra reaproximação de Carminha com família Tufão; veja cenas inéditas",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdHVoMDZDdXJxTC0tUzBRSU9tXzgxb0RHSzZBbjZsejBrZjZvNUxLRmZjMmZTYmdCUnlFWmppc1NPU2c2UXl2Q1htZWxLandFY1gwR2t2QmZ6U1RPS2dYS0U5bE9LSXVOTFVEd1RmUzk0MDdhbU01SDdOVkw2RlprZTI3Q0hiOHdobGVDNlhVdFFJUU1fZnRUOUhTaUhuU2R3eWhrQk5VdUpvLXBJR0FJOHdnX0V2S00yVVBhd1dSVGtkeE9KMzRSQ0NKMTJ4LW1fdDhnWjcyNVRKb1JHaEJpeVI4RWNWYUR5dDNLZzFHOXQ5RGM?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Gshow",
+   "region": "BR",
+   "date": "2026-12-26T00:48:03+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "b75f9c5526",
+   "title": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTdZYXNqTXNnTG9CdDVlbEVGUU01c2tOX3pnSGxfOUZYZEJjZTZtX3E2NnZmUUE3dkxmX0RTVVRiR29xbmZvYl9KRGY3WWY3bmttLU9hZVBhLUFBRDRJTHVRSzRkRjhHZEk5aWlkcVd5czJLX3c3X2V3X0xLd1hyem8wQ2l3QTdrNTZSbUhRVjFTQzhYQndYSUgxanhvZ1FhanhvQklXWFfSAbcBQVVfeXFMT1lHQkk2MVJtQ2ZjZzJkVXVQTUhMeVdTdTd4NUtDTXBNZUV0SzdOT21zbkYtY1FzQWlRRHNsaXhfdmxtQWlNaVlVbnp1RDUxamV3amV1SmlBblRSUkQ2MlVkNWlic192Qk11Z1haTURBY0c3c2JTQTl5eWdIRWtXVlJjN0g0TGNVdmhfZVFSZG1QQmhsQ1V5d3hZcndfODN5OWNRSGxid2FFcFNVMFpuWG1nc0VHdzk4?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "G1",
+   "region": "BR",
+   "date": "2026-12-25T22:35:56+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2493e0234c",
+   "title": "PGR propõe excluir 4 ministros de sorteio para relatoria do Master",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcERXb1lfNGdyc3I1S3NwMF9fV1RMMDdfV3pEWVBBRXhnNlJOX0k4RHZteDNUX3lUdE1oN1VyTW5pUFpVNVluVTVXRTBadlRLWHhtZ3pRdkZhdG5UMGlfSklKWWhxMUN1WjRCQXFGRTBTMGxSZHl6M3RiNGN5T21XdzY5azBPcHFOQ1NYX2Q3S0xMSTd6N3FxSmh4ZzltZS1Yc3d5Wk9ZMnVPY1FJdEE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Poder360",
+   "region": "BR",
+   "date": "2026-12-25T21:53:28+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5175d3e654",
+   "title": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbUl5WTZ1R3lnaE1TZzY0WUxwdXlMQVBuLURNTTZQMnZDMDFtdHlOOVpFTUVvWHpmSVE5eUV4RC12S1N1UHJoRGtwbXB4SEFCSkUySE9xb1RuZDF1OUFmSDNhanFTM0UyeWNJOElhZXRVSENKTEZNX3NuTHhJbEpuaVVLTnBlSG9OWENpUE9wV1VLSzE2X0xlRVk2WkZEd0E5T2x0N1FreXA3QzlWTzctMzNvOVNXYWI2YzBOWFJUZEU5V2U1Z3hwV0d6Yw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Gazeta do Povo",
+   "region": "BR",
+   "date": "2026-12-25T21:41:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "0b4843304d",
+   "title": "BH tem Natal mais quente dos últimos 11 anos em 2026, com temperatura de 34,9 °C",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWkZvN0tGaXVFM1hlWDNWV3J6TmR0S1FKR0JRLVUyU2daT2JLR1FQbDN3azRteklHT2JSd1lJc3BNWTNaMG9nUUJQd0o5TE9hMkd2ZnJsN2VpSVlKYThFNWtZakZuVzdjcEhaVnpyYXVwR2cwWHZFcUJnR1JNMThhS3RmRkVnZ0VGd0lfT0ZCQzlOTzhDRHRNVHBwQmlPR25VTWNDaFJQOUduaGlLeFJVU0hvdkQ0Rng2RDhORGhBcloyQlBtSTM2anJBcUhldkFFMTRNd9IB4wFBVV95cUxPZkE5NEd3Ump6U2xQbVZpYXJjTE82b2JtYWhCWjlKUkFvUmJkUDBXZTdudFJqRXFDUG8wTWYyTFp3WDNLVFdDTnVQR0MwNjJjUUh3NFVjUEhUaXYyc1Y1TG56dEo0Q2hwUFA3d1FHMFRuamV2RHR6bWtfX1ZBUkY1RW5Qak1YVExaWE91aG14a0ZMaG91OFVrVS04OGc3X2M5ejRKU3N3VWdWSWZpRHBDbzhYbXg4UGtyWGJSdUVRUGNZTmw4RUdlNmdiMmNVRkEyMl93d2JpUGo3SmlmaXVPcnVhRQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "G1",
+   "region": "BR",
+   "date": "2026-12-25T21:24:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "eae605d3ee",
+   "title": "Filho de Clint Eastwood comenta morte do ator e agradece apoio à família",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXB2OGlaNkZhaHJqZ0t0YVVmQmUtLVBPeU9JWFRlQkRHS2RxMWZZWENqNjBZcjhTc1lucFZwS24ydnZiR0NMMkVhdFZuSnctS2hrVHZOcmItQ2tScFEyWmE0eUVJS0hoY1ljZndsckc1UFYzb2QxZUhpdXlweUtXSG0zOUt1S2VXa0VPdEl6VnF5N0p5SHlRRGpXZ1BtT1Z3S09hTVJhNlN4S0RuTnJsZg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "UOL",
+   "region": "BR",
+   "date": "2026-12-25T21:17:05+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ddcc55e4b6",
+   "title": "Justiça determina que Light restabeleça imediatamente luz nos mais de 41 mil imóveis sem o serviço na capital",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZDBkUXU5enhRUFJiZnRXb0pZaXVkNVVKWW02TU4xNFotNzhwalF2blZtczJPSGt6V1UwUEhQTGE0WVlfc0ZfVzRwUDNKYl9XaGo1Y1F2U0o1OXZFdXFVZHp3MHlsMFo3UlBxZTJBNUVET3I1RjVPNmpJQVBVZ2I3YUlHSF92QkFBbnBPTm5oekdkcjBzMjlxcFAxQlNXNzNIaE1mMDBwWG1sNE5yUUhTTjR3T0ZSNWZaUDMwODhielVEVnFTTzNNOVZOZ3Z5M09JclZpRGZOaElsRV9Ud2doUXpva0ZNSnJ0RnBTWTZlekxaSkRrUW8ycHhfRVg0bnlIeWfSAZACQVVfeXFMUFNlVGxzekRmNFV5SUo0cjRFSUQxYjZlX0FYSFNvOHJvWnlRVnlDdmFNeUttX3U4YTR5QmZxYW53cGZ1NU5NaGE0ejA3UGpLT1RSbm1qS0JvRGhtTnktQjBXdzJULXlxdkVCaUdGdk03RzVCckdkbmh3Wmx0eEI5ZjdjUGNwTXlvMzFONkd2ektEVmc0ZVVTaFNQUTBYbG9ERThZcFBWLTY1MlJpLTJCQWJ4b0lMTzZZV1BIT2lkUzJxcnR1bTBaYjF3VUE4UkFRWklrWXhLX3hmQUdHY2xhSk1YR29RdHA4VmlrVUE5OFBORkVXOEY1MTV0aGREY0VHLURnUm1WZG4zcUdkRzRJUnA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "O GLOBO",
+   "region": "BR",
+   "date": "2026-12-25T21:07:09+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "32edf60eb5",
+   "title": "SP com Natal mais quente da história, litoral com sensação térmica de 40 ºC: o que explica o calor?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0RmQ0l3TDFjZlA3R1Etek5JczFFbmxWZWtKOFdUTERjLUVfU3o5TFE4M3gtQkJnU181T0E5dWVDMjJtdUlnWVh5d1dZbnIxSUljWEx2OGhZcFJpbkdDdUtHSkotUmhra0RqTDVKaUpabEZzbVlnbjFrMmdDc1ZkajB30gGHAUFVX3lxTFA5blYteVhDU2N3Qkp1WlR6dzlrZlJfRVFiNG5iYmJ5Zk5wb1FGcDBuaTJoaDQtUy1HRGR4c0YzNzRaNG9WY2d0Y2NmV2o1X1VXUjdGWE9xMURYM2VvZXlmd0swbGV5cVU1bkpSM3FhX3g0WjZyVkMza3JXQ2ptVG1kXy1vb2w3WQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Estadão",
+   "region": "BR",
+   "date": "2026-12-25T21:03:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f552d5fdb8",
+   "title": "Quem é o único ator dos filmes de 'Harry Potter' a retornar na nova série da HBO",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVTRoekNKOFVpMVVrWGpNUzdONzRRLVRIWmJxbjRZM3RaRVNtLUtXQ1NYbkp1SXNqS05IUzdvaVU4S1dFYVBrM3dWdDJYVXlDalBOazZGSUZsa0swaEpDT1FEWmdWVFI1RWRwbjNoOFFtWWhQQmxyaC1LclpWVTJDSGt6Y04xMXlpZTJTN2hkV1NteVdRckFNc2ttR0s0dlRSSTBTd01ld1pxNFQ4R3dJSWtRd3lmaGtXNnpQMWIyajEwNVZQd2RQelRDY2dBekNZTEHSAeABQVVfeXFMT0V5NS1GblByalMtSlF4V2xHWU16QmFLRjRNYmZGNVZ6Q3N5T2hSQndnZTVWQVo1NXlfdHpkV0hwaTZocWpmSEtNcXg0c0lUV2NwOUwzSVM3aFVWNFliZjVzbG16YnJiSnhMVFJFVDR2VVl1RTJvN1VTNUNqaGxQWXk2TXRrQjZOd2FmbEVhLUxFYWJvbldkaW0xQjVSd3I2OENNSUsxeFJqeHE2azEyRGpNSWRqN2E4MGtpcUxnNmN2Q3NXMjY0MnhhdS13cFhDeThtYzNXTEtHMndLTGZqM2I?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "O GLOBO",
+   "region": "BR",
+   "date": "2026-12-25T20:15:51+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Entertainment"
+  },
+  {
+   "id": "a354a49d07",
+   "title": "Raphinha 'ameaça' marca histórica de Messi no Barcelona e sonha com recorde: 'Não é uma loucura'",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMDFUbXdzeVY3dEt6VjVNeGoyUERFTGJSRTdnbnBva1ZHa3ZlZGVLamNQTE5SSHpidThySVgweHZhTE4xWWRwSlMzcDRhbHJDWGJmTHZfZUlheUFQZ3I4TnZmWm5mcmRhNnNvQkdZbWc2RkJKWFVhRVNyREtWSU12RU5MWDFrSnFTVEZfQUdGS0hNelFVeW5BN0N1NmRWODY4VnRlWXVDSEdLS1BxMGUtTTZHWkp4UFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "ESPN Brasil",
+   "region": "BR",
+   "date": "2026-12-25T20:02:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Spain",
+    "place": "",
+    "flag": "🇪🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "249bf3acd6",
+   "title": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRTFTYzA3ZmlxY0pmZVpxaHBMQTdIQ1BUUXhiRFVBaGhWNzhkYm92UEhtT1Q3WVQ3THFxMUpVX0RYSkM0TDNDRGpHeVFibUhoZjZQeWVjSEhvdm9NeUMwWjQtb9IBaEFVX3lxTE9JSXZ4VGtNT0pfZlNUcjE1YloyNDJVS0l1eU1yT0dNNnFsMXVZN2R3NXpTN25wYW1ESDRQSUxDbVQ0d3Jjal9lOFJCeGVtUUN6TG94VEtqZlZ6RU5vU1ZGV2xZaGxaZVRG?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "BR",
+   "date": "2026-12-25T19:08:05+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "China",
+    "place": "",
+    "flag": "🇨🇳"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ba2749443c",
+   "title": "Paolla Oliveira compartilha fotos no Natal ao lado da família",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjBnOThaNjRtSjZMdnV5N0NuclB0cEJpYWFZMmZTTDZBbWlxejhKWWNTTWZ6LXZvSFdMSFpYZ0FnYk9xQjJGajc1NXZpY2VPa0dhR0pROGVKbW5Bb2g4NTdjRmduMF84WGt5MkRKMVhLdzdxMHR3aHZ6LU9hQTNKQmRjbVVHUjdxWGNFaVFGdHRWdGRfZlotS2RaOFJwVWdSUEFsZVdBQ254MDBMcXVKMU9rd2kweWNDdlHSAcgBQVVfeXFMTkgxdFpCbDZlZG94dU9KNE0zNUtBQW9kVnlReTJaWkI4ZnJhZWRMVU1udExLd2d2Z3FJcU9fSGNPQXMwWmlwczZiX1ptY1hIWndjVTBodnRnVGFSOW5wOFdLclNnaHZfSXY4a3JJb1RIajdTVWh2dGVhTERFSm1OWXkxRXNrbkhTNlBmOS11V2gycWEzUzhmZkJFdm1GejYycG1GSWEtMG9aNHdnMk0zQWlrWERmWnJKTC0xUnU2OUh4NXhhY0RGTEk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Gshow",
+   "region": "BR",
+   "date": "2026-12-25T18:31:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1ccece1563",
+   "title": "Chuvas matam ao menos 115 na capital da República Democrática do Congo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkJoWWEzRHU2VTVrLWVla1FQTHRRbW9mdzhHWWxhLUNreENMN2ZKRXJBVEJvVFd6eGw1eUg0clZjbUh0Qm9ONVRKVVc2Yk9KLW54TXZ4dHlOT2ZQM3lwZ3B5Y0Z1NmRnUHdwd3Z1YmNnOTRxeG5jZGhLd244ZDVRb19JeHU3Y3FkTV9VQ1NWR2lScWc1YnNwMHRwU0RtbW5Hb3o5VWtQZzVzMEJEYlNCRjZyQk1sUHNSZXFmUw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Folha de S.Paulo",
+   "region": "BR",
+   "date": "2026-12-25T18:29:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Congo",
+    "place": "",
+    "flag": "🇨🇩"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "388710b6c9",
+   "title": "Dotemu faz promoção de fim de ano na eShop com Streets of Rage 4, TMNT e Marvel Cosmic Invasion",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnlrWFN2enlQUGgyQUlLbS03NFFiaFI4MC1CN2VGMWhJd0NJZWNvV1hpdXBxRy1WNHVtNnZVSVpMUHRsOXhhVGRjc25CUGl0dFRReTFDU0g5N3pSYzFVMVgwTmFtWkpWbkVOVmEyMXFkN3piazVpWVNQaU1MR2xYZmdXbHJZa1dHUU45VlItYmZsaGttbXBXVE80UEJIV25Pd2R0ekd3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Project N",
+   "region": "BR",
+   "date": "2026-12-25T16:58:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Brazil",
+    "place": "",
+    "flag": "🇧🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "3a8eebf409",
+   "title": "Milly Lacombe: Por que 2027 vai ser o ano para saber quem é quem no futebol",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUpTMlJMVTVxb19NaVpLSVpNa05Xci1NdjN5VmVZSmhyTDZDWlVRSGFDSmp0ZlRERVR4MUlRRFJ4eG9HbTBaNS1xUHV5cHY4S2phN0c4bkxwTGxtLWlzTG1XeGJQNjNjR3ZMTjBEaXZEa1E5dWxWY3FSdS1IeHB1dnJTTVdnZ2ZQMEV3X2xadzZhaThpdzlxSGl4VlV1SmgxdmtEZm5kVXl3bjhwT25QdUxldlZpdGMtVWVKQm8zREotTXBPeDJz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "UOL",
+   "region": "BR",
+   "date": "2026-12-25T16:21:46+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -140,14 +361,14 @@
    "topic": "Society"
   },
   {
-   "id": "78f54b5f14",
-   "title": "Vojvoda renova com Fortaleza, e Série A completa 20 treinadores; veja lista",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTURlMThXVDAyZlF4T3FtWExVMDZDaVdjU29TeTBmWUkyTmhMQXlrVmxkNFN3aWZoSUR0LXpIa3NmSmdiLXRRazFLdzg2T19xN1UyYml4UzdwQUF0VnB3OWVKX0dOdVl6UnlNM00wcm9rejhycVpnaUM1T0RfVHVHQzZQaVBRd1Z6dlpQN1Qyemtlc2otdUlpQ0dxaUJiZk9nZDVGdGVEb0ZPOW9VRW8yWTZQN3NwcThFMEt4WFhWenB2R3VsenJmTjRNVkE5SEloUGc?oc=5",
+   "id": "f52a28515d",
+   "title": "Vacinação contra a covid está atrasada para 95% dos idosos e gestantes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdjRtdGFFVkdkVno3dzVOOHlxcVJLWFdROXQwN2NPNGZUYWhHSXV3cVZLcW1JYVlDVDJJSjNNZEFXTERDN0dDbWZ6cFNqT1BKU3ZJcmQ5MmR2cHRKLTFyR2VUUURVRG1aTEVUSEZzN2hscTJ4VExyMVB3MjBZMTBGaUFmX1FLX1BfcjhCcFZYLWZuMjlNWjgwWGRReHJGTExsZ1RTa0VwS2p0dE5UeUs4akVlVlBfZ0VRZGxZTtIBwgFBVV95cUxNQVc3M0dfT3VxS1llZGpJblZ4LUNDZzNBNUZGZmF2clF0cXJqVks2Wkp5SFoxMUdkUl9HZWxSYkZ3TURvSnBSbkVBekdvck9lSnlubTMyaHpGaHkxcjhsTVRXNl9fY3d1S2c3N2M0ci0tVzVSWVg0WTlwRGVVTm1RRWdjbnVPcFRfQjFucjE2V3Y2SWRUek55Rlk2UV9OdHduNTdpa09mTWc3UDJSeEViQk1mRmZmMEc1N0FIZXNBc2ozdw?oc=5",
    "summary": "",
    "image": "",
-   "source": "UOL",
+   "source": "O Dia",
    "region": "BR",
-   "date": "2026-12-25T15:13:02+00:00",
+   "date": "2026-12-25T15:47:13+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -157,14 +378,14 @@
    "topic": "Society"
   },
   {
-   "id": "86e823a7c7",
-   "title": "Surto de salmonela mata uma pessoa e deixa 43 doentes; manga pré-cortada é apontada como motivo de infecções",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORkJqUlFyNE1VMGItVUM5UmpwVDVKSHZOZ29HMEpzX2lwYVlidzBPQUE4c2xNWGZtdWtxdUZVTEVDY1o2SWFmNU1lcFBRWnJFVzlsTlRRTEt2aVBHc2hLVjFtQVRudWdiV01OTU1vdU9YcmtNb096Q0RPWXZhZ05TaTg2bUJxRmlyVTJTRS1udHItdWtpOXVCczVFOEpEOENUcHh6djBkcE83NWpoUHRMemNWandqenQ4bnNMcTZRelUwSU1jbnpWN1hrR3p4ZndjRlp6MEp1V3BSNkxieGRLYS1uak1rRnQxMDVVdmZyeXRjcnFFN2fSAYQCQVVfeXFMUDU2MzFtSEdLNDBGaF9OMUtEdzRRZnk3WUtHeWVBdXhLazQtU2FxY1RHZnhkZDN2M1IzM2VnbTNKVGlRM0JkZEdIRC0tYTluVXMzUHhpa2JqVDd2TE44dFc4ZUtGQTRkWlZDWEtybTc2SFVfdmxYZVlyazZjbGQ5VFRuQ2l0ZjVobUlLWlZNbnRPQkFyRWg2Y0VldUtNVTdzSUxGWURuUldwTzdrVzg3R3BFdGxzQUNlSkN5SlVsWlRwd0ZEX1BTQUsteGZ3OFlYeEd4SERIYU5ja0ZDWjNCSktVeHA5UzViZzJidTl0dTRLWWZQbnhVdVlycktXTkMydWVqbXc?oc=5",
+   "id": "a732650afd",
+   "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzFGUl9FaF84VUVEVVNPREFEazhWamlmbXdVTEpUTHdQc3dRMkE2WnVfTDVpdTdLSU9seXJXb0hkeTl1RDB6ekdQNEljbkRHTXpYZVZlWEpPbDhTT01hY3FmV2p1MXlxT0lKcDdTUGN1cDh3WVJ6cHQzem5VQ2R1QjJBTjhOWXZISk5jZ0U4R244UGRLaEwtQ1pLcG1XcjVQSWltRXVQZTZDZ0FvdTJXWUp2RUcwQVpPVlpN?oc=5",
    "summary": "",
    "image": "",
-   "source": "O GLOBO",
+   "source": "Agência Brasil",
    "region": "BR",
-   "date": "2026-12-25T15:02:43+00:00",
+   "date": "2026-12-25T13:19:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -174,14 +395,14 @@
    "topic": "Society"
   },
   {
-   "id": "c61d8ce50c",
-   "title": "Cleitinho passa natal com aliados e participa de chamada de vídeo com Flávio Bolsonaro",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdnk4STk5V09FYTc4MjBoYWgya0VuOVBCWTRYRlpLLVpQN1FKV1lTUGdXT1h1YVBFRUlwT080aGJtOVQ2ZUZvRWFoQVlNaFc5TThzWlg3N3pzX2NtQ0VqRnhfRGRxZTNLNjBMTmlyVG1aVzJGRmZlNDJfYTVFTUZLcjItTjZqZml2b2hNNXJLN0RWNUdhTlZ6djZiX0VSanRDRkRhWUNfc2lWUTg0aHFvMEdqRW5raXR0Q0lKUlk0S3R6dHVZVWNhdFh0SnpQbDNCRUVkOVRR?oc=5",
+   "id": "3b9a935bd5",
+   "title": "Três tendências para o mercado imobiliário em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVdVNHZXOVRqbDY5X0hCLTU1eHM1UjZqV0xxSE11WmxROHQ0TFdSUmtkeVpXdFloVUFLZHpDV1haekQycnNNMFRaSzE5ZGxCaC1GWGVfTEhlMjRmdk5xTjk2R202SHAtLVdBVFpkUHZsc3E5aW1kZkh4M3EtVFZxb2NTQ0dGa2VmNzRldE02Vm5JNXJQaFNlUUkwaDEtZkd0S2ZSdU5EYkt6dmFuemoycl9HTXBZTVd1NThpNl9FNXjSAcYBQVVfeXFMTUJzVmQ2dUZpWUhBSEtDaEFTSXNUT01LVEE5U2tHZlFiamxSWWZod0E0RjljOU1keG5tckUzQkVmaTBKMkZ1Qk9mbmwxamdGdnowaE5jWXdYX3hRbzliZTI3NlppMWxtbzNBZEZZN0g3Q25UaE5IYlM5d2ZXUVdDeTZRUWpyUnVnel9sVi1zSFNhbjZRMGpMSjE3M0xUMzZUN1NWVDh6SHJLS2pSVUVuM0dRVlBkX0ZQRllKTG5ZbWJrSkNBS0J3?oc=5",
    "summary": "",
    "image": "",
-   "source": "Rádio Itatiaia",
+   "source": "O Dia",
    "region": "BR",
-   "date": "2026-12-25T14:58:22+00:00",
+   "date": "2026-12-25T13:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -191,121 +412,22 @@
    "topic": "Society"
   },
   {
-   "id": "de8af13a69",
-   "title": "Após temporal, moradores de Capão da Canoa passam Natal sem energia elétrica e reconstroem casas atingidas",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXdoM0x3aFk3Vl94STlFU19PSjJvQWo3ZEZIXzZ0Sy1Bb0E2Tnd4MWZGM2txSjZWc3p1andoMzZXOUtPWVdwTGE3bmZWM3g0RHBzQmNwM1htU2U0d1FmM3RHTkRMcEhZSTJXVEtVOVF4WlVJQmVBNjd4MTZGSkNEQVAycjl2cUVkalJidmtLaHVlZV9fdlNpVDhIQmlwQTlmdWFqSmRPcmxlVmZBbnBTTWlvY0dyVllkSnBVS0U1WGhiQlNUMmJjOXNOVUJwMDF1OHJfVmJHdHkxMk1IcHFXRl9KS1NyaHNpZUE?oc=5",
+   "id": "0b5a61e8b0",
+   "title": "Trump chama Cuba de \"falida\" e diz que vai decidir sobre invasão em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEFoWUswaE1yZktLaHdHbUhLTnJldjBqeVlsTmx3RmpMZEJYazAtTWZ0YnBuRHlrWEwzbzdEM3I2cTlCcXpZQTJsSHZEOEFPR0UzZ1MwNU1MelJOM0hvcGRjRXVCazVhZTBzbVNfN3JtOVlNNmFwX1Y2eTlSQmdueko0M2RDaWdhN2c0SWJMejUzSmpYN1FsNFc1eVh6TTRDZWt2c1ZyRlQ4UQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Correio do Povo",
+   "source": "Metrópoles",
    "region": "BR",
-   "date": "2026-12-25T14:49:56+00:00",
+   "date": "2026-12-25T12:59:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "Brazil",
+    "country": "United States",
     "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "affaa444b2",
-   "title": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmdDYkRoZ2R1WTlaTkJxS1ZjckhBZVllcU44NEI3dGdlTzFqeFUyOUdjY1MwNzlWZnBPYzVvTlpRQUxSUlEtRnlFNVA2aUgzX3lMY3ZPLUllUWhfT25vTV9ld2VhZ0VQQ2lWeV9YTHJGODVuekVCeXN4aTF6dy1seHVFNzZuWFRHNVdzWmk3bGozMWhhQ0h3OXkyTjZpT2ZvUGVIbkxvR3VxWU9STzF2ZjJxczVXbk5NRW1mbEhn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Folha de S.Paulo",
-   "region": "BR",
-   "date": "2026-12-25T14:41:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ddc79fa5ef",
-   "title": "Jogos de Natal da NBA: quando surgiu, tradições e a programação completa do dia mais especial da temporada",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWplX3RhNGlTNFpUcmJMUWJzZ19ZWWNoN2w4Wl9wam1fTWJxbHdSRkxYcXBOb2g1cTNCYVJmV0Q2cUtFUFQ3OGNteHFRbms3R2lMY0UwdFVibXM5OTlsMlhJZjhNRlNkSW93VWRSUE9BdVllcGFTZndSZ2dOeTVDUHFMRmFOSHQtZWlvUUxDUXRjZkV5a0EwOEdpU1doYU5oeE5NUlZEVGppS0dvTFp4SDVUOTl0NGhiejcxSFRyZHVvN2dRZ1czSWE2Y0puY0Z6MzBJ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ESPN Brasil",
-   "region": "BR",
-   "date": "2026-12-25T14:35:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "6c8492ce16",
-   "title": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWh5cWp2R3FRdDl1Z0VkSWQ5WlVPUXczODBaajB4ZXhLYmVaQWNGanlNcEVuaEVGMjFPcmJGUEx3MkRzSFU3WkNQdHhsa1JscF9iSEtXUlRlUlZLR1RXVnhQOGNMcjdnZ2MxMHpsaDJWMlUxd2Jhd21sbE5pUTEycU1zcGpmdkV5aklSU0NKSFJDZGY1Slh5S3I4b25WNHpZR1ZZZS1GZk1CMmFWVG9MS1hB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Folha de S.Paulo",
-   "region": "BR",
-   "date": "2026-12-25T13:59:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "bd465e3aa8",
-   "title": "Raphinha não descarta igualar recorde de 50 gols de Messi: \"Se sigo assim, não é uma loucura\"",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVE95NGhPckxwV1lYUlZzUFVaX1J2enJDbEJrX0VPVnNDenJHUFl3N1pBTFlDcUF3M2llZ2o2VjFYZUdxUG9ONVdMa0g0eE55Ym9kSWN4M2xnZEFBUndudWdPbFhYZW9GVWdubG51VjMyVlJmMlJNczdlM2dZb3VYU0JRQ1Vxa0VBR2xJSWptWFB0RlVidHhiTGZEZ3oyc2RrUFU5TmE1aVU2MG1oamw0N3ZMU0NoaGxoTEh0b3h4eW9SYUJlTTh6RmxyZ3YtOTdJakdjQ05UZ2FINTJabThaNzF2QmpIc2Y4czV3M2RzazREcDJGTEpRVjJnTmJMUHFHdG9DbmNPRGo5MVdVeEtv0gGeAkFVX3lxTE1JVzBXcVNhSWZVanV1ZHBsc3ZwT3BjbjQ4RjB1OGgzVWRsMFdrOHJyZDhtN1pLa0JKNkVnNGExM1ZiYUhsYXRBaTJ1RElLNkRLSEhrRTE3RWxzY25rRkNnbjNkU2dvNmFCT0JTTjFZbm9jX01pNmI2dFg2eHZNa2JYWGdqZWlEZFE4VVExNDBQUWlzZmZfeUpfTWRNQWttanVEN1RWRnhHYlIwUDItLXh1THl4T3RzbHVDdk5VaTlMS2NVaDJFd0hOV2x5b3Vfa1ZQWWtLUWFPbUV3NXNZb0hLOVN1ZHdjZ3ItbWxXU0tNaUJPbXp5UlViQ01iOHREQ2xYLWRWWlI1NEdSSDgxRWNaSXVGb1I0WWUzQkV4Rmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "ge",
-   "region": "BR",
-   "date": "2026-12-25T13:23:44+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9f6dc109cb",
-   "title": "Robe vermelho e tule: Sabrina Sato e família celebram 1º Natal de Rio na maternidade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmhsYkhMVW5IeEp3WVJqemtyeG1OUjdTeVRrcVdJQk5BUGN4MWtyVjh3dE1nVzJoSlg4VnRDVXJWbWxSSFlheW9lUjg0NHhCWE80bzYyTXRZQ2RnNUlGU1FqM05sUGZLZnlySWhiSHF2N0MzNXNXdGREY2pZcERMR0s5OFo3QXliblVFTGl6MU1mQjcwWGlzbnN2SVRvendUWTFqUGRiM1Z6anY3cmpab1lFdWNxODJm?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "FFW",
-   "region": "BR",
-   "date": "2026-12-25T13:00:10+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "21b6d85c4c",
-   "title": "Caso Master: por que Gonet não aplica a si próprio o critério que aplica a Mendonça?",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZzJydUwybTBaLTRFSEVMbmRGbkhEZTFPcTlYNHUzWThjRzRZTzd2SzBZMmRFbzJsdG01UUNEUGhENTZCZ2Y2ZUp3S21mcHBZSUdLZ0k5blZyUHljVUdPWVk5Z1pNZkNBVG5MWmEwUFIyaFNLb1c1TzF0X0huVWd2X3FqSmF3OG5vc2YzZVJuZ2MwTWlvc3pkWHJfVU9pWHE4UHd4QmtYWDVjbHc2MkhfZEpkYi1sMlVjQm1uUjFtbnVtaUozdnJoM05Vd1F0b2Y1Z3fSAdcBQVVfeXFMUFlXY2tWTlM2dTZENF81Q1Fram5hem56dlB0bFAtUmlxRDlmVmszWk9Md0xwN0piNkVmVjdvYWNKd0xHdHJJRU1pTXpxMVR1WC1lYWFZcHpQcjM0YkZLWUlRbnpHQnlFbXNMLVdUNEhmbGd4RWxxM2E5V2diTVB0NjN1RF9hSGtibkRjWkVhdWV3TmFmTE03SzlIaThnTVFCWEkyaFl6VFF0V1R2SUdoWk5MeGIzT0hTNzFyd2tnamlWbXpobGlJckk1SXdHQ2JieTJmN0xEWjg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Estadão",
-   "region": "BR",
-   "date": "2026-12-25T12:56:37+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
+    "flag": "🇺🇸 🇨🇺",
+    "also": [
+     "Cuba"
+    ]
    },
    "topic": "Society"
   },
@@ -327,34 +449,14 @@
    "topic": "Society"
   },
   {
-   "id": "b87085bb02",
-   "title": "China ameaça EUA com \"contramedidas resolutas\" após Trump sinalizar apoio ao controle de venda de chips",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQazZ6Tm1CMjg5MTR1UHc5T2Q4Wi16YU9yYnNraEpjbV9peWRFODZ5eEgxNVBSdllWS2RvN3lCbTZJM2hwNC1YMjU2QlVxY0V1RW1ZejdyT0U5MlRFbEVVMUR4WVFKTVZtT1llM205em0zdU1qV2pxaU9Eb3R2LUtFaDV5T1o5UWp1QWhkemdvYWc4alVZWXlLamZ3YlpQeHZDelNqOVdhbHBsQzBhbFQyb2RiZnlCQWZ3cWRzSV9yYXVPUDczMW5FeVJkZHYtdUxGUnlBMS10NHBDRnMwOGZpaE0tQWMwc2p3ZGZqODMtWE5fQQ?oc=5",
+   "id": "436c8768dc",
+   "title": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mYlFCQlJqLWlCZ3Z2bkJxWlVKY2JlSjhLc0thSm5KWURxOFFpWVgwOXAtQWZndUlMVk8wUlJQc0dzT08xMHV5bHU2dWI0RGFxY1FTeXItR1FjUTlxMmRWVnc1UdIBaEFVX3lxTE5XUDZTNVpuX0hIZ3dBbWhOR2twUnkxUVVHYy11SkNXMzN1TkJDTHhoVE0xUElteE9GbEE1aEdROTRoZy1LYlhDUkZoY2l6bVJqclFleVZram51WW9aRGUyNmVqVXlJTGha?oc=5",
    "summary": "",
    "image": "",
-   "source": "CNN Brasil",
+   "source": "BBC",
    "region": "BR",
-   "date": "2026-12-25T12:28:14+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "China",
-    "place": "",
-    "flag": "🇨🇳 🇺🇸",
-    "also": [
-     "United States"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "642b623cff",
-   "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Vatican News",
-   "region": "BR",
-   "date": "2026-12-25T11:28:33+00:00",
+   "date": "2026-12-25T12:18:49+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -364,35 +466,14 @@
    "topic": "Society"
   },
   {
-   "id": "90391debfb",
-   "title": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXhsakJyR0xGTnplb0xwcHNjY05Gd2EyVWxaLVZkTEpvZklHQl9ZYjN5YVNpU0JITHE2Z2lEdWJFejJNbnlqeE56LW9RWFRGOHNhWUY5TUczcmNIZFRZZ01mc0M4cXBTdEhRVHhiYjNjWC04QkZKWmZBVzNWRUYwLVBuWlltdElhNGZlSUZ3STFRcm1Uamw0WU1sZWtjVnFqYW5FU1YxWHhZWk5DNkhmeQ?oc=5",
+   "id": "5bc05ff88c",
+   "title": "\"Não temos tempo a perder\", diz Celina após sancionar lei para salvar o BRB",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkEyT1FlQ1hqd3E2QTRIMTAzZlN0R1FSTWtjU2ktc0toYmViRGwwQmk1bDNlbDZxRFU3RlZLMlo1UUFzOVJsdkVTWTNyalgzRjkzamRkT0ZOTzIyX0dPcms5QktBZ2c3b1FIaHIzRldJMUJDZ2ZSdklaSUQ0bk5XaFlDWTNMNEctQV9ScEJMSC1nNXY0YVprX2JLdk9tX0JRT1VXWHhEQ0ExTXpqWFpidU5wbzRXckxKUmFDdXRsWQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Poder360",
+   "source": "Metrópoles",
    "region": "BR",
-   "date": "2026-12-25T11:20:26+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Cuba",
-    "place": "",
-    "flag": "🇨🇺 🇺🇸 🇻🇪",
-    "also": [
-     "United States",
-     "Venezuela"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b9882b5ddf",
-   "title": "Centauro é condenada a indenizar cliente por atraso em presentes de Natal em SP",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTENRamxDZnZ6SWZCZVRpWFlHa1M5LU1DYi1CSEhWbTFjSjZvbVJER3pGQXo5RXpPSmgwa0xERVQ2UDBRNll3WUxidVJGU3hTT29NTWJxTFVmdWpKSjhCTnRaZ2FqVkdHTXV5UUV1VTdTblZwaUtMdUJ0NFpyOWdla3VSOGpHdWxCV3dGSENSQlZaU095TVVRV1MwVlZ5elRkRXZpSGhEb05iSzVKUUp0M0RIaUFIZ29RaXFJenBMcVJ4M0xCNGhqcGpuUEVvUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "UOL Economia",
-   "region": "BR",
-   "date": "2026-12-25T10:49:23+00:00",
+   "date": "2026-12-25T09:48:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -402,14 +483,14 @@
    "topic": "Society"
   },
   {
-   "id": "32b792f9fc",
-   "title": "PF aponta que Paulo Guedes intensificou captação de recursos para empresa investigada após veto da CVM",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUNMcUhzMFBJWUxMOUpybnUxMHlCTE5lb2JuZG5KUUF3d0tmcFdWS1ZEeHk3MkVwSWxCQWZYN1hiLTZvRnBvajAwRXp2bWtPZE1rWERwdUVBSnZjaVFCZFZLTHdWVndCY0g1X3BreGE5dXRSOGFTQzNoOWxBblgzRUU3RWhwZm12bTNwNFZzR193ZHA1aVVHQTZpNFFTT2pBay1TQ1NsUndiNERPZUdncWJ5N0VvaXFSZURYc2NQbTJrMnNzQWhobVZ3VG9RT21kZWc?oc=5",
+   "id": "d5f9ede33a",
+   "title": "Na noite de Natal, temporais deixam mais de 110 mil clientes sem energia no RS",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHhBUmZsc0NaZVdBZEUwb2VPUnNhN05ZcHpQZ3RWZmhWUjIyNEJzMjd4ZkFWaC1Da25QNTUzbWFYYTJLNEEwNHhqR29nU2Vlc3ZRYWZCMVlJRkNJNFlGb3Qxa19nSWhjYm5nTVAtUjdDc0s4RFZqUnl2MExLbFJjbFZ5TE1FZWVRYzNVaTgyekdFTTlmQ2x2SExNb2hXaEhsd2dpUVh0bFRHNnJzMDRsM2Z0RW5JUVk4ZEdZbnVEQnV1WXlaWUR5dU9kRy1fUmhSWk9Ec3NHaXFfZw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Brasil 247",
+   "source": "Correio do Povo",
    "region": "BR",
-   "date": "2026-12-25T10:48:35+00:00",
+   "date": "2026-12-24T22:44:07+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -419,14 +500,14 @@
    "topic": "Society"
   },
   {
-   "id": "d7ea0e48f8",
-   "title": "De eclipse solar a chuva de meteoros: veja os fenômenos previstos no céu de Campinas em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZmlqUTc0VURtc1o2YlhuZ0JVRGptVUJSTUdYc25FUEd5R0E1VnRTY3p1QU8xSjRaZF9ETUxYdnM5Mmt2aURWLTljcDlmRVlHOXladl8tVGZZZWtkeWRlYmtjMjV4SXZwdWlBVkR5WFlCQm11alVOc3JNcHdDbl8yYXUzMHItc0F2ZHJyaVU1UHJJaFdGc015cmcyX2h6d24xOW44UXh6eENsRTZqWUd2X0pUbFJxOERvRjJDbFR1VGVxbDVCajRHRDMwbTZQUGNSd2x0R252YmhaZXNZbnE0eUd3OFcyWWVTTHMySNIB-wFBVV95cUxNM1F4M1E2eEYwei15VWJRdGdXNXVmczNsbUZTS2UzbEFfRFBoRmlUbzhDUFE3X3Z1SGdZcDcwOE91aUFZb2V6emZ6WkVBWHJlb3ZpOFdUc1JYRFZlWjdEZkFSYkltaXpmMDRqTjJnRjQ1NEFqdEVBbGRCbjJRQnUteTFsb0xWY1lnNGIxME80ZkpEeVcxNkUyNk1nLXJhQUdYbUdwMkxTeDJWeV9VeGduSjZpZ2JhZnZEYW1qWDdRUm41OEZLelFPYm01d2JxX2c0RkFXQktrN3p6QmUzWWR4Ti10SHpEN3hxendrM2U2U2pZUGFLUDI1OFpaOA?oc=5",
+   "id": "dfa1cc6680",
+   "title": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOclQyeXJkRVFWU29PYXc5WDRldUlKcTlOS1paMS1SaEVCRno3VFFQT1plZUVCQ25BOVZPcjdrQlZIZXhQTnJGTjBLUDdHaDdibjRDTG9aTjJLZW9CZmlBVm9pZDJNRTIycUVhcWs2c2dPTTNyZG9adElPWmJnOC1xR2pPaVprQlV3VHhFNzNaNVJWbi1OcjJzek1HbzZFcjExZ0lSVV9NZEk1QzVac3puaEtoY250elc1OWFjakQyUVlwMnVpWHhVS2ZBeV85V0dYSzRyaG8zUndHNVljMHNWbWFLUdIB8gFBVV95cUxQejgteDlhTW5pVDdwRTNEbEY0djBlYmxjTUo1T0JlamxEVE4ydEdwNXpxXzRWX1ZDQnNjS0UwVjZkU0I3SkVaa2J0dklKdVJtdnBNNGFZU1hyTUZaQ0NrcExvUmw5UkFOZUdUdlFFaWJ0TFdXUzNkYVFRQV9UWnowaURpRVZtb3VxYVJXeXg3SEJlQmhJV1N2cFU1WlRuSThxUDdwY2FFQ3Y0MEZZaFZTcWJHTjJiM0ZXQkswTXRqRXBFbE9fUDVJclp3UU1jQ0NzMkw5ZE4tMDNfanZMLXQ5UE9FdFZ4TUZsNldVLWpkR3ZOUQ?oc=5",
    "summary": "",
    "image": "",
    "source": "G1",
    "region": "BR",
-   "date": "2026-12-25T10:00:54+00:00",
+   "date": "2026-12-24T19:12:10+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -436,48 +517,14 @@
    "topic": "Society"
   },
   {
-   "id": "0fb0addf28",
-   "title": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmdBZVMzZS1TdEljMU9kemNxWVlqT3VCNUhoN0dBbVJjRUZEWHU1bUJtSHVRRGpWck1NTk54c3pQci1vQzJhWDNaZ2pTM0hmMTJoNkh6SmdzNE9tVlZMNDM2Y2ZnUVFsOG1xTExRTUhRc2R6dTJqM256U2h6WjBncU8zNS1fQ2d0UTI1UmRlVm5nN0hrY0JlTzJNblF3RWFsakJjZE1KUzhsMUlGN1ZJZnlKS3BVaWUzRTZDa2ZrbHPSAcYBQVVfeXFMT1FCUGl2QktNeFhsNUNrdWYzNXZVdlZyekRtYnlJNlJWYmgtUzMtczNjNE84NzlYSkFBTGk3anhfdHB0eGJmWG5UVy01cnplVjJ0MzlFeTEzTThCSlVLREtiUmc5RzlQdGpoOVlmdVBnWmcwTktIQW9zOXJYQ2p1TEFsMHV4aGllYW82QUZFUnB2cmVSZkZUWHVrZ2N5X1FGVnlObXZEQXBJY3V6SHh6S2Y4aUFDYlF5Q1RGTG1zT1NGYXhmcW5R?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "InfoMoney",
-   "region": "BR",
-   "date": "2026-12-25T10:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d0213252da",
-   "title": "Nova série de \"Harry Potter\" inspira produtos que vão de cafés a acessórios; saga estreia nesta sexta (25)",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUWxmY0o1eDVKOE9KRFVKY3l2RExVV0p2OU9KMWFOUjhPZlRaSUlnMEdaOTNqTEVIeU41ZkxMenNpaURETDROMk5lbV8wNDZ6M3lYR2N0TzNzdm16N0lIdk5wWXZINk1GVWQzV1IzREs0UXdoYWpuYUZKUTN6ZUpVSngzY2FfR0F5anFOMkZjTFFYaGp6TTBSOE1WdFhRUXRhY0IyTXlWNUE4WHN5cWtaUzlaTEtwNmVqRERJM2JsczlaNEswSzFmMWlCN01mMkZROVN0OVkxSEhFUWdUR3hn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNN Brasil",
-   "region": "BR",
-   "date": "2026-12-25T06:33:23+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "283bb6a48b",
-   "title": "Lula usa fala de Natal para reafirmar promessa de mais gastos sociais",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHltakZEWEpyV2l5azB1UmNjV21NY29CcUVNUVV3RVFuckFYdF9sTXZzYWNBTkdxVENtTzNDMURHYUx1Nk1zNklMaGdNZnBGcUNJZnY0TE9zUnoxdFkzTVJlWGNueHl4VXJWelJUS1BHM3BiRE1HR2hjTWo4MkExOHI0a2c5ejhQcTZuQ0JiZmZlVXlZM1hNVGgwTU81Nmx0NGN1N1hua1JZVWZBTE1PR21TNGVJOFE?oc=5",
+   "id": "dce0d41765",
+   "title": "Eduardo Bolsonaro associa indicação de ministros de Lula a escândalos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWJGNkhqb0tObDdWTFdta1lwSVRmeUlzUGJwUndtZndtUFJPS1lGTnFBWFJPRzBZdjQzelB3VFRUOGhFUG5HQU4xZVVFTkRDSTRzWmhITnByWHZVV2NTWkV3Ti1aSWZWTWdwUGxzN2FQRmIxTS1NMHlMSzg1NFgxMW1lU0xhaXc4bEZSUmNNM19YYXdvVktZOUVWY3Z0eGptcHJPb0FqenY2bGozc1ZTSQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Poder360",
    "region": "BR",
-   "date": "2026-12-25T00:46:16+00:00",
+   "date": "2026-12-24T18:48:09+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -487,14 +534,14 @@
    "topic": "Society"
   },
   {
-   "id": "0ff1e50f4e",
-   "title": "Governadora Celina Leão sanciona lei que cria empresa pública para assumir dívidas do BRB",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU3Y0WUVDRlBJNFM4OWNjbDNfamgzb1NBSDFlUUZZVEV4Wlh2ZU44NGRxNXlscTk2czdaejd3ZVVsQWtzaTJQQ0kwbkNRYWl2eVlyZXU0MlJDWGFVS2hJQ2VlQm5DbklPQnJ4bkdGV2s2OEZHNDBPeWtta2xrd1dBZjFZTFo1cUpjTzRwYXBveklkaVQ0RmdZQlFtUjZvSHRHV0JuU1RiMjZJMDdYNUxpTlE3QXNvb0pjNEJPZFExZDBhWkdsTklMNFRJeXlKQUFYb3M1Q1VzMkRMdmYtN205cWQzdDdhSWhnTlNR0gH6AUFVX3lxTE1yV3MxSnV2UHd5cmFxNk5LZTZWRUFrMThMbXhoeEt0c2gtT00yX08xbDlNSHFzMXpaX3M2NC0wRU5JaVZYTDZZQXZ2aGhFeWp4Zk1Hd1poaFpiRDlnRzRkalllRDJMNUluMU1UYWx3aFdrSENrUldBVVN1QS1UT0o5WXJtWUZSai1manpnQ1pTSS0yeFNVLS1seEVtdFJwTHdTTHZ2dzkwNnpnSTFNaURyU3N3LTh2T0lEb0RJQ3B1Q2tScUd1TG1DM0JxZmdyaklXWDRvcjFXU1JvMUoyYXMzN1Vyc2wxMTl2cUJRdGZnQnhmcVQ3TWhzSUE?oc=5",
+   "id": "183ca4189c",
+   "title": "Perdeu a superlua? Lua ainda aparece cheia hoje; veja como fotografar com o celular",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3ZXTUtkR2lJdHo2MmxUUm5pX3dpZm9FS0VPeGN0LTlPN1NhNFQzVnRGU0h3TnNRb2pxUkFaRmRrNlh6TUxZc1BGSlRlazJ3VXZxZDFES2w1aXdGRVAxVHI0czVnSXNhU0xSUE1SUFFaRU52b0g3VUpJTWgxT1JGVUxVWXVTeDdTb2MzR2VtUmp1U3YtaEFCa0cwSzlrUV9PeVhzcVZHTEJubnNJbXhwQl9UMWZ2dlhDRU1GTDhNVlh5YnM?oc=5",
    "summary": "",
    "image": "",
-   "source": "G1",
+   "source": "O Tempo",
    "region": "BR",
-   "date": "2026-12-24T23:23:47+00:00",
+   "date": "2026-12-24T18:25:13+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",
@@ -521,23 +568,6 @@
    "topic": "Society"
   },
   {
-   "id": "adce63d60b",
-   "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNVQXlYMlJXaXcwZ2t0MFVzQmh3NDlMVFpjb3JiZGxnR29GeXNPZGloZGFSYW5IZkN6SkVGd2xKNDd4bkttOXF1MkdLRHlOYmV1LXAzSXNmQW94cHExZ1l6blBVQmMwOWlwOXlfSUxicmU4c3FoLU83ejNFVEp3UTVCOS1HU3UxMGMwcTZ0b3VQMmdYYk9ybllDU1ZsWUI3VzBYR1pFVHdwajRYU3RrdkFyQW15MVoxa0dPRURjUTJodw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Agência Brasil",
-   "region": "BR",
-   "date": "2026-12-24T17:51:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "d564c79de9",
    "title": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWRyemJGdmxyNFkyWmVfVTlPS284Ym5ubzgxbHNOTkg5SUFSamMycjUteWQ1ZGtkbXZQeFhsRXg3Wi1HeFJaWk9VNkYyaTBNZzN6ajc5Vnk0R0dZbnQ1U1U4SDMwd09ZN1BiRjJHNXBCRXRyQklLR2c3bDR0S1hzUnVvYzYwQTVKVGpSZlMwRGtRUU44Y0pQWDVJU2g2Y0cxcjVfV1NKV09tNDV4eEdkcDFrT0hocnp6WmtoUnpGN0laU3FKelR2RmNQcTZVd2lMbHVELUdJNHREakRoR1UwRjNCQmJxd9IB9AFBVV95cUxORHI4Sk5HM29TSVBPV2lMQXZNTlZvV0VmTFFOd2lrZ2xUQWNuWkFBamEyREMwUUc4czBXZTZnUk4zTkNxRWNzd2MtcG5qVy1NeTV3WVVlSEJZLV9IbXBFTmQxUUJRNVVNQnlzeExjWW16YUFPTlUwbWg5ZDdRdnctZjB4c2JMQUNaaU1BUGFWenlVSWJnYjFoWUR5dC13VDdPZjNKSGVnOXo0cW9fR1dXYXloTUctV1EtVUFKaThqQWxXelVReHVQeEdUYm5FQTFLSUgtQktUU1BkYVZQZHNVOEJwVHRvZEJiQ1o4UW15MUJjZjBw?oc=5",
@@ -546,40 +576,6 @@
    "source": "G1",
    "region": "BR",
    "date": "2026-12-24T17:43:20+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8be1cab478",
-   "title": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Valor Econômico",
-   "region": "BR",
-   "date": "2026-12-24T11:01:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Brazil",
-    "place": "",
-    "flag": "🇧🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1989f7520a",
-   "title": "Em imagens: última e maior superlua desde 2019 ilumina o céu ao redor do mundo",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16LWxwMFF3em5PNV9Qb3NkY1R5a3drdU9oa2IxbGEtV0lqYmdIZVI5c1FIN3JZWTV6d2hRMmszd0I3elF2QXhkaHhCS2VmUGZ5aFdNTjlINkhnTkl3ZFl5UW1kd9IBaEFVX3lxTFBXbjFpdkRyMDBYbkZVdVNNQldrbTRlU3h4SlNrN0tWbVBYQ3V1ZXJ6clloMHpVNl90LW1rMDJUd3VCRnJ5bGJXOWVxbW9vRXk5WlFzUlN0dGlSWlJSa3E0bkpXbC1HcWpL?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BBC",
-   "region": "BR",
-   "date": "2026-12-24T10:47:05+00:00",
    "coverage": 1,
    "location": {
     "country": "Brazil",

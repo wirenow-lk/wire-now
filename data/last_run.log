@@ -1,67 +1,68 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 4/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 26 stories
+OK   Ada Derana: 31 stories
 OK   Newswire: 20 stories
-FAIL The Island: HTTP Error 502: Bad Gateway
-OK   EconomyNext: 27 stories
-OK   Daily Mirror: 40 stories
+OK   The Island: 10 stories
+OK   EconomyNext: 21 stories
+OK   Daily Mirror: 28 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 17 stories
-OK   Daily News: 7 stories
+OK   Newsfirst: 16 stories
+OK   Daily News: 13 stories
 OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 24 stories
+OK   Google Warnings LK: 28 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 23 stories
+OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
-OK   Al Jazeera: 24 stories
+OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 58 stories
+OK   AP News: 69 stories
 
-Biggest stories right now: Sheikh Hasina to return to Bangladesh on Dece (7 outlets) | PODCAST: Trade truce extension, rare earths a (5 outlets) | Russian missile attack hits Kyiv after Christ (4 outlets) | Fairly heavy rainfall expected in several par (4 outlets) | Two women remanded over alleged Israel job sc (4 outlets)
+Biggest stories right now: Russian missile attack hits Kyiv after Christ (8 outlets) | Sri Lanka marks 22nd anniversary of tsunami a (7 outlets) | 14 killed, eight injured in fire at Brazil re (6 outlets) | Why is Sheikh Hasina's planned return to Bang (6 outlets) | Ousted Bangladeshi PM Hasina plans to return  (6 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [1 outlets]: 22 years on, a bottle of tsunami water keeps memories alive in Galle
-    important (serious news) - researching
+* Hiru News [4 outlets]: Landslide warnings extended in several districts until tomorrow
+    important (also on Ada Derana, Daily Mirror, Newswire) - researching
     news search: 0 results, 0 about this story
-    attempt 1 rejected: In 'details', the shop is described as 'heavily damaged,' but the article says 'severely damaged.'; In 'details', the card says Nilam's father 'told him to save' the bottle, but the article says his f
-    attempt 2 failed: Expecting ':' delimiter: line 1 column 1462 (char 1461)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Use of 'extended' instead of 'issued'; 'high soil water levels' not stated; 'living near' and 'roadside risk zones' instead of 'in' and 'areas along roads in identified risk zones'; 'Hello listeners, 
+    attempt 2 rejected: key_facts[6]: Claim changed from 'have been urged to remain vigilant' to 'must remain vigilant', and omits 'be prepared to move to safer locations if necessary'.; key_facts[7]: Claim changed from 'hav
     -> no cards; posting with the site's own summary
-* Newswire [1 outlets]: Two youngsters arrested with 8 illegally imported high-capacity motorc
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    attempt 1 rejected: young not in article; on December 24 attached to arrest; illegally imported missing suspected; to seize added; suspected to be changed to to have been; confiscated changed to seized; ready to be put t
-    attempt 2 rejected: Arrest date claimed as December 25 in card, but article does not state arrest date (only raid on December 24 and production before court on December 25).
-    -> no cards; posting with the site's own summary
-* WMTW [1 outlets]: Track live: Tens of thousands lose power as Christmas storm batters Ma
+* Newsfirst [1 outlets]: Tsunami Remembrance Ceremony Held at Peraliya
     no AI summary: saving the rest of today for important news
-* ESPN [2 outlets]: Bears clinch playoff berth with wild win over Packers
+* Hiru News [3 outlets]: Strong Winds and Rough Seas Expected Around Sri Lanka, Met Department 
     no AI summary: saving the rest of today for important news
-* Yahoo Sports [1 outlets]: Josh Allen comes up big with a game-winning TD to DJ Moore to beat Bro
+* Newswire [3 outlets]: Sri Lanka observes two-minute silence to mark 22 years since tsunami d
     no AI summary: saving the rest of today for important news
-* FOX Sports [1 outlets]: NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles
+* Newswire [3 outlets]: MP Kowsalya Narenthiran postpones appearance before ethics committee f
     no AI summary: saving the rest of today for important news
-* Reuters [3 outlets]: Trump to sign bill restricting China's access to AI chips; Beijing thr
+* Newswire [5 outlets]: Sri Lanka Navy rescues elephant struggling at sea off Kirinda
     no AI summary: saving the rest of today for important news
-* Al Jazeera [4 outlets]: Russian missile attack hits Kyiv after Christmas truce ends, says mayo
+* Al Jazeera [4 outlets]: Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [6 outlets]: At least 14 people killed in retirement home fire in southern Brazil
     no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 6 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 5 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 5 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 148 Sri Lanka + 75 world stories (2 with cards, 108 story pages for Google)
+Website updated: 143 Sri Lanka + 75 world stories (0 with cards, 105 story pages for Google)
 
-Countries: IN 37, PK 35, BD 0 (FAIL), US 38, GB 34, IE 0 (FAIL), CA 0 (FAIL), AU 36, NZ 31, SG 32, MY 35, PH 0 (FAIL), AE 0 (FAIL), IL 0 (FAIL), NG 35, KE 0 (FAIL), ZA 31, GH 32, FR 32, DE 33, JP 6, IT 33, ES 34, BR 0 (FAIL)
+Countries: IN 37, PK 36, BD 37, US 37, GB 35, IE 34, CA 33, AU 38, NZ 33, SG 32, MY 34, PH 36, AE 0 (FAIL), IL 34, NG 32, KE 28, ZA 30, GH 33, FR 31, DE 32, JP 0 (FAIL), IT 33, ES 33, BR 34
