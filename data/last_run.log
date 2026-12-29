@@ -1,135 +1,86 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 8/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 85 stories
+OK   Ada Derana: 80 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 30 stories
-OK   Daily Mirror: 100 stories
+OK   EconomyNext: 24 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 20 stories
-OK   Daily News: 72 stories
+OK   Newsfirst: 25 stories
+OK   Daily News: 82 stories
 OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 12 stories
+OK   Google Warnings LK: 10 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 24 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 81 stories
+OK   AP News: 77 stories
 
-Biggest stories right now: Donald Trump says ‘there could be more’ U.S.  (10 outlets) | UN Security Council to hold emergency meeting (6 outlets) | Russia condemns US military strikes on Cuba,  (6 outlets) | Police Sergeant involved in shooting of Const (5 outlets) | Sheikh ⁠Hasina arrives at India border as ous (5 outlets)
+Biggest stories right now: Trump’s Strike on Cuba Could Embolden China o (7 outlets) | Protests erupt across US against attack on Cu (6 outlets) | UN Security Council to hold emergency meeting (6 outlets) | US doubles down on claim Cuba attack was ‘to  (5 outlets) | UN Secretary-General condemns US strikes on C (5 outlets)
 
-8 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Sri Lanka Navy rescues three fishermen from flooding trawler off Jaffn
-    important (also on Ada Derana) - researching
+* Reuters [1 outlets]: Google says attacker stole code of two Gemini AI models in data breach
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Newswire [2 outlets]: Weather alert: 19 districts warned of severe thunderstorms today
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* EconomyNext [2 outlets]: Sri Lanka’s UNP demands single government stance on US military strike
-    important (also on Daily Mirror) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [4 outlets]: Suspect Arrested Over Rs. 11 Million Telegram Online Job Scam
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+* Ada Derana [4 outlets]: Another 138,303 families qualify for Aswesuma benefits
+    important (also on Daily Mirror, Daily News, Hiru News) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [4 outlets]: No bail for Namal Rajapaksa again, further remanded until January 5
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+* Hiru News [5 outlets]: Galle begins trial run of new Metro bus service on two routes
+    important (also on Daily Mirror, Daily News, Newsfirst, Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Hiru News [3 outlets]: Increase in rainfall expected across the island today
-    important (also on Ada Derana, Daily News) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Guardian [4 outlets]: At least three killed as powerful storm batters US east coast
-    important (also on AP News, Al Jazeera, NPR) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, Al Jazeera
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: what_happened states 'two routes' but the article mentions only one trial run covering Weligama, Karapitiya and Hikkaduwa; blurb uses plural 'trial runs' while the article says 'first trial run' (sing
+    attempt 2 rejected: what_happened says infrastructure will be developed by the end of 2027, but the article only says the service launch is aimed before the end of 2027.; blurb says 'full launch,' which is not stated in 
     -> no cards; posting with the site's own summary
-* The Guardian [6 outlets]: UK ‘can’t support’ US strikes against Cuba, Ed Miliband says
+* AP News [4 outlets]: Vatican confirms chow chow puppy is part of Pope Leo’s household
+    important (also on Ada Derana, BBC World, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Card 'spoken' states 'last year Leo received a white Arabian horse from a Polish breeder', but the article specifies the gift occurred in 'October 2025', making the date claim not clearly supported by
+    cards OK (attempt 2, written by gemini)
+* Reuters [5 outlets]: Airlines suspend flights to Cuba following US military strikes
     no AI summary: saving the rest of today for important news
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'DCI' is not in the article
-    attempt 2 rejected: the name/word 'White' is not in the article
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: Invalid \uXXXX escape: line 1 column 151 (char 150)
-    attempt 2 rejected: Key fact "President Miguel Díaz-Canel led the march" is not clearly stated; the article says Cubans marched "with" President Miguel Díaz-Canel, indicating he accompanied rather than led.; Details clai
+* Al Jazeera [6 outlets]: Protests erupt across US against attack on Cuba
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 1
-  photos: 2 too small to look sharp, using the clean cover
+  photos: 4 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
     gemini failed (The read operation timed out)
     gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
   headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-  Fact Base: 14 facts and 1 people saved
+  Fact Base: 7 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 95 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 96 story pages for Google)
 
-Countries: IN 38, PK 36, BD 36, US 36, GB 37, IE 35, CA 36, AU 36, NZ 31, SG 35, MY 34, PH 38, AE 36, IL 37, NG 35, KE 36, ZA 31, GH 32, FR 32, DE 34, JP 7, IT 34, ES 34, BR 33
+Countries: IN 36, PK 37, BD 38, US 38, GB 37, IE 35, CA 37, AU 36, NZ 35, SG 36, MY 36, PH 38, AE 38, IL 38, NG 36, KE 33, ZA 32, GH 34, FR 34, DE 34, JP 7, IT 34, ES 33, BR 32
+
+Posted today's Top 10 round-up
+
+World Pulse sent to the owner (gemini:gemini-flash-lite-latest)
