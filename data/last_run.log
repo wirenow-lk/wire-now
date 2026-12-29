@@ -1,21 +1,21 @@
 Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 89 stories
+OK   Google Top Stories LK: 37 stories
+OK   Ada Derana: 87 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 18 stories
-OK   Daily Mirror: 100 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 25 stories
-OK   Daily News: 71 stories
-OK   Sunday Times: 5 stories
+OK   EconomyNext: 19 stories
+FAIL Daily Mirror: HTTP Error 429: Too Many Requests
+FAIL Hiru News: HTTP Error 429: Too Many Requests
+OK   Newsfirst: 24 stories
+FAIL Daily News: HTTP Error 429: Too Many Requests
+OK   Sunday Times: 2 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 9 stories
-OK   Google Top Stories World: 66 stories
+FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
+FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
 OK   BBC World: 23 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
@@ -23,55 +23,57 @@ OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 78 stories
 
-Biggest stories right now: Ousted PM Sheikh Hasina vows to try again aft (12 outlets) | US Congress reacts to Trump’s military attack (8 outlets) | Trump says US has launched strikes on Cuba in (8 outlets) | Serbia’s student-led movement declares victor (7 outlets) | Here’s what to know about the US military str (6 outlets)
+Biggest stories right now: Sheikh Hasina denied entry into Bangladesh (7 outlets) | World reacts to US military strikes on Cuba (6 outlets) | Ousted former Bangladesh PM Hasina Nears Bord (6 outlets) | Trump calls Cuba 'direct threat' to US after  (5 outlets) | One person killed and others injured in Calif (5 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Daily Mirror [1 outlets]: Kandy run riot at Nittawela
-    important (serious news) - researching
+* Ada Derana [2 outlets]: SriLankan Airlines cabin crew strike temporarily suspended
+    important (also on Newswire) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [1 outlets]: “Sri Lanka cannot afford another war” – SLPP urges vigilance over LTTE
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [1 outlets]: Navy, Coast Guard help evacuate residents amid flooding in Valaichchen
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    cards OK (attempt 1, written by gemini)
-* Newswire [4 outlets]: Lorry accident disrupts traffic on Southern Expressway
-    important (also on Ada Derana, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Place 'Alamodera bridge' is inaccurate; article states accident occurred near the bridge, not at the bridge.
+    attempt 1 rejected: the number 0 is not in the article
     cards OK (attempt 2, written by gemini)
-* Hiru News [3 outlets]: Air Force crush CH & FC 60-19 to reach Clifford Cup semi-finals
-    no AI summary: saving the rest of today for important news
-* Newswire [4 outlets]: Cabin crew industrial action: SriLankan Airlines issues clarification
-    no AI summary: saving the rest of today for important news
-* The Guardian [9 outlets]: Ousted prime minister Sheikh Hasina denied entry into Bangladesh
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [8 outlets]: US Congress reacts to Trump’s military attack on Cuba
-    no AI summary: saving the rest of today for important news
+* CNN [1 outlets]: Multiple dead as bomb cyclone nor’easter hammers East Coast
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Ada Derana [2 outlets]: Government plans disability inclusion units across all state instituti
+    important (also on Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The 'spoken' field includes fabricated direct speech ('Hello and welcome.') not present in the article.; The 'spoken' field changes 'under the patronage of' to 'under the leadership of'.; The 'spoken'
+    attempt 2 rejected: place field is empty while the article states the meeting was held at the Presidential Secretariat; why_it_matters field is empty despite the article discussing the importance and significance of the 
+    -> no cards; posting with the site's own summary
+* Deadline [2 outlets]: ‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers 
+    important (also on Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Island [2 outlets]: Heavy showers above 100 mm are likely at some places in the Western, S
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: In key_facts[0], 'exceeded' is used but the article says 'reached'; In spoken, 'twenty-two percent' is used but the article says 22.54%
+    cards OK (attempt 2, written by gemini)
+* The Guardian [5 outlets]: One person killed and others injured in California Sikh temple shootin
+    no AI summary: saving the rest of today for important news
+* The Guardian [5 outlets]: US ‘may go all the way’, says Trump as world leaders condemn strikes o
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 0
+  photos: 13 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
+  Fact Base: 13 facts and 1 people saved
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+
+Website updated: 122 Sri Lanka + 75 world stories (2 with cards, 99 story pages for Google)
+
+Countries: IN 36, PK 36, BD 38, US 38, GB 35, IE 32, CA 37, AU 37, NZ 32, SG 33, MY 36, PH 35, AE 0 (FAIL), IL 36, NG 36, KE 30, ZA 34, GH 32, FR 33, DE 34, JP 0 (FAIL), IT 34, ES 33, BR 32

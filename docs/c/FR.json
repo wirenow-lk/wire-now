@@ -1,139 +1,34 @@
 {
- "updated": "2026-12-28T07:50:43.775419+00:00",
+ "updated": "2026-12-29T02:05:52.960713+00:00",
  "code": "FR",
  "name": "France",
  "stories": [
   {
-   "id": "f64be55569",
-   "title": "Les Spurs cartonnent même sans Wembanyama",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNN0lWVTUxSHZmZVBhQnFNbW5zNXc3NFdBUUV0blFUdUVEem1LbHpsMTdCYXZsSVN2eWJDc213N09RYzhfWjVEVEM5U2tTRFI2MDczcXhFNV84S0tNSm90a01PT2JJekN2Uk5TbUVpbW1jc3Q4UWxSbWZVelhGc1VFQXdzZlRVQ21NeFJfY1NjSHpUdm1mTTBKa1pSbU41VFJlWXl1bThvN1NJRG5jNmlmemIzVFA3Q1hQVzIwZUFUbEYyX3BNRUduZTBnU0ZFd0VpODdwVHF5a0RmSENhanRFT1loWGltdkFJV3ZSTmV1OE84eEo4YkdCOUl0SEpXc3RlRWYwVjBQMmpNWkFaRzlHRzg0OTBHUEk1S3N4bURHalRYSElCS3BueE1R?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Eurosport",
-   "region": "FR",
-   "date": "2026-12-28T07:33:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f0b03eb647",
-   "title": "Mort de Brigitte Bardot : le veuf de l’actrice s'excuse après avoir frappé et insulté le président de sa fondation à Saint-Tropez",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNYlhGclNad3B1ay10a3VScXhZTC1NTk1QUmZSOEt0cU54WWlYQ1dfQ2V5eTEwaFJrT1BlT0tiVEtxcnR1OG5RQ2xiSVoyMHNGQk5uT2dXQVZoc05WM0gxaDM2Uzd4el9UZ1dLcGJWUGl5VmhzZ040VXN5N3FLZzQzQ1dZd3ZENXZEYXVsejRqYzVsclRCTy05bmlqZERZSjF3RWlULXpPRTVmQldOaS1HanlKWnExa0V0MU9OVnpZcnREZEMzUjRxcUJJOWpWaUJrUlJDZXUyamJZSlRjcGxtTWlpc2lOMk9fQ3VlTDI0WmR2X0RoRGVUWXFlLUljTXFmUjlJcVFMWm40WUtHLWItQ2ZUVQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Orange Actualités",
-   "region": "FR",
-   "date": "2026-12-28T07:02:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "42ef6c1416",
-   "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTTVhMU9uMUQ4X3duTi1yU2NPR1pHYUxmTmRUYlVRMmJLYU9XbllQSFQ1S0lKVXFkcFNzUTlXUHV6bUk4RFZpRVNWd19nWWxFNDBuYTBGTVpZUDNScW5sOGxEWHRIMzZxV1ZKT2FZSi1fbVl4Y2hkWnUyRVhmY0JXXzJqb3o0dDduZUxESWMxSUJXOVMtNGw4bTVNcjFLM1V1dWhnelIydUs3Z05VanIyN2VGa2FNNzBSTDY5TlpaUDRBOUVRU0cxVEh3Y280ZGhWWmh0WUNmTUxBdEJoSjFPa1hybHhZeFN0NmFzWmZfT2NZclZZNHhLZmk0aVFtSEt2eGpvRnd0MGZ1MWpwbWFyTzRyVQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Le Monde.fr",
-   "region": "FR",
-   "date": "2026-12-28T06:59:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f5a2682a7c",
-   "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute quant à une possible opération",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMXJMaTRYbzdNR2lpbldrcGlDXzZJWTdfelJZNHphRFlpNkdsYlRtNnVWRWxLTk9aZVVuLTE1MXVyMHlfbVVEbWhxWTlTQ2c5NGdtVG1jMTFnaUE1Ql9SN0FEZEdWbGgtZ04yUjRZSHVpakZjZ3pvYzl2aWhNM0JpWi1yNEJyUTYydlBscTZ3U0ZzZ0o0akFUX014ZWhSOVdCbG10bkFZcDR2bnVzeWdQUFN6eWdLMFpES3ZhdG9vTjkyRGlHMVkyemJ4QkpYSXpIbWswdkR3MDU4cXd1VDF4YlZwclJZWk1KRWpWcnBsLTRPOVNzdnp3bHNXSER1V05YQjhsZElnNW5KNW04UDFPT3YwZ2ZpY181ZzZGOEV6ZkhTY25fT1AzeC1mX0tmMThnYmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Le Monde.fr",
-   "region": "FR",
-   "date": "2026-12-28T06:43:08+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Cuba",
-    "place": "",
-    "flag": "🇨🇺 🇺🇸",
-    "also": [
-     "United States"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d3f4347d42",
-   "title": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRmdGamxDd1BvakVUMWJKbVZJYTVZYk1jakZOUm56SjdqTHlJSXNONTB4LUhYR1NESGNOVkZTRVUyaG4zdjRhVjRGN1VSSHJJeFFwV2p4ckhkR2ktQVd4YktObWZPX1o3akJQSlc2YWRuTGk0NjRmUmVvc05RZ01RR1FXaG0wQWZmSnBfeFJNcHA4OTU3S0UwNS1oTmZZNDBBc2RYNUJFU3FfVDJIbENsbW1TMFJOM21BMTdBWWtvLUNvYm9TWDF5ay1VWjZSNEJ5NnBxYVEzUkJ5QWJjSWE4M3JnNDRWUTVNV1plMnhTLURzN3NLM3lHTjduOWlGSkdiVW1sWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Le Monde.fr",
-   "region": "FR",
-   "date": "2026-12-28T06:41:05+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ukraine",
-    "place": "",
-    "flag": "🇺🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a88b2cad48",
-   "title": "Section Paloise - ASM Clermont : « On aurait signé des deux mains pour avoir 46 points à mi-saison",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOHRJLTRJX1pYTHJyaHVJMWdZcURENlUxNXNoUTRCSDVsMHp3dHMxOXVxQ0taQlZqNXZ3VDJVaTBnbGJZVkJRcFdON1lXQ3lKUzdXbE1FOG1ZQXBXUjl6OVNOdUlUU19PczBFTnZmME1YQWRXYzFDSkVXQWw3QUl1ajBfNHBnWlhsSWE5bXJwMEcwQkoyNTBmMnV2Z2ZxcHc2ck9ZMDhhbUFGZk5QSDBRUGdsY21FMFA3UjRVUmM5eGdxWmFEeExmTUY0YXdVS0x5VmlVUnYyUElQdTNBSXhld2FFUU9FY2ZYcVdqRUtsUnh2NHBHSE04RjhYUWFtX2FNai1mY2N6dFQ2ZnBIZXBn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "La République des Pyrénées",
-   "region": "FR",
-   "date": "2026-12-28T05:50:30+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e40349939c",
-   "title": "Trois explosions secouent la banlieue sud de Beyrouth, le Hezbollah invoque un accident industriel",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTzlJUDlBaFh5OE03MGJFa1h5Um1FUmhEYmxwS2NxTHg3c2dFemd5QW9UT2ItTUNhSDNLeVMteWUtcFRySnlscTIzajkwY3hKZE1FNk9Nak9WbUx1NTVqNXVJeGNPc2VpMGs3WFFGUklseFRWMjhtWDFIRG5ydXhlc0ZNVEc4cFE4VXJqdEQzNzVjRjZkNHB1cTYwSE85QjhWbmt4cEhYWmdOdE5qWk0yclEya0pqQWdWbXpKVTNBQmd0QUJFSVUxbzgtRDdZUnBhR2pwYTBGdmZHajdVTHhPekhFY3VmTzE5SVdYc0VBUjc0VGQ0T2pTTnB1QlAzWnA5X1VJ?oc=5",
+   "id": "eab3458050",
+   "title": "Frappes sur Cuba: des miliers de manifestants se rassemblent dans les capitales européenne pour dénoncer l'attaque américaine",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcjA5akJNaWFGTEt0R0dxYUowWHQ5cHM2TFR0RkN4bFd5S20tRnBnTnk3WGxSWkY3eFdOcDRkZjh5MUFnLWVIS3pxckEtTVRfeFM3LUp1dUFIV1E2WDBadDQwSzYxNFd4ejYwYmlLXzlwejdnVm5jU0ZabnpBdnkxOFkzajlRUXJFQVVxN2pmUEtxQ0J2dXhNR0V4NmlZY2FPOFJUQlM0ZW1JdVNFaC1KeVpDZUlScktPZGMzNmVPYk9GeEM4c3V6U21uaEYyNWZBc1U3bGVCeExGQzB6RTFEc3kyRjhBbk9zWGxERzB1ZWNXM2JmVHdsS2M3S1llZ0otMktTZC1ENTQyWVFfeUhmdG4wQzBpek1kdlBRalBtYWl4Vm5CSnNSSXMwcDFNWkxQbWpiMVptcVpVcWZCenluYw?oc=5",
    "summary": "",
    "image": "",
    "source": "BFM",
    "region": "FR",
-   "date": "2026-12-28T05:20:13+00:00",
+   "date": "2026-12-28T22:59:21+00:00",
    "coverage": 1,
    "location": {
-    "country": "Lebanon",
+    "country": "Cuba",
     "place": "",
-    "flag": "🇱🇧"
+    "flag": "🇨🇺"
    },
    "topic": "Society"
   },
   {
-   "id": "0f94de40be",
-   "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xQXzNzbTV5aWxPcjk3RVVIUDJOb0dZMU9zR3Mwd0VvcVpPTU81bmtYcnBjQlJySFFRTXBZRjZfS0ljWjVoZVFIRXNiQk9iNjh1VWJZemVudEcwNzJKN0hkUms4c042RVFDSHg5YmFrSDhTWVFpZ3hxc1ExeHRGNE9rMUVsVWpiZFhvQjZLNWtVQ1lUZklvNlJsZU01NkJMS3UxSUNScmpYLTg?oc=5",
+   "id": "2addf2126d",
+   "title": "La nouvelle série Harry Potter signe un record d’audience pour HBO",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX29yOUZ1dHZCY3ZpMjFpeG5Gc25qZVVXazlQRjV3NDAwX0FKSTBmU09YdjNURVdpczl6SWhFRU1BNERzdWUzQzhxdzdTZTc1NjZuQ2QzRVNaMkZncGZYZm5UeTdlc2pyUnUwdGJVOFdOdEJRelMyeHFYZXd4alVBeEw2OXYxVXhBdWN1NmxmazhIUUNrWGNScHhPczJIYVprRHlyaEZ3ZVFSWlpKUjlCR0ZGeVFHOHFWYjdCWExR?oc=5",
    "summary": "",
    "image": "",
-   "source": "Le Grand Continent",
+   "source": "TV Magazine",
    "region": "FR",
-   "date": "2026-12-28T05:00:00+00:00",
+   "date": "2026-12-28T22:22:14+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
@@ -143,14 +38,31 @@
    "topic": "Society"
   },
   {
-   "id": "2cb2e99b45",
-   "title": "L'entreprise Megaspeed inculpée d'infractions financières à Singapour",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZXZteUwzWk1nXzdaeGZSajFJM3dweFFLUk1pMWhSVGJlaXhVeW0xWURfclRmYzFRS0xxY0pVNndEd1ljVjJEOVJZVXdmVXNUcm1ORTZTX2plcjZITDZFLVlvTjdxYkllWUY4UmxVb0lTXzFnTnZfZC1vTjNXQVpxSWtfZUdtdk5ZZFRHaWcySkp6MElGMkdrOUVMUy1vNVZwQkp0ZFBTQ084WUdCRmNRSUZvM1EtOXNObEItOQ?oc=5",
+   "id": "eea2018f84",
+   "title": "Guerre à Gaza : le seuil des 75.000 morts atteint, selon le ministère de la Santé",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0VZckQyZWdmQ2ZDNC1aTG5DeEtKLUhORmRMSG1CR0NBRFZzSHZVTE14ZV83MnJFNGRGM0xaZzNIMDZlNlFrcUNTSDZKWWlDT0otZE9IdlZtODdCcklmY0N0ZGFyMDAwWExXejhicnJPcmhNcFdLYkNiYkNDaFhWbmtyODR5M2lRbjJsUF8xTk9VMEF5NHpxRDJvSHlkb2RiOV9QcVJkMHBuemRRUU1BbVVpSHhDRjJFZmNBRGdYOA?oc=5",
    "summary": "",
    "image": "",
    "source": "Le Figaro",
    "region": "FR",
-   "date": "2026-12-28T04:49:11+00:00",
+   "date": "2026-12-28T21:37:41+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Palestine",
+    "place": "",
+    "flag": "🇵🇸"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "05af5e4f64",
+   "title": "\"Vraiment une top recrue\": l’After Foot emballé par la perspective de voir Kenan Yildiz rejoindre le PSG",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMHhKc1dTTk8zWkFIWU02TlhQUGhnQlo3Rjl5RXZ2bk1qdHhzR1FxbGc5dDItb0FwT1ZTWlQ4SjU0YWZKWkxrSkx4a3BMTUZIRzRMbnFMQjJCa29MRVE5T1d2WENRVFZrejI4U2VqUW1WaE1KajV1ZDhCMVJ0cXFXRkkxcEUwd0d2Q0xHNWxLQzgzYktLWTROUkRteWNMY2VJanR1Q1phNkJFTlBJTXlYcERHMVQ4amJObmdsdG9qQUNLZVZuNzFneXJqRjdVVG1oenNPeFAwbHNWalJ3Z0h5Y0RiRUM4cGdNYU5oVVFwZVlhRDE1YzZ3blNvMElMUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RMC Sport",
+   "region": "FR",
+   "date": "2026-12-28T21:25:36+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
@@ -160,31 +72,371 @@
    "topic": "Society"
   },
   {
-   "id": "30d64fb9a0",
-   "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSmVkQzRqMlFqVFg3TU9rUXpnaHl0TDRpSXUxWVVtaVc3WjZCemxTTTBfSVNDMjlVeDVXbG9BdlRDNDdEVkRfRnJKS3Bpa1pfVTFSc2FmLXBfZzRJWm5hM05ENE9aMXZob2QtQ3NZeDZ2WWdRQmJzZHBYU3BzbnRiVmlES2xtUjgwdE1yaGxVeUh4dGlRdG9ZWXVNVFBRSWRna2loWWlLNlpEWEpGMDVMeGI2c1B0WkNyYXBoMG12REFQVm1DeXgzS2lBR2JVbkdlOW1PY3pjUEQ?oc=5",
+   "id": "f46bd8f8d0",
+   "title": "Monterrey, les Ulis et le téléphone de Koscielny : la lente disparition d'Anthony Martial",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMGx4MU9KZDQ2ZDE4bzZTS2haUXBPMkRtMjlZaDZWdXN3b3d3YURnNUtxcWIzQ1c3SWFlMnI0N1NTVkRjQURKT1paa1FRdTk2MDg2NXJpYm9saC1LeHZyeFREcDNnVVdPcnNNcl9CWnBlWnMtZUxWU3A4WGJuX01yOEF3SFhBUUVYN244TE82MFlLRmc2TDRQNHJkMmIzWjRxWGZoX2xkcWJGV1VVbFBqWFhTRzJiRkZ2U1pqV3ozR05fbDJ1UU96SURhdi1PelpyNm9CU1F4eENUdmdiZ1NxcDFyWGhYUTc5NzlHQUpLLXRUUldRLTVF?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Eurosport",
+   "region": "FR",
+   "date": "2026-12-28T21:06:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "231809714e",
+   "title": "Sommé de s'excuser après son interview avec Zack Nani, Wesley Fofana pourrait quitter Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVdfbWk5LXpOOFlVWGxIVDVJRi1aUVA5WWxhOFNTRTFtLTFvb0QyZVlmYlVwSG5XaFdxUDE0MW1hYTZrb3E5b2I4VlRoaUc0OVJCN1hlRERBNEVqZTBHWE5iNkRIN1hnc2c5SDBVczB4bVFiQW9KWVNiZURhTHFaZFVRMEl0em1rb19GNGlVT2V1UkRkcEJhbXpNX3hVNWxJdXZCcnowOVpiajlRdW5PQXpBN292OElJVVBDTE5vTlNDcUdmUDQ2aUNtcXVtajRiUzNEeXRlNA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "L'Équipe",
+   "region": "FR",
+   "date": "2026-12-28T20:55:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "44d0447f6c",
+   "title": "La circulation du RER B reste toujours interrompue au sud de Paris",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2JmV0hMbDRTV25rSUE3LXVERDFieVVuTml4c1lYOXNiUG10REs3bUtlNWdfSDZhUDhEUDVEbl90WVlwbmN4U0tfRGV2cjBtY2E2aGNrdUYxUDJpZHBuUFVIQi1yRlpSa3BnSExmXzB1UlprWXlKU0ZReEFOZTBsUUJfRGhpQlJpSlFPQ2hIM1VWUlhJbFhDY19NODFDRTNoLU1yNkY3TDNKYVgwUmFsZDl2NVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "20 Minutes",
+   "region": "FR",
+   "date": "2026-12-28T20:25:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f115deac96",
+   "title": "Le site du cadastre victime d'une cyberattaque : vos données de propriétaire ont pu être volées",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZG9LNi1IQ1FZTG9UUjNBQk9FemtRakZpTHBVUFZaT2NZUmRHYVJEdWRLdGxISDRwcnQwbG5HSnl1aEtfcEhZcjlDQTBGeF9iZi1WREFmUzBfTDFxTTBEZzFVb3g4Wlg4S2E0N0VjdXBiR3hSNDdYanFnUUdFcnE5bmd5bS1EbDJWRmVfaHUtaG5Yd01LM3BuS1dmajY?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Selectra",
+   "region": "FR",
+   "date": "2026-12-28T20:22:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "e896a2119b",
+   "title": "Yéti Muse dans WhatsApp : l'astuce pour s'en débarrasser peut faire désactiver votre compte",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjU2cmRYSHZRT0E1bXFweTRRajhMNXpwbjVxdmRQTnRUZEpGMXdyM09pV3NDU3lqeDJOVnFSLV9wSS16S21DSmRfc0J0M1k4MG83cnhjRjNyTnNHLWhjNTZPV1kwd19RZ0lLa0hHWHM1cS0zcGtiS2JhTGgzRVlzWjFfcGQyWXhrdFc3Y0N3cmI?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Selectra",
+   "region": "FR",
+   "date": "2026-12-28T19:54:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "a814b09910",
+   "title": "Globe Soccer Awards 2026 : le palmarès complet après le sacre de Kylian Mbappé comme meilleur joueur de l'année",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa3BtS1VMSlJMSjExaXJNRzlsQjFIVU5EOHJjS08xeDN5RHFRZll4N25Bc25jQ0FuTmVkOEd3bHpOb29oZ0NUTmdaSnozUzI2VUpZcWhVQWVrZU9TZlRva0cwWWZxQURWTm5VVWdGV0lVQkNQTW9VUnFiejY4MU5BYk9QbkgxRHo3ZmYtWVZiMEJkeXZORXpLcDlBNVIyQW9HRnRmZTV1R2JwckNJbEJXTHM4bEt6NzdRZWE4ag?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNews",
+   "region": "FR",
+   "date": "2026-12-28T18:58:55+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2cfb8ed373",
+   "title": "Bernard d’Ormale attaque Max Guazzini lors d'une messe à Saint-Tropez",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTlE0cTZsZXFnZkhUWGg4NVRfcWE0VlJ0YkwxZ0cxRG5PcXgweUZ6YTB0ekhFRm5OZFJTUlhsdHRSMzhSaTRNRkFNZE9ZTkRIS2lIQXl3VExxRG1oN1o1QUdoX3pXRGJWMmRnT1NqSHFST1drenRWRktXeUZEc1hYSzhSSTd5bkpGOWNVNlFaODd0Q2xUZnpQWDRRNm1wakJDczRBVjM1a1NrT2M?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "20 Minuten",
+   "region": "FR",
+   "date": "2026-12-28T17:59:39+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f770bf1c2a",
+   "title": "Vladimir Poutine admet une rare « défaillance » après l’explosion d’un missile russe en Finlande",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUDlrTkZVdldrNkY0RGhWcDZtbC1OYmZxYkRaZjZNZE5tMjRydFZTbTBORFNuaVRFVHBzS05IN0dSdUFWZy13ZnhDNXhJc2EyNHVNTF9mR2xBWUZaZFU4ekpDWnVnWXNvRXh5ajRBcWptclR6VjNoZERYZG9SX2FXdkxXR0JmcllGOHpXYmxrQ0dUVUxfSmp4RVl3RFNhaXVlaFNwZ21pYWUtM2R4X2RfbTFXZ3lRU2ozRjY4UDNReURiOFdETllVNVlHWkFDcjJWLVluSGIxc3JyWE9ZZHBTam5IUllyTlJ5V0dCOQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Le HuffPost",
+   "region": "FR",
+   "date": "2026-12-28T17:44:06+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "72fe2789cf",
+   "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVfeS1FanhGN0xWbE5ZdjZ0ZUEwN01MejgtYy1VbFVXQlpUQWU1Znp6THNWZERFRDhMQmtMeXdIWkpzcUdCTVktSDVVLU82a2Z4WmZFMXZSYmlUM3RXUDdMejQ3WkRhd0xVMTlOSXk0ODRuYi1OclJRU3ZlOTIzNFNYOTJpX1ozb2V0UHkyOWNfQm9MaWpZYlY5SVNGQ3IwS2Z4bndjSXFkeUxjcktfVGRESlN0QzB2UHFmS0hjZ1NuLXhKejkxOS1GZDdKclVqRGdoalpRcmlXYmdaa0gteVRZMHNKTlFOZkE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "franceinfo",
+   "region": "FR",
+   "date": "2026-12-28T17:36:40+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "736c73e69c",
+   "title": "Une première dans l'histoire du Vatican : le pape Léon XIV a désormais un chien de compagnie prénommé Max",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTzhpRldYNEZwWUEzNS1nTXppZlBuaFZqYUpLVnJoWm9VSExSSURhelAxdnF6NWg4TjFyLTZnNnRMSDRoOG4xVk50TE5VREhEYjlGbFRFZWdxTl9pcDdWQzdJSXRRbnl3eEFTZ0lTOUpQTEp4QTZCVTRwNWpoX08xLXhzNWNYdUxOb3V5S0FsdHlISTd5dnhucnJZdkVvVjdRWm96dmRLMjYyREJHMEo2aU1KOGhJVzYyV3pSekNfb1lsbkc0Slh6TUhIRmNUYVJIWUJUTzBwNGRYWHl4OHE2Qk15aFFqRXc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "RTL",
+   "region": "FR",
+   "date": "2026-12-28T17:11:56+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "aa805d8a60",
+   "title": "Bousculade mortelle, annulation… Comment la tournée africaine du rappeur Tiakola a viré au drame",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ081ZXltZ2RrN3BSSDI3ckVzUFZkNTB5ekVkM3Azd2dSN0xQTTY2UnpqMEpGQXdwQkc3T3VHd0h0SGdVS0E0RnpxeThoMEFsUnRIOFlLbFJxdmJkLWRlSms3eGMzTHBXR0gyVVA1NVZmLVZOV0Ywc0VRbTRzQ3hMdkRURmNTS0NZcWpKRk9PbDJlMXA1ZUZ6NDZyOVdWbjNlMzFHM0ZGdlcxNm1xZ0lvbW9RSmRWR3hMV3NHNkNLTEJMa2QxaWt5VkNrVkRmNjZ5bmxhYnpIOFhxQjd5MDFmWENpbnkzUFpReEJJOWNTb3ctenI4LUlSRjdKRmd2MEVXZnRoTV9GMWk2TkpUNzBqTGlFLUk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Le Parisien",
+   "region": "FR",
+   "date": "2026-12-28T17:11:19+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1f19750d09",
+   "title": "« Le Vésinet perd une figure exceptionnelle » : la doyenne de France, Madeleine Della Monica, est décédée à 114 ans",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNenRrN1dLSGpTbG9hX1duUHhqYjBRejRTUHNuYXBjNHlIZEdZNVN0N1JRWTQyampsY2VjaFFLeEZFRHp0WkRlRlIwQ1Y4UG9WUE5LV3dYclhmdzM2dDJXVVZ2MTZGc1pfenhGOHRvVVFsT0lrNF9abUc5RXhzR0ZsalRUX2V4NGdSSy1VczVMaHkxNk9UR1pMb3FMdkY3TDRrRE9iNFNvUlRMUDFJVEJiMkRCRXY0aGprY2pwNFBjWmdrQ3pOTnVqT1RZYWh2RVFIekR3Wm4tZmxXWUZXVks1dnpTOF9xSUZBZmUtU3dYemZkQ29xOWx4STgwVGw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Actu.fr",
+   "region": "FR",
+   "date": "2026-12-28T17:00:47+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "bae9a7dfca",
+   "title": "Clôture Paris : le CAC 40 retrouve les 8.400 points !...",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmJ4c0x5c1h5UW14Wjcwa2FydVA2WWtSN3hyNnNWR2lKNzEzQ2JXM2hmSHdiNXItOEh2dTQyV0pxTm11QU5laDVLRUI0VTVBVHUwYU1tNmQ1RU52b19VdFFpX2RsUVU0NUkxX0lYOUtCLWIzT0stT2V4ZWh6d0NJRzNuRV9vSGN4RmhwckVyT0t4U2cyQWJaanBOb9IBoAFBVV95cUxNc2xjdC1GNmdMaFpTek1mVkFPeEpaeVdvRmlianoyQ2VrdWhLZUtQR1RLRms1elVycDZuaEdjTEVlSlF1aEoxWE5hWGVYbHYyQVVJc3NwZlRhUHZvbGNKZHNjbkhSNklTc2dRcThHS0tlcGl2OG5UaDFNa2hrU2Rhbl81S2c5VlBFWlVlWGpqRTZVY0VrYUR6MXFrR2tkLXNf?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Fortuneo",
+   "region": "FR",
+   "date": "2026-12-28T17:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "732054f611",
+   "title": "Alzheimer : les variants génétiques courants pèsent plus qu'estimé, révèle une étude sur 2,8 millions de personnes",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRXlpNkgydTdzUG12eXRmdWl3QzlXQWNRUHJyT19Na1JOZkFLODcwTWI2RkZBUUFHYVg2V1hPVjNZbkRJaUdWbHpHcG9iQ1o3c2lxa0pHZXQ1SVRXSzgyaFZsT09jM204M0Z1ZWtLUXBKbEZPdGZzX2pWenZDYVJqcGpMTUtic184SG9XbW1LMFBicXU1ZkpWdFpGckRGTlpVWkxQU2RVd25PbFJpSGEwTHlLWThuVlRjVmcyc1djcUJqQWR2M1RGb2UxcS1TMlFHOTFyVGdBeXJJRTRRNWZYRTdhQjNFVnVDQmp4Z3BGTnpwVjg2NUxxYVNmSFFRYVJ3a250WQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Futura, le média qui explore le monde",
+   "region": "FR",
+   "date": "2026-12-28T17:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "da7a58d0fa",
+   "title": "Épargne : allez-vous perdre de l’argent si les intérêts de votre livret A dépassent le plafond au 31 décembre",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWG4wZUFrcHpLZXVQQTNwUEc0b29XcmVXVUZwcmU5NWFjcVR6NjZ0REw3X1JfZm1TN3JWYm9HMDI1VEpleUlBM1V3bnMtTFhFYkVEYWpBa2hMb0ZXVUI4Si1aRmtHNjVSZ2tBWFVkNEVDN282SGZ4dDN3QmJKeEVjSzdlUGZFamZHSlJJYXBvUGF3c2JIbGxDQ08xZlg1bjhocjhxbHEwUU5fRzk5LU53ZmlXMXZseHBkR0EwTFBmSVBTOWdWM0RqaGZHdTNuZW1ZM3dfckNYMVIydkpKZ0QzYWlzbm5yMUF6MHY0UkZ0NlZZZ0VaQmsxZnNocURkN3Z3SUQ1VVM2VzZ0OTRqZUpRRHFUTTdtdkNuV3NPVmJfN0gxQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "La République des Pyrénées",
+   "region": "FR",
+   "date": "2026-12-28T16:27:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "5730fd1fbc",
+   "title": "Le paracétamol fabriqué 100 % en France, premier jalon sur la longue route des relocalisations de médicaments",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMmwxSC1EQW42RHA3bjJPeld5VXMyUXJySWQtYnUtMloyWWRYeXJrWmgyOExtRnBjZ0pSTHI1ZXZWTnFfQWdjZ0NCMmw4NDFJZVl0dWhKVGQ2TTVtSC1EN1ZFLUpILVNJN0lQM2FQRzRvLUFvbE43cmtoWkhGX2JsY29vU1NKbGh4V2FGcnJxOV9aMzFtUGdHclAtd01pdTItdk83ZjVIS0lDb0E4dmszZENrcGZRN2lmYkhOUkhkalJxRWpHbS1xd29DY05QNmhNSGFCSHh4SVJ1Vk1BU1QtWmstUXAxdkoxandqNm5ULXNHNnhPUEszem03ekFyVklSN1VR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Les Echos",
+   "region": "FR",
+   "date": "2026-12-28T16:25:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ce6f2c4526",
+   "title": "Calendrier de l’avent Epic Games : découvrez le jeu offert du lundi 28 décembre",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVoQ3NtT3B1c291RTMwREJDUV9SLVVUWU9ZSTkwS1I2YTJmUXJJdEhZSUhrbHpVRGZDeDJPcHlkU2hSX2pkaFljQXVqQmJzb1VLU1I4OVNYU09SVHJrTTdwLWY5aWVnQzJUUGJMMnRGb1M1TTlzYzhNZ2JfLW1Zd0o4bVFwd1JJLWNXckd5eWk5TnBFMFRTWTBBU2JVVkxiYW9IQnhDMmRrd2pzaE9wS1lSdFoyQ00xZjhn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Frandroid",
+   "region": "FR",
+   "date": "2026-12-28T16:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d8463c16c3",
+   "title": "Le combat Pauline, 26 ans, brûlée dans l’incendie de Crans-Montana",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ193WUF5UmJkUmVua0M0bUtFb01hMEJLTHR6ZHEweGR5X0VYVEJwWUlHRTVQbmExbS03b3RWV2I3d2d1T1JZYlprUS1hU1hWYm4xb2Z3OHBCVTlfODlWWDVWNERvMWhpeWZXNVlFNXpsanhQMDRHRDVXSk5NdHJjbnRqTF94VDhQT1pNREF6RVQ4a3gwbXNMOE51MEk0OUdoSkF2ZDAtc1ByOEdBLVVianhCX0NJby1uUFZR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "20 Minutes",
+   "region": "FR",
+   "date": "2026-12-28T15:22:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "17aaba5a85",
+   "title": "Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWW9mcUpJWW9xaDZscHNzM2IwMTZJMjVrQkxqeG1oZnBfNl8wRV9SQmlZV3h5d3IzNk1OeE1JWlhqTldpaFZOLUVCUHRBQ0t6ZTl1Yi1MNktlWC1uUVdoUTZZdFpxc0M1NnowNmdrZk9wTkRmVE03emthZm5aTE5tdlZKakVXUlE3TzIzdFJFRGNQSTFZbEpZdzdORkswM2Rpdm1PRzRPV1FNbWZzZWU2TlRrU0tBb0FTQlp2dklNV0V5Nl9rSFpObGZVLTV3cUYtTF9GSGVFRjRLTjhfaGE0UHFDRFJmRDNhVktFWDFTeDNsWEh4dmZzWkhtTFA5emdSNnR0bEc4UmFHbXQxSjFZajEtWVhkNmdZYURLdUo5MktqUmpvUDh5Um9sWU13Y0J1YklqSkhJQ0FtSGxiYzRxSWt0OS00X1ZYbFBraFhZYUZtMnFVX053TTNjOTJqU2kxMjBJMFVjY0pINFY3MUw0OEFvazJEQ1k?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "franceinfo",
+   "region": "FR",
+   "date": "2026-12-28T14:04:03+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2f9af45362",
+   "title": "\"Ce qui s’est passé est une atrocité\" : après le drame de la fillette tuée sur un manège à La Grande-Motte, le marché de Noël de Montpellier sous le choc",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcEoxYUFjMmtzbFhGYnVDN1drb1VTTllGdTQ0SE85SjJaT3ZnVmdjXzh4bWdFWThuTHNhRDJhdFg0eG8xZTZrZW9YbmR4by1uMEd1UkFYdWMwNjg3Q0l3NThYQ3J5aWtRdWFCYVRJZlJRLTZhZ3JnUkVMMGJhMnhfeC1DblZuYk1EblkwODNwS01qTDhDMFB1Wnh1U2NCSUpVRmJRQkxHNlY4b1dvRzdKYy1nTS01RURwOVpxdXdmZmJNWnhfN1lqandXTGg5R1p0NHpoTzlEMldkN3FlUzJfbTNOdmJBdGZNMWFGVGV5UUFKVjZuWVRjeEFpdzZQTS00VkZ5czkwQ01sUk1GSFRBSEV0amVsOWhxN0pDTzZIQzA2QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Midi Libre",
+   "region": "FR",
+   "date": "2026-12-28T13:53:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "8caf960591",
+   "title": "Avengers Doomsday fait une chute record au box-office, mais reste un succès colossal",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmFQN2RQTi1VVGxJNmRYNlNKQkVaeXVNQWw3OFhYcEFMdTNTNjZZUGFKdlYzVlJ1RDB2c05zcy1wdVF2Qzd3MG5mVThGYnU3TEJwTUR1Q0lpWThGU2VsVkx1eUtEZWZPOU9lbVdZOE1PSDM0UnFnb21uaDE2cjF4OXdCd0JPNFUyTTJ2QlpYZFRQZ1hUXy1BMVV3?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ecran Large",
+   "region": "FR",
+   "date": "2026-12-28T13:52:16+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "63e561fc2c",
+   "title": "EN DIRECT, guerre en Ukraine : Kherson privée d’électricité, des pannes dans six autres régions d’Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXFJREV3bXAzX2FMdFVOandGeVdmRW42Z1hGSnVteXd1YUNhWWxhaEswaHJxUXdncUtnbGs5Mk5fYjZoeUNIQmpLN1ppVk8ySjYwZi0xeVhJNXZHanB4M0RNbmhYRHVxNUpoRUROV1dhR3VrYmNDbG9IU2dGQ2VPaTFaLXg1cHUtX2ozTDdILXpvb2NSQ1JwTFNHajJfNXhIRDhaT2ZIQkxMRVF6azcya01aRC05dlROZzMyZlQ0S3g4MWhCV3pSa3dvTWNmTTc2MnoxZUJYLWk3TVJIZl9FbXVFdUdXemJnbmt5X01UWlFTQktIdlZjbXhoRlVNOWVuc3c?oc=5",
    "summary": "",
    "image": "",
    "source": "Le Monde.fr",
    "region": "FR",
-   "date": "2026-12-28T04:29:39+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "78a8aaacbd",
-   "title": "Guerre en Ukraine : missile russe en Finlande, Premier ministre slovaque à Moscou, frappe sur une usine russe… Le point sur la nuit",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNUNiZTRnaW8tdEpsY3JUN1piNWJxT3Y5bmJsd1ZsbGx0ZlM4WWNXU1hzVHlUUzFnMmxBcHdxMUpkNlVWakUzeDZ5OG5udlJ1ckwtaGpiSVpERGZHekVYeGZJb1dral9RdC1iRU13VjBmV0dnOHptb3FxZHhDbEdoNDNKZ1FZOUZ5VnlWZV9DWGRYeUpMTThuQ29STW40ZC1tdElCN2tPckFRVW9wUElWRTJRVnluWnE3Nk9fYjBqQmRlTmF4cF9HcFFCdjg3LTVzd3QyRXotR3pPV2Y4NjRoYUtCenY4cW50NTY0SlpocDFaQ2NkM3RLaHRuS2pGNE5VeVkxaHZFQmI0aExDa2tZaE1DRzFKNXItN1FYbjR2aGtRQmtRVGhocE1qUGtoNVU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ouest-France",
-   "region": "FR",
-   "date": "2026-12-28T04:24:39+00:00",
+   "date": "2026-12-28T13:50:53+00:00",
    "coverage": 1,
    "location": {
     "country": "Ukraine",
@@ -194,31 +446,14 @@
    "topic": "Society"
   },
   {
-   "id": "af0d2ca4be",
-   "title": "DIRECT - Bangladesh: interdite de territoire, l'ex-Première ministre Sheikh Hasina promet de revenir «le mois prochain",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMTE4UkZsODUxQzNyalpOUjV4ZGJEV3I1VDZEYUdpYk00NWZwU1hRc3NzT0YtMC05Qnl2eDlyVDJIU1JLSHEtMF9SdW9mQk11N2s3dHFQbDk2aWlabmxKal9qYnd1X09nYnpLSVB6U0dpVVZ4UndoME5YOS0ycHQ2SmtnT2RCLU5LNEdjRUJFR0pOSzNkQWlveXVleFF2VmpqZEg0akgtTXNVVVRzMVQ3TmhlTF91QXQtckR1NWR4MkRlZDBIbVR6SkZzYnZndWtQcG0tZmUxRGxPZ2RzUFVyajV3elFyZDZZbHlreDYwci1JMnJS?oc=5",
+   "id": "f9da0d33ab",
+   "title": "Présidentielle 2027 : David Lisnard veut «rétablir le septennat, renouvelable une fois»",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVXczaExkeEEtOTVPZEliUjN6VmY5VFZ0U3FGVEUzTUxYZnc0VDRsWF8tY3oyR3FBQVNhc2lmZVNXVnpkMnFMLWVhd0VMalpVWTJUVkNQRmRBX0s0eWxaandDa0dIVjBMZ0haajNHN2Ywdm9WUVVSRV9mQnpDU0MxU19SQkhFcDZtRTNoekF6eUNRUnFOZ1ZxanI0NGVoX0pvTFp0WXFxMDhEWFpDQlhwTkg3ZjhtUXJUbWZFQ2JGR0otTHRlWFR2Q3BkdHdEUlhrZFNERmU0UnQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "RFI",
+   "source": "Le Figaro",
    "region": "FR",
-   "date": "2026-12-28T03:27:58+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Bangladesh",
-    "place": "",
-    "flag": "🇧🇩"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "36533e0879",
-   "title": "Nogent-le-Roi : des voisins se plaignent du bruit, les gendarmes découvrent un laboratoire clandestin de drogue",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTXplVGdRR0xDU2huZWU2dnBZRHVmUFgyNC03WmJXNEFHYUNUYUQ0UV9FcXY2X2JncjhxZ3kzTlk4YnNrbHpXeE13MjY0VDE0cWtyUE9EM01zeWctTC1VNC1BSF92OFR1dVhTRzVTLXFkTEJRSjltRko0RXJUemhpSDlsWm8zTHB4T2RPOThrQlpWNmdZQmxhdThoamY1WjVabExZWExkRWhJdEdWRHVQZExpaXpnTTNudDNxZ0JXa201aWhxem5VWkVXeC1EcXI0QXRoOGczV1NTNkUzaVVKT21NMTc3VThmRkVUbjZIakYtYnNmNENRYnozX0VKVlhPdXNPZzFSd1RiSFVFOVJjeW9zT2ZkLXJG?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Le Parisien",
-   "region": "FR",
-   "date": "2026-12-27T22:16:54+00:00",
+   "date": "2026-12-28T12:52:07+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
@@ -228,14 +463,31 @@
    "topic": "Society"
   },
   {
-   "id": "1e605fe74a",
-   "title": "Serbie : victoire écrasante de Radomir Saicic dès le premier tour de la présidentielle",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUFPSWc2Q05VeU53ckVsVkYyRHJnU3JWckpYLUpyMm5XeG8wWlR6YURDRXd3N3JZZjRiMXBXN1VoSTEwTXl5Y2hmc3JoUExhWFB1TGN0RkZ5My1IVlNxdWM0UUhIOEdhM082SG9xSS10S1FDUk1sYjNXOFVsMjNRLWNyWUdHcHJIcjZUNjQ3bEw1My1RbU1FeDJNcUgyOURfSUluak9XRVhFbTFxRjRPV09VbUJIVVc2Q0ZoaWtZQzM2MFlnci1aaA?oc=5",
+   "id": "a24452f3e0",
+   "title": "« C’était quelqu’un d’absolument adorable et dévoué » : l’équipe de Canal Rugby Club a rendu hommage au sauveteur décédé en Bretagne",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVFNJNUNHOWxueXFUaGgyT25GcG1JbHFDaFZBbHdZQ0VwaUxrc0RlR09WamhicEo1bkZWQ180ZU1NdjFxRXE2UTh5c29EcEx6N1p3OGJLdWNvSlBSMlNvdWtQUWU0cWdkal9WNTJrLVdxbW85T2dvN0pDNnZkYmkwME1lRzhVV0R6ZFR2cDF3emJTNVJWQzNUdEVMU25PdXd1cFBOSzVvV2Y1dVFMXzU2YVlIOVlPaEFFLW9tbkVVcllxMnNaWkRXdTZocGxUTVdQQmxkSU1lSER4SmI5Vm93XzQyZDdRaHZQc1lxNkdMb3hMeUZZbXdOb2N5X1pGUGxEVXZyOWFhQ1VxZ0hzMTNZX1NRMTM5MkdfYW5RZ1JKX2VrV0FmLTE2R19MM2U3SVY5S3c?oc=5",
    "summary": "",
    "image": "",
-   "source": "Les Echos",
+   "source": "Ouest-France",
    "region": "FR",
-   "date": "2026-12-27T21:35:56+00:00",
+   "date": "2026-12-28T10:46:49+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "82f7f23b4b",
+   "title": "Vega-C a réussi son décollage avec six satellites radar, pendant qu'Ariane 6 attend toujours son tour",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd0g3cmFUMkNBWTdvM2pZTzRsa2hxLXhpOGhDckZLcnVsS3VobE1Gb0xFV2lNanhzVVlRMi1YMnJybDFsUm1scTJnaDVMeFB5RXFUbGZXZHFqX2tRYl9FaGJsUEFIMW5YRXk3ZWwtRERaLU9yVzZqbHlGOWVuamdXcnpkdjlRZzlzdjVCOWJKQjA1Ymgzc29KSV90aHZRMmhyT1ktbnJsbHh0cmVuZUNBN29XSzhIa1U1S0dkaG1xXzZhVU5sdktnV0JNTlB4MWphcXNfRjEyZHhLZWVnWnc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Clubic.com",
+   "region": "FR",
+   "date": "2026-12-28T10:16:00+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
@@ -245,14 +497,48 @@
    "topic": "Society"
   },
   {
-   "id": "228740fe3e",
-   "title": "Crystal Palace-Arsenal: la grosse contre-performance des Gunners qui relance la course au titre en Premier League",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRDE1VFNHYVJBUG1ua1hLZUs0VFV1NWJfVTRzcUo2M20tU3ZqWGRmajJKczlXdzZoZ2VqQmJodU9GeXQ3b1Rxa0tIbkdmRXFuYlRacUlqRDZyc0s3UHNnaEN4STRhbncwcGxHaU5kYWhHbThGbkh5T2N1M0JQYkpKWjVkTmZaSUsxaHRGSXFMMGNQRGlyRTFjdm1hbzVlcEJZcHNsOFBJenBFV2pOclFrdWxSamlEZnNxekdxVE1vZGhFX1VQVGZhVERwc2xGUC1iVVJuSFA5aWkwQlFpd05pUFBqekE3dFFTbl9vdUc3akh0MU9OWXNCWHkxdi1JSEx3WUgtdjlqYw?oc=5",
+   "id": "5ee34cba05",
+   "title": "\"Ils sont complètement submergés de patients\" : face aux épidémies, les médecins et les hôpitaux débordés en pleine période des fêtes",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWmZjSFZzNy1XbW14QU5RR3JtSm5oOEJfTnpFSnZGWEcwVGlUVGFyZmtqTnUyLWFqVTVyTGZ0VFZYUmU5Njk3N21Vb3JRdXhXdFNjWUp6ZkgzUWFvUXpfeHNOallyd19ZMzZtUGJrYi1Pbm15aHdWR2VTSm9kTGFoeERhU2lEc3kyaE52QkQyRXNrd3NwYUlibzRuS0FnaFdPaHNycXZBaWhLeFlpSTc3bEc3NTNQbndEYVJmQW9UcGh4V2ZDNFJpWjg4TXZnOW5mZXppQ0pETjVfX016WHg4SmFvQmU4d3JuX0ZYMzZyZW1MTW5vdTBUQkVoR0l5Qm5VXzBST2FlMV81YkJna1E?oc=5",
    "summary": "",
    "image": "",
-   "source": "RMC Sport",
+   "source": "franceinfo",
    "region": "FR",
-   "date": "2026-12-27T20:53:02+00:00",
+   "date": "2026-12-28T09:10:04+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "935b611b56",
+   "title": "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSE9QVkMzblI3aTNTaThpZUJOV2dMNHAxMmhMVHVYRWRybzVYZ1F0Qm54ZmxGX0xvS2xRQjZ1RXY1ZXNVMjRsX3VPQ3F6NEl0S0NldnY3LVNTamFrclZNU3h2SXV6SlRtYkFuTHR6eWlqNGdTSlBPNmpRa1VGa3M4V2JuQ3JseWFDcGJ1X0FjNGdjZ2UyUERaRUpWdllHVXdIQmNpd3pMbHdHZXFVOXRhNmZfUERfQnM2WU9wSDVoQ25oN0d5Z2o4bWg5eHJkakwxRkJ4SE1UcFR4Zy1zSF9PTmZNVTlhclhGMmdrN2xHaURFV25Ia0U2RG5TR2ZHWE5fRGxrZU5va2M1SkU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Le Monde.fr",
+   "region": "FR",
+   "date": "2026-12-28T09:00:10+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "France",
+    "place": "",
+    "flag": "🇫🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "83f05d49ff",
+   "title": "Fusillade sanglante dans un temple sikh aux États-Unis : le bilan monte à un mort et cinq blessés",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUVNlMndJSDVvVzhDMmNzWDAtYlZJbVFXcXAwSHcyV19QS2Nob3A0ZkRrWmJnRjFyTTIxTlkzTy1qRWxCaUktaEZMc05ockdEQ0hTSHI2SF9wejVJMjI0dVVnSW5ZLWUxbk5ZUlZDaEVBa2VwSzlXeDkxa2pKalBHdEMzQmNBekNzbGFpSURxZnMzSkg2eHlfcHNzR0ZFOW9pb3ZjOWZUZXpZSk93YkJDNWNYSnpNa0NobmNiajE5blVGOHROVUkwMzNGZVRZbklLTDFXOWVYWF8yNjI2R1R4bGI5Ul9ENkxZM2o5eUROa2RFRk5UcTlLR2JMb0J0dWpxVndNTU94STBoSThBUkZj?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Ouest-France",
+   "region": "FR",
+   "date": "2026-12-28T07:15:51+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
@@ -270,295 +556,6 @@
    "source": "Boursorama",
    "region": "FR",
    "date": "2026-12-27T20:21:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "e26c067920",
-   "title": "« Les gens se servent et s’en vont sans payer » : le BHV contraint de fermer définitivement plus tôt que prévu pour « raisons de sécurité »",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPS2hJN3NoX1Z0LWFuOWJDOFNIcVpCalh4U2NFMENGdHo3TWljTnd6clNId1podXZjZXNibS1fRVV4TXpZNERLU2NGRVBsdWVfMWJEdnFZbEJmUG50ak1QdVhqOWd6emwtSTEydFhaQkJDOUphSnNtXzZveVdvZ25lZ1hiSFM2QjBoanVwbVR3RnBmZnV5cWgtTFcwbHp3Q1BqZko4OVdjVUprMFNZWndtdXB1cXZmSmstc1Q0TFVCVm16OTBEb3BmSGt2bHAtWUN5YjhrSThPZ2NIbUtFUmFVemJVbTlWM0Ewd0s5Qy1ocXE0UlJEcjdZcGZqZk9abllGcGRtQzNkR0pTTEhmbGRBaTRyWU1ESVM1d1I4aWZMUVlVblhkWk9RenlpVF9heHZERUdV?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Le Parisien",
-   "region": "FR",
-   "date": "2026-12-27T20:08:17+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "6c219d8909",
-   "title": "Oliver Glasner dépité après la défaite de Nottingham Forest à Manchester United : « Je me déteste »",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX2Z0bFhlMzlKc19qQUJuSVp0eXlFMy1wMDRiS3NHSHpzd0ZEQTlVc3lTcUpTUFNsYUU3ckN3eXBqRGU0MW83a0lnUTZ3dzJWUXZENWZ4cjltZkVCNl9Za3p4YUJZaVNIRnNraGlQejVNejBBMDlvc2NWYk5fck5laHR1R3dnTlhWZDJZTllwWk5NS1RuN0lJQ0ZELWNqR1duOFQtWURIVzF5OFh4WS0zQzhXcFpsbkRPLXMxZXlJN1F2cVp2TXItVG1yY0h3YmhNVC04NWVRMDNQbmdv?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "L'Équipe",
-   "region": "FR",
-   "date": "2026-12-27T19:24:42+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4c9caef27e",
-   "title": "\"Un drame horrible\" : une fillette de 6 ans meurt après un grave accident de manège à La Grande-Motte",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2xRcjRmZGFncXVmeFg0SUd5QmhhZlJ0OXBtQ25mX0VJOTFjOWJyOTVUZ2xIUnhsRjlBUk01cTRfWEZWOVNsSmp6aFVfa1VUX0lna0pTbklleC1jNWRJS0RwYUNlMDVJNmlTa29mWWllMjFSNlVTbEVKRjNyOS13eFhyUWpWLVJkOWFzQzNxbHdLUVJuS2V4TFBjZWFPenRpOXV1UWFIbENJOFBHb1FtVFJfNy1VOTY3NG1yV3R2SnV2Rm1ycjlGaUhEODhDZGVBZXFEc21YSWlQM2ZRaUtoU0RzODJFVkxr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "RTL",
-   "region": "FR",
-   "date": "2026-12-27T18:17:05+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f8d312a3b6",
-   "title": "Grippe, bronchiolite, Covid… « Ça reste très tendu dans les structures d’urgence », alerte la porte-parole du Samu",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3hla3hUTWlQU3VCY05JVk1jVHF3bVUteElocHA1SzE2S2YtdFBRNkdKbExJYnlQSzg5SGdxTUk3OVdFaGFFeEFTN3ZkcHB6a3UtUmtmWmlNbmdBY1dkeWRpcXcteXhiSjdPTUEyWVExU0FPTjF5cXhPMUdTOUZ6T0tETTJZeEROeEhwTEFXZlFIYWhVQ1JEYUZNQWpuRHZaVkhsSDJxc1lKdzlDTW5pcDk1Nkg1b3Y2YXhQOUo2dG5SMzZlVVNRSy1YaFc1elFNSXE4X0lDZ0FqOGd6SjYtNGpvN3cwUHV4RnUyWmtn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Sud Ouest",
-   "region": "FR",
-   "date": "2026-12-27T17:34:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a32558b8f3",
-   "title": "Des flocons et giboulées jusqu’à basse altitude : la neige pourrait faire son retour dans plusieurs régions en France pour le Nouvel an",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQmtlSnFyUmNraFJoMXJLd3VPb2NoZFJnU2FjbnlRb0pGQkpNb0RWZjdNdkQyUEx3cy1TYWRWcXBFY2VCZVotdURCR1B4aXZtdl9nQ2VqQUp0b0Z6Q0pHQllHM2JkdTlQWkxFSVBNd09OdUZScFRyV2ZKU2U1Rl9UZTZFNDRsUmt3MFA5UkpVdFRORlF2NW9TeEIwVEZIMUg1azl3d01iQUNQLWFYQTQxd0pFWGt6SGJGUUtvSXBQcEgxUjdnT2x6SDdJTWFvc2dxTWtWWWlwZ0otcXMzWDlJOEp2ODVIclV6UTRBMDRTSlFDV0o2enVWNUZQdFdrbU8xWWJfN2xKZTkzbFl1WnZ1eFF5b2o3bl95cHYydTljclVLNzJaVEFwMlJLa0pnanJ2Z0Vr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Ouest-France",
-   "region": "FR",
-   "date": "2026-12-27T16:43:12+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a71198c07b",
-   "title": "\"Mon chuchotement lui a plu\" : il y a 27 ans, c'est ce comédien français que Clint Eastwood voulait à tout prix",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JVjIzOXNUWXBZRTF2Y2EzZHZlU0VHWkQyWUpVcFFIZ0NTbWloU3FLZm9YSnh1LTZKODBMb3RoUENlZkNkRTNXNjQ1VlQ4NXk1NUVaaUhCSlplZUdOR1lSWXpEMzBLcEhYQ3BKRkhZRzFCVzJtODdoOFI2c3JPUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "AlloCiné",
-   "region": "FR",
-   "date": "2026-12-27T16:30:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "05cd4b4a15",
-   "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYkgzRDJ0eWFBTGFvQ09HVWF4Q282UUFFY0I0bFVxZDBSWFQ2MVdTQ3FkbnpSLURYX21sTGVPVVR3dWQ0Z2pTci03WVNad25lbmg3cS1zem5JSGY5Z3NMcmN4NUF1SlBMY1JZOFM5dmtTc2xaTnR1NmdxSGdIRDREZnpLUHR1cXRtOG9JY1I0TE1PQjM4T2RBWlkxaFRKTldJcVFtM0hBYWU5OV9VSkdnLTNlQ25pUlVjWFpPdmQ0QzYxdmlPRG1NNS1TbXBha1F2dmhnNkdtMTBvQWs4VjJTbUtRWjFTWmo3SDU5OThJdENraWcxLU5rSTR3NGRzMGNWUmlfZmdEcDE5QQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "franceinfo",
-   "region": "FR",
-   "date": "2026-12-27T15:52:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "00aaf75012",
-   "title": "« Star Academy » : Maud, la candidate bretonne a été éliminée, lors du prime de Noël, « après un parcours magnifique »",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOazFGUmtoOWdHQWFvTzdjT3g0aUFxVVVUbF93T0NCQXVfZkpGNVJka0g4SGI5ZEViSnBwQ19EMDBiRFJJcUhEcEs5THd1NmNRYVNOUW91dWlCbWJQWWJ6QlJwVndPalRRZkpvcGRBcDdxdWlUSFBCYnhjMTVMbFV2TDI0elJPMWphRmhHdWVnLXVXQ0dibXZHWTNDRHYxS3dPLWtKZ3hGdlptZkpuamRFSF9XRmJnX0VtSkJlelVNREQ5aVhSRE4ybFZ0WVowVXdING1PQnk0N3MyM1JBWFlxSUNGQVVtc0ZKUTBQeHd5dkczLWJYTUs1WFI4d2YtV2dtWlhzMEU5SkFfb3lmb1BUWFZ1MXNJeGlFbmpBSFdBRmRsYUdvWUlaZHp0NHl3TDVLdWh3VW9DaTFaTDVYU3J5MlpR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Programme TV Ouest-France",
-   "region": "FR",
-   "date": "2026-12-27T15:50:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "050ebeba7f",
-   "title": "Et si nous avions six doigts ? Ce pouce robot révèle l’incroyable capacité d’adaptation du cerveau humain",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcU9GaFdDYUxqZE83ajd6aWhSelZRLVpSTHhXY3RvNVFzd2xhaHg0RGs1V0hjVTcxa1REdnB4X19LV0lXZk1xd2pDa3NWcjl2Tjc0dktibnVndmJXQTBtZjJSVEptdHhCc09Kd1VXUDJnZkpLdEt3bGFSS1Rtc0JncHhGXzRfLWpLQjNzd0xJMVEzV2VfUTRjT0phSEJMcHBDWGw3QmtfOHpITTAxQWlieWwzSDRhemZjWUVoY3dIT0NpcWRTNl95MkFwblRhVEFTSnJKdnpn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "01net.com",
-   "region": "FR",
-   "date": "2026-12-27T15:03:52+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "a081fc4ff0",
-   "title": "Des voix au ras du sol avec la nouvelle barre de son Samsung",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xZUm13MVpMWHRjLURrVEhfTDJYc2tMdXFUcHVJTnljWnpwUlhvT3pfV0Z1UkZEUzBDY1NqajNRcXJSN0RoQ2hNeURlTnlTYVJldmxkNGR5RzRFY2FUYkgtNmZBUU56RjZ2V2pQWTdpaklZZ0ctdkpsVkV4dTFVMTBsNXRkejRidncwR295RW9NeHZlRGlqMkctWC1wTzF6VlM1TQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Journal du Geek",
-   "region": "FR",
-   "date": "2026-12-27T15:02:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b1b3400f58",
-   "title": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNXzhobmludXBYSU9FblBtaXdzV3F1N1ExeE8yZHpGaW00NXRMWWxVMElkd2RCczdmV1dVQTkwUVdSTVdMRmk3UkZLZ25ISkZld0FTbjRCNGFldnlOMXVzNGRQcG1VdElSSlFvSXhQZzVlYVNndFlmd25ra20tcXYtX1kzSEhzN3o3dFo4c3hkOEhBR3VWTE1nclZKNW9QSGVLakVZQmh6MEJmSkNOSS1RZlZoT1VyWk9OUmQyeS1YYVlzdF9KbXlhNFdWWlZoMlowQm8yam81WWVkUmh4bVBmakhFZ0s1MjVTQzRrZFg2WS1FcjhNVkJ3anliRmhUcTNoS0t0U2lVUHJ6Y1RsUmNVdHBlcFkyblJ6Qnp2QWhHcWZlUFF4OHMxcHdQNHd3cTZpVnJ6dE9WeWdYalo0NFktZmhfemtxbEp4ZXY5RFRvU3ZJX3c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BFM",
-   "region": "FR",
-   "date": "2026-12-27T15:01:52+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "1e7b0cf234",
-   "title": "\"J'ai toujours du mal à y croire\": la marraine des jumelles défenestrées à Pantin témoigne",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGNtTXZLNGtjMWthelhtUWZORjFjajBfM01pdDNuelFobGxSUlBpcTJTQXl0UGprZklldTUzblpGZl8xTFNibjAtUGE0V084S2dHaEJQclV5Q18tX0loYzFmODBFS1FGUDVEUDhZY18xSEw3bzdiSElIVUNaQ19kM1dUZVlHSDR5bUxSV0Z4SzhLMEU3WURqMDFQYWs5TVhCSzU2MFlPYVFWWGNNNnhfd05KcHRoSHhuZzdmNXZYVmlfMEJZb0l6UldlN0RGbE5GUHNiczN0TUw0Q1hkQ1E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BFM",
-   "region": "FR",
-   "date": "2026-12-27T14:41:54+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "90bab91ed0",
-   "title": "Combien de temps met une tête de Lego avalée à ressortir ? Six soignants ont fait le test sur eux-mêmes",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcVJKQ2N4VldpRFVWcnRfckNZTmRMOEtBMnpSelRuUzI1VXI1T19PZlpmb09TNjZiTHN4R2V5OUdKd1B0WXNzWmVhTnlVTVRUUmF4Z2hJSE1VNFlXeUk3T2JCZFpSOWEzQjNTblQxaTFvekV6MUdOTmpHWjhaMFI4azRiUzBPc1h5MFNnWmtqZVpCLUtwQmdIYnNsaTJSUHFIR1gzVEFSUzhyajlFSWJwd0pkb2gtdXpYRWJxeGp2SDQ4VVp5Q3JncWhzRjdQMUF5aDNJWEE5N0UzUHc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Futura, le média qui explore le monde",
-   "region": "FR",
-   "date": "2026-12-27T10:26:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4046fb5dac",
-   "title": "Israël : scènes de chaos à Tel-Aviv et racisme débridé lors de nouvelles manifestations antigouvernementales",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON1dxNnp3eEFYaGRzZjJZaXNUYTdIaElGR3FaSTNILXNVY1FJUnZPRW1SV2w3eE5ZcGZYTmc3M3R5MjYxRXBfNlJUZDdUZUU5Y3V5T28td2hMV3podFVuWThjZlB6dm9QV3I5Uzg3UzR6X3k5c0h2WW1Ea3J5QWZGVUR0N0FZeUxFM1hsWkxpS2J2Z2VabUtPSFdScXd1WWJYMkhVV3ZpU2UxaFJkaXJXbjJmMnlJdFJyS2lORUFrbzg2UmRKQUI4T0s2T3hydHN6aHFoNWZjTnVXRnBCWUJJTjBINndtLVpxdnc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "La Croix",
-   "region": "FR",
-   "date": "2026-12-27T09:54:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2e3fe7befd",
-   "title": "Nouveaux décors, clins d’œil, superstition du casting… Les 8 anecdotes de tournage de la série Harry Potter et l’école des sorciers",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORTRiczIxYmRuZVN4cGpMQi0ycENxWVBqMDBrWnNYU1BaVjViS2tBOEJNenBaZVRadFYwZVY4UXdkY1VhSUFxVlJsX1BSRFV5b05mLTRmTS1KM2hQdHkwVWJGMXhJT19MMHJpTkZmR29tcE4tSWJCc0pDZUFRRWRqTUFUYmhDay1Kb2dGNkhYc2hVSjdrX1FKVE83MnBLcDJRVW15WU9LNExWM0J2WlpzTFVQb2hGUnlHUWVCSmE2WTZoQ0ZGeldSenBoX0lVV0p6VzM1ZWRXUG12UzZGcGpWaUpONmtUTDNCMXQ1dElLQW1rOTZYMG4tUWFwSFJyVWFXNmhtSjBYQmxrT29OUzg5QkIxR0RxZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "TV Magazine",
-   "region": "FR",
-   "date": "2026-12-27T07:30:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5fd5f06a79",
-   "title": "Révélation choc chez OpenAI : un salarié a encouragé le mariage de deux IA, il a même promis d'y aller !",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUHVfeWR4RDJCaS01M0cza19tekMxQzhaWGRSVV80RDlueWtEVXVVMGQ1NklYMF93eU9TNlZNMjI5ZER0R3VKNnFnTm5FbTlYN1ladDAwTzhYZ3pUSTdYWnBlcklUcExNZzNYRzRTTXpWQ2RHTTFzY3Z5M29nR0haWGs4d2s5U0dpYXpiQVpHSGZRMjkwdXlZV3R0TWJiSzlmSnpoWTY1VUt1ZUwtZEYxcHlRRmw4R2xyQW9zN09GUVFmNGxYVXhsQnNoeWQ4R2JkUmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "01net.com",
-   "region": "FR",
-   "date": "2026-12-26T17:27:21+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "France",
-    "place": "",
-    "flag": "🇫🇷"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "b67551dfbc",
-   "title": "Fêtes de fin d'année : comment récupérer après les excès de Noël et du Nouvel An ?",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaG5TcVRHSVpCTUljdk5YOFMwVDJTOUlUcmtfRThkYVEyV2ZiY0tyTmhHdmhDVUhYYmNPYzhoaElUS0dfcXRGLVdSdDZJSmxBRkduOXRFRHdvQU9pdEZJTG5DLXZEdG1JZk1UZDZ6Z09YV1ByY19ZTkprMWZ0NFNLOWxEUDFzOWlfb1dQWUdBOGM5QWwzaGVpWFc2dlh5Q2ZiRjB4SUlraWRpY1ZRY0Z5RmtGTFVpV29fejBBRkFmczZzcGZjbUxyVkI3aXNjbG96VUtGd2lhYWNoVkF1MW16ejBuQWg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Orange Actualités",
-   "region": "FR",
-   "date": "2026-12-26T15:45:34+00:00",
    "coverage": 1,
    "location": {
     "country": "France",
