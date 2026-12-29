@@ -1,79 +1,135 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 3/80 used today
 
-OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 87 stories
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 85 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 19 stories
-FAIL Daily Mirror: HTTP Error 429: Too Many Requests
-FAIL Hiru News: HTTP Error 429: Too Many Requests
-OK   Newsfirst: 24 stories
-FAIL Daily News: HTTP Error 429: Too Many Requests
-OK   Sunday Times: 2 stories
+OK   EconomyNext: 30 stories
+OK   Daily Mirror: 100 stories
+OK   Hiru News: 100 stories
+OK   Newsfirst: 20 stories
+OK   Daily News: 72 stories
+OK   Sunday Times: 1 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 2 stories
-FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
-OK   BBC World: 23 stories
+OK   Google Warnings LK: 12 stories
+OK   Google Top Stories World: 70 stories
+OK   BBC World: 24 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 78 stories
+OK   AP News: 81 stories
 
-Biggest stories right now: Sheikh Hasina denied entry into Bangladesh (7 outlets) | World reacts to US military strikes on Cuba (6 outlets) | Ousted former Bangladesh PM Hasina Nears Bord (6 outlets) | Trump calls Cuba 'direct threat' to US after  (5 outlets) | One person killed and others injured in Calif (5 outlets)
+Biggest stories right now: Donald Trump says ‘there could be more’ U.S.  (10 outlets) | UN Security Council to hold emergency meeting (6 outlets) | Russia condemns US military strikes on Cuba,  (6 outlets) | Police Sergeant involved in shooting of Const (5 outlets) | Sheikh ⁠Hasina arrives at India border as ous (5 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [2 outlets]: SriLankan Airlines cabin crew strike temporarily suspended
-    important (also on Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the number 0 is not in the article
-    cards OK (attempt 2, written by gemini)
-* CNN [1 outlets]: Multiple dead as bomb cyclone nor’easter hammers East Coast
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Ada Derana [2 outlets]: Government plans disability inclusion units across all state instituti
-    important (also on Newswire) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The 'spoken' field includes fabricated direct speech ('Hello and welcome.') not present in the article.; The 'spoken' field changes 'under the patronage of' to 'under the leadership of'.; The 'spoken'
-    attempt 2 rejected: place field is empty while the article states the meeting was held at the Presidential Secretariat; why_it_matters field is empty despite the article discussing the importance and significance of the 
-    -> no cards; posting with the site's own summary
-* Deadline [2 outlets]: ‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers 
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [2 outlets]: Heavy showers above 100 mm are likely at some places in the Western, S
+* Newswire [2 outlets]: Sri Lanka Navy rescues three fishermen from flooding trawler off Jaffn
     important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: In key_facts[0], 'exceeded' is used but the article says 'reached'; In spoken, 'twenty-two percent' is used but the article says 22.54%
-    cards OK (attempt 2, written by gemini)
-* The Guardian [5 outlets]: One person killed and others injured in California Sikh temple shootin
+    cards OK (attempt 1, written by gemini)
+* Newswire [2 outlets]: Weather alert: 19 districts warned of severe thunderstorms today
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* EconomyNext [2 outlets]: Sri Lanka’s UNP demands single government stance on US military strike
+    important (also on Daily Mirror) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsfirst [4 outlets]: Suspect Arrested Over Rs. 11 Million Telegram Online Job Scam
+    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newswire [4 outlets]: No bail for Namal Rajapaksa again, further remanded until January 5
+    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Hiru News [3 outlets]: Increase in rainfall expected across the island today
+    important (also on Ada Derana, Daily News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Guardian [4 outlets]: At least three killed as powerful storm batters US east coast
+    important (also on AP News, Al Jazeera, NPR) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    read 2 articles: The Guardian, Al Jazeera
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
+* The Guardian [6 outlets]: UK ‘can’t support’ US strikes against Cuba, Ed Miliband says
     no AI summary: saving the rest of today for important news
-* The Guardian [5 outlets]: US ‘may go all the way’, says Trump as world leaders condemn strikes o
-    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'DCI' is not in the article
+    attempt 2 rejected: the name/word 'White' is not in the article
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: Invalid \uXXXX escape: line 1 column 151 (char 150)
+    attempt 2 rejected: Key fact "President Miguel Díaz-Canel led the march" is not clearly stated; the article says Cubans marched "with" President Miguel Díaz-Canel, indicating he accompanied rather than led.; Details clai
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
-  photos: 13 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 2 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
-  Fact Base: 13 facts and 1 people saved
+    gemini failed (The read operation timed out)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
+  Fact Base: 14 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 122 Sri Lanka + 75 world stories (2 with cards, 99 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 95 story pages for Google)
 
-Countries: IN 36, PK 36, BD 38, US 38, GB 35, IE 32, CA 37, AU 37, NZ 32, SG 33, MY 36, PH 35, AE 0 (FAIL), IL 36, NG 36, KE 30, ZA 34, GH 32, FR 33, DE 34, JP 0 (FAIL), IT 34, ES 33, BR 32
+Countries: IN 38, PK 36, BD 36, US 36, GB 37, IE 35, CA 36, AU 36, NZ 31, SG 35, MY 34, PH 38, AE 36, IL 37, NG 35, KE 36, ZA 31, GH 32, FR 32, DE 34, JP 7, IT 34, ES 34, BR 33
