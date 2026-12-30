@@ -1,39 +1,255 @@
 {
- "updated": "2026-12-30T03:17:41.468578+00:00",
+ "updated": "2026-12-30T11:07:36.036335+00:00",
  "code": "CA",
  "name": "Canada",
  "stories": [
   {
-   "id": "84fb581b31",
-   "title": "Suspect in custody after nurse fatally stabbed at Royal Ottawa, police say",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnFaRm9XX291dTFLVElRZGdKUWFZUHFiQUFBYVJud3lvbWc3WlRIQU5YcDNzalRTcUQyRnE3VjJoTUc0NWdtejYxOUNnbG1OZk1rS1FPZGZuQkFyWHZYUmJSUVJ3bzJjZEw1QVRUOHZKVGU3M0pUN2pPWmVWSlRXTUZjakZQNkhHVjlJNU92bzFWM1Voc0VDQVVsR3dqcjZpeW5KZzVub0FsTzllR1E4SFpn?oc=5",
+   "id": "1dfde8e66d",
+   "title": "Big guns that served Canada in Afghanistan are no match for modern warfare, army chief warns",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdVpSWWdFZ2RNa1VlQm5yeExDVjNQNVl3dTFURFNsWGxYbnpFTjQ5LUpCWWpmaC0tNXlYMVRIUVBHR3lIQ0tFOV82WXFrOVpZMmlpUFJjNjBfQml0b0tFb0tJdWdnemcxaGd2S2N4bTkwbzJRay1Nakw2VmtPb0tvRklVSk9CdWRhT19v?oc=5",
    "summary": "",
    "image": "",
-   "source": "CP24",
+   "source": "CBC",
    "region": "CA",
-   "date": "2026-12-30T02:10:00+00:00",
+   "date": "2026-12-30T09:03:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦 🇦🇫",
+    "also": [
+     "Afghanistan"
+    ]
+   },
+   "topic": "Sports"
+  },
+  {
+   "id": "615bb16107",
+   "title": "Medications didn’t help her depression. Magnetic stimulation of her brain finally did",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc1pfYjhrbWJLY3R2U0R5UWxydmtiZ29ncFNoSTBoaFd0cHpvcUJSR3k2d01VR1B0UTVsazZPbmZ1VEwxZEhHX2VFX2I5cmZfeWRnd3JKbzM1UjVCYWxRR0RIbDk4VXc5eUozTzNpclgzQlM5YXpIUGVSaUJfemFsV1RvN2RJMlpoRTlzOUJfVWV2dnZRUGpvZzNmTl95YmdOdjFFZzB4bi0zOUxtSWp5eXMtelRDaFdFMnRlMTR0d3BEM0xBM0ZVT0lFcElfZGZIekZYT1BXTEI4eW1zLWVGVg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Winnipeg Free Press",
+   "region": "CA",
+   "date": "2026-12-30T09:00:07+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Politics"
+   "topic": "Society"
   },
   {
-   "id": "9645f57499",
-   "title": "WJC takeaways: Flames pick Cole Reschny enjoys big night in Canadian rout",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVWpPZ2k5T29QaHdZOXdJQmpEcHZGX0dLelgwbmJDQThrU0FTVXAzRnR4YVh3dGxKSkdxVXA0SXdSanBxeTFlZWF5SnNWWE14alFlOFlUMi15UW1iVDI3SVZ5dUFYaklxejZKUGVSYmNTaDlhdVkwcmlJeDNQRDcxRmtQUFM5dGQ5YVlHNFNfTTB6Njlja2gxV2JFMno3Y2FQdFViZ1ltSkFUdENld3YtQjFmSmRvSVBUYUdieA?oc=5",
+   "id": "9178926740",
+   "title": "Douglas Flora: Practical Videos Exploring How to Use AI in Oncology",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sTTdRN1RaVjFUd3p0Y3RSTjE0WHVEU0tiMDJVZ2xBdXlFcENqcVoybTBpbVhZUU9kQzMtSnVHVnBWQ0duTkxJWWpmNE1VNk1pV245QVQ4cG5aaUNTZUE?oc=5",
    "summary": "",
    "image": "",
-   "source": "Sportsnet.ca",
+   "source": "Oncodaily",
    "region": "CA",
-   "date": "2026-12-30T01:53:00+00:00",
+   "date": "2026-12-30T08:04:40+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "9a4bed8802",
+   "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdThwVWFSeThZSEVoOTN5OHlSdlpoZGRNcXZfTWZYNmlzTklCOHptYUJnTzBGZkJtbmxKNndhdkhCOEo5by1pX1Q1eTA1TjNNVWxVdUlnc01RLWFKaExYaW1pRXZNQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "infoq.com",
+   "region": "CA",
+   "date": "2026-12-30T07:59:22+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6a33606d89",
+   "title": "Cowan scores twice, Maple Leafs beat Ducks in Gallant's debut as coach",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2ZjZWFSdTQ1QjFYaVc0Ri0zYjQwenFlTEJFQXRMTEVGX21IeGdPMFR3dHdoRVNiaktoQ3NNOHRZSXEwTk1SVkZLX3d6RFJvWUl1ZWs1eTFCdTJGaThXX0pHb05LaHNRUkhQbmJSamhmNTNjR1lfczNaR0c5YXhOblZLdXVqZnF2ZWhsSWRJOU1EaGlMNE5SWmlMSFBtRzVJbHVKajRSM29IZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sportsnet.ca",
+   "region": "CA",
+   "date": "2026-12-30T07:47:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "f6c7d05833",
+   "title": "Remembering the life of G McDow.",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXTXgyNVI1Vnd3bDRnMDRtb2h3N3FZV1dxb0RGc29YbU1mVWsyVHRpUERrSXh2bFBTRUY0NHhlMjNFNkRhVDBoZURiV3h4Z1dERDNLQkZxTEgtdnM4eTV1Y0RUQWYtVmFCeFN3Rkp3S2JIdzk5S3dDWA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Chronicle Herald Obituaries",
+   "region": "CA",
+   "date": "2026-12-30T07:00:20+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "83542eddac",
+   "title": "Homelessness: Woman turned down bowel surgery as she was living in her car",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za0RaMzY1bTBPY3lJZHB0TklCYkl1TVNod2ZVOWxodm5aSWpDNGN6d1JQS01wZXRNQ3R3YWc2UGE5STdwdHpmMFBIWHpUajFmemh1NHVRNF9aOUk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "BBC",
+   "region": "CA",
+   "date": "2026-12-30T06:38:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6587b548ef",
+   "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMldOcjN4YlhEOXM2VERLc3hNaWtPRWcxT1dBV1RJM2VfU241YkI2TVpYbzF5WTMwWFVKcDJvY1lyYXBlb3FISWJYUjdtQ2g1UkhpSjhkNVByYVJFLXZwd0dQaUFaY0xkQWY2WEJqTEx0UVNrTkpocDRMTTBwWkh5eHJEN0t4U05zei04UkpHMC04NFRNTFZIYQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-30T06:08:24+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸 🇨🇺",
+    "also": [
+     "Cuba"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "39b5f730f4",
+   "title": "Canadiens' resilient response a step forward despite loss to Blue Jackets",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWZBZm1HTHdSY0RSUTliamxwX2JiR1BKSk1zRXpqdVZIMXRHM25mbU5kVklnY01mUnphVUFBX2ljTlh5clltSmlmdnMtQ0ViOXpBeEVmWUJIWExZTkxyQVlNdHhHd3VxZGNiTWpHeXQ5aUVReTBJLXJnLXZyZnRjY1V4M2x0eDhLcE40N2djcXYzY2JxYzVwSGRVTGhCZzFQeGxaUzFXZC0wMEtWVHBj?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Sportsnet.ca",
+   "region": "CA",
+   "date": "2026-12-30T04:46:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "e33cbacc11",
+   "title": "Flames beat Sharks 5-1, set obscure NHL record",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDJtcjJwYmxJdk9oY2w4WFEzc0dkSGhqc05ZajBaZDJzaWhuT2RPUVZIMm5pYkwyMVJZUUhNaW1lSi0xNWZxSmZLWU9zRHd6LVlQMDJDMktlYS1FYVpvRjJFVnhRbUpvSDRXOHpTVXk2MFZHQXdqSnFxR3N5ejRqNnhuOFJkMThMV3c?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Global News",
+   "region": "CA",
+   "date": "2026-12-30T03:57:52+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a666e968de",
+   "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazBFWjhkbzdvX2tZUFg5MUdkalpxQXRxUzQwTDZnc0Fqb2hSSFpRRHVBWlRRWjZxOHJ1RlREdzIxcldZOTNnSmhhUFhRWFpWcWxGMGxlb3FGeko4YTFBdk1XMnpNVWx5c3NLMmtwSlhYSFRENlg2aGdlVURENE80cVc3Y2VOV3FOS1lrTTZ6Mkh6MmVxQ1AyM3dtQnU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Universe Today",
+   "region": "CA",
+   "date": "2026-12-30T03:13:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "124c667aa1",
+   "title": "Kylie Jenner & Timothée Chalamet Hit the Slopes with Stormi in Aspen",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnNwZTVfc05OdmoyMG54VVY4Z1BiUmtKbC1OTGdMZkJwX1JNZTRacmtScHNFbHRJSVVOcnBMMHRZNDdCTktVbllSSW5uN3M2YUxNQ2dCd3J4UEl4LXAwR2JXM29rcXFMQmpIZ2NaMzBCd2cwSzZJS0h4Qm5sSFN6a2hjbzFYbVdhbGFaX1lNLU00aFRZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "TMZ",
+   "region": "CA",
+   "date": "2026-12-30T02:10:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Weather"
+  },
+  {
+   "id": "212aa3075a",
+   "title": "Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY21jVklIVXlDVjJLdml6dnlEZDlBV1dqWHhEamhnV1BxZVlESmRDSE10OW9zY1pYQkVoVHhIcUFDR083TVVXNmhKSzlmVFozbDNOSjVPV0FrRS0xSV85TjNCeVNsWVJjNVZSYWJxY3UtRnV0bV9jVDhyTnJKekdRSHl6XzhpX2tFMXMxbG44Q3U?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-30T02:03:16+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦 🇳🇴",
+    "also": [
+     "Norway"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6f07909804",
+   "title": "Critics see an ulterior motive in Trump’s explanation for Cuba assault",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSy1CVjJZbXpoZ2g2UmtvUV9pZjltVGJZMFlQTnBjY1JET1FGM05Uc1VZLWZLa1hYdzRZVFRXUkJiQkNadUE1NU5RYlJYS2RZTmhLeEFjYVdxZWJrZER4SHVXdnJNeUd5LVh0NGliM2lJb3Q3SktRcVNIcGJsdG5IWTlFM09YSGtBTlg0XzNGRll2R0E2anRSeElmRjU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Globe and Mail",
+   "region": "CA",
+   "date": "2026-12-30T01:31:43+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸 🇨🇺",
+    "also": [
+     "Cuba"
+    ]
    },
    "topic": "Society"
   },
@@ -72,6 +288,23 @@
    "topic": "Society"
   },
   {
+   "id": "0737aadba2",
+   "title": "Nurse fatally stabbed at Ottawa mental health hospital, one person in custody",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0h6aWpySmN5NGZuMldTeVZhLXAzVUNEWTFqTHNUc1FrdWhtWlhsa0tYOVEzWnJZU2d6Qjh0eThqX1ZuOXVnUkNmb1RFS1RfYXB6d3lUdlNGMl9NQnRzX0d3NmdFLTJ3c2ZzR21GZEltcUtySTFTOGFxR05lUmJka0tuWXhuQllGR1pMZWtuWXk4T1NaREpWX2lYQ255TXRzV19lM29IdUhoNWhYc25iNXdHMGNQbkk?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CityNews Toronto",
+   "region": "CA",
+   "date": "2026-12-30T01:14:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Health"
+  },
+  {
    "id": "31b9ebf30d",
    "title": "How To Make That Turntable You Got For Christmas Sound Even Better",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblQybGl5RkJzT3NuZWpJNmEyN2Y2UXVqY0dxLXFyV3F4WVhuT1pxTzNPRHJ2ekFJQ2FJYUJnQnUtVkhfYW5ZcFV1T3hPYVItMkRkWjd3eDV4R1luWV92Q3lWdWJpVEk0Z2hjeXJXaTBQWUw4NFByc3FHYW02M0ZvTU9pYldzRndsd3hVeXhQMmJWcldXQ05pek5NSlJHN3hOT2tjNUx0VTUyRnJ6aWR4dU4zY2dyUFk?oc=5",
@@ -106,22 +339,53 @@
    "topic": "Society"
   },
   {
-   "id": "6587b548ef",
-   "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMldOcjN4YlhEOXM2VERLc3hNaWtPRWcxT1dBV1RJM2VfU241YkI2TVpYbzF5WTMwWFVKcDJvY1lyYXBlb3FISWJYUjdtQ2g1UkhpSjhkNVByYVJFLXZwd0dQaUFaY0xkQWY2WEJqTEx0UVNrTkpocDRMTTBwWkh5eHJEN0t4U05zei04UkpHMC04NFRNTFZIYQ?oc=5",
+   "id": "287636a7a0",
+   "title": "Viruses, loneliness and drinking: doctors say ER visits rise during holidays",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0hINzRpQXpieTJta0E1VzR6Tld2bzJyS0Y0b05EWU1yYWw2MHpBNTM2dGJrMGFPbWRfN3JvYUw1WGxHdmlabDBvZmVDOThkSDB6UUhfSDlwdnRTVzd1SGJPR1ZCZ1ZLM1Z5MmloTlU5R0dLLUFkalQ5VWFlYmQ5U1V4Rklrdw?oc=5",
    "summary": "",
    "image": "",
-   "source": "CBC",
+   "source": "Yahoo News Canada",
    "region": "CA",
-   "date": "2026-12-29T22:53:44+00:00",
+   "date": "2026-12-30T00:08:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Canada",
     "place": "",
-    "flag": "🇺🇸 🇨🇺",
-    "also": [
-     "Cuba"
-    ]
+    "flag": "🇨🇦"
+   },
+   "topic": "Health"
+  },
+  {
+   "id": "42d088c255",
+   "title": "Winter storm slams into Quebec, knocking out power to tens of thousands",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWJUUXg2dkNwajlEU2VWdG1kd0xfRzFidjFJWFg0TERQWGVzMW1zQUY0VzhmUno2eTdrNExabHZjQWRmZlh1SWtJbzBVVjc2UEFRQmdpWENuZzlaMGlOSDhXeVI2R2dBTjAwVjVCSmhjMzJxYzB4V2dfUmtyVUlpRzhqYnRXTWE0YWdabFNNVXQ3ejA4MUE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Montreal Gazette",
+   "region": "CA",
+   "date": "2026-12-30T00:04:59+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦"
+   },
+   "topic": "Weather"
+  },
+  {
+   "id": "4eaf9e7770",
+   "title": "‘26 Milestones Include Artemis, 32 Everest Summits, Taipei Tower Climb",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVY3c0RoR0NjNFFHRC1RTmdLUzQyTWVYclVIX19DVFdSa3gzSVN5elB1TENxSl92WlVtSnBoRlZMYTZsNmE5anpGWmRkaG1aMWpjVmFnaVdwQzk2dWFOclVkSEhOM3plc3h2ZFhiMVdmQThmcFpmb3NzOFZudlBqazdkaHp3N05IeDd0X3UxMU1EbFpwbmFkQV9uQTI3eHNGUVJ3T0pod01UeFd1U1pld2dEYjhMM2k2?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Forbes",
+   "region": "CA",
+   "date": "2026-12-29T23:24:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Taiwan",
+    "place": "",
+    "flag": "🇹🇼"
    },
    "topic": "Society"
   },
@@ -143,38 +407,21 @@
    "topic": "Society"
   },
   {
-   "id": "dc481f00d8",
-   "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0liNGkyc25kbzBwM3JZU2JHLUx0X2hwbFRZYTdIa0pieTBxRkxxcjJxd0RJSE5Sa1BrODVmTFVHZFc5UjJPRTBrSUFSM2FlYXJ4Qm1KMUprb1B4VWstR3doTTN6Z3ZzekExampvdnc3aWZBS3RZUEhfYXZ0ZVo3MmRyUktTUlptLXV0cXRaR1dma1dvcEJGLTNLT1c2cG14b2JUTDNYanlqVUFKUGlObzdEVHRiWlRzaG92cUNUd2VtUW9COEE?oc=5",
+   "id": "e719d88178",
+   "title": "Cybersecurity incident affects Canadian Blood Services scheduling, plea made for walk-in donors",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSzNFaXJNVUF1QnpfbnV3TDlUYUV6VEpWSE9JRF9NS1VWTlo2SXBxbXJQYmEwWDg5eTg3WG9ObUxrNlRuSVBpNHlxLVBpUDVTWmpUUVRRX3hUVThBWldOekhMV2h5eVZmMG5XVFNHVkVVMDJOOFJXRExYeWFnUUFXV1VHcWRHUnIzRmZjUlBXWklaTi00ZlhYZnNxRDI?oc=5",
    "summary": "",
    "image": "",
-   "source": "CP24",
+   "source": "CityNews Toronto",
    "region": "CA",
-   "date": "2026-12-29T22:32:13+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Cuba",
-    "place": "",
-    "flag": "🇨🇺"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "2981d36f67",
-   "title": "BC Ferries major route at risk of cancellation due to high winds, wave height",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTUdrZXhEY1JOSkhRQ2pnbHN2YnRJOVVPTjhxWHBFOWRQWXlCaHRrU0RYQmIwWEpwQVMtalI2cWpoZWxaZ0l2TnlGT3NfZVlTWkNkTGdZeE1DZHZzSkVEMEdrNHEyOXhKRFZnXzVSMjAwVW9Ub0dhb3A4dW5PZUVWQTZ3ZUhlMHJpNFBOdXNfdnZBTmNSZkRzTGU0Umx1UXg0WElUNEN2d3U?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CHEK News",
-   "region": "CA",
-   "date": "2026-12-29T22:28:08+00:00",
+   "date": "2026-12-29T22:34:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Society"
+   "topic": "Tech"
   },
   {
    "id": "748c7ef45b",
@@ -194,31 +441,34 @@
    "topic": "Tech"
   },
   {
-   "id": "c2e269ffa1",
-   "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
+   "id": "8abdd6eee5",
+   "title": "Insight: Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckhWMlVxeV83LXUzSUhMZ0ZtUWlYNFBFUmF0VnpxWklOVGhOaXpoYU5jRDBXRnlJWHZOOXdCYkZVS0U1MVpydFFhVVkxNng5SDRDWFA3LW5qdzJEVXQzT2NYYWNkZjE5alJrT3ZtblNwSTRRMkw5R1cwZW5kQjItMkZZcnhUdE5xZ1dIbTQ5c0E4RHZ4VnBsYzNBRGpIN0w1WXRqNXZKUkJEOXRneVlFak1UZkVNLWhlZURUMlhCd3otVDI5cV96R1JB?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Guardian",
+   "source": "Reuters",
    "region": "CA",
-   "date": "2026-12-29T21:59:00+00:00",
+   "date": "2026-12-29T22:18:31+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "Venezuela",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇻🇪 🇺🇸",
+    "also": [
+     "United States"
+    ]
    },
    "topic": "Society"
   },
   {
-   "id": "ad7f7bd50c",
-   "title": "Daniel Lillford, Pte. Leslie Dancer on ‘Trailer Park Boys,’ dies on Christmas Day",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTB1MmdmdV93V09VVkN1clpwY183UEdoWExvLWRnXzc0UkV6TlVfbU5LWXhjckpaLXdma0Q0WEJnS3A0YXJZVFFydHNGT2tselJseGpWeGY1WEJJUEJHTnFwNmtIeFVnSWtvUGk3SXN0S0NXaC1OSWE2aUJyN2Y4ODhKeFlXN0NjeGtJbncxWkdWMkFxRzNGWl93M080YmJPcktPYnQ1d2pOWGFabUdfaHJBekFiT0k?oc=5",
+   "id": "302393703f",
+   "title": "Video shows squirrel stealing Christmas lights from B.C. couple’s home",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUwtcnBaVnBrbzBUSjZUNzItN0luWEo4QmpsTkM3WTh5Rnl5WGZwd3FuTmdDU3RRd0FIdjhSMjRQQUV3Q1NUc054OGR6OTNYN0VDamdaSWNmX1loS0xyY0pQaDQ0MTU0bXlEblhpWERkbTZ6aS1wd2F2c0Y4MnUzOGU1dmZHUXg5WjhLNVdKYUxGaXZyblByZGN1cFRhbVBaeEFTajMxUHV4U29nNUE?oc=5",
    "summary": "",
    "image": "",
-   "source": "CityNews Toronto",
+   "source": "CTV News",
    "region": "CA",
-   "date": "2026-12-29T20:59:00+00:00",
+   "date": "2026-12-29T22:10:03+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
@@ -226,6 +476,27 @@
     "flag": "🇨🇦"
    },
    "topic": "Society"
+  },
+  {
+   "id": "913235eabf",
+   "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UREd4bGlxYWw2RTVvMTNZS2RqX0tmeXlEX1ZOSkVHbVpUbzUzRGZVdWZIcUNyLURwUllmWUNIdm54cEJzRm14SlN1RU14THZDclh5Y0tsekU1Rmt5MHFFTEk3RkpkcG5tMGY1NHNlZHNJOVJsTmFLUg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CBC",
+   "region": "CA",
+   "date": "2026-12-29T21:55:26+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Canada",
+    "place": "",
+    "flag": "🇨🇦 🇨🇺 🇺🇸",
+    "also": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "topic": "Business"
   },
   {
    "id": "eefa99c2d8",
@@ -245,78 +516,6 @@
    "topic": "Society"
   },
   {
-   "id": "d131636b79",
-   "title": "Trump’s Cuba strikes raise questions about Canada-U.S. military partnership",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHp1UlM5Qm9ZY1NIT0lFdE9pRGUtVThXajF1Qlo1akx4bm5NbjRkMzlUeU5aVjczVXExXzF1UERXSThvUjNfYnduaWlIeGliM0Q4UU94MEpMM011SGppbVlZM3NJWnVSc1BFV3ZGM0xzbnpBenIySzBhY2xwcVhpYTVuMF9VOWhmVTB6SWx4cTNBMzA0ZlNwd2JVbDlMTEdXRmZfWUdaWmFuQ2ZEM3ByelRWZkxWRjN6NXBDY2E3TWc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CTV News",
-   "region": "CA",
-   "date": "2026-12-29T20:18:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇨🇺 🇨🇦",
-    "also": [
-     "Cuba",
-     "Canada"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "fabbf43f31",
-   "title": "Quebec’s 1st big snow storm of the season triggers power outages, highway closures",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbVJuNGRGOFViT09FV2FjcXQ0dW9qQkxPcHFhOER1SUtXbWhaY1pQVGFmWHVYRmd2eEYxUkR5dXBSdURyRFRpOUE1dlVybjNRZEU0endKa0tEMDhnY25wMWs5MDdTaHA1eEVCa0hXeDAxNG95dnBGeFYzM25GMlhNbFFTWklkTl9XRzlwU2lBOXZFUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CBC",
-   "region": "CA",
-   "date": "2026-12-29T20:10:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Weather"
-  },
-  {
-   "id": "57c17fe6e3",
-   "title": "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yM3NoMGtaQlFrX1pDZEhnYkZGVWczY1VmVnRFZ0F4YzFRem9iQ013QWtPSDJORzduMHVadmJvZ19DSFE2M1A3b3NfakhYSDFqQ3p4dk14eWI0S29zU1k4Sg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "WebWire",
-   "region": "CA",
-   "date": "2026-12-29T20:00:03+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "47623d4863",
-   "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5taldYS1o0Skg1bDRRWkJfVFBYQmtZdXJzakZMUXZvWmdMY0tJMmI1OTZ3MW9yVE1NRU9YZjBBWlgwZXZPZUJMYi15ZGpoUURtUTJXSkpaamI5VlVmR25idXY1cjlqaWZMekdfTlJ3MDBvbnBLVmZFZ21wQ3l2ekU?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CBC",
-   "region": "CA",
-   "date": "2026-12-29T19:54:15+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Politics"
-  },
-  {
    "id": "022847df29",
    "title": "Do you plan on making any New Year's resolutions for 2027?",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1pLLU9KUEdDZXFuVW9JOVkydmxidFFrM2xIZUhYUkFDWXRQa09KSkRfOHFKdFZDcVVuWW1PNXpYZFgyb3hLYmNrY1BBQzgteFZiYWtraU1QOVNOWEV3T1huekM0dGNCa0JuanFDOHR1YV81MnMzWndIdGZKbk9UaWNpUmlNeTUzMGN5dnktSkw2WHl6YXNnMU9tMklySFhy?oc=5",
@@ -332,94 +531,6 @@
     "flag": "🇨🇦"
    },
    "topic": "Society"
-  },
-  {
-   "id": "2d3ef282a8",
-   "title": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeVdvcmU1Rjd2Z3NfSF90QlU3dzhOWlFEeEF0RGNQeFo2ZEpzcjhjZGZIVF9GWE05dlVmMG5HWmZQamRZV0x0SWpTcGdBTlZEWWNwLUxfbGNDZ1pqUzZsNDJRTHh3dUlyejBvWWRaYWRtYklfRzA2UU51QTl0QUFFWGxvQzRuOGEzNVFEUkhtYnpSYnRUVHVoN3JLdEZwUktJZ0lfSXlmZ0NLbkJONU16ZU5xQmRYTmNuNnFaUEYxR3BLYUNvaVNlNEI1TWJxX3Rl?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "BNN Bloomberg",
-   "region": "CA",
-   "date": "2026-12-29T19:18:14+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇨🇺",
-    "also": [
-     "Cuba"
-    ]
-   },
-   "topic": "Business"
-  },
-  {
-   "id": "ebe4c93e69",
-   "title": "Demidov has ankle surgery, out at least four weeks for Canadiens",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1hRN1pwZmlVdXR3WW01alNxZGMzWjZUQTVnQzhwZjl5Q01aVlNSRkEwMXlEazRtamtqNVlZZzdnN1NiVmFnb19yRVhyd0dGbElOdm5MWFFld2JmU0FIZnBaWmhWVWVZeFBYRnNYd3JmQm5acmhoakJyYXYzYmlhaQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NHL.com",
-   "region": "CA",
-   "date": "2026-12-29T18:53:55+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3aff50883d",
-   "title": "An overloaded truck crashes in Nigeria, killing at least 41",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaWZhRlBrMDJiZnphVHplMEdZQVpGNFJfUTFlb3NTMUplTDhyZHA5V0lTcW9nTlRZaWtMNERYQWdGbUEyX2tvaGNPXzZmRHZQV09COHJFSWszcFIwVG0zVnFiWk0yMkx2M0lXOVBQWERPX1RjcEFuaGZYQ3FsQXplOUtkbloyX2RnMHROaUY4a1I4YkJQcU9FZDRIMmF2cmJfUEk4NVRyV1J1a0xUdFBzZGNGb2tCeU0?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CTV News",
-   "region": "CA",
-   "date": "2026-12-29T18:47:26+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Nigeria",
-    "place": "",
-    "flag": "🇳🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3c739b5ff2",
-   "title": "When the stars align: Challenges and rewards await Vermont’s winter stargazers",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FZms5TDhlcTdXNWFKcThJeTdoRWVqYzZRWlA2dk5HbkVQUkVQUUF4S0FWYVJHMFI4bVZ6YTR5bWU2Yk1yaHBYXzZVZ1ZVUjREY1JEaFUwQS1kdzIzRUc1MDF4Y3hCM2pFMEpmaFFJQVRnN2ZMN3NBMTRfZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Valley News",
-   "region": "CA",
-   "date": "2026-12-29T18:35:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "ea8950ff5f",
-   "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObk1MazJ0Nm9lSUF5cFExODFTeFVPZTZaVjlYd01UelFqUjI3dzVETDYyMUFQb1oxU3ZhTl9qazR2WDJBbnpFd2szYUdMN2lOaWQ5NDVhT2k0R2NtdWtfWUc2dlh0Mjd2eVNFRGR6ZkgyOUNZZ1BXZUpJNnREc0oyZmFhd1ZXdDhTSkE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CBC",
-   "region": "CA",
-   "date": "2026-12-29T18:29:16+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Entertainment"
   },
   {
    "id": "5cbcb29fab",
@@ -439,72 +550,61 @@
    "topic": "Society"
   },
   {
-   "id": "456b540bb5",
-   "title": "McKenna’s usage back in the spotlight under new Leafs coach Gallant",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDdIaV9EZ0pVV1gyUVJrQUpCVmpvaGNlclVMM2Q2MzBFd3YxYVV2NnlteWdpT2V0akNJWU5uWUNTQzhlNmxUSENISHJTVl9udXk4cTJjbGpTbHc2ZEdXcWNPZ2FUdzBBMDN2UXFtZGJFUzJBTlp1MzQ0UENudWdOLWloNHVOdDNTV09UOUpzVXROTElaSzBEOTJiQ3Z5RWs?oc=5",
+   "id": "5723398b15",
+   "title": "Canadians stuck in Cuba after U.S. strikes ground some flights: ‘I just want to go home’",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ0szcFRqOGg1NENrT3RnSkRkVHkyV3JocEF1SnQ0U1pkczVrRHlIb1p4VmxTQ0FtcGpPc1pFYnBXNndlLU9xN2ZhSWNxMlQwU2pZQ3pGU29HRG10cHVKb2F1SG4yTzVKdVhOTGktbDMyc19VNzEzdUJ1bFBXWmp0dkhIaS0zd2IwdHMxZmNQTnFxR0c0QmYzRmFhRG5XSzB0SHkyUVE5SVlFM3ZEZV9SRmRfdE1DUE14a0lLbHRXU3hzczZQY21WSWp2WndjdmNXdmJSS0RpckRUbnJLSU5nN1FrZU5pdVZDbjdqNVJhc3ZwNE1UUkhIVA?oc=5",
    "summary": "",
    "image": "",
-   "source": "TSN",
+   "source": "Toronto Star",
    "region": "CA",
-   "date": "2026-12-29T16:21:33+00:00",
+   "date": "2026-12-29T16:15:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Cuba",
+    "place": "",
+    "flag": "🇨🇺 🇺🇸",
+    "also": [
+     "United States"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6c93e7a2a9",
+   "title": "Finland boosts air defences after shooting down Russian missile",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkhha05OMUVobzlTZW9xelF0VThnRk0yd0pnam5XazJPaEo1SHF6QlhIWnhFb29PdFlESWFxNkpjN2c3bmktYW5ZcXhlSmdwX1hSVTdxXzlDdGh0RVh5UGR0UF9uelZXNTVKSVE5MF80UXNNTkRnck8zVExRV2hUVjl0XzZKeUtYQ0hqekN5OXhjSmduRHhFeXAxTnhlbmhVX29ROTFKNXLSAa4BQVVfeXFMT3pTbFpZbGpxZkF2cDVDLXlOTXhFS0hzZEVKYVlERUJqaGllR1lha2RRWnlqMk83dUV6Z085RUlMUFppdF9qN3NRQ01RRG9ZUWNpOUhNR0dvRUU0TDE3NFpfbGJqQmlrSVdmOTZScTBYTG5qX0VPMktNTnNKalEwQWZzTEdlOGhtRXl2VU1rckwtYnoxYkU5ZDdEVDB3VWJVa1VKaGIyVFhMNS1ta2pR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Al Jazeera",
+   "region": "CA",
+   "date": "2026-12-29T16:03:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Finland",
+    "place": "",
+    "flag": "🇫🇮 🇷🇺",
+    "also": [
+     "Russia"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1e6004214d",
+   "title": "Canadian singer Carly Rae Jepsen describes her ‘very full type of living’",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0EzSk1fVWlwWFEwYUMybEYxdnBscU5XbTRFVWo5bjdYY1hjV2NVUFJYS2ZFQjc2RUFwRXRPRFFfMXpYOTRQUEkxQWcxVUxzV2R6c2tCZDJHOWZpZ2psRTJLZGRndE00Qzd1SUg0ZnBaX1BicHdlRWdZMFNRZHhPZktTZUpLMkRoU09YbEJDY2tFWWlFa3VRM1VMYmM0bzNUQ1ZpNk9tdDk0Q1hyTUdVN2RiRG5VZmMxakh0T2lDNzR3andxdVNz?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CTV News",
+   "region": "CA",
+   "date": "2026-12-29T15:09:42+00:00",
    "coverage": 1,
    "location": {
     "country": "Canada",
     "place": "",
     "flag": "🇨🇦"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "34017240e7",
-   "title": "Singapore develops nanoparticle treatment to activate immune attack on cancer",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmc5TFM2Znp3dmNEVFBuVWd5cXpNTVNVdXRuMXZEOEVBMDN2SEV2bnliVzVZbElVNTdPZkdiZU5xdXJyRnh5OGk4SkpFeTNwTUJZWks4ZDhjVkVBTXV4cjdIeGNhSFFrYWR6TDMtQlkyRjNxcDN6emhlUzRxUjJ3Zk5QT1VqSmlIX2taQldJdEtWQUU5dGdsck5xMDk0WUVUYVdfMjRzeUVJZnBid2o2M1pubkM0MW8ycWlobnZIcw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Pharma Letter",
-   "region": "CA",
-   "date": "2026-12-29T14:45:44+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Singapore",
-    "place": "",
-    "flag": "🇸🇬"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0116c035ae",
-   "title": "Defining long COVID and its prevalence today",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2RiS1kwQm9idk05X21QdVVRcDhHV09fUVZoTEticFMzMmE2WDhEY09vVW5uc2RJbmtYWjlzWENiMWVJWnM3SFRYejd1LWtDZ09qRG5TOGJUVjBwRUtYVXhvcVJaU19maHpWRWYtazgwVDdNWGlFbjJRbGRvRnF4WWRDV1NhWUQ3MTh3S25KR3J0V0FMT1Nn?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Managed Healthcare Executive",
-   "region": "CA",
-   "date": "2026-12-29T13:08:04+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "9b8fc50141",
-   "title": "Book review: The Smallpox War in Nuxalk Territory",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWNsNFFmcXB0cHRicjl5ZTZMczQ0d284UF9lUENYekR1aXJBTUJKdnpTUk1MOExCTEpuMVprVEozVDBRajN2VEZBMzZtT3F3TERISlVEbUpuTlFmY1dyU1lqZkc4UnA4dDd5X1hmU1ZYc2c1YlZWN3BwNzl1dlB3TlNvSndMTjM0eTNpbA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Anishinabek News",
-   "region": "CA",
-   "date": "2026-12-29T12:02:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
+   "topic": "Entertainment"
   },
   {
    "id": "72b0e5c78b",
@@ -524,42 +624,8 @@
    "topic": "Society"
   },
   {
-   "id": "be3ba9e2ba",
-   "title": "Water, wind-up radios, baked beans: How Europe is pushing its citizens to prep for crises",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTExYjBqUXFYTGJBY2Q5Qk1tNy1CV3FZaFVFT0tiRHl3TWl0UlBLYi1FYnpIZXFJUVRxbDNlakxGMmFRQjBvU2pENmRabi1YNkR0dXBDN0M5Vjh1VC1SbFpzRmt1VlFVdnNrZVY4eTZXbG1HcHVVdkYxNmZ6amVfMy12bnlfLWYy?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "CNN",
-   "region": "CA",
-   "date": "2026-12-29T10:58:10+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "161d508a5f",
-   "title": "Cyber attack on CBS at worst possible time",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CTEtrM2xFWGtrY2tPLXVNRS1ubmJ0Zmh4WFNYazg3MzVlcFVoTWJ1MU13V2hjVk1NRWE1QlcyZTJZYzdianc3cWZpM2IydFRlRGFhZ1JQZWo?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Quinte News",
-   "region": "CA",
-   "date": "2026-12-29T09:48:49+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Tech"
-  },
-  {
    "id": "84ba31c3c0",
-   "title": "Atlantic Canada faces a sharp cooldown, up to 40 cm of snow possible",
+   "title": "A winter cocktail will make for messy travel in parts of Atlantic Canada",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUJSdmVYVmk1eDBWcjNuRmZPQV94bExWQ1RIMTFYSnFpUXQyNUdXX25MSjVBVTZBa0M1bVRQUzU2a3NKbkYyQmNlOGJTaFNvT0VMOTJQSUt2dXZaZS1mUWVnZ2FHbTktb2FTNzR2ejUtZzBMVDJ6bzNtd0xpQzJJMjdBSkx1NTZxZEVxUzdrNWh0bVctTDd4VjdxRDRib3dhTVBaY2RzWTFfTjhlSC1jdmVLZnFXMmpaUldCYWFBXzFKRXB6UWhOeGdndE1vLUpo?oc=5",
    "summary": "",
    "image": "",
@@ -575,72 +641,24 @@
    "topic": "Society"
   },
   {
-   "id": "9ac02587e5",
-   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41ellCTURCaEdTRmNBQzFtcTJKaEhFaEdLaVYtRWRGbEZfR3JubnlQSEVodGRfazlCMUhZYkVHOGQyVlZ1cjBWZm1CYUw2bGxZTW9WYVd2dHhBbEh5VGxFd3RydG9mQTFZOVNoYg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "infoq.com",
-   "region": "CA",
-   "date": "2026-12-29T06:04:27+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Canada",
-    "place": "",
-    "flag": "🇨🇦"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "5694dac227",
-   "title": "U.S. Olympic heroes set stage for Winter Classic with ceremonial torch lighting",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUk1WMGtLRDItQWRRLVVpR0xvZzVaX2s1SGltOTh5ckRfUlFlbnhGOVFKX3h0M2VNZ0hnOFN6bXBNZ0Rkb05xSnNOaXVjT1ktWjNWeHpsX3NQU1hMUk5rX2UyaUxveXBRR0cxdlZZZ0xKQmFTODBSUmpONDVYekRESF9KZWozS3BjMGdFcnVVU0VNOFF1NUNCSTZhZWlPMjJWTUYtWkJDT0U3SjZkX2N5VVYxLTVaN1A5M3J0NHo1ZUtlUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NHL.com",
-   "region": "CA",
-   "date": "2026-12-29T04:16:45+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Sports"
-  },
-  {
-   "id": "d2123e6293",
-   "title": "Belgian Researchers Investigate Effects of Exercise on Blood Pressure and IOP in Glaucoma Patients",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0FMY21Dc2hrY1Z3emxQQXpFV1FUNnl4Z0xTczEtejJ1Y1Myek5FYVlTQjNCb2RyZUw0UW1qM3FPcU02S0RPbkl1djNDNnpjWTJZYVhoZ1NrVTlZb0s5QXpaREt1TWhwVWVmcndIVi1udzZBRnFzSWZjN083ak1DVWRnejBkRnRDTHU0SWk4UXFwZjFSY0lNU21jUE9hQ25IbjREXzFGRno3NUdXTHBsOWlLVnQ4VU9kd201cVNzLVVrZw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Eyewire+",
-   "region": "CA",
-   "date": "2026-12-29T03:22:30+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Belgium",
-    "place": "",
-    "flag": "🇧🇪"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "cde01f8e99",
-   "title": "Behind the Montreal company testing medical technology in space",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaE4wTlpyMmlRM2lPbVJZaEJkdUJCOUVMMF9aTlZIWGhxbTloWG82N19KdGlUQVRZY0Y1MU9kNmluTzVIQ25tS3FUYjQ5cnFaV1hRV01WODg0R1ZQMkEtX1MyRmxDYlJGWDQ4NFJJMHl5dl9zWjU0SU9CeTFrcjZJUzBPOFdxUGJvZGRVYmFJUC1WZGhVWC1BQVpadldrQ2xMNUpMNlk3U3g5eG8tbURsNVNvOA?oc=5",
+   "id": "39d5711eb4",
+   "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwel92X1lpcHUzUkQ2bU1hMlVYWXRqX3dSek1vRW1scHlvMDVMWFV1TmhWZkFUOWtvOXdjdUc4UEx3bUo2czJpWVdzSHh6emJlR08weTZrX0VJY2t3N2toNjhaX2Z6QlRJSnNNUmNXUE9jdlY5?oc=5",
    "summary": "",
    "image": "",
    "source": "CBC",
    "region": "CA",
-   "date": "2026-12-28T16:32:41+00:00",
+   "date": "2026-12-29T09:04:28+00:00",
    "coverage": 1,
    "location": {
-    "country": "Canada",
+    "country": "South Korea",
     "place": "",
-    "flag": "🇨🇦"
+    "flag": "🇰🇷 🇨🇦",
+    "also": [
+     "Canada"
+    ]
    },
-   "topic": "Tech"
+   "topic": "Society"
   },
   {
    "id": "215e1dc8b2",
