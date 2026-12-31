@@ -1,91 +1,97 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 8/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-FAIL Ada Derana: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 67 stories
 OK   Newswire: 20 stories
-OK   The Island: 10 stories
-OK   EconomyNext: 26 stories
-OK   Daily Mirror: 100 stories
+OK   The Island: 9 stories
+OK   EconomyNext: 24 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 38 stories
-OK   Daily News: 87 stories
+OK   Daily News: 17 stories
 OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 2 stories
-OK   Google Warnings LK: 7 stories
-OK   Google Top Stories World: 64 stories
-OK   BBC World: 32 stories
+OK   Ceylon Today: 1 stories
+OK   Google Warnings LK: 8 stories
+OK   Google Top Stories World: 70 stories
+OK   BBC World: 27 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
 OK   AP News: 75 stories
 
-Biggest stories right now: Google says hacker stole code of two Gemini A (5 outlets) | Over 100 Chinese nationals arrested in online (5 outlets) | Colombo Parking fees revised from January 1,  (5 outlets) | Kaduwela Mayor Ranjan Jayalal resigns (5 outlets) | Trump vows ’free Cuba’ as he defends attack (5 outlets)
+Biggest stories right now: Trump vows ’free Cuba’ as he defends attack (10 outlets) | Colombo MC revises parking fees from January  (5 outlets) | Greece to enforce social media ban for under- (5 outlets) | 61-Year-Old Woman Killed in Galle Shooting; G (5 outlets) | 11-year-old US-born boy enthroned as Mongolia (5 outlets)
 
-8 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* NPR [1 outlets]: Hacker steals Google's powerful AI code, feds search for attacker
+* Ada Derana [1 outlets]: Govt allocates additional funds for 2027 to continue Cyclone Ditwah re
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [1 outlets]: Container crash at Orugodawatta yard
+* Los Angeles Times [1 outlets]: Catastrophic rain feared as L.A. New Year’s storm forecast worsens con
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Daily Mirror [1 outlets]: Shooting targets house in Dehiwala
-    important (serious news) - researching
+* Sunday Times [5 outlets]: Cricket: Sri Lanka name 15-man ODI squad New Zealand tour
+    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newsfirst [4 outlets]: LAUGFS Offers Storage Facilities to Litro to Help Secure Sri Lanka's G
-    important (also on Daily Mirror, Daily News, Sunday Times) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [4 outlets]: Over 100 Chinese nationals arrested in yet another online fraud crackd
-    important (also on Daily Mirror, Daily News, Hiru News) - researching
+* The Island [4 outlets]: LAUGFS offers Litro storage facilities; supplier’s failure remains unr
+    important (also on Daily Mirror, Newsfirst, Sunday Times) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    cards OK (attempt 1, written by gemini)
-* Sunday Times [4 outlets]: Cricket: Sri Lanka name 15-man ODI squad New Zealand tour
+    gemini failed (The read operation timed out)
+    attempt 1 failed: AI did not reply with JSON: ''
+    cards OK (attempt 2, written by gemini)
+* Ada Derana [4 outlets]: Lasitha Sumanaweera appointed new Commander of Sri Lanka Air Force
     important (also on Daily Mirror, Hiru News, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Al Jazeera [3 outlets]: Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire
-    important (also on BBC World, Daily News) - researching
+* The Guardian [4 outlets]: Gucci battles PR disaster after boss says top customers ‘milked like c
+    important (also on AP News, BBC World, Breaking News, Latest News and Videos) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: Al Jazeera, BBC World
-    attempt 1 rejected: the number 55 is not in the article
-    attempt 2 rejected: Key facts claims Zelensky and Trump held separate phone calls, but the article only mentions a Putin-Trump phone call; no Zelensky-Trump call is reported.
-    -> no cards; posting with the site's own summary
-* The Guardian [3 outlets]: Gucci battles PR disaster after boss says top customers ‘milked like c
-    important (also on AP News, BBC World) - researching
-    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     read 2 articles: The Guardian, BBC World
-    attempt 1 rejected: the number 20,000 is not in the article
-    attempt 2 rejected: the name/word 'CEO' is not in the article
+    attempt 1 rejected: place field is empty but article mentions Venice; detail claims employee meeting was on December 4, a date not stated in the article
+    attempt 2 rejected: The 'spoken' section claims 'industry experts warn' about offended clients, but the article only quotes fashion buyer and blogger Priya Raj and does not label her an industry expert or use the word 'w
     -> no cards; posting with the site's own summary
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
+* Al Jazeera [5 outlets]: Greece to enforce social media ban for under-15s from January 1
+    no AI summary: saving the rest of today for important news
+
+Top 10: 0 fully explained
+  reader summaries from the website: 0
+  photos: looked up 24, found 1
+  photos: 8 too small to look sharp, using the clean cover
+What people are saying: looked up 0, 0 stories with Reddit discussions
+    gemini failed (The read operation timed out)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  summary translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
+  Fact Base: 8 facts and 1 people saved
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+
+Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 94 story pages for Google)
+
+Countries: IN 37, PK 37, BD 38, US 38, GB 34, IE 37, CA 38, AU 38, NZ 34, SG 35, MY 34, PH 36, AE 0 (FAIL), IL 35, NG 34, KE 33, ZA 37, GH 33, FR 34, DE 34, JP 9, IT 0 (FAIL), ES 34, BR 33
