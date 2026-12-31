@@ -1,97 +1,81 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
 
-FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
-OK   Ada Derana: 79 stories
+OK   Google Top Stories LK: 38 stories
+FAIL Ada Derana: HTTP Error 429: Too Many Requests
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
 FAIL EconomyNext: HTTP Error 429: Too Many Requests
-FAIL Daily Mirror: HTTP Error 429: Too Many Requests
+OK   Daily Mirror: 98 stories
 FAIL Hiru News: HTTP Error 429: Too Many Requests
-OK   Newsfirst: 26 stories
-OK   Daily News: 12 stories
+OK   Newsfirst: 27 stories
+FAIL Daily News: HTTP Error 429: Too Many Requests
 FAIL Sunday Times: HTTP Error 429: Too Many Requests
 OK   Lanka Business Online: 10 stories
-OK   Lanka Puvath: 0 stories
+FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
+FAIL Ceylon Today: HTTP Error 429: Too Many Requests
 FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
-FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
-OK   BBC World: 28 stories
+OK   Google Top Stories World: 70 stories
+OK   BBC World: 33 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 71 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
+FAIL AP News: HTTP Error 429: Too Many Requests
 
-Biggest stories right now: Russia-Ukraine brief ceasefire takes effect a (6 outlets) | Trump signs legislation to ban Chinese cars f (4 outlets) | Indonesia earthquake revised to 6.1 magnitude (4 outlets) | ‘A day of reckoning’: landmark report condemn (4 outlets) | Additional One-Month Grace Period for Tourism (3 outlets)
+Biggest stories right now: At least 31 dead and dozens missing after ava (6 outlets) | Trump signs bill banning Chinese car sales in (5 outlets) | Russia-Ukraine ceasefire begins after deadly  (5 outlets) | Gun Licence Renewal Deadline Extended to Janu (3 outlets) | Australian supermarket giant Woolworths says  (3 outlets)
 
 8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [2 outlets]: Retired Police Sergeant and wife abducted and murdered in Medawachchiy
-    important (also on Ada Derana) - researching
+* Newswire [5 outlets]: At least 28 dead and 60 missing after Kashmir Avalanche
+    important (also on Al Jazeera, BBC World, The Guardian, The Island) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: The detail that police 'started a wide investigation' differs from the article's statement that they 'launched an extensive investigation'.
-    cards OK (attempt 2, written by gemini)
-* Ada Derana [1 outlets]: 189kg of ‘ICE’ seized in Homagama; one suspect arrested
+    Google reader failed (503)
+    read 4 articles: Newswire, BBC World, The Island, The Guardian
+    attempt 1 rejected: what_happened gives a combined range of 28–31 dead and 25–60 missing, which is not stated in the article; details and key_facts give a combined range of 23–25 prior weather-related deaths, which is no
+    attempt 2 rejected: the name/word 'Gurez'' is not in the article
+    -> no cards; posting with the site's own summary
+* USA Today [1 outlets]: Peter Walker, Marlboro Man and 'Somerset' soap opera actor, dies at 99
     important (serious news) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newsfirst [4 outlets]: No Tsunami Threat to Sri Lanka After 6.8-Magnitude Earthquake Hits Off
-    important (also on Ada Derana, Newswire, Reuters) - researching
+* Newswire [1 outlets]: Two arrested over Rs. 1.29Mn explosives theft: Police provide further 
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'East' is not in the article
+    attempt 1 rejected: the number 1.29 is not in the article
     cards OK (attempt 2, written by gemini)
-* Ada Derana [2 outlets]: Major 6.8 magnitude earthquake recorded south of Java; Sri Lanka's coa
-    important (also on Reuters) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [2 outlets]: Man arrested for selling illegally assembled lorry in Nivithigala
-    important (also on Ada Derana) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Cards state the man was arrested in the Kukulugala area, but the article only says the raid was conducted there, not that the arrest occurred there.; The blurb says he was arrested during a police rai
-    cards OK (attempt 2, written by gemini)
-* Newswire [3 outlets]: Tourism service providers granted one-month grace period to obtain Exc
-    important (also on Ada Derana, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: Cards say tax payments and clearance procedures 'started' in June 2026; the article says arrangements were made to commence them in June 2026.; A key fact says delays in submitting audited financial s
-    cards OK (attempt 2, written by gemini)
-* Al Jazeera [6 outlets]: Russia-Ukraine brief ceasefire takes effect after prisoner swap
-    no AI summary: saving the rest of today for important news
-* BBC World [4 outlets]: Trump signs legislation to ban Chinese cars from US market
-    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: Deadline for renewal of firearm licences extended by one month
+    important (also on Daily Mirror, Newsfirst) - researching
     search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (The read operation timed out)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: key_facts #5: numerical qualifiers changed ('about 55 missiles and nearly 350 drones' to '55 missiles and 350 drones').; key_facts #8: claim modality changed ('agreed to exchange another 500 prisoners
+    attempt 1 rejected: "Officials" is not in the article.; "keeping a firearm" should be "possession of a firearm".; "Authorities" is not in the article (should be "Firearm licence holders").; "strongly" is not in the artic
     cards OK (attempt 2, written by gemini)
+* Newswire [2 outlets]: New vehicle excise duty rates gazetted from January 1
+    no AI summary: saving the rest of today for important news
+* The New York Times [4 outlets]: Deadly Avalanche Smothers Village in Kashmir
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [2 outlets]: ‘I just want it to end’: Cubans reflect on the US strikes in Havana
+    no AI summary: saving the rest of today for important news
+* Al Jazeera [2 outlets]: Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
+    no AI summary: saving the rest of today for important news
 
-Top 10: 1 fully explained (1 new this run)
+Top 10: 1 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 6
-  photos: 9 too small to look sharp, using the clean cover
+  photos: looked up 24, found 1
+  photos: 10 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 429: Too Many Requests)
-  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
-  Fact Base: 37 facts and 2 people saved
+  Fact Base: 16 facts and 0 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 14 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 91 Sri Lanka + 75 world stories (5 with cards, 98 story pages for Google)
+Website updated: 137 Sri Lanka + 75 world stories (3 with cards, 97 story pages for Google)
 
-Countries: IN 37, PK 37, BD 37, US 37, GB 36, IE 37, CA 38, AU 38, NZ 35, SG 33, MY 37, PH 38, AE 37, IL 35, NG 34, KE 33, ZA 35, GH 36, FR 32, DE 34, JP 7, IT 34, ES 32, BR 34
+Countries: IN 36, PK 37, BD 38, US 38, GB 37, IE 36, CA 37, AU 38, NZ 32, SG 36, MY 37, PH 37, AE 38, IL 33, NG 35, KE 36, ZA 31, GH 34, FR 33, DE 33, JP 6, IT 0 (FAIL), ES 24, BR 32
+
+World Pulse sent to the owner (gemini:gemini-flash-lite-latest)
