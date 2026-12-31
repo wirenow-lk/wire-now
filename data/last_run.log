@@ -1,97 +1,97 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 2/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 67 stories
+FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
+OK   Ada Derana: 79 stories
 OK   Newswire: 20 stories
-OK   The Island: 9 stories
-OK   EconomyNext: 24 stories
-OK   Daily Mirror: 99 stories
-OK   Hiru News: 100 stories
-OK   Newsfirst: 38 stories
-OK   Daily News: 17 stories
-OK   Sunday Times: 5 stories
+OK   The Island: 10 stories
+FAIL EconomyNext: HTTP Error 429: Too Many Requests
+FAIL Daily Mirror: HTTP Error 429: Too Many Requests
+FAIL Hiru News: HTTP Error 429: Too Many Requests
+OK   Newsfirst: 26 stories
+OK   Daily News: 12 stories
+FAIL Sunday Times: HTTP Error 429: Too Many Requests
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 8 stories
-OK   Google Top Stories World: 70 stories
-OK   BBC World: 27 stories
+FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
+FAIL Google Top Stories World: HTTP Error 429: Too Many Requests
+OK   BBC World: 28 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 75 stories
+OK   AP News: 71 stories
 
-Biggest stories right now: Trump vows ’free Cuba’ as he defends attack (10 outlets) | Colombo MC revises parking fees from January  (5 outlets) | Greece to enforce social media ban for under- (5 outlets) | 61-Year-Old Woman Killed in Galle Shooting; G (5 outlets) | 11-year-old US-born boy enthroned as Mongolia (5 outlets)
+Biggest stories right now: Russia-Ukraine brief ceasefire takes effect a (6 outlets) | Trump signs legislation to ban Chinese cars f (4 outlets) | Indonesia earthquake revised to 6.1 magnitude (4 outlets) | ‘A day of reckoning’: landmark report condemn (4 outlets) | Additional One-Month Grace Period for Tourism (3 outlets)
 
-7 new stories to post
+8 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [1 outlets]: Govt allocates additional funds for 2027 to continue Cyclone Ditwah re
-    important (serious news) - researching
+* Newswire [2 outlets]: Retired Police Sergeant and wife abducted and murdered in Medawachchiy
+    important (also on Ada Derana) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Los Angeles Times [1 outlets]: Catastrophic rain feared as L.A. New Year’s storm forecast worsens con
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Sunday Times [5 outlets]: Cricket: Sri Lanka name 15-man ODI squad New Zealand tour
-    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The Island [4 outlets]: LAUGFS offers Litro storage facilities; supplier’s failure remains unr
-    important (also on Daily Mirror, Newsfirst, Sunday Times) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 1 rejected: The detail that police 'started a wide investigation' differs from the article's statement that they 'launched an extensive investigation'.
     cards OK (attempt 2, written by gemini)
-* Ada Derana [4 outlets]: Lasitha Sumanaweera appointed new Commander of Sri Lanka Air Force
-    important (also on Daily Mirror, Hiru News, Newsfirst) - researching
+* Ada Derana [1 outlets]: 189kg of ‘ICE’ seized in Homagama; one suspect arrested
+    important (serious news) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* Newsfirst [4 outlets]: No Tsunami Threat to Sri Lanka After 6.8-Magnitude Earthquake Hits Off
+    important (also on Ada Derana, Newswire, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'East' is not in the article
+    cards OK (attempt 2, written by gemini)
+* Ada Derana [2 outlets]: Major 6.8 magnitude earthquake recorded south of Java; Sri Lanka's coa
+    important (also on Reuters) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* The Guardian [4 outlets]: Gucci battles PR disaster after boss says top customers ‘milked like c
-    important (also on AP News, BBC World, Breaking News, Latest News and Videos) - researching
+* Newswire [2 outlets]: Man arrested for selling illegally assembled lorry in Nivithigala
+    important (also on Ada Derana) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: Cards state the man was arrested in the Kukulugala area, but the article only says the raid was conducted there, not that the arrest occurred there.; The blurb says he was arrested during a police rai
+    cards OK (attempt 2, written by gemini)
+* Newswire [3 outlets]: Tourism service providers granted one-month grace period to obtain Exc
+    important (also on Ada Derana, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    read 2 articles: The Guardian, BBC World
-    attempt 1 rejected: place field is empty but article mentions Venice; detail claims employee meeting was on December 4, a date not stated in the article
-    attempt 2 rejected: The 'spoken' section claims 'industry experts warn' about offended clients, but the article only quotes fashion buyer and blogger Priya Raj and does not label her an industry expert or use the word 'w
-    -> no cards; posting with the site's own summary
-* Al Jazeera [5 outlets]: Greece to enforce social media ban for under-15s from January 1
+    attempt 1 rejected: Cards say tax payments and clearance procedures 'started' in June 2026; the article says arrangements were made to commence them in June 2026.; A key fact says delays in submitting audited financial s
+    cards OK (attempt 2, written by gemini)
+* Al Jazeera [6 outlets]: Russia-Ukraine brief ceasefire takes effect after prisoner swap
     no AI summary: saving the rest of today for important news
+* BBC World [4 outlets]: Trump signs legislation to ban Chinese cars from US market
+    no AI summary: saving the rest of today for important news
+    search failed: not well-formed (invalid token): line 1, column 41
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: key_facts #5: numerical qualifiers changed ('about 55 missiles and nearly 350 drones' to '55 missiles and 350 drones').; key_facts #8: claim modality changed ('agreed to exchange another 500 prisoners
+    cards OK (attempt 2, written by gemini)
 
-Top 10: 0 fully explained
+Top 10: 1 fully explained (1 new this run)
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 8 too small to look sharp, using the clean cover
+  photos: looked up 24, found 6
+  photos: 9 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-    gemini failed (The read operation timed out)
-    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
-  summary translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-  Fact Base: 8 facts and 1 people saved
+  fact check feed Fact Crescendo Sri Lanka failed (HTTP Error 429: Too Many Requests)
+  fact check feed AFP Fact Check failed (HTTP Error 429: Too Many Requests)
+  Fact Base: 37 facts and 2 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (1 with cards, 94 story pages for Google)
+Website updated: 91 Sri Lanka + 75 world stories (5 with cards, 98 story pages for Google)
 
-Countries: IN 37, PK 37, BD 38, US 38, GB 34, IE 37, CA 38, AU 38, NZ 34, SG 35, MY 34, PH 36, AE 0 (FAIL), IL 35, NG 34, KE 33, ZA 37, GH 33, FR 34, DE 34, JP 9, IT 0 (FAIL), ES 34, BR 33
+Countries: IN 37, PK 37, BD 37, US 37, GB 36, IE 37, CA 38, AU 38, NZ 35, SG 33, MY 37, PH 38, AE 37, IL 35, NG 34, KE 33, ZA 35, GH 36, FR 32, DE 34, JP 7, IT 34, ES 32, BR 34

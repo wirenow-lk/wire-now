@@ -22,14 +22,6 @@
    "first": "2026-11-26T05:32:48.745152+00:00",
    "last": "2026-12-23T12:20:37"
   },
-  "diplomatic ties": {
-   "name": "Diplomatic ties",
-   "stories": {
-    "8a4c94fa0a": "2026-12-01T01:11:55"
-   },
-   "first": "2026-11-30T02:55:37.991520+00:00",
-   "last": "2026-12-01T01:11:55"
-  },
   "ai safety": {
    "name": "AI safety",
    "stories": {
@@ -37,30 +29,6 @@
    },
    "first": "2026-11-30T20:27:15.008508+00:00",
    "last": "2026-12-01T11:20:34"
-  },
-  "southern california winter storm": {
-   "name": "Southern California winter storm",
-   "stories": {
-    "96e8c1128d": "2026-12-01T01:31:43"
-   },
-   "first": "2026-12-01T02:56:33.132873+00:00",
-   "last": "2026-12-01T01:31:43"
-  },
-  "oluvil boat fire": {
-   "name": "Oluvil boat fire",
-   "stories": {
-    "d9feb62960": "2026-12-01T04:52:20"
-   },
-   "first": "2026-12-01T04:59:12.793348+00:00",
-   "last": "2026-12-01T04:52:20"
-  },
-  "rihanna shooting": {
-   "name": "Rihanna shooting",
-   "stories": {
-    "40cff05aca": "2026-12-01T03:58:01"
-   },
-   "first": "2026-12-01T04:59:12.793348+00:00",
-   "last": "2026-12-01T03:58:01"
   },
   "tusker protection": {
    "name": "Tusker protection",
@@ -696,6 +664,30 @@
    },
    "first": "2026-12-30T23:56:32.061659+00:00",
    "last": "2026-12-30T22:31:06"
+  },
+  "tourism excise licences": {
+   "name": "Tourism Excise Licences",
+   "stories": {
+    "786d3c50e4": "2026-12-31T04:43:45"
+   },
+   "first": "2026-12-31T05:50:59.409218+00:00",
+   "last": "2026-12-31T04:43:45"
+  },
+  "lorry sale investigation": {
+   "name": "Lorry sale investigation",
+   "stories": {
+    "d30197d1e9": "2026-12-31T03:41:26"
+   },
+   "first": "2026-12-31T05:50:59.409218+00:00",
+   "last": "2026-12-31T03:41:26"
+  },
+  "russia ukraine ceasefire": {
+   "name": "Russia-Ukraine ceasefire",
+   "stories": {
+    "8bfb85c632": "2026-12-31T01:12:24"
+   },
+   "first": "2026-12-31T05:50:59.409218+00:00",
+   "last": "2026-12-31T01:12:24"
   }
  },
  "log": [],
