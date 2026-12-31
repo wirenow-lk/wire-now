@@ -1,81 +1,122 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
-OK   Google Top Stories LK: 38 stories
-FAIL Ada Derana: HTTP Error 429: Too Many Requests
+OK   Google Top Stories LK: 37 stories
+OK   Ada Derana: 88 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-FAIL EconomyNext: HTTP Error 429: Too Many Requests
-OK   Daily Mirror: 98 stories
-FAIL Hiru News: HTTP Error 429: Too Many Requests
-OK   Newsfirst: 27 stories
-FAIL Daily News: HTTP Error 429: Too Many Requests
-FAIL Sunday Times: HTTP Error 429: Too Many Requests
+OK   EconomyNext: 19 stories
+OK   Daily Mirror: 97 stories
+OK   Hiru News: 100 stories
+FAIL Newsfirst: HTTP Error 429: Too Many Requests
+OK   Daily News: 9 stories
+OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
-FAIL Lanka Puvath: HTTP Error 429: Too Many Requests
+OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-FAIL Ceylon Today: HTTP Error 429: Too Many Requests
-FAIL Google Warnings LK: HTTP Error 429: Too Many Requests
+OK   Ceylon Today: 1 stories
+OK   Google Warnings LK: 18 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 33 stories
+OK   BBC World: 34 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-FAIL Reuters: HTTP Error 429: Too Many Requests
-FAIL AP News: HTTP Error 429: Too Many Requests
+OK   Reuters: 100 stories
+OK   AP News: 74 stories
 
-Biggest stories right now: At least 31 dead and dozens missing after ava (6 outlets) | Trump signs bill banning Chinese car sales in (5 outlets) | Russia-Ukraine ceasefire begins after deadly  (5 outlets) | Gun Licence Renewal Deadline Extended to Janu (3 outlets) | Australian supermarket giant Woolworths says  (3 outlets)
+Biggest stories right now: At least 31 dead and dozens missing after ava (9 outlets) | Indonesia earthquake revised to 6.1 magnitude (8 outlets) | Trump signs bill banning Chinese car sales in (7 outlets) | Russia and Ukraine swap hundreds more prisone (6 outlets) | Ex-Panama president Martinelli sentenced to 1 (5 outlets)
 
-8 new stories to post
+5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Newswire [5 outlets]: At least 28 dead and 60 missing after Kashmir Avalanche
-    important (also on Al Jazeera, BBC World, The Guardian, The Island) - researching
+* Hiru News [4 outlets]: Former Panama president Ricardo Martinelli sentenced to 10 years in pr
+    important (also on AP News, Ada Derana, Al Jazeera) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
-    Google reader failed (503)
-    read 4 articles: Newswire, BBC World, The Island, The Guardian
-    attempt 1 rejected: what_happened gives a combined range of 28–31 dead and 25–60 missing, which is not stated in the article; details and key_facts give a combined range of 23–25 prior weather-related deaths, which is no
-    attempt 2 rejected: the name/word 'Gurez'' is not in the article
-    -> no cards; posting with the site's own summary
-* USA Today [1 outlets]: Peter Walker, Marlboro Man and 'Somerset' soap opera actor, dies at 99
-    important (serious news) - researching
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Newswire [4 outlets]: Port of Colombo sets record by handling over 9 million containers in 2
+    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+* Daily Mirror [3 outlets]: Kiribati becomes first country to welcome 2027
+    important (also on Ada Derana, Hiru News) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [1 outlets]: Two arrested over Rs. 1.29Mn explosives theft: Police provide further 
-    important (serious news) - researching
+* The New York Times [5 outlets]: Tour Bus Crash in Turkey Kills at Least 23
+    important (also on AP News, Ada Derana, Daily Mirror, The Guardian) - researching
     news search: 0 results, 0 about this story
-    attempt 1 rejected: the number 1.29 is not in the article
-    cards OK (attempt 2, written by gemini)
-* Newswire [3 outlets]: Deadline for renewal of firearm licences extended by one month
-    important (also on Daily Mirror, Newsfirst) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: "Officials" is not in the article.; "keeping a firearm" should be "possession of a firearm".; "Authorities" is not in the article (should be "Firearm licence holders").; "strongly" is not in the artic
-    cards OK (attempt 2, written by gemini)
-* Newswire [2 outlets]: New vehicle excise duty rates gazetted from January 1
-    no AI summary: saving the rest of today for important news
-* The New York Times [4 outlets]: Deadly Avalanche Smothers Village in Kashmir
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: ‘I just want it to end’: Cubans reflect on the US strikes in Havana
-    no AI summary: saving the rest of today for important news
-* Al Jazeera [2 outlets]: Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
-    no AI summary: saving the rest of today for important news
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the number 45 is not in the article
+    attempt 2 rejected: the number 48 is not in the article
+    -> no cards; posting with the site's own summary
+* The Guardian [4 outlets]: Oil price jumps after Trump said to be weighing up fresh strikes on Ir
+    important (also on Ada Derana, Reuters, WSJ) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    cards OK (attempt 1, written by gemini)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: Chief Minister Omar Abdullah is stated to have announced financial assistance, but the articles only attribute financial aid to Prime Minister Narendra Modi.; Defence Minister Rajnath Singh is stated 
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+    gemini failed (The read operation timed out)
+    attempt 1 failed: AI did not reply with JSON: ''
+    attempt 2 rejected: the name/word 'Chinese-linked' is not in the article; the name/word 'Day'' is not in the article
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: the name/word 'Iranian' is not in the article; the name/word 'Russian' is not in the article
+    attempt 2 rejected: the name/word 'FAA' is not in the article
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 1
-  photos: 10 too small to look sharp, using the clean cover
+  photos: looked up 24, found 0
+  photos: 8 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 16 facts and 0 people saved
+  translated 30 headlines (gemini:gemini-flash-latest)
+  translated 30 headlines (gemini:gemini-flash-latest)
+  translated 30 headlines (gemini:gemini-flash-latest)
+  translated 30 headlines (gemini:gemini-flash-latest)
+  Fact Base: 15 facts and 2 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
-  meaning check: 14 stories judged by gemini:gemini-flash-lite-latest
+  meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 137 Sri Lanka + 75 world stories (3 with cards, 97 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 98 story pages for Google)
 
-Countries: IN 36, PK 37, BD 38, US 38, GB 37, IE 36, CA 37, AU 38, NZ 32, SG 36, MY 37, PH 37, AE 38, IL 33, NG 35, KE 36, ZA 31, GH 34, FR 33, DE 33, JP 6, IT 0 (FAIL), ES 24, BR 32
-
-World Pulse sent to the owner (gemini:gemini-flash-lite-latest)
+Countries: IN 37, PK 37, BD 35, US 35, GB 32, IE 37, CA 37, AU 38, NZ 35, SG 35, MY 37, PH 38, AE 35, IL 34, NG 35, KE 35, ZA 36, GH 36, FR 33, DE 33, JP 13, IT 34, ES 19, BR 33
