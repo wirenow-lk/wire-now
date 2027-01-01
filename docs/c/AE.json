@@ -1,24 +1,61 @@
 {
- "updated": "2027-01-01T01:49:57.351616+00:00",
+ "updated": "2027-01-01T09:27:20.697949+00:00",
  "code": "AE",
  "name": "UAE",
  "stories": [
   {
-   "id": "8f5fa39725",
-   "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+   "id": "1af4bcc39e",
+   "title": "Global markets are closed, set to reopen next week for the new year",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Reuters",
+   "source": "AP News",
    "region": "AE",
-   "date": "2027-01-01T00:47:09+00:00",
+   "date": "2027-01-01T08:11:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1b128871ce",
+   "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Guardian",
+   "region": "AE",
+   "date": "2027-01-01T07:47:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Ukraine",
+    "place": "",
+    "flag": "🇺🇦 🇷🇺",
+    "also": [
+     "Russia"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "2a674e1851",
+   "title": "Trump’s East Potomac golf course plan clears federal planning commission",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMEZsTDRmZlAyRHdyOE51OVNlZlZJRkx6S25rVHk2clNnMkFVcmEwaW5YZklFZ3JPNnZEeG9BLXh2NWZXUkw4NEEtQktjUlVaN0JwaGJYVlhMcVQzV1NRbHBoa2xQcHd0UXF6anpqRDJuUUp1alFielRIcXVlMng0bjhseXdxSENURHFQTVlTNmJ5bjFOOGVMNlQ0VUNhbG5pYS0tMWxNUktyZHpoalhUeGE5RU1fa1Eydm5IMGNn?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Washington Post",
+   "region": "AE",
+   "date": "2027-01-01T07:21:38+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
-   "topic": "Politics"
+   "topic": "Society"
   },
   {
    "id": "3c1d550332",
@@ -28,7 +65,7 @@
    "image": "",
    "source": "The Washington Post",
    "region": "AE",
-   "date": "2027-01-01T00:32:48+00:00",
+   "date": "2027-01-01T07:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "UAE",
@@ -38,14 +75,14 @@
    "topic": "Politics"
   },
   {
-   "id": "a005639264",
-   "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVhmVF82dlJfMUlYaUZac25uenJJaXdZbUpObHdpNXVZWjJPN3piUGNnd1U2aGtFUHNORmFFdjMyUXFzRXUwbFJxYVBGWENJSGY0dHdhSTI1VXJ6TnNhT3dzQXFCdV9fbk9aSXkwcV9FWkFfREFXOXpGOXFHVldfQmxvX2FCWUR4NlhJSWFlRE9pQ0taR2tBLXQyMA?oc=5",
+   "id": "fe951088bb",
+   "title": "Joe Burrow, Bengals keep battling, claim AFC North title: TNF winners, losers",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcVA0d3hvdnZLd1U2VTB2UlV2Ym1kMUh5bWdqVGs4dFRyLWNtNnQ0b3ZMT2xoQV9qX0tOc0ZKSmV4dmR2azdBR0VzUVB2SXJvbGZHbld5SUowcS11Q1UzNWpmX1ZaZzNKdmlWY1FjZ3VnbFcwNU42alphT1NCVUViNFp0Y0dNRXlDeTdLTXRfUUlWVFR2aWNvRnZVOUdudERUUF84cklNa0tnU2RYaC1sa1dkRnhuNUZkcThFVFBsbmlvVjEtRTMxV2I1aXlyMHVNdlhoS2R0Y1BaYlAtV2FDbA?oc=5",
    "summary": "",
    "image": "",
-   "source": "ESPN",
+   "source": "USA Today",
    "region": "AE",
-   "date": "2026-12-31T23:55:00+00:00",
+   "date": "2027-01-01T07:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "UAE",
@@ -55,14 +92,133 @@
    "topic": "Society"
   },
   {
-   "id": "77667beb58",
-   "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+   "id": "fa0da94305",
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2c2VDBxa0hSblUxYUpJZl9uek1uTThlSHAxREF3a2xtVktGbFVNT3lsNlpackJWQkNHMUM2eEJxb1JYMko3SWRhRkc3c1lVRzFzVndfOC1jaWpGOVpLN0NlTlhjZHl2RXNTeWZJME56TDUzVi1FSUFTWnB1TTFHeTI2ZlBVNzA?oc=5",
    "summary": "",
    "image": "",
-   "source": "AP News",
+   "source": "The New York Times",
    "region": "AE",
-   "date": "2026-12-31T23:43:00+00:00",
+   "date": "2027-01-01T06:58:08+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "88b976c4ed",
+   "title": "Louie Pérez, Los Lobos co-founder, dies at age 73",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEp3STllc3JkZmF0a2dTZGFUcUhRTWpDUWQ5MzY1ajFlZDZJaXAwMHhVbUc3SzRrbV9sQ3VSMTNqXzhSLW01c0FxOGxRanhSbXRLdVlYNzI3VWZJNjd1QTBjTDVVcEozcElMUVU1WFBwaXpXQlZ4bTJyYlRJOWFLTU15QmsxeUtSYlFkbWQxb2NxWWk4SmRJ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC News",
+   "region": "AE",
+   "date": "2027-01-01T06:36:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "6c3fb2dc70",
+   "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3VLQkJxWkxxM3RQZVZJNU9NNDRVRVhaT19LN1B1N0tSek9fN1NXdTgxNUpIN0RXVWF4SFdiMFVXZEJZNjNWeExtM2hyZkJjMk9USDNVX2E1NEZmdFIwWU40U1J2Uktnek1uaTYzY1h1UVk4TzhHOXpDaGJjSDNtbVA5d0pZYUZYVTFISGFyV2NsU2JILTNjUVBuY0FXdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Variety",
+   "region": "AE",
+   "date": "2027-01-01T05:55:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "06e6e8012a",
+   "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "KCRA",
+   "region": "AE",
+   "date": "2027-01-01T05:48:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Politics"
+  },
+  {
+   "id": "3f47c4c631",
+   "title": "APOD - 2027 January 1: An Atlas of the Southern Summer Sky",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmpsT3JYRDNnNFJ3aWlFQ0hOeEtOLXlhMmlkU2ducWJnWnZ5eU9TUWE4Nmp5cVlBRjk4N0Z0TDVSQXBEZ2VnbjJlNnRUd2tfVkRBVFFrZjE0WUNOM0xQcDhKWVdkYU1YMW14NEJoQTkxUGlRdFd0TFZhczVHU0hnUnJwdGdseHhUbktWWU9RTzA5LWpXcEsxWHN6MA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NASA Science (.gov)",
+   "region": "AE",
+   "date": "2027-01-01T05:05:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "11a579418a",
+   "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGM0dm9JOEZHcFJhTlJCVmdJdWRNSXR3WlVVWEUwdUxUOTgyaWJvR1pYcnhZWnFweExuUTd1NTRVM2x6aGphMmEzclp2T0c1R25aem1QMVQzS2pGdURoRUFWM0wxVmxkUVNFbzhYQ3JpaERkTkJvWjIwVDhXTXllU05IQ1dISlNiN0k0M2Q1a19vdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The New York Times",
+   "region": "AE",
+   "date": "2027-01-01T05:00:25+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Economy"
+  },
+  {
+   "id": "33c8a96297",
+   "title": "The year ahead: What the world can expect in 2027",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vcUFSRmt1NVpqOUE0bWFRRDZYd0lBRjF3UVJJbG9hSWhES1hscXlMUFgteENXSlRxS0lRX1U5YU1pYU9BX0pzdDFoSW4xM1gxbWVHR205RDF0ZEczbDg2N0tleVYzMDJET1V1TGY1VmlncWdC?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NPR",
+   "region": "AE",
+   "date": "2027-01-01T05:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "dedd1e7fc5",
+   "title": "Husker Report Card: Grading Nebraska's ReliaQuest Bowl performance vs. Florida",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdjJ2LV9QalVORVh5WnYtOFl3QW42QWVVSDY0cEFQajVHV0ZlWGxkMnZ0SlFvSXltMjRORkd0SzhubFFSdGIwTHpObWdqVXg0WmZHMW03c2xnVi1fRkZtbHZTNUlDRUpVUnMycXZnekxWalZycE9ENkFnLVlfOHhJcjVtSEZJZGg0ZFlKdVhfOGRsZTdEaFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Omaha World-Herald",
+   "region": "AE",
+   "date": "2027-01-01T04:57:54+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -72,51 +228,153 @@
    "topic": "Society"
   },
   {
+   "id": "f91eed6b97",
+   "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC News",
+   "region": "AE",
+   "date": "2027-01-01T03:27:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Weather"
+  },
+  {
    "id": "009cdab673",
-   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "summary": "",
    "image": "",
    "source": "Reuters",
    "region": "AE",
-   "date": "2026-12-31T23:26:00+00:00",
+   "date": "2027-01-01T02:59:49+00:00",
    "coverage": 1,
    "location": {
-    "country": "Iran",
+    "country": "United States",
     "place": "",
-    "flag": "🇮🇷 🇺🇸",
+    "flag": "🇺🇸 🇮🇷",
     "also": [
-     "United States"
+     "Iran"
     ]
    },
    "topic": "Society"
   },
   {
-   "id": "d9420fe91b",
-   "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUs1Q2huSGxWb1FWb29qMmJwWUdqREZpSkVqaUlCUEFIeDI2MzJJbnBiZUpTN043UTE1T2wwYV9XTTE1VHhsQ2U1c2U2X3dHbm1fRDkwczBzYWdUZmY5T3dBNFNYR0xYY0tHalRSTm8wbHdBWGhHeFZsZjdDX3NkemhQRHdpcy12WmswWVJweHNCWE9OaVNIUm5B?oc=5",
+   "id": "a32063973c",
+   "title": "Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5",
    "summary": "",
    "image": "",
-   "source": "NPR",
+   "source": "BBC",
    "region": "AE",
-   "date": "2026-12-31T23:16:36+00:00",
+   "date": "2027-01-01T01:43:18+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ea46ecbc76",
+   "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemk4UDVMV09zS1U1d1lmRl9VNVZJQlotcFhPWDQyRUM2U3g0VUZsQW1hZ004TGxxbDdwVUJWMFQwanZqSkJhRXowNTVIeENKeVN6NktoZmRyVkRpMnVZR1Y3OHRwUlMycDBCZThheEVCOFVpUTJPSWlsSnZ3YkxGMEowS29WWkFlaEpnSjI4Y0h5aElVbVVvTDNQV3Ridm15dnhzOUFB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "AP News",
+   "region": "AE",
+   "date": "2027-01-01T01:21:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "20ed0fae4a",
+   "title": "Newsom opts California into federal school tax credit",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXdkbF9yYzlCdWh4c3pibkRyaUUwRS1sRm5MN0lQVFg1dm5YdWZwYjdEU1VsdG1qWlBKR0oxTzZYN3ZuQjFHTnRvTzdnbUl6ZlpwMkZhVGNCRHlhaFNMZm5odVNQX015UVkyWkthM1JiOXNFTXBJMVlKeWpSSG9lU0hvY0tPeEdIX0E?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Politico",
+   "region": "AE",
+   "date": "2027-01-01T00:46:00+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
     "flag": "🇺🇸"
    },
+   "topic": "Economy"
+  },
+  {
+   "id": "9087ee437e",
+   "title": "NSA issues rare public warning on AI's threat to digital security",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "PBS",
+   "region": "AE",
+   "date": "2026-12-31T23:55:39+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Tech"
+  },
+  {
+   "id": "d0219c0379",
+   "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVpJWXB4TlBNWjV4WXBuaHNkcXUtUlMzYzhpUUNpQUVnYnlkSUVSN2xVTHFFZ0l2SkFQM2dvWEdMMGRKTjBQTEI0MFh3NXJCVUdkdGdQck9hRE9XellIOTNEUldTS3QzbU5ockJvdnF6Y3JrM01DLXh2LW5EMXRxNnZB?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "PhoneArena",
+   "region": "AE",
+   "date": "2026-12-31T23:15:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
    "topic": "Society"
   },
   {
-   "id": "d350afa2d9",
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+   "id": "2ac34b4e8d",
+   "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
    "summary": "",
    "image": "",
-   "source": "NBC News",
+   "source": "AP News",
    "region": "AE",
-   "date": "2026-12-31T23:07:19+00:00",
+   "date": "2026-12-31T23:05:15+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "c0adb256ab",
+   "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NPR",
+   "region": "AE",
+   "date": "2026-12-31T22:50:49+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
@@ -129,99 +387,14 @@
    "topic": "Society"
   },
   {
-   "id": "5d763d6445",
-   "title": "Sandra Bullock shares rare photos of son Louis on his 17th birthday",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3pyYWlnNm94S1l1WlFQSG16ZnhHNnlHU3JGTVdRNnR4c0trRlhhbkozcTdXbGFCbXlBVFRXY2tqQU11ejR4MTR5YXo3WXp1LU56UXBIbW54eHpBTmZwTjFnU2NwVGpaSUtObVRiUnpvT2owaVp3dFB1eGNHc1VaOWZyek9tdXBGa2dSalZHLS16WDR0dnZTeUVaOGQxcWY4X1FTS3c3VVl6YUVvWFBQSmMxV1pKckRzYmdyREF3?oc=5",
+   "id": "145fd9f687",
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWZwU1ZXTlliU3V0UlJ6WWFqd3BrbWxvUWx4aXVIYmxmWGxtM05YRUNRNVhCN0RmVGpCQmdRcFhaNUVBbmdleWF6UVl2SUVFTmV5MmgyWXhoMUNBa3g3d0lyVUQ4Vnh4d2FoR1VfWm9yLVkyc2t4MU5NaER3T1IwdF9mN2VzSU5kM2dHLWp6SFFLaVoxc1pydVFTWDFXTmFISkVsNmRpSmVkUjlMTVdN?oc=5",
    "summary": "",
    "image": "",
-   "source": "USA Today",
+   "source": "The Motley Fool",
    "region": "AE",
-   "date": "2026-12-31T22:59:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Business"
-  },
-  {
-   "id": "f1ea25dce1",
-   "title": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnpkYjI2RnZVUGZHanFrVlhfbGlVMVdaQkRVLTF0TFVZRjlUR1pMc0dOWkpoeFYxLXhVUjhFRmJiM1ZIaF9sWmFfUUpKajFFbm5fTDA5cWlQbm9TckU5c2lTbUZtZ0tXQ3hVdDM2a1FrWU1PSFZhX1hxSHZJOGM1bFNtZGFEWDl5TjZKUVJ5ZUHSAZABQVVfeXFMTjhNd2Eyd0wtQlRNNTFtLTlmWlhlblhVcUk3NjhNTTZtWTdIeUlkZl9KYVJoUDgyUy02b0Y0TDNBU0RlQ2VBYXBia3h1OFNSa1AyTjNnRUJxVkhCbGtVWlVXSnloMHNSRk43aW5TT05JMl9nSmREbGxzRm5JTmI3bkJGTWZpT1NETDNQSTY4Mjlr?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "DW.com",
-   "region": "AE",
-   "date": "2026-12-31T22:53:01+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Germany",
-    "place": "",
-    "flag": "🇩🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f836ea2211",
-   "title": "El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Los Angeles Times",
-   "region": "AE",
-   "date": "2026-12-31T22:41:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "76422e0f26",
-   "title": "Where to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 With Ryan Seacrest Online",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnVYQTJYUWh4bFB2VXBjaVNYNDBIOUFsdENLRktWWkdJVzk2S0RWbzFTRFJpNEM2SndGb3V3VjhWeGVWbndzdFZzVEh0SEs1RWY1cWlkb0FhUjNYNHlmaEEwUTF4QmhBbHhrX3VkTnJ4VzU0NWN0cm5xWkhDdlhpMXZGYzJyMlhfaTd4OFZldnB1SjlPaDFYZ2laZ3NRcDRkd3hneHBCa2FsaVoybmEwOS1CVTdYUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Hollywood Reporter",
-   "region": "AE",
-   "date": "2026-12-31T22:15:08+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "bf183b69cf",
-   "title": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "WSJ",
-   "region": "AE",
-   "date": "2026-12-31T21:56:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Iran",
-    "place": "",
-    "flag": "🇮🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b3b0361bab",
-   "title": "FAA strikes deal for ownership stake in air traffic AI company",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Politico",
-   "region": "AE",
-   "date": "2026-12-31T21:36:00+00:00",
+   "date": "2026-12-31T22:33:01+00:00",
    "coverage": 1,
    "location": {
     "country": "UAE",
@@ -229,6 +402,57 @@
     "flag": "🇦🇪"
    },
    "topic": "Tech"
+  },
+  {
+   "id": "f866abd6d8",
+   "title": "Where to Watch 'Dick Clark’s New Year’s Rockin Eve' Online Free Without Cable",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUVvR0dJOFkxczZpU1BoS2YxVVNpVl9jNnBYR1podFA4MTlkR3FsUmtnc3p6elJkQWplbWFyZGJjc3N2MG1yNnFHRldpTG9KU3UtRk96UjlVb0ZoYmRnQVFMTnpPZkpHdGRTYVhZdjVtdG1CRGZMMTk2VGo5U1J3bnVYblA2M3dScXc0djRCa0o2MkRvd2Vzd1phQ0oyOGx3RE9sWGhxcGNWUUtoZW9wU084akpvM1FzTWVDalg5QkRwUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Rolling Stone",
+   "region": "AE",
+   "date": "2026-12-31T22:08:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "32d52a4293",
+   "title": "BYU's Bear Bachmeier grew up breaking things. Now he's trying to shatter Georgia's CFP title hopes",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGxMWF8xdXRPZTN1Vk1XUVJRdHpCMVRJV08wbEdUWE1sRUdqSVBzRVVNVXJSTVNaNzZPZEt2QXhnXzZHRDFzdGhJS1N6dmh5YU5mVXdmSFdFbzhkV1M5OG9udW1BWW15R1hsWWkwY2txaXZlaF92ZmUxWF9tbDRiQjJfTDIxeXlsN2V3OUVGNzJpNTBrTUNzQVA5dXRTT2NJU0xIaUdBM2NUeElCZDRYRVk5WXhtMDE0M2VPa2MwWlVwRlJTN0YwWkszY1RGU2c4M3luak03Ym1DNjZnMWh0UFpyR09uSjlvNk56ZEpVLU4?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "AE",
+   "date": "2026-12-31T22:05:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "fa05e49bc9",
+   "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXdjcVI4UmdTSVlXUW0wenlQQi0tdldaV3RnOW96NFk0bGY5eWlhbnN2d0JvU0pNMUN3dFJBQ01mcTBlOElSNUN2Mi1LVWpqZ3UxMW1LNXlCZnVEenJzTnlZZkdocWpsRGpHUVVMWWd3ZE9IMlRJbU1ZSFVkMG1FY2s4cDdXU01yZHBkSFBpRmF6dll1UVppLXFpdEdUaFZQR0U3OW9rcUl5NFZuUWxzdFlqSWNJSlNlZy1CVVZR?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "NBC News",
+   "region": "AE",
+   "date": "2026-12-31T21:45:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸"
+   },
+   "topic": "Society"
   },
   {
    "id": "4882ccff14",
@@ -248,14 +472,14 @@
    "topic": "Tech"
   },
   {
-   "id": "e0a733829d",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5",
+   "id": "136ba4a717",
+   "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQamZBMlRlUnRzcEVraWpXMS0xbUVNbVBWU0hhTDA1UkM3VE8ycng5OW5MamFIaTlNRTc3VE1TcGpKWF9kaG51b2NzNXZBZlQ4UHJEeTlaWXRFVWVpYnVEdjV1RGMxM3g0d1ZMeVFaaWJWTi04MUtHUkJic0pqTWx6VjRNdWxzMV9QVDlpZGstOEt2RVM5YUUyN2FNVkhnZXl0ekxaVmwyTzRqdV90WlNiNWQ5YnlsdGRNVjBsVmlSRFN6VVpuREp1ZlBwY2VYMnFhc2QzdEpmcGY0OFM3cnpfN2NR?oc=5",
    "summary": "",
    "image": "",
-   "source": "Yahoo Finance",
+   "source": "NBC Sports",
    "region": "AE",
-   "date": "2026-12-31T21:24:59+00:00",
+   "date": "2026-12-31T19:36:49+00:00",
    "coverage": 1,
    "location": {
     "country": "UAE",
@@ -263,179 +487,6 @@
     "flag": "🇦🇪"
    },
    "topic": "Society"
-  },
-  {
-   "id": "fab8baf4ee",
-   "title": "Former Bellator champ A.J. McKee among MVP MMA's fighter releases",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEItSG5ic29UVXpwUHJ5cXhMVmVKLTc4N0RwdDRrMlNLVW5zQW5hRmk5MzA0alZyUVBKRU8tYnhSa2RJRm83V0NuNEVBV1gxTGhWakJkVVBoRXNHb0c2enhPTEVRN0pGTDhHUTdnWUt1eU0wMUFsU2VRNDBTaE43SFFUWWprM0tRSUkwNlNBR2NEdUtRZ19DZGozMDgwWHVDQ1VsY0NJd0VmbnFRMXJHTUtvMWVpVVdMZmhsdXQ5Q3hZQlBuY3cxejhmd2k4dw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "MMA Junkie",
-   "region": "AE",
-   "date": "2026-12-31T21:11:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "700eea7be9",
-   "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Hill",
-   "region": "AE",
-   "date": "2026-12-31T20:49:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "75a30b1512",
-   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82TTR0M3hoay0wOXREWnduZk0yOUZTTzJFbjRLSmhWZHFDLWNfV2FYcGRXZzdPMnVrSDlqRmdHZ0NWMVhDWGdvdUVDMzc3SDBCbjczaGIxa0wwTWw5ZGhJSWF5cUJlN3NfOWQyU1UzTHVaR2NfWXRuSzVuMGVaS3c?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The New York Times",
-   "region": "AE",
-   "date": "2026-12-31T20:02:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1cfe190bcc",
-   "title": "New report just made Tampa Bay Lightning's job harder when it comes to trading Nikita Kucherov | OutKick",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXFwM0k2VGp2SkVoWE5udzFTWkdpcVF1aG8tNVd0RmplX0prOVdXY3JXNEhId3FxTy13UHkzNmd0VFVsbHBqVk50SHhOQ2hYVTcyU0k1VS1qM2tuRlJhOEFjNmJWMk9xTmhJTUFnanRhRjY3cC1SV2M1Z3NxVUh4Y1Bla09aUGpLU0M1Nm5lcEFEd05LSGpaQV8xMU55TFlqT1ZvbFhLX29LSnEyRmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Fox News",
-   "region": "AE",
-   "date": "2026-12-31T19:56:46+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "16cc636c53",
-   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Bloomberg",
-   "region": "AE",
-   "date": "2026-12-31T19:43:52+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "b9dacc0512",
-   "title": "NFL Week 17 picks: Upset and score predictions, matchup breakdowns for every game",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UdTRzcFQyU09Gbzk0LVAzTHgybEdkdUk2Z0w0THBval9Gd0pRWVNwbU53bmNXYlVCRjk3V3BQaHVMSG8xdmpibkE1SmFONUFoVTdMOHJLRTJsTTgxS09VQ200OElXek5IbUE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NFL.com",
-   "region": "AE",
-   "date": "2026-12-31T19:17:39+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "3adc944218",
-   "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "AE",
-   "date": "2026-12-31T19:01:55+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Ukraine",
-    "place": "",
-    "flag": "🇺🇦 🇬🇧",
-    "also": [
-     "United Kingdom"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "fd6badb6a1",
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "AE",
-   "date": "2026-12-31T18:51:58+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "c9b41ecf28",
-   "title": "Andy Cohen and finance executive Kevin Sobieski are engaged: See the proposal pic",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmJ4aTJ5U0c3TEZ6dVdNVkVZc3p3Sm15bVUzaFZMcHYwQlE3X1BFWmx3M0U5TUNtbWt0TWp4dmtnM2NPSXItaWtyM2ptRVV1ZmZQcDBMRnJQYlhwMnZnYW5HS0ZYcTBpUkNHTU0tUzE2d0IxUWlMczZaZlg3Mmx5NWV1TURReDZNSFk2NVpfWjVpQllPSXhzZ1NTbDdWc0JVaTVROHdsdTlDcWpvOGlfX3lMNThPRmotbWVjR09BSDlKbHkzOUxpekl2MkIwVGFYamI5bFFPdkRtbWstcDJKLWN0Yw?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo",
-   "region": "AE",
-   "date": "2026-12-31T18:41:58+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "4c05c956b3",
-   "title": "Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEl3R21DYWQwaVYzMmJVZWhEbnhOTXpRNkhycThJVVZuU0tQOWp6ajZXUjZYWjZvaXhPOXdtZUw4dmRGWk12anNGcmR3clRwVmdGRWpvalNQbzg3aTBRWjA2TFJuLWd2UlVoVy00MnpmeUJNNE9fYkFxR3ZwV0RjTGZnQTRnSWRRbThCVENJWWQ3UXJDbGZqbTlTUG9FM3dFSURBS0NWc0NJQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Variety",
-   "region": "AE",
-   "date": "2026-12-31T18:11:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Entertainment"
   },
   {
    "id": "6ab2676a81",
@@ -455,57 +506,6 @@
    "topic": "Health"
   },
   {
-   "id": "41bdc4f361",
-   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXZ2TW9HTlpFM0d3WC1LcE9OTVVsR29UdHo1N0pSZ0I2Q2xfajdEQ1A4RlpCdXhoVzVtSzZiQTYxWFg5U0ZVVDJodXpFQ2xlbXdmYmRkVlhrdnZWNTRvdDlpSGlWMGVJbkVVNlVvRlRjRHkzcFNITENmczFFVm94Z0E2cEs?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NPR",
-   "region": "AE",
-   "date": "2026-12-31T17:24:51+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Greece",
-    "place": "",
-    "flag": "🇬🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "23c28af9a9",
-   "title": "Editor’s Picks: Gear of the Year 2026",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GOTViajJGbGJjU1Myei13U2xIeXFyZU1MU1hpcFljZk91aG1oNlhWcWU4Q2Naczg5Q0EyNWJrdTZYSUZsRDdDVkJBZ29OYk9xWmhwc0owY2RNWmlkalNDaTdB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "GearJunkie",
-   "region": "AE",
-   "date": "2026-12-31T16:56:02+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "52094e99e5",
-   "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "PBS",
-   "region": "AE",
-   "date": "2026-12-31T15:54:38+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "UAE",
-    "place": "",
-    "flag": "🇦🇪"
-   },
-   "topic": "Society"
-  },
-  {
    "id": "7740690895",
    "title": "Party at the Artemis launch pad photo of the day for Dec. 31, 2026",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1hUb0NrejJ1RVVicy1kUi14WjFnOGxlc200bjVYNS1SQzBRQXZSVzg2M2NHVHN5YUZMWF9KSFg0MFc3Rm15NTRmc3BSa2dCdTBWaDFzNURLcE15SnhOT0dDVVpvTXQwMTF3cVpvTWUycGhJQ0dERmVYc240clh2T2JGRWVMTnlvSkNScnIzMnpaTXM4elFsT1V1elN1YWVIY3BlTmFFMEljWnZPNDl3UnFTaUEwbVM4Z1E?oc=5",
@@ -523,38 +523,38 @@
    "topic": "Politics"
   },
   {
-   "id": "ae7ead947b",
-   "title": "Florida's record-setting dengue outbreak is slowing, but some experts say it's not over yet - ABC News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHJOdEhQNnBQNkU2RXhZa25NT1pMWDdsRTFYS0x4dng3UTJvNjgzVVFyS19MSGhjYXZlZ2FlRlR3Z0lfc21TTmxDT3ZHVHdDczdVcGJyRmR3U3IxSm0xTmFERWFlZ1BGWXpBOTZCRWtMQk5sYkZSaTdCU2VGMzJZUVZOMy01anU5RDNLTzB3cGpxTW9vX00waG54YzExMnpEWDVJ0gGoAUFVX3lxTE5SR2hDWXBiaUtTM2ZvQ0psTGhkTEhPM0Z6U2NfY3R0dFR1elo3SWFTbk5xNjZkUFdhbllvQi1YeWlNTmtVblRibFhGQ3ozM25vNGxkS25Pd0ZLenFJM3Z3VlUxOVdmY2dXQVRRR3FqTEFTcWJWZ2NyTEU3U25mTnRzLXFtYnlfRXRfZUhmRTVkdm41S1E1VUJSSDMwMDZCYTExSUU3ZUhSWg?oc=5",
+   "id": "da6c96d97b",
+   "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDJibW5fR1h1eS1zZ3hnSGlDZWlpWXRHc1hzYkowdVUweUJiaG9UYm1IeDRHNVF2RDhqOFROVFJKRENrUVlJZWlBR1l0WFF6TmxhdUFtblItYnF6ZkFKbVJBUndZWWRmdGxaX0RXMXliYzMyM2FzSzg4SFg0MzZtajB4ZktLQ1ozQmUtczVHSjJMd1dNNTZLdWxB?oc=5",
    "summary": "",
    "image": "",
-   "source": "Breaking News, Latest News and Videos",
+   "source": "9to5Mac",
    "region": "AE",
-   "date": "2026-12-31T15:04:38+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸"
-   },
-   "topic": "Health"
-  },
-  {
-   "id": "6542065260",
-   "title": "The Oliver Mackenzie Collection 2026: Top 5 Games of the Year",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUUVqNUVXYWFUazNCazlDLU5sWDhqR2dsLTBNVXVvN2J4YVpnRm11cDVQXzhFVnVlX3A3ZHBpY2FvZGZRS2VlczVNOUFaZndEQ1NkSmFiU1RBUFhKWkNkMnNFbVRuVDhkZnpfYmdTUDVaWkNCT0xxOVFFczJxOUxsWWJGUUkzd043ZDhjRGFPMUVseDBpcnJleGdIQXZfRGZiMmc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Digital Foundry",
-   "region": "AE",
-   "date": "2026-12-31T15:00:00+00:00",
+   "date": "2026-12-31T15:25:00+00:00",
    "coverage": 1,
    "location": {
     "country": "UAE",
     "place": "",
     "flag": "🇦🇪"
    },
-   "topic": "Society"
+   "topic": "Tech"
+  },
+  {
+   "id": "cd995798d8",
+   "title": "What to watch in January on Netflix, HBO Max and other streaming services",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUNWS2x5NXZ0SHBzMDhRa0xtTEhwbHpVM1lpV0FMcEpwbE8tWVEwUnNpUTVHOTVNeHdBQlcxZ0xFZE5HeUROa010QkV0S0lxeVVkbVE3eXlrMV84bmdyNVFIazFBMFd3SU5RUGwzQ3JQazdpWWxNcnFVNnhCaHEtZE1oQ1loSnZSdHBUUkZOanpyTWUzcEEyUkd6RnAtX1p3RlVuTnR0dHMyUUU?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Seattle Times",
+   "region": "AE",
+   "date": "2026-12-31T14:00:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "UAE",
+    "place": "",
+    "flag": "🇦🇪"
+   },
+   "topic": "Entertainment"
   },
   {
    "id": "62b0e3e5e1",
@@ -625,21 +625,21 @@
    "topic": "Tech"
   },
   {
-   "id": "06d2bc5197",
-   "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CcHNpckFVMHRZR0MxSEI1OFk2YlZpaDU3SDFsVmVmZ0V4WS1ocnBzWHpWZzlZeEhLM2Fscl9kNU91MWluaFJ5bUl6Y25HLUR1eDhnVW1fNFlkRHpybFFGX20wOEZ1TDA3M1N5TUt0a0RPcXVZT09zeQ?oc=5",
+   "id": "b3be8390db",
+   "title": "Get healthier with our 7-Minute Health Challenge",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3BvTFNJLU4xTWVISWZ6Y3FvZUd3RjdiTDZaVVpaTDZKSzhzcDlxM1N2MXZlSm9hZHJZa1hvTDdxOXlWNllGWERVY1pEWTZyb0dDUkxveFRuNE5ydTVXMlNFZHpUcEZ1Q2t4Mlk1SlBBX1NtckNVMi16ckh5a1ViQXdBZ0FmUHg3QjNBeFRNemltZ1c3cWlXSmtocFNhNHoyQ1E?oc=5",
    "summary": "",
    "image": "",
-   "source": "Phys.org",
+   "source": "The Washington Post",
    "region": "AE",
-   "date": "2026-12-30T17:00:01+00:00",
+   "date": "2026-12-30T18:00:00+00:00",
    "coverage": 1,
    "location": {
     "country": "UAE",
     "place": "",
     "flag": "🇦🇪"
    },
-   "topic": "Society"
+   "topic": "Health"
   },
   {
    "id": "3cb1101dcd",
