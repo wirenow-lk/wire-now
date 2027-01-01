@@ -1,122 +1,66 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
 
-OK   Google Top Stories LK: 37 stories
-OK   Ada Derana: 88 stories
+OK   Google Top Stories LK: 38 stories
+OK   Ada Derana: 70 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 19 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 17 stories
+OK   Daily Mirror: 99 stories
 OK   Hiru News: 100 stories
-FAIL Newsfirst: HTTP Error 429: Too Many Requests
+OK   Newsfirst: 20 stories
 OK   Daily News: 9 stories
 OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 18 stories
+OK   Google Warnings LK: 17 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 34 stories
+OK   BBC World: 37 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
 OK   Reuters: 100 stories
-OK   AP News: 74 stories
+OK   AP News: 71 stories
 
-Biggest stories right now: At least 31 dead and dozens missing after ava (9 outlets) | Indonesia earthquake revised to 6.1 magnitude (8 outlets) | Trump signs bill banning Chinese car sales in (7 outlets) | Russia and Ukraine swap hundreds more prisone (6 outlets) | Ex-Panama president Martinelli sentenced to 1 (5 outlets)
+Biggest stories right now: Indonesia earthquake revised to 6.1 magnitude (9 outlets) | At least 60 dead after avalanche buries Kashm (8 outlets) | Trump signs bill banning Chinese car sales in (7 outlets) | Trump says EPA's Lee Zeldin will serve as act (5 outlets) | World welcomes 2027 with fireworks and hopes  (5 outlets)
 
-5 new stories to post
+7 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Hiru News [4 outlets]: Former Panama president Ricardo Martinelli sentenced to 10 years in pr
-    important (also on AP News, Ada Derana, Al Jazeera) - researching
+* The Island [1 outlets]: Road crashes fall,fatal accidents rise
+    important (serious news) - researching
     news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Newswire [4 outlets]: Port of Colombo sets record by handling over 9 million containers in 2
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-* Daily Mirror [3 outlets]: Kiribati becomes first country to welcome 2027
-    important (also on Ada Derana, Hiru News) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* The New York Times [5 outlets]: Tour Bus Crash in Turkey Kills at Least 23
-    important (also on AP News, Ada Derana, Daily Mirror, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the number 45 is not in the article
-    attempt 2 rejected: the number 48 is not in the article
+    attempt 1 rejected: the number 2,353 is not in the article
+    attempt 2 rejected: The card says 'fatal accidents rose slightly' but the article says 'fatal accidents increased'.; The card says 'children aged 11 to 15' but the article says 'persons aged between 11 and 15'.; The card
     -> no cards; posting with the site's own summary
-* The Guardian [4 outlets]: Oil price jumps after Trump said to be weighing up fresh strikes on Ir
-    important (also on Ada Derana, Reuters, WSJ) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    cards OK (attempt 1, written by gemini)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: Chief Minister Omar Abdullah is stated to have announced financial assistance, but the articles only attribute financial aid to Prime Minister Narendra Modi.; Defence Minister Rajnath Singh is stated 
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: the name/word 'Chinese-linked' is not in the article; the name/word 'Day'' is not in the article
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: the name/word 'Iranian' is not in the article; the name/word 'Russian' is not in the article
-    attempt 2 rejected: the name/word 'FAA' is not in the article
+* The Island [1 outlets]: Thiranagama dies at 87
+    no AI summary: saving the rest of today for important news
+* Newswire [3 outlets]: Deadline extended for 2027 school stationery programme approvals and p
+    no AI summary: saving the rest of today for important news
+* The Island [4 outlets]: Fuel prices unchanged for January
+    no AI summary: saving the rest of today for important news
+* The Island [4 outlets]: Dematagoda Ruwan’s property frozen
+    no AI summary: saving the rest of today for important news
+* The Guardian [5 outlets]: Trump raises tariffs on Canadian cars and auto parts to 35%, reignitin
+    no AI summary: saving the rest of today for important news
+* Reuters [5 outlets]: World welcomes 2027 with fireworks and hopes for peace
+    no AI summary: saving the rest of today for important news
 
 Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
+  photos: looked up 24, found 2
   photos: 8 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  translated 30 headlines (gemini:gemini-flash-latest)
-  translated 30 headlines (gemini:gemini-flash-latest)
-  translated 30 headlines (gemini:gemini-flash-latest)
-  translated 30 headlines (gemini:gemini-flash-latest)
-  Fact Base: 15 facts and 2 people saved
+    gemini failed (The read operation timed out)
+    gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
+  headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
+    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+  summary translation failed (no AI available for writers (last error: AI error 503: UNAVAILABLE This model is)
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 98 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 98 story pages for Google)
 
-Countries: IN 37, PK 37, BD 35, US 35, GB 32, IE 37, CA 37, AU 38, NZ 35, SG 35, MY 37, PH 38, AE 35, IL 34, NG 35, KE 35, ZA 36, GH 36, FR 33, DE 33, JP 13, IT 34, ES 19, BR 33
+Countries: IN 37, PK 37, BD 38, US 38, GB 35, IE 36, CA 37, AU 38, NZ 38, SG 34, MY 37, PH 38, AE 38, IL 34, NG 35, KE 34, ZA 36, GH 36, FR 32, DE 33, JP 9, IT 32, ES 5, BR 34
