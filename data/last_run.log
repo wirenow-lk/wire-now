@@ -1,82 +1,87 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 12/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 0/80 used today
 
 OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 43 stories
+OK   Ada Derana: 41 stories
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 17 stories
-OK   Daily Mirror: 99 stories
+OK   EconomyNext: 19 stories
+OK   Daily Mirror: 98 stories
 OK   Hiru News: 100 stories
 OK   Newsfirst: 22 stories
-OK   Daily News: 10 stories
-OK   Sunday Times: 4 stories
+OK   Daily News: 11 stories
+OK   Sunday Times: 5 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
 FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
 OK   Ceylon Today: 0 stories
-OK   Google Warnings LK: 9 stories
+OK   Google Warnings LK: 8 stories
 OK   Google Top Stories World: 70 stories
 OK   BBC World: 41 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 100 stories
-OK   AP News: 82 stories
+OK   Reuters: 98 stories
+OK   AP News: 71 stories
 
-Biggest stories right now: Rescuers search for survivors after avalanche (7 outlets) | Trump raises tariffs on Canadian cars and aut (6 outlets) | Sri Lanka name 15-member squad for New Zealan (5 outlets) | Sri Lanka records highest annual tourist arri (5 outlets) | Air Marshal Lasitha Sumanaweera assumes dutie (5 outlets)
+Biggest stories right now: Virginia governor declares state of emergency (5 outlets) | Badulla-Mahiyanganaya road closed at Thaldena (5 outlets) | Sri Lanka name 15-member squad for New Zealan (5 outlets) | Sri Lanka records highest annual tourist arri (5 outlets) | Trump raises tariffs on Canadian cars and aut (5 outlets)
 
 5 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [5 outlets]: Sri Lanka records highest annual tourist arrivals in 2026
-    important (also on Daily Mirror, EconomyNext, Hiru News, Newsfirst) - researching
-    search failed: not well-formed (invalid token): line 1, column 41
-    reader service failed (HTTP Error 403: Forbidden)
+* Sunday Times [4 outlets]: Cricket: SLC appoints Chinthaka Edirimanne as Acting Chief Executive O
+    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Newswire [4 outlets]: New captain, major changes: Sri Lanka announce T20I squad for New Zeal
+* Daily Mirror [4 outlets]: Former MP Buddhika Pathirana further remanded
+    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    article too short for cards
+* The Island [4 outlets]: President Pays Homage to the Sacred Tooth Relic and Receives Blessings
     important (also on Ada Derana, Daily Mirror, Hiru News) - researching
     news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     cards OK (attempt 1, written by gemini)
-* Newswire [4 outlets]: Badulla–Mahiyanganaya road closed at Thaldena due to landslide
-    important (also on Ada Derana, Daily Mirror, Hiru News) - researching
+* The Guardian [4 outlets]: California starts new year drenched by powerful winter storm
+    important (also on AP News, Hiru News, Reuters) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    attempt 1 rejected: key_facts states the landslide occurred at midnight on December 31, but the article only says officials shut the route at midnight on December 31 following a landslide; the time of the landslide itsel
-    cards OK (attempt 2, written by gemini)
-* BBC World [4 outlets]: Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
-    important (also on AP News, Newswire, The Guardian) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    read 3 articles: BBC World, The Guardian, Newswire
-    attempt 1 failed: AI did not reply with JSON: ''
-    attempt 2 rejected: the name/word 'Gaza-Israel' is not in the article
+    attempt 1 rejected: Wind gusts are stated as reaching 60mph, but the article says they could reach 60mph (a prediction).; Rain is said to last through Friday, but the article says through much of Friday.
+    attempt 2 rejected: whats_next: Rose Bowl game new date not specified as Saturday in article; only stated as 'postponed and pushed back a day'.; spoken: Rose Bowl game new date not explicitly stated as Saturday; article 
     -> no cards; posting with the site's own summary
-* The Guardian [4 outlets]: Outcry after Trump seeks use of cold war-era anti-communist law
-    no AI summary: saving the rest of today for important news
+* The New York Times [4 outlets]: Iran to Host Talks With Regional Powers as Trump Weighs Strikes
+    important (also on BBC World, CNBC, Reuters) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: whats_next claims Iran is set to host talks with regional powers, which is not stated in the article
+    attempt 2 failed: AI did not reply with JSON: ''
+    -> no cards; posting with the site's own summary
 
-Top 10: 0 fully explained
+Top 10: 1 fully explained
   reader summaries from the website: 0
   photos: looked up 24, found 0
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
-  Fact Base: 16 facts and 1 people saved
+  Fact Base: 7 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (2 with cards, 101 story pages for Google)
+Website updated: 150 Sri Lanka + 75 world stories (3 with cards, 101 story pages for Google)
 
-Countries: IN 37, PK 35, BD 37, US 37, GB 34, IE 35, CA 37, AU 37, NZ 37, SG 31, MY 35, PH 36, AE 37, IL 34, NG 35, KE 34, ZA 31, GH 32, FR 34, DE 31, JP 9, IT 31, ES 2, BR 34
-
-Posted today's Top 10 round-up
+Countries: IN 37, PK 37, BD 36, US 36, GB 35, IE 34, CA 36, AU 38, NZ 37, SG 28, MY 33, PH 36, AE 36, IL 33, NG 33, KE 31, ZA 27, GH 30, FR 33, DE 31, JP 7, IT 31, ES 2, BR 34
