@@ -22,14 +22,6 @@
    "first": "2026-11-26T05:32:48.745152+00:00",
    "last": "2026-12-23T12:20:37"
   },
-  "imf bailout": {
-   "name": "IMF bailout",
-   "stories": {
-    "a82c4d6a84": "2026-12-02T23:55:03"
-   },
-   "first": "2026-12-03T01:01:11.686675+00:00",
-   "last": "2026-12-02T23:55:03"
-  },
   "road accident scam": {
    "name": "road accident scam",
    "stories": {
@@ -681,6 +673,14 @@
    },
    "first": "2027-01-01T22:54:14.643100+00:00",
    "last": "2027-01-01T17:40:19"
+  },
+  "school uniform distribution": {
+   "name": "School uniform distribution",
+   "stories": {
+    "3a16696b81": "2027-01-02T00:04:47"
+   },
+   "first": "2027-01-02T03:10:43.371664+00:00",
+   "last": "2027-01-02T00:04:47"
   }
  },
  "log": [],
