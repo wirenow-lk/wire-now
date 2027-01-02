@@ -1,46 +1,384 @@
 {
- "updated": "2027-01-02T10:27:28.400723+00:00",
+ "updated": "2027-01-02T17:01:28.947668+00:00",
  "code": "PK",
  "name": "Pakistan",
  "stories": [
   {
-   "id": "a77ab62c67",
-   "title": "Pakistan, Qatar make fresh contacts to revive US-Iran direct talks after renewed strikes: Sources",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQy05TEQ4WTRrc2g1NXNkZGdLYlpTZGNZMnQweU5RRVNtbms2dUJxUm5OMU51dFp2MnZFbzdIeGU5UUlGRGxKVkNUQ0VxdXRPb2VXTGNBU1FIaEZEbk1xT2x4MmtTLTJSRExuOHNZS2xIM2xOeWlVM1RMaU44Tkg0X21mQUQtQTFIVjdaTFd3bzM5SE9VRHBNSnJYT251ZTg2VnRLejBmcHRhZlpGYzZDTTJxY3JocmM0S2MyampxTjJ0cERkSnB6eHdKbXlWWi1vV1lJ?oc=5",
+   "id": "4403830a47",
+   "title": "12 killed in Saudi Arabia by Iranian attacks as casualties rise across region",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHlSUml1OTFEOVlkVUMzazhaOHRtZkFELTUwUUVOQVlRZkJGc0l2eF9fYXp3Xy1BMm1qMTNkRTRHX2xBUWt4YXRjOEV4MGhuZzM4bXUyckNmRXpzbTFWZktha2Z4X3B6V0pLQ0JRaW50ZWV4NFlOZXZLV2piMUFDZVptNUhrbXVhQWFkaWVOR1NtVlloWDBESHBGYjZza0o1VDJUUzNJcEc2aEg4MktWaVNrM0lEUHBPX3VEcndrbw?oc=5",
    "summary": "",
    "image": "",
-   "source": "Anadolu Ajansı",
+   "source": "Arab News",
    "region": "PK",
-   "date": "2027-01-02T10:27:58+00:00",
+   "date": "2027-01-02T16:51:47+00:00",
    "coverage": 1,
    "location": {
-    "country": "Pakistan",
+    "country": "Saudi Arabia",
     "place": "",
-    "flag": "🇵🇰 🇶🇦 🇺🇸",
+    "flag": "🇸🇦 🇮🇷",
     "also": [
-     "Qatar",
+     "Iran"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "47a8fe5b5c",
+   "title": "Live updates: Iran’s supreme leader believed killed in strikes, Israelis say",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRjVIOXJuTDVhM0dkeEp6M1ZzbmVjZEcxOGlHU2F1aWo2UVc5NEZPV0RYeUlield3YWRtazE5YURMYTYzUUlyRVJNbnVQWXFzSXpMOUd3bHpxRTJLY0RoUU1WOEticnlzZGpnTHhyYU1VTzdNVFJrU0NqbGhoY044djFHelFIajVnVzRidV85ZjJqd0RVeUprVGZ0TjM4SXR2aHpDanh4cC1HOEJXWWlfRzkyQUtSYWNHbTZCRFNlOGNmZ1k1RGZmVDBYT3Q?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Washington Post",
+   "region": "PK",
+   "date": "2027-01-02T15:48:06+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Iran",
+    "place": "",
+    "flag": "🇮🇷"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "b368397620",
+   "title": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Reuters",
+   "region": "PK",
+   "date": "2027-01-02T15:09:50+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United States",
+    "place": "",
+    "flag": "🇺🇸 🇮🇷",
+    "also": [
+     "Iran"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "fdc4070ef3",
+   "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SeF9sNzFJVDJUSHJ6R0gwaS1uN0trdWlSamxhR2pxQ0FBZjRkN2prSzEzb1QxYXhYdUZISlh3WW5aVGdtUnFaLUVTVmZLRkVIdnA4WncyWi01cUVkRElOQUlMWmRMMzlBZ3Vn0gFwQVVfeXFMUGNoajltQ0RfMVBDZDNpSTRHYThQX1JEZlotN0RnZGtQVHg3U2tkSFJndDVZbDBDUGtYSWxQSVl4MVZRQzNhWmw4VXJtZnJvbzVHajY4TGhEWVgtYm8zSFNqa1JranJpbFkxRUNoZzlwSg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "CNBC",
+   "region": "PK",
+   "date": "2027-01-02T14:57:52+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Iran",
+    "place": "",
+    "flag": "🇮🇷 🇺🇸",
+    "also": [
      "United States"
     ]
    },
    "topic": "Society"
   },
   {
-   "id": "9b87e94439",
-   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "id": "5de05776cb",
+   "title": "Brighton end Manchester Utd revival with thumping home win to move second",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0dwZXNmb3QzLUtabU5PdXVXei1ORUdhMGZkREFlTVZaWDhtZDRORnNzTGJWeXhQcEd3V1F4SFNfbWZTcE5maVdsT0FCZV9DTjBRNDNuQWpZcFJhYnF6cTNuTE9mU0NDUW1DNEdiUXR0emVVdmpYLUh1LWRjdWN4N241QkR5RG42V0FxWm53aWp5UnRQM3E5dFByUG5Ec2lxUmI3NDVpc2c2dVNyOGNpTkJZcEt5Ukgw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Straits Times",
+   "region": "PK",
+   "date": "2027-01-02T14:52:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "ef78654cc0",
+   "title": "Wiaan Mulder doubtful for South Africa with spin duo set to challenge England",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzU5WldkaGhfM0JBeTh6WGJkWHRUa0NFTWxtT3QyNklGSjV3TFdIUVdCZ2VZSFJQVDBibUdKbDR1aVdCd3N2LXdhdEFrMExHZV9JS2pjdGkyLUF4UjU0VlZDR2JtMUpXU0ZnZkprOHQ1VTZhNHJwcnpTQnYxb29sNHBELWJscXkxVGwtQ2FvdWQzTmgzMFE?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "PK",
+   "date": "2027-01-02T14:22:42+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "South Africa",
+    "place": "",
+    "flag": "🇿🇦 🇬🇧",
+    "also": [
+     "United Kingdom"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9b57d8ec70",
+   "title": "When will the 200-mile wall of snow hit Scotland? Key areas revealed",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1M3YjdpZTVxckpXNXpBQXVabHc1WXc5WkNScE1xYUhfQmgyMVZIbU5ERWxma3NuUVVXazlNWWxjeDB3bWVwWUdfWWRpbmJNT1E2OFhQeVpZMWUzZGpRaXFuRUhRWjk3S1dvWkFPTDM3QTlLOU0wXy1FUkFUSVN3RjBLdTlxLWdRU1RQR1FKVlRVMlo3aDU0OHFDV3VTSWFiYmNqenFFQnJJamRnb0HSAaoBQVVfeXFMTmpLRHF0OTBjLVRWSDRJcUZFWkUyeTFjRm9rX01Sb3Y5UTRXUWE2eEpsT3JDelVwODY4ZjZIWlVvTXdaT193UFotaG03eGRhbXlHMDhCNjNvQTlKRGhqOTZBNnE4anJlVzJ2ZTVtSXl3X0xSdC1Kd0hMQW9vWkZ3NEYzRGxtc2N0anNkTUpLWTdYTGU2OTFScVhvSklfRldTX0VrRUdiQ1picGc?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The News International",
+   "region": "PK",
+   "date": "2027-01-02T14:21:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "United Kingdom",
+    "place": "",
+    "flag": "🇬🇧"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "4fc45f6053",
+   "title": "Earth Reaches Its Closest Point to the Sun on January 3",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iREt4MW40QklRdEZDa2FoSzdCRjhIdmJCRmpjdXV0b0VYdGFFaEI2WUNEWHJGLXhNbnVWVzZJSjRZRTJBTk1fNzdPR2l2WUtfcGc1QWx1Q1hLbUROYk5WQ0R5UExNVzEtR2c?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "KeepTrack",
+   "region": "PK",
+   "date": "2027-01-02T13:27:38+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9a2029ec15",
+   "title": "'Pick him at No. 6': Former Australia captain makes strong case for Vaibhav Sooryavanshi in BGT",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaTNzVVYzdERPUUNramdvT2RfNFNBZlMwdnZsRWxNVmY4UWlRUDczTFkyLWtyOTlTZTZJOThMa1lwdVdhN2pFdnZ5SG9ueFhFbEVjNDROMTlDRlZvcWR1MWs1bXB5SmhLRmt0N2pqQkV4djdjX0pvTVNzRnJuUlFxOExwVQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo Sports",
+   "region": "PK",
+   "date": "2027-01-02T13:14:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Australia",
+    "place": "",
+    "flag": "🇦🇺"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "655b8eea7c",
+   "title": "SECP urges women entrepreneurs to adopt insurance, Takaful to protect businesses",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdG1RWDlnbDA5WlVheVlwOGJuZ0RFNjU0ekhjQlQyM2RjWkZLcGU2QnR1bUZmT21oNmF4d0ZNQzRWS0N2eEcwWVc0a08yLUtxb0JEM2xWcUdrN2N3UlBKT1hSRUd2MkZiN0VBbXo2UEJIOXZvYUoyUVFnVXA5RkNSZ2tPSzI3Nm9RZ3A0cUhndHdXRmZtSEJLTGZUNElheGd5ZHZ6RUtvbjBXVW52QlZKcg?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Mettis Global",
+   "region": "PK",
+   "date": "2027-01-02T13:08:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Business"
+  },
+  {
+   "id": "489f332c7f",
+   "title": "Oil price seen surging towards $100 after US attacks on Iran",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
    "summary": "",
    "image": "",
    "source": "Reuters",
    "region": "PK",
-   "date": "2027-01-02T10:09:07+00:00",
+   "date": "2027-01-02T12:22:35+00:00",
    "coverage": 1,
    "location": {
     "country": "United States",
     "place": "",
-    "flag": "🇺🇸 🇮🇱 🇮🇷",
+    "flag": "🇺🇸 🇮🇷",
     "also": [
-     "Israel",
      "Iran"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "20ed16f156",
+   "title": "The Universe may have a fifth force: Here's what scientists found",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajZaOWs1Ym5Hdm1ta3Eyc0o4cURuclprZk1jTkp2ejBVeEZ2ZDgyVkE4ZEhpVVpnYVlSczRYSVdTa3poN3VmVjI5LUtUR3B5MldUOWZUN2hKLU5qTmlhRDk5U2FVdnhuMFlKUHRRUmFaTUxHZWhQRmNabklleFlZT3VDNld2LTRtOHBwQ3ZxX0pwTHl4QjdwalI5aXp6X1Y3dGFsdnJtWDXSAaQBQVVfeXFMT0tjVWIwdjgtVjNzbVF3NEZuR2ttSWZiTlFTUjlzZXg5VVdETmluMWNBMnFfX3NqbG5Oa0FDRXdfZk8tSTBMdDZQQ2ZGeTNHYkIwYXMxUGxOWUd5SUMwcFVkeHcxdmFMZmhET0dMcmRhUWNPZHFHV000aUI3ZFhiUGE0akgzT2xGYkJ5RlgtaTZWQ1YtaUNZYklCclNReEZTckxSMl8?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The News International",
+   "region": "PK",
+   "date": "2027-01-02T12:19:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "c8e823e726",
+   "title": "Clinical Profile, Diagnostic Challenges, and Survival Outcomes of Fungal Brain Abscesses: A Retrospective Study From a Tertiary Neurosurgical Center in Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONWFqWDkzM3o3ZkJocm03RWtwOEYxNjdTUzNlMVBNbVp5cnhWVmVqcWp3X2R6ZV9BdE9wM1d1YmdQVXRVU3VjWkwyU3FOSU4wLWwwamx6TEczZ01EWXo2Tkc5NTNwNVJBM21qaTdZWHZfZGtzd1k5M0JFQ3dYUFhaWjMzMi1NZnNsbGdWMzY4MURmdmtjRkJ4NkNCeU9lNW5WVUJKRklsWkVRR0xZUmNTc1FlRTNEVjlfUkN3NGQ5UUZuZWsyNWlqa2pheDNqd0ZzbWdBOHRUZ21VUEFJd01iaTZSbTVzblpuc05IV3kxNXp1c1NDTi1SS3NpcV9zOFlTLWNsY212X215Y25yLVE3Q1ZRQU9lVnpVNmpIQnQwUDBtQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Cureus",
+   "region": "PK",
+   "date": "2027-01-02T12:14:54+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "bc3db59e0f",
+   "title": "Dar-e-Nijaat: Umera Ahmed shares deleted finale dialogues, fans say ‘they ruined last episode’",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZUxVaklBa0M2R3Z0b3FfUDV0WXBxQkw2cFhMZVhlVjA5MGF0NHBHUmFaLUpaOHFOUGo0NVI3a3JzODVLa0Nfdm5oOG1wWW5FanE0dVJWZzNqbVk5eU95Nzd2bW03c3F5cmtmQlhOT0lmZjY1eWJoejVyOWN3QkxNSnJhZ2dMVUw4cVNqbGs3V2ZBLUNuTHpXMGhEUkdKdU1mYXIydTVueGRtbXNvaVYxRS1TU3RfMmdVRmNCbjc3dEtOeTJCd1BqSV9UTDNCUjVPRV9zT1d4aGtwVEtsMzBDcVBiNTVsdXVnM3lYX2YtazDSAfcBQVVfeXFMUG5GVFVrV0lxQVNGNDRYQnFPdkU4YVFfemdmVU1UcVpWaDllR2wyV3lTdi1FRVh5X01wX2xBamJpSVBVZUxwdkdKUlpCYmJzUHJ3ek5GRjRfcTJEUWxzektlbVdOYjVrMjZZd3J3ck5ibjhYM1dnd3BERW94bTFIUjRJLU1iZWZxMjFtSC1scjhmWmZYV2tMekF3ZDh6NUZ3a1NDbTZDNG56QnktSms4US00eTVJdW05TGw2Vmt2MU1JQXdRbFA3NTZwM1kxWGZycFVORzVGVExnV2FVaXZfZmdHd24wT0JfLXk1YXp4M0dBZ2dIaXgzTQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Indian Express",
+   "region": "PK",
+   "date": "2027-01-02T11:15:35+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Business"
+  },
+  {
+   "id": "9518e59f60",
+   "title": "Standing on the Plains of Arafat, The Prayer Durefishan Offered for Dar-e-Nijat",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRHpxSmpQczFoSjhSeFE4Ukx0QldGTEJvTWJGX2dQY3NLMDFFZUFDaFdDYmsyMkFZcUhSalhWZXRPLThlWHNRcXpqcjhrYkdnWS1CXzA3Q2tnVVBEN2pTUEpZZ0RXMkFTMDRoWHJCRmN0RDctaDBxZ0poMXBFV3R6Rk15WDdsZFp4YlM5dFB0S1B4bndkNVU0c2dXb0NGNlUzUzRJbGFydHc1NDA?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Daily Inqilab",
+   "region": "PK",
+   "date": "2027-01-02T10:51:55+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9708da5640",
+   "title": "2027’s First New Vehicle: The JAECOO J6T REEV Arrives in Pakistan!",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenBTek14dXh6M1VOZ3pKMnNVRlZtT1VJNkdDWkd3bENMeVZ4aE43eWVZVzZzNXRrbGxDVzZMRHpjMWhuelJwVWFkWl9ZWjgwTnZHUGVydUlPLXBMbUZZZVo1YlVDRC1ldHJKX0lMZEtEVWs1NEFHdzRhX0w5TDktQ1g1ZHBIeEFCNzVEVjN2WHdjRHVfQi1CZFdqZw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Nation (Pakistan )",
+   "region": "PK",
+   "date": "2027-01-02T10:42:16+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "d9d25e8305",
+   "title": "Dar speaks to Saudi counterpart, reiterates need for de-escalation",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcG5qc0pCbWRjUUFNcGZrZi01RVVqSWlJb3VzNkUzN21zODFpM21jdTFQdGhrSVlOcXgwNzJkREhlZ3ExM05RY2xLb1F2Rk8tV2J5UWxrMnFxWEprNDRzMWgwNUVJMHVTRjZheUl5UmdZeDhoblFuY0pQRmNEY1Bzbl9McEZ3WEs0d1Q2enJMZXhoaXRoZ1h3b2VHNVVKMUNW?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Dawn",
+   "region": "PK",
+   "date": "2027-01-02T10:24:46+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Saudi Arabia",
+    "place": "",
+    "flag": "🇸🇦"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1085aeefd2",
+   "title": "Pakistan army kills 30 TTP terrorists in two counterterrorism operations in Khyber Pakhtunkhwa",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQc2RwelNPaUJpSVNwSzI1NC1VTmFYaWhQTksxMEwwTk81T3ZBaWNYMWtfd0NUVXVoNm9WMnF4SWJGRkVZZlRDSVEtTGREVEF6M2xHRlFOZUV4TU5iQU5aVEtFdVFDX3hjdmhYNC1YelU5ZG1QckpNREJQQzB0N0JaSDYzRHRvQ0Q4ZmRfSzJrek5URkFFYk13U2JjMVItZmJRRGphZG1lbzk3WndFc1lvNmV1Sm9vREJ6dDdpOWxrNVp0SlJoSk40XzFEa2VSWTBFbVUxRTFwTVRuY3h5b05hdHZXSWNrRVRiVUV5OFhKUzBXNmRLUUtqWjIzT1kyRTZ5?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The Times of India",
+   "region": "PK",
+   "date": "2027-01-02T10:05:00+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "9119e596b1",
+   "title": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXlTS3ZBUnRTYXhxQ3l1RnNRNktvVGx2akZBY05kVml6alJzVGZvbm9RQ3RFeWZzZDM1V3hjeHFQVkNBaWVTODVfaDlKUG1wclhqZUxCajh0UENWTDFsaVlfRV92eGM0aDdQZHdRejlfU2w4ODJpRXkzV1VRU2hobTFVb3JGWnM?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "The New York Times",
+   "region": "PK",
+   "date": "2027-01-02T10:00:34+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "1acc54bacb",
+   "title": "Why is Iran attacking Oman, the country that mediated its talks with the US?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUxXQ0I3WkVVVUpvQjZqc1BMcldzZUY0NUMySlpNYUFzbDF3MGFMYmdXRWgySDl3OFFBX0dxZ0cxM3BuUjBPaXNYV21XSC10NGtOT1Q4Z0I0VDVMOUpoTWUxMC0zaFhKZDdyMW5vMlJZRXB0Q0pUemNLeV96SWlVeTcxUGxRZ2lBbjkwa0REaEllVmV0OERuM0hJVE1CTFlXcXpWYUZKQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Nacionale",
+   "region": "PK",
+   "date": "2027-01-02T09:56:01+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Iran",
+    "place": "",
+    "flag": "🇮🇷 🇴🇲 🇺🇸",
+    "also": [
+     "Oman",
+     "United States"
+    ]
+   },
+   "topic": "Society"
+  },
+  {
+   "id": "a153afcdc0",
+   "title": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYVnNxMDRVQlIyaDh2TzdKbWxqYTk0ZmROYkZvNzlLSDQwYzVxcWpIczV0cFZRTzczQ2p1UEZUc2FrdUVHdFNsNw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Dawn",
+   "region": "PK",
+   "date": "2027-01-02T09:39:44+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰 🇺🇸 🇮🇱",
+    "also": [
+     "United States",
+     "Israel"
     ]
    },
    "topic": "Society"
@@ -53,7 +391,7 @@
    "image": "",
    "source": "CyberInsider",
    "region": "PK",
-   "date": "2027-01-02T09:36:51+00:00",
+   "date": "2027-01-02T09:36:34+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -63,59 +401,21 @@
    "topic": "Tech"
   },
   {
-   "id": "3e68f27fc8",
-   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWg4VUt6VjJnSjBLa3hTZWJaU3lYUHVYS1Z0ZU11cGVMMXRiQnljTDFvWkhEblZWT3plOGk5RE5pN2xSNEsxNE5KUTF2U01sbW5fZHhPMlJMV2V1TlVOV3dhcThNbklMdzBiQXh0RU9CSTRfQm5CUDhJdy1jVVdPZjEzZmMwU0hrdzBFd2FpaTJlQWdsSUo3SWhHeFpfN2VrUFVwLWpHSdIBrAFBVV95cUxOQllaSndoLTlNQWRxSGhOZkxQNWJKS1VTMlJuMDZHRDlQMTlJbUEySV9vNHpaSS1RUTk2b2xCYTkwUjN2Y1hhYVJySk4yTHp2MDZLeXlYYzJMRmFwd0NCM1B4M1dSSGhCRWJZMVFBdkdRdEY4V2U3UlFMNlB5all5UWtvSHdCNmRUMVplQzIyemwwTjd4WGtKd0EtVG1kYzQ3aUZPanJRNFFUMHJu?oc=5",
+   "id": "9ff618dcd3",
+   "title": "Cricket Photos - ST vs PS, 21st Match Pictures",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNckQ1OFFaNzlmOS1JRmNMNDAtMXAtVlJvVzA1WjNvYW9nREVqQjI0YmFMaWowTTNsaWhMVDhLcm1QNDhyRzBETUJ3VEhiOG43Q09rVFN0RUl4M1IzRnVkOHlwbXplOWpwX0ZwTl9OU2x5dVp5cmhIY1J3a3czTVlZRzYtLXJYSlJsNklVN0lZZ01qVlFZdEozUnp6SVRYbVl6ODY5T0tKLWVzWjkwVGRBTV8tU3dJbUJ2VXFYM2Z4NkdmRTBrZ1Bz?oc=5",
    "summary": "",
    "image": "",
-   "source": "CNBC",
+   "source": "Cricinfo",
    "region": "PK",
-   "date": "2027-01-02T08:56:20+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇮🇱 🇮🇷",
-    "also": [
-     "Israel",
-     "Iran"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "489f332c7f",
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "PK",
-   "date": "2027-01-02T08:31:56+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Iran",
-    "place": "",
-    "flag": "🇮🇷"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "5f5f677e88",
-   "title": "PM lauds security forces for successful operations in NW, Bannu",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNTBHTVA1eWNROUFMS3h1NWpsQ3RNeGtCT2k3YmxUQk4zbWt4V0U3OGlKVy04ZDNQV0hWOTBqWDh2VVNzN190a08yRV9kQlluT2ZJOTROUm1EekRpcW5NQXFmRW8xYzIzcjJCdEpwVmpMdWNtMktheFFfclBXZkNMcHBQMHF3N1piSUVNaU5RSG9NMHplbTNBOWhtWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "| Associated Press Of Pakistan",
-   "region": "PK",
-   "date": "2027-01-02T08:25:15+00:00",
+   "date": "2027-01-02T08:37:55+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
     "place": "",
     "flag": "🇵🇰"
    },
-   "topic": "Society"
+   "topic": "Sports"
   },
   {
    "id": "da6fff138b",
@@ -135,31 +435,14 @@
    "topic": "Society"
   },
   {
-   "id": "013e1eb286",
-   "title": "Earth to make its closest approach to Sun tomorrow, despite winter",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLTc2Z3NlUWNnMXNCNXBYTzNMUG03b3FLTWdaZ1lwRUJDbjcwcEJtR3ZPeE5XUUJJZE1aMzdQbGpKaUk5M3BGQnZDZ0w1RXBMbDFGS2Mzbk1CU1o1bWdybTVXQ3ZWSldHZ1BNMmpHRFhnTzBGbnkycHFkZ18zUnVIV2JyZmxteUxGaThGU3ZaOGxROUhCUjRqWW9oQzQ1Rkw1?oc=5",
+   "id": "be3c160426",
+   "title": "'Those are big numbers' : Travis Head makes stance clear on ₹138 cr PSL deal and explains why he's not keen on Australian captaincy",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVNQbHFGQnBmeUZ3TVh4UG9LWnFzc1ZWMkZCSFgwNlNKME1sTHNBV2tnNE1OcmcxYUZtS3hNbVBVNjRYVXZPTHZodENZTk5SMEtPNHJTS3NMSGtnOG84ZXBDZHpUVEJtaWpjSFRQT1VBcURhbWhZakxkRG5vbFRfODcteU1HZFdueVd3T1dzZw?oc=5",
    "summary": "",
    "image": "",
-   "source": "The Business Standard",
+   "source": "Yahoo Sports",
    "region": "PK",
-   "date": "2027-01-02T08:16:11+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "0b7866d392",
-   "title": "Greg Chappell calls for Sooryavanshi to make test debut against Australia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWxIT3dtYWlWMU5mMU9ObVRpZTQ5bVdnNkY1ckM5SElkaXZEallieFY1U0R1c0NhSjVMNWhHRTVBQTZPRUZiTVdmS0F5T0RMQWFhdnpja0tBODRCTVNNNHpoS2x3S0poa1pDQ0F4clM3QmdvTE51THV2c3pJaUVhX0JfZkxHMlc0d0FoZk5BUmpGZXZSZXM1OG5Va0V5UjlwYTFvbGp6X3F1T2U1?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The Straits Times",
-   "region": "PK",
-   "date": "2027-01-02T07:25:00+00:00",
+   "date": "2027-01-02T04:57:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Australia",
@@ -169,146 +452,21 @@
    "topic": "Society"
   },
   {
-   "id": "09a994c012",
-   "title": "Sabalenka aims for 'more control' after employing Federer's old coach",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmRxYkxadXRMaWdFek4wSUJvSDhZM2NIX3ppekQ2V0JmSndtTXpEM1ZFdDRlajdvMFBiNnNOcDNfQUNFaG9GNmo3ZTJkd29CVXFsOE9xcFRfZklkdGhOaHRtOGpEcWdQNnVORVVLZzlkWlZCV1RTQ3pzVGZJYVNzX0NyQzFfcTQ4TnZqMzNB?oc=5",
+   "id": "b86f3c0764",
+   "title": "Cloudy weather with rain, snowfall expected in upper parts of country",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzJCbmZpQ19CZUNKOTNmNHZ6UV8zSkdHQkEzUzJUSlhncm5DRHJZYjJ4cmZVUk5DUE5JeEhVZzVUeHoxcTNEUVp0SWpmU2lHMU13RXh6NTFpLS1YVW1ZeUNvT3hYVTdVeVc4OGxQWnMtTm1Ib3M3dk95T3FEOXhYT2pYR0lWYXM0aGRwMHg2TTRoZ25xelI5MGl4eGc3Wk80cEE?oc=5",
    "summary": "",
    "image": "",
-   "source": "AFP.com",
+   "source": "RADIO PAKISTAN",
    "region": "PK",
-   "date": "2027-01-02T07:18:45+00:00",
+   "date": "2027-01-02T04:25:25+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
     "place": "",
     "flag": "🇵🇰"
    },
-   "topic": "Society"
-  },
-  {
-   "id": "40bfdd59b1",
-   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "PK",
-   "date": "2027-01-02T06:16:43+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Saudi Arabia",
-    "place": "",
-    "flag": "🇸🇦 🇮🇷",
-    "also": [
-     "Iran"
-    ]
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "56ac824caf",
-   "title": "US restricts China's access to AI chips following Nvidia scandal",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Reuters",
-   "region": "PK",
-   "date": "2027-01-02T05:49:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "United States",
-    "place": "",
-    "flag": "🇺🇸 🇨🇳",
-    "also": [
-     "China"
-    ]
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "249aa080d2",
-   "title": "China unveils new lithography technique that prints 4nm features for future chips",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1pNSU5RZGJfUnRET19jelljY1EzS2JRZFJyZGdUSTJXd2xWMUk1X2h1Q1BuazdsVld4YXNuX0UyVG91RU5wN0JENWFURDlxLUxETE1EM3ZNVUt1V20xTzdnOUhHTGlBWFlWd0U3RkpVSW1UZHRvaU9nY1VHSW5vaXJyNjZmWjVEYmduZWpJeERsRDZaeU1SWDJJQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Interesting Engineering",
-   "region": "PK",
-   "date": "2027-01-02T04:48:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "China",
-    "place": "",
-    "flag": "🇨🇳"
-   },
-   "topic": "Tech"
-  },
-  {
-   "id": "fa3d497bc3",
-   "title": "‘Dar-e-Nijaat’ actress Romaisa Khan recalls her family's ties with India, love for Bollywood",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObURZOGZLT2lFQ2NKZHBHQ2h6VUVJbDJfbVdUZ3N0NTVNM05FaVhIb1pLOC04Z25YQmJxR0FwXzY1NlpmMUZBMlBELUxZWWtTMDdaWnlraVVZSjUxeHJOUjN3WVE1UDctMTNkek4xNng5dUNUS1dLSC1Scl9qbVdVNXFoOENhZ0ZNSE5XU1BwcHBkTGdhVFpWdlJubmVXTC1xWWtJOXlJVVQ2Z2RZTG1CeUVHdEgxT0RpTjVHQTYyV1dBS1ltRFdNTjJxRTVrRENnb2NrOWRuT05xOVJ2bFHSAeMBQVVfeXFMTUhmRlROamZlemVRY0lSRDQzWV9XUDBrMlhycUY5WjhURXJFQ0lQWmNTMWlFSmZHMEp4R3h0S29pamtXTWh4bDZvdm5jTFhTakNaMy1FQ1A4QXM2TWEzSkpLY1lxVnR2U3k1bzlEYnlTeGh2YU1HNFEwM290S0tWdDVrSjVmNlE1dzlTLUhjVnV1SU9xbk4zSTljUEo4N18wYXE2c1J0c1F4Q0tBQTh6dUx2RzZqMDludmNHLURUc1pWenZ2VWV2enRqcGd0NDJWWXRBWDRjejlGbkZYMmJLUXhqTWs?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Telegraph India",
-   "region": "PK",
-   "date": "2027-01-02T04:25:31+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "8f0069e26f",
-   "title": "Anne Hathaway Has Her Eye on Taylor Swift After Reuniting With Christopher Nolan",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONFJmaDFpZW9xQmpzeUhycTZTYTRHMFg1dElPLTByclhZOVIxRkQzdHhxdm1qMDd3X2xTbDdNZVdOVWNIeVdhNnRUYVVlOWQtcHVXekpZaFFQczZqYnBOdlZzVEdpZmUxTlVnUG1wRzBBYXdjaG5sMnBvbzZjSC1TQ1pfYUhRakszbzB2c01pX216MGJMaHc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Comic Book Resources",
-   "region": "PK",
-   "date": "2027-01-02T04:11:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "379da6ece0",
-   "title": "Equities cheer 2027 with mild recovery",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55c29wZE5UMVY3WUlnM0d6djZSVGRjelZkZWtPTkgtcmlFazZUTkZhektEVjFXcUNSVzNZV3V2ckxFRl9lRG5sMTRMempoTlNpaTYzZVpxMTJOSUVqLWxsanEwTnpQTnZ2SzdWaUhMZ1B6SEZHWXpWTU9keVo?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Dawn",
-   "region": "PK",
-   "date": "2027-01-02T03:03:07+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "d25ae4cc1f",
-   "title": "Amid rising flour prices, KP, Punjab to reactivate digital permit tracking system",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yQ0JjWHJrT01ZdmFyWksxT3BKUk9uN3A1VUJ0RFU4cGlPWXpDZFY2MFVqem1JRmtWamZUNEN4VS0xcUdydnF4MA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Dawn",
-   "region": "PK",
-   "date": "2027-01-02T03:00:54+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Tech"
+   "topic": "Weather"
   },
   {
    "id": "967e4cdade",
@@ -328,106 +486,72 @@
    "topic": "Society"
   },
   {
-   "id": "8f2bbba4a4",
-   "title": "Price surge prompts govt to extend fuel pricing mechanism to Jan 7",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGlyeDRzdS0xTHliSUhhTEhIQy03WXFMdGJJSWlKQUFRaEhNUUtmbUF2cGh3OU82cGZYTmxEV3JTaEY2S0pZd0VFUmRaVG1ma1BiaVFod2tpSnFZb2MxRXhtcm9YbVByeE1zTUVuZ3JWNEhvVEh3UWJFbGFjcTFydVJPdG5SYmVaclBYc0FYbzNLd3pQcEQ1eElDOERRTTZlMXc?oc=5",
+   "id": "301511ca79",
+   "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0yaVFMSUJBTGFiSjhvVHhsME5MUFhscWw1aVdORTV6ZjcwZ3ZwSEFQcFpzdXV0c1ZDWEFQbURNLVYwM3Q5Zmt3eQ?oc=5",
    "summary": "",
    "image": "",
    "source": "Dawn",
    "region": "PK",
    "date": "2027-01-02T02:55:52+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "00def52377",
-   "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1telp6VU5INlFDZUhUazFsSXNzZERYbjVqU09NR2JDQzBKbmZodGRQa1kxcEZQbjQxaUxoSGp1YVBtckFod2Yxbg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Dawn",
-   "region": "PK",
-   "date": "2027-01-02T02:55:52+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "8916e7f1e6",
-   "title": "Diplomats Race to Stop Fresh Waves of Attacks on Iran",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG15M0tEVTlfVnVnY3Vwa19OVDJHbHpkS1NzR1p4TUFVX212RnRhM1JUUGxrSXBMRDBoSk1USVI5S2UzRERvd2JYMGIzMEEtUHE3Z1lfYnZVYmltcWhnMnpXczZLYnEzR1VJZEtKOFdpWFVwMjlnZnRoSl9tT001azdhUFdmNHptcC1wcVMyZmtFMzdBdkwtY1pmNG5aZ0NVVm9QVmZaVWp6ZWZZZDdvUnJscG9OaXR2bnJuQmZNOUR2MWh4M0NGSGdBaWdSc0RON0E?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "WSJ",
-   "region": "PK",
-   "date": "2027-01-01T23:19:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Iran",
     "place": "",
     "flag": "🇮🇷"
    },
-   "topic": "Society"
+   "topic": "Politics"
   },
   {
-   "id": "1eadfcb518",
-   "title": "U.S. Navy Suspends Guidance for Tankers Crossing Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0pMVDhfSkZKLWc2WVhuT05PMUE3T2R4YlZ2cUNreWxPQnc1aXhBeUNyZGJOVXJ0N3ZRN251Sm5EWDVQTHNUR1pDRlhkRURMQmhDWmR0R045ak40TjhSMUFHUE5uZmZ1QW5hMG5lNUNQZG5HX09JdnNVUEpVTGsxN21DQkF0b2dYampGUllFZzBnVm9wYzBTckRfMG10c09Lc0NyRm5ubEZ0dFpydmxkbFRhWmFKT2doYXNBRFFCeDBVa3FCaDhQc1dhQ3NZNmdFUDl3?oc=5",
+   "id": "634c5ef514",
+   "title": "Prince Harry And Meghan Set To Return To Britain With Their Children Despite Claims The Duchess ‘Doesn’t Want To Go Back’",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmhYbHJHWlRhMHZ4RWtoX0hNTXpxYWNVNDZHdVNhQTVDQk0yVTFGQVZicWp3YmIxY2o3WHZBUldMQjJJdllJU05rX3Bjdjl2OWg1cVJPdHhwUWhKa2p5MXNiR05kUmtoMXkxbmcwRjdUOWc2dUJSODlUQWl3bFk1V2ZPM1lBeGtNT3BZR2hPbUhRU0pqUkF1cUR0UHJhc2drMFZZSklkZnk4MkE?oc=5",
    "summary": "",
    "image": "",
-   "source": "WSJ",
+   "source": "Yahoo",
    "region": "PK",
-   "date": "2027-01-01T23:19:00+00:00",
+   "date": "2027-01-02T02:00:00+00:00",
    "coverage": 1,
    "location": {
-    "country": "United States",
+    "country": "United Kingdom",
     "place": "",
-    "flag": "🇺🇸"
+    "flag": "🇬🇧"
    },
    "topic": "Society"
   },
   {
-   "id": "06ba3c87c8",
-   "title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMkpWM3lqUE90MkZuU1d4bUZRM251UUkyR1YwRllnVVFEMU5vNnhuUVE0eGtfTjVFcDRDR3poZ0NOU1RxSmczTVIwSE9ZdTFacmhVV0ZQTWhyT1ZGQVhucXMwVHNSWXJEc2VuY0xR?oc=5",
+   "id": "a8addd745b",
+   "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ?oc=5",
    "summary": "",
    "image": "",
-   "source": "Variety",
+   "source": "Forbes",
    "region": "PK",
-   "date": "2027-01-01T22:10:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "47891ac44b",
-   "title": "Astronaut's Space Selfie During ISS Pump Repair",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0tQNUp2RDBXdlM5cW8zdXFfbERTQmMxZi03YnpRT3dPVlRTWG1lbmJMNkJjQTN4bjMwSHRqZlFwMHZkcDJUVnVDa1UzUVMwOHAwWEVmWVNyY3F5RE5zRk9na3A0YjRXWTlkdUpCTFFiWjM3anZncmdPQUVVZWZpSWkwaDlBaFA2ekRkdEh5R0pDc3JIX0ZpY2pvdU5kUko4ZFRfVnR1NXlYVnc?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Fstoppers",
-   "region": "PK",
-   "date": "2027-01-01T21:34:57+00:00",
+   "date": "2027-01-01T23:15:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
     "place": "",
     "flag": "🇵🇰"
    },
-   "topic": "Society"
+   "topic": "Tech"
+  },
+  {
+   "id": "8be13d1b1c",
+   "title": "A look back at how AI shaped 2026",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uSF8tV08yVjVWSC1HY2FZUE93MkIwUG9IRy1fSlRoTDNQM3FUbHRaZDRqSEdPeHVZNUFycVZxalhJbXVzTUszMEMwRVdGeGk2ZFNUa0Zrdm9CYnFaOEpEN2Y5NG16VV9Qam5VQjFDaWtvR0pIeVczMEtzMnBrdw?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Yahoo",
+   "region": "PK",
+   "date": "2027-01-01T22:08:13+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Pakistan",
+    "place": "",
+    "flag": "🇵🇰"
+   },
+   "topic": "Tech"
   },
   {
    "id": "ab259ba8d9",
@@ -438,108 +562,6 @@
    "source": "Live Science",
    "region": "PK",
    "date": "2027-01-01T19:00:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "f8bb338039",
-   "title": "Dar E Nijaat Ends With Finale as India Awaits Movie Release",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ySUt1UkRHTFdSNUFaeVB1OHBScml3Q1lXWkdhWC0xWVZVX1psdFFLVXl1cFk1YmZPSVkyZWNKcDNMMFR1cUQyS3RsaDNYZHdvV0h6aHQ3THpkdmJHRHJtSGNyYjFjbm8?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "cwibc.co.id",
-   "region": "PK",
-   "date": "2027-01-01T18:08:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "India",
-    "place": "",
-    "flag": "🇮🇳"
-   },
-   "topic": "Entertainment"
-  },
-  {
-   "id": "e9400616d4",
-   "title": "Cricket Photos - BH vs HH, 20th Match Pictures",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2UzX1VRNHFiN2puZzlSMjdnUzlIV2V4THFkOTdqRVdpcVRhcktlWGV3ZzV4WnRkWlpiWVpjMVpTNGhDeV8tQUtzbGhqMk01b1czOUlKSENNNUtYUzRLTXVJNzBHNDl1ZEU2TjkwMWFPREYtZTFLZ3dGQzJFZGV6QUdqdGk1OEdwUk8xX0hHS3psMlZBUjdKUnVLWWxkUkFsRG4tN1JGWDk0eFZ4cTB0cVU1MXZJeUZOOTFyM2dCU2VpVlJ0Q2MtUg?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Cricinfo",
-   "region": "PK",
-   "date": "2027-01-01T16:00:06+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Sports"
-  },
-  {
-   "id": "253bb824e7",
-   "title": "'Nothing happens in a week': Sahibzada Farhan reveals what took him from domestic cricket to T20I summit",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYllSY2VNUUE3RGNmNjFaTGRXNHM0TmdoNTkySTFlU0o0eENJazlqQk55ckpHcEF5ZEk5VmNRbldyejNRRGJBR2JaMnRxSnFJd1Z1ZTRMcHdFS2swSGhsVmJ2aDdFZE41T1FjYU9pM2w2T240ZmxVNjFkR25wVGk4SGw5YWplMzhkSnBvTEtFWjZXV0dVZnIwSmZR?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo Sports",
-   "region": "PK",
-   "date": "2027-01-01T15:14:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Sports"
-  },
-  {
-   "id": "1192357534",
-   "title": "Scientists explore if Omega-3 supplements could help women through major hormonal changes",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDRBUDR3TnNzWnRfaUVRWmpwVnE3N0NtbWdlSmtPZUpNSHg4STFZQzQzS0ZnUjVOUTNhdGtpOVFqS2ZndF9GLWxGaVAxSGpNUXpPV1c0QjhPcE1QN2M4YTQzVVNRUXpTZUkxRUFrUUZoRzlod0tyQkxoY3JiMEw4V1hTV1p4U3J6OHlmN2NQNG00VWE2RkNkeDRDQWhNTjZsS09MaWxRNEpLMkNTX2hZOTVlUVRxdVJ1LWltOFhISjN4X3BKQmhLR05lVdIBxwFBVV95cUxPUEtvdWJfcDVOUnc5VllpeXhFWmFWYVd4VkwzeEN3b21LVmF3bVRrUWFxOXZqUWN1SFB0aFhNOTdEN0RNVzFJRkYtenpsTDZpSzFFbTZFMmdNVkN0TkNUS1R3Nm5VX244d2dEM01FTDlSTkZadXJ3UWJiLUd2ckRCdjQweC1aX0RMRkg0V21KdTY3elJCUVpWRzFTNGxXOFZiNm90R0lMclBEM1FYUU5RVzFFWVlpZU9qTDJkLWlfblpueER4ZkVZ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The News International",
-   "region": "PK",
-   "date": "2027-01-01T13:05:00+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "86e9d2fb83",
-   "title": "Highest individual scores in List A cricket listed: Saim Ayub equals Rohit Sharma's tally, scripts Pakistan record",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmUwQ0RWZkhrSFFXcHhBMlFucWN0cVBYcW03YXVKcllZeW5KUWRfbjJ5SUt5UTBjQkpzVlU5enlHX1hEa2xiem9TRzY3c3FZc1pZdU1PMHJRMUZBQW5SLVAtN2pOcVh1SWV2VzdxVU92c3VFQl9KUjBDSUItdk1aX2hLVHlNV1Y2T0Q1R1hSRjNjc2gzMDhHU29ISQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Yahoo Sports",
-   "region": "PK",
-   "date": "2027-01-01T11:38:24+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Sports"
-  },
-  {
-   "id": "33c03fbbe0",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two border provinces",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Al Jazeera",
-   "region": "PK",
-   "date": "2027-01-01T11:14:13+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",
@@ -566,6 +588,23 @@
    "topic": "Society"
   },
   {
+   "id": "c460d5bd1b",
+   "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1VZeEI4RW9jSmZqWDBENnVGNnNNT2NEMjRYd2JjanV3VFo3aW5qNTA1V0lzMGRsVlU2NkRrczBOZ0h2Rmc0cHNrOXFqT1lnajFDcndWWl83Y0NDYVJoT1FSUldCZDNsbXJILWdzaXBMbEFUQXRRaU8wUGMteEE4Z0dhbTZ1OWp5bl9SQWo3X0FPQmVPYkxHOXhjcDRkU0pndF95UUtvUV80eVRhUWNtM1FGRVFDZ2pOTUhDUWpKY2d5SUot?oc=5",
+   "summary": "",
+   "image": "",
+   "source": "Anadolu Ajansı",
+   "region": "PK",
+   "date": "2027-01-01T09:25:41+00:00",
+   "coverage": 1,
+   "location": {
+    "country": "Iran",
+    "place": "",
+    "flag": "🇮🇷"
+   },
+   "topic": "Society"
+  },
+  {
    "id": "5884dfbb53",
    "title": "Scientists reveal how a fruit protein tricks your tongue into tasting sweetness",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3lTUXlWYTZqSm1ibG0taXA2ekhQN2ZpS0NrNXNZTHpaWl83TkFpTHF5RHpraUIwVHBud0JMdjZSOHJTZFNZZDNkMGpybmhGSWU0YkxvRE40YnFxT0ZPTjdNV19XOHVaSlB0VFQzT1lqNkRGWkdlaUF4RWgyd1FoalJHOFhSY0E?oc=5",
@@ -574,57 +613,6 @@
    "source": "Tech Explorist",
    "region": "PK",
    "date": "2027-01-01T08:46:24+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7573ffc6ef",
-   "title": "2026 Year in Review: Neurology By the Numbers",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3VKdmxzUmwtbHYyODBvcVc0ZTM3T2d6czE0bmpuelNHQ1ZrMl96b29ia3Azb05hTEo2NEczN2dxUHNfT0lNelJnMks1cURmSHE3cFpXWWc2ZkJfOEVGdVFXMHB2MmZCNXdOalNvQ0JoNmxLaVM5NUNDVTFmMVNCb2VYeDhQUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "NeurologyLive",
-   "region": "PK",
-   "date": "2027-01-01T05:10:47+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "Pakistan",
-    "place": "",
-    "flag": "🇵🇰"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "1db726799a",
-   "title": "Why China is worried about AI’s encryption threat",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "Financial Times",
-   "region": "PK",
-   "date": "2027-01-01T01:04:29+00:00",
-   "coverage": 1,
-   "location": {
-    "country": "China",
-    "place": "",
-    "flag": "🇨🇳"
-   },
-   "topic": "Society"
-  },
-  {
-   "id": "7d89dc4e61",
-   "title": "Major genetic study uncovers shocking link between migraines and PTSD",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5",
-   "summary": "",
-   "image": "",
-   "source": "The News International",
-   "region": "PK",
-   "date": "2026-12-31T11:28:00+00:00",
    "coverage": 1,
    "location": {
     "country": "Pakistan",

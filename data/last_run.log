@@ -1,97 +1,87 @@
-Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 7/80 used today
+Mode: LIVE -> @wirenow_lk | AI cards: on (OpenRouter + Gemini), 10/80 used today
 
-OK   Google Top Stories LK: 38 stories
-OK   Ada Derana: 49 stories
+FAIL Google Top Stories LK: HTTP Error 429: Too Many Requests
+FAIL Ada Derana: HTTP Error 429: Too Many Requests
 OK   Newswire: 20 stories
 OK   The Island: 10 stories
-OK   EconomyNext: 23 stories
-OK   Daily Mirror: 97 stories
+OK   EconomyNext: 26 stories
+OK   Daily Mirror: 95 stories
 OK   Hiru News: 100 stories
-OK   Newsfirst: 22 stories
-OK   Daily News: 10 stories
-OK   Sunday Times: 7 stories
+OK   Newsfirst: 19 stories
+FAIL Daily News: HTTP Error 429: Too Many Requests
+OK   Sunday Times: 4 stories
 OK   Lanka Business Online: 10 stories
 OK   Lanka Puvath: 0 stories
-FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9743
-OK   Ceylon Today: 1 stories
-OK   Google Warnings LK: 4 stories
+FAIL Colombo Gazette: not well-formed (invalid token): line 1, column 9658
+FAIL Ceylon Today: HTTP Error 429: Too Many Requests
+OK   Google Warnings LK: 2 stories
 OK   Google Top Stories World: 70 stories
-OK   BBC World: 41 stories
+OK   BBC World: 42 stories
 OK   The Guardian: 45 stories
 OK   Al Jazeera: 25 stories
 OK   CNN: 29 stories
-OK   Reuters: 97 stories
-OK   AP News: 74 stories
+FAIL Reuters: HTTP Error 429: Too Many Requests
+FAIL AP News: HTTP Error 429: Too Many Requests
 
-Biggest stories right now: US, Israel launch fresh air strikes in Iran (11 outlets) | Trump says he’s considering new strikes again (11 outlets) | Who is Mojtaba Khamenei, Iran’s supreme leade (7 outlets) | Sri Lanka records highest annual tourist arri (6 outlets) | Sri Lanka suspends Middle East flights for to (5 outlets)
+Biggest stories right now: Trump says massive US strikes on Iran aim to  (9 outlets) | Sri Lanka central bank introduces new dollar  (5 outlets) | Israel, Iran and Syria close airspace after U (5 outlets) | Why have the US and Israel launched fresh air (4 outlets) | SriLankan cancels flight to Middle East after (4 outlets)
 
-7 new stories to post
+6 new stories to post
 
     reddit: Reddit not reachable from here
 What people are saying: looked up 1, 0 stories with Reddit discussions
-* Ada Derana [3 outlets]: Sri Lankan Embassies in Middle East issue emergency advisories amid es
-    important (also on Daily Mirror, Hiru News) - researching
+* Daily Mirror [2 outlets]: 72 year-old man shot dead in Kohuwala
+    important (also on Newswire) - researching
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    Google reader failed (The read operation timed out)
+    attempt 1 rejected: key_facts[3] states 'The victim was an organised crime figure's grandfather' whereas the article states 'the victim was the grandfather of an alleged organised crime figure', removing 'alleged' and al
+    attempt 2 rejected: subject 'Crime' is not explicitly stated in the article
+    -> no cards; posting with the site's own summary
+* Daily Mirror [3 outlets]: Port City sea sand racket? Opposition alleges daily removal of 3,000 c
+    important (also on Hiru News, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
     article too short for cards
-* Hiru News [1 outlets]: Economist warns fresh strikes could push global economy into recession
-    important (serious news) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    article too short for cards
-* Newswire [4 outlets]: Sri Lanka Customs records historic Rs. 2.8T revenue collection in 2026
-    important (also on Ada Derana, Hiru News, Newsfirst) - researching
+* Newswire [3 outlets]: NPP’s K. Chandrasena appointed as new Mayor of Kaduwela
+    important (also on Daily Mirror, Newsfirst) - researching
     news search: 0 results, 0 about this story
     reader service failed (HTTP Error 403: Forbidden)
     reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    attempt 1 failed: AI did not reply with JSON: ''
-    cards OK (attempt 2, written by gemini)
-* Lanka Business Online [5 outlets]: Central Bank of Sri Lanka introduces USD/LKR Spot Reference Exchange R
-    important (also on Daily Mirror, EconomyNext, Hiru News, Sunday Times) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    attempt 1 rejected: The word 'trustworthy' in 'what_happened' is not in the article; the article says 'credible'.; The phrase 'brand new tool' in 'spoken' is not mentioned; the article refers to a benchmark, not a tool.;
-    cards OK (attempt 2, written by gemini)
-* Newswire [5 outlets]: All flights from Colombo to Middle East cancelled : New update
-    important (also on Ada Derana, Daily Mirror, Hiru News, Newsfirst) - researching
-    news search: 0 results, 0 about this story
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    reader service failed (HTTP Error 403: Forbidden)
-    gemini failed (AI error 503: UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
-    gemini failed (The read operation timed out)
-    attempt 1 failed: AI did not reply with JSON: ''
-    cards OK (attempt 2, written by gemini)
-* Al Jazeera [7 outlets]: Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?
+    cards OK (attempt 1, written by gemini)
+* Daily Mirror [3 outlets]: Sri Lanka Tourism offers assistance to tourists hit by flight disrupti
     no AI summary: saving the rest of today for important news
-* AP News [4 outlets]: Here’s where things stand as US and Israel attack Iran and Tehran resp
+* POLITICO.eu [3 outlets]: US embassy in Baghdad struck as Iran retaliates across Middle East, Ir
     no AI summary: saving the rest of today for important news
+* The Guardian [4 outlets]: Two Democrats call for Trump’s impeachment over US military strikes in
+    no AI summary: saving the rest of today for important news
+    news search: 0 results, 0 about this story
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    reader service failed (HTTP Error 403: Forbidden)
+    attempt 1 rejected: The card states the governance framework was set up 'following international financial benchmark standards,' but the article says it was only 'broadly guided by' those standards, which is a weaker cla
+    attempt 2 rejected: the name/word 'Lankan' is not in the article; the name/word 'Rupee' is not in the article
 
-Top 10: 1 fully explained
+Top 10: 0 fully explained
   reader summaries from the website: 0
-  photos: looked up 24, found 0
+  photos: looked up 24, found 2
   photos: 7 too small to look sharp, using the clean cover
 What people are saying: looked up 0, 0 stories with Reddit discussions
+  translated 30 headlines (gemini:gemini-flash-latest)
     gemini failed (The read operation timed out)
     gemini:gemini-2.5-flash not available (AI error 404: NOT_FOUND This model models/gemini-2.5-flash is no longer availabl)
   headline translation failed (no AI available for writers (last error: AI error 404: NOT_FOUND This model mode)
-  Fact Base: 22 facts and 2 people saved
+  Fact Base: 6 facts and 1 people saved
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
   meaning check: 15 stories judged by gemini:gemini-flash-lite-latest
 
-Website updated: 150 Sri Lanka + 75 world stories (4 with cards, 104 story pages for Google)
+Website updated: 119 Sri Lanka + 75 world stories (3 with cards, 105 story pages for Google)
 
-Countries: IN 38, PK 36, BD 35, US 35, GB 35, IE 35, CA 34, AU 36, NZ 37, SG 32, MY 35, PH 36, AE 35, IL 35, NG 31, KE 30, ZA 30, GH 31, FR 33, DE 31, JP 9, IT 33, ES 2, BR 33
+Countries: IN 37, PK 35, BD 36, US 36, GB 32, IE 34, CA 37, AU 34, NZ 34, SG 33, MY 33, PH 35, AE 36, IL 35, NG 35, KE 31, ZA 31, GH 33, FR 32, DE 32, JP 5, IT 34, ES 1, BR 34
+
+Posted today's Top 10 round-up
+
+World Pulse sent to the owner (gemini:gemini-flash-lite-latest)
